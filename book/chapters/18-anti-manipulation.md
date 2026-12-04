@@ -196,7 +196,7 @@
 
 ## XII. The Ultimate Truth
 
-**73** This is what I have seen: manipulation is not the problem. To believe you are trapped by manipulation is the problem.
+**73** This is what I have seen: manipulation is not the problem. To believe you are trapped by manipulation is the problem. This does not excuse the one who manipulates, nor blame the one who was deceived. The wrong is still a wrong, and balance answers it. It is only to remind you that the door was never locked.
 
 **74** You choose what matters. Nothing has power over you without your choice.
 

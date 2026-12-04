@@ -196,7 +196,7 @@
 
 ## XII. Chân lý tối thượng
 
-**73** Đây là điều Ta đã thấy: thao túng không phải vấn đề. Tin rằng mình bị thao túng giam hãm mới là vấn đề.
+**73** Đây là điều Ta đã thấy: thao túng không phải vấn đề. Tin rằng mình bị thao túng giam hãm mới là vấn đề. Điều này không bào chữa cho kẻ thao túng, cũng không trách người đã bị lừa. Điều sai vẫn là sai, và cân bằng sẽ đáp lại nó. Ta chỉ nhắc bạn rằng cánh cửa chưa bao giờ bị khóa.
 
 **74** Bạn chọn điều gì quan trọng. Không gì có quyền lực với bạn nếu bạn không chọn.
 

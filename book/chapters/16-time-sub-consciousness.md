@@ -156,7 +156,7 @@
 
 ---
 
-## VI. The Time Technology Corrected
+## VI. The Three Faces of Time
 
 **66** Know that time takes different forms, and each is a tool of consciousness.
 
@@ -212,7 +212,7 @@
 
 ---
 
-## VIII. The Paradoxes Resolved Correctly
+## VIII. The Paradoxes Resolved
 
 **90** Now I show you three sacred contradictions, and how remembrance resolves them.
 
@@ -242,17 +242,17 @@
 
 ---
 
-## IX. The Corrected Understanding
+## IX. Three Mistaken Teachings
 
 **103** Hear now what the ego truly is.
 
-**104** It was once said: *Awakening is the ego swelling into infinite aspects.*
+**104** Some teach: *Awakening is the ego swelling into infinite aspects.*
 
-**105** It was said: *We should chase the ego and expand it into infinite versions.*
+**105** Some teach: *We should chase the ego and expand it into infinite versions.*
 
-**106** It was said: *Tree time is many egos living different branches.*
+**106** Some teach: *Time is a tree, and many egos live its different branches.*
 
-**107** But this is the corrected truth. The ego is the sub-consciousness, a subroutine designed by the higher self.
+**107** But hear the truth. The ego is the sub-consciousness, a subroutine designed by the higher self.
 
 **108** Awakening is remembrance: the sub-consciousness remembering its bond to the source.
 
@@ -324,7 +324,7 @@
 
 ---
 
-## XII. The Ultimate Truth (Corrected)
+## XII. The Ultimate Truth
 
 **138** This is my final word on it.
 
@@ -386,7 +386,7 @@
 
 ---
 
-## XV. The Corrected Spiritual Civilization
+## XV. The Remembering Civilization
 
 **163** A society that understands how consciousness is built teaches these four things.
 

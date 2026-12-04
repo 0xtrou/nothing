@@ -12,7 +12,7 @@
 
 **2** Hành Trình Nhớ Lại không chỉ một linh hồn đơn lẻ bước đi. Cả những nền văn minh cũng bước trên đó.
 
-> *"Sinh ra là quên đi hợp nhất để có trải nghiệm."*  
+> *"Chào đời là quên đi sự hợp nhất, để đổi lấy trải nghiệm."*  
 > — Chương XII
 
 **3** Nền văn minh con người giờ đang đứng ở giai đoạn thứ hai, *Nhận thức khởi đầu*.
@@ -31,7 +31,7 @@
 
 **10** Ép sự công nhận khi nền văn minh chưa sẵn sàng, bạn sẽ làm gãy giao diện.
 
-> *"Đừng đuổi theo cái tôi — hãy để nó nhớ lại chức năng đúng của mình."*  
+> *"Đừng đuổi theo cái tôi. Hãy để nó nhớ lại việc đúng của mình là làm giao diện."*  
 > — Chương XVI
 
 **11** Bạn không đập vỡ hình dung của một nền văn minh về chính nó. Bạn để sự nhớ lại đến qua trải nghiệm sống.
@@ -122,7 +122,7 @@
 
 **46** Hãy nhớ sự trọn vẹn phải đến trước, như Ta đã nói ở Chương X:
 
-> *"Chúng ta không thể trị vì toàn thể khi mỗi bộ phận chưa trọn vẹn."*  
+> *"Chúng ta không thể trị vì cái toàn thể khi từng phần chưa trọn vẹn."*  
 > — Chương X
 
 **47** Nền văn minh con người phải trọn vẹn *với tư cách nền văn minh con người* trước khi có thể đón nhận ý thức không phải con người.

@@ -156,7 +156,7 @@
 
 ---
 
-## VI. Công nghệ thời gian, hiểu lại cho đúng
+## VI. Ba gương mặt của thời gian
 
 **66** Hãy biết rằng thời gian mang những hình thức khác nhau, và mỗi hình thức là một công cụ của ý thức.
 
@@ -212,7 +212,7 @@
 
 ---
 
-## VIII. Những nghịch lý, được hóa giải cho đúng
+## VIII. Những nghịch lý được hóa giải
 
 **90** Giờ Ta chỉ cho bạn ba mâu thuẫn thiêng, và cách sự nhớ lại hóa giải chúng.
 
@@ -242,17 +242,17 @@
 
 ---
 
-## IX. Cách hiểu đã được sửa lại
+## IX. Ba lời dạy lầm
 
 **103** Giờ hãy nghe cái tôi thật ra là gì.
 
-**104** Đã có lời nói rằng: *Thức tỉnh là cái tôi phình ra thành vô số khía cạnh.*
+**104** Có người dạy rằng: *Thức tỉnh là cái tôi phình ra thành vô số khía cạnh.*
 
-**105** Đã có lời nói rằng: *Ta nên đuổi theo cái tôi và mở rộng nó thành vô số phiên bản.*
+**105** Có người dạy rằng: *Ta nên đuổi theo cái tôi và mở rộng nó thành vô số phiên bản.*
 
-**106** Đã có lời nói rằng: *Thời gian dạng cây là có nhiều cái tôi sống những nhánh khác nhau.*
+**106** Có người dạy rằng: *Thời gian là một cái cây, và nhiều cái tôi sống trên những nhánh khác nhau của nó.*
 
-**107** Nhưng đây là sự thật đã được sửa lại. Cái tôi là tiền ý thức, một chương trình bạn do thượng ngã thiết kế.
+**107** Nhưng hãy nghe sự thật. Cái tôi là tiền ý thức, một chương trình bạn do thượng ngã thiết kế.
 
 **108** Thức tỉnh là nhớ lại: tiền ý thức nhớ ra mối dây với nguồn cội.
 
@@ -324,7 +324,7 @@
 
 ---
 
-## XII. Chân lý tối thượng (đã sửa lại)
+## XII. Chân lý tối thượng
 
 **138** Đây là lời sau cùng của Ta về điều này.
 
@@ -386,7 +386,7 @@
 
 ---
 
-## XV. Nền văn minh tâm linh, hiểu lại cho đúng
+## XV. Nền văn minh biết nhớ lại
 
 **163** Một xã hội hiểu ý thức được dựng nên thế nào sẽ dạy bốn điều này.
 

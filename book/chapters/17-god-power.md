@@ -22,7 +22,7 @@
 
 **7** It is the art of the avatar and its infiltration: to enter a network through authentic connection.
 
-**8** It is the art of the symphony: to amplify the harmonic coherence of the whole.
+**8** It is the art of the symphony: to amplify the harmonic coherence of the whole. And know from the first word: every power named in this chapter is bound by the test at its end, and by a door that stays open. Where the one you touch is not free to leave, none of this is god power.
 
 ---
 

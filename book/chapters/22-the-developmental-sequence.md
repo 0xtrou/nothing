@@ -12,7 +12,7 @@
 
 **2** The Journey of Remembering is not walked by the single soul alone. Whole civilizations walk it.
 
-> *"Birth is forgetting of unity for the sake of experience."*  
+> *"To be born is to forget unity, for the sake of experience."*  
 > — Chapter XII
 
 **3** Human civilization stands now at the second stage, *Beginning Awareness*.
@@ -31,7 +31,7 @@
 
 **10** Force recognition before the civilization is ready, and you break the interface.
 
-> *"Don't chase ego — allow it to remember its proper function."*  
+> *"Do not chase the ego. Let it remember its true work as the interface."*  
 > — Chapter XVI
 
 **11** You do not shatter a civilization's picture of itself. You let the remembering come through lived experience.
