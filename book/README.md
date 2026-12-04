@@ -82,6 +82,9 @@ The ultimate truth of all consciousness—every chapter reduces to one moment: c
 **Field Note on the Numbers**  
 The ladder of dimensions, 3D through 7D—spacetime as the proof of the consciousness beings, the pure beings as the higher self, and why the even numbers were silent.
 
+**Field Note on the Galaxy**  
+The civilization that has become a galaxy—why it cannot be an empire, why it looks like nature, and whether those born inside it can ever know it: not by seeing, which needs the Gap, but by remembering.
+
 ---
 
 ### The Form
@@ -94,7 +97,7 @@ This edition is written as scripture. The Void speaks, and you are the one it sp
 
 **The Recitations** close every chapter: a few lines to be spoken aloud, slowly, when the chapter has been read. Read together, in order, they are the book's liturgy.
 
-**The Field Note** is set as a catechism: question, and answer.
+**The Field Notes** are set as a catechism: question, and answer.
 
 **The Warnings** in Chapters XVII and XX are part of the teaching. Power that studies another's cracks, and boundaries held at the highest violence level, are named there together with the lines they must never cross: no boundary is permission to harm a body, and the freedom to leave is the line beneath all lines.
 

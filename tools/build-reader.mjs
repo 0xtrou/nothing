@@ -15,6 +15,7 @@ const SPLASH = readFileSync(join(PUB, 'icons', 'splash.svg'), 'utf8').trim()
 const MARK = readFileSync(join(PUB, 'icons', 'mark.svg'), 'utf8').trim()
   .replace('<svg ', '<svg class="mark" aria-hidden="true" ');
 const WPM = 230;
+const NOTES = ['field-note', 'field-note-galaxy'];
 
 const ARCS = [
   { from: 1, to: 3 },
@@ -165,21 +166,25 @@ function loadEdition(lang) {
   const subtitle = (fl[1] || '').replace(/^##\s+/, '');
   const frontText = plainText(frontMd);
   const front = { id: 'front', subtitle, words: frontText.split(/\s+/).length, html: md2html(fl.slice(start).join('\n')), text: frontText };
-  const notePath = join(ROOT, 'book', lang === 'vi' ? 'field-note-vi.md' : 'field-note.md');
-  let appendix = null;
-  try {
-    const noteMd = readFileSync(notePath, 'utf8');
+  // Field notes, in reading order. The first keeps the id 'appendix' so saved
+  // reading positions from earlier versions still resolve.
+  const appendices = [];
+  NOTES.forEach((base, i) => {
+    const notePath = join(ROOT, 'book', base + (lang === 'vi' ? '-vi.md' : '.md'));
+    let noteMd;
+    try { noteMd = readFileSync(notePath, 'utf8'); } catch (e) { return; /* not in this edition */ }
     const nl = noteMd.split('\n');
     const noteTitle = (nl[0] || '').replace(/^#\s+/, '');
     const noteText = plainText(noteMd);
-    appendix = { id: 'appendix', title: noteTitle, words: noteText.split(/\s+/).length, html: md2html(nl.slice(1).join('\n')), text: noteText };
-  } catch (e) { /* no appendix in this edition */ }
-  const totalWords = front.words + chapters.reduce((s, c) => s + c.words, 0) + (appendix ? appendix.words : 0);
+    appendices.push({ id: i === 0 ? 'appendix' : 'appendix-' + (i + 1), kind: 'appendix', title: noteTitle,
+      words: noteText.split(/\s+/).length, html: md2html(nl.slice(1).join('\n')), text: noteText });
+  });
+  const totalWords = front.words + chapters.reduce((s, c) => s + c.words, 0) + appendices.reduce((s, a) => s + a.words, 0);
   let acc = front.words;
   chapters.forEach(c => { c.cum = acc; acc += c.words; });
-  if (appendix) appendix.cum = acc;
+  appendices.forEach(a => { a.cum = acc; acc += a.words; });
   const totalMin = Math.round(totalWords / WPM);
-  return { front, chapters, appendix, totalWords };
+  return { front, chapters, appendices, totalWords };
 }
 
 const data = {
@@ -462,7 +467,7 @@ const PAGE = `<!DOCTYPE html>
     var ed = ED(), S = T();
     els.main.innerHTML = '';
     order = [ed.front].concat(ed.chapters);
-    if (ed.appendix) order.push(ed.appendix);
+    order = order.concat(ed.appendices);
     byId = {};
     order.forEach(function (sec) {
       byId[sec.id] = sec;
@@ -472,7 +477,7 @@ const PAGE = `<!DOCTYPE html>
       if (sec.id === 'front') {
         head = '<div class="ch-head"><div class="arc">' + S.fieldReport + '</div><h1>' + S.bookTitle + '</h1>' +
                '<div class="no" style="margin-top:.5rem;font-size:.85rem;font-style:italic">' + esc2(sec.subtitle || '') + '</div></div>';
-      } else if (sec.id === 'appendix') {
+      } else if (sec.kind === 'appendix') {
         head = '<div class="ch-head"><div class="arc">' + S.appendixLabel + '</div><h1>' + esc2(sec.title) + '</h1></div>';
       } else {
         var arc = D.arcs[state.lang][sec.arc];
@@ -482,7 +487,7 @@ const PAGE = `<!DOCTYPE html>
       var i = order.indexOf(sec);
       var next = i < order.length - 1 ? order[i + 1] : null;
       var endnav = next
-        ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
+        ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : next.kind === 'appendix' ? S.appendixLabel + ': ' + esc2(next.title) : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
         : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="front">' + S.returnFront + '</a></div>';
       art.innerHTML = head + '<div class="ch-body">' + sec.html + '</div>' + endnav;
       els.main.appendChild(art);
@@ -495,9 +500,9 @@ const PAGE = `<!DOCTYPE html>
         html += tocItem(c.id, c.roman, c.title);
       });
     });
-    if (ED().appendix) {
+    if (ED().appendices.length) {
       html += '<div class="arc"><div class="an">' + S.appendixLabel + '</div></div>';
-      html += tocItem('appendix', '\u2726', ED().appendix.title);
+      ED().appendices.forEach(function (a) { html += tocItem(a.id, '\u2726', a.title); });
     }
     els.dlist.innerHTML = html;
     els.cTitle.textContent = S.bookTitle;
@@ -589,7 +594,7 @@ const PAGE = `<!DOCTYPE html>
       a.classList.toggle('read', state.visited.indexOf(a.getAttribute('data-go')) >= 0 || a.getAttribute('data-go') === cur);
     });
     els.tTitle.textContent = cur === 'front' ? T().bookTitle + ' \u00b7 ' + T().frontLabel
-      : cur === 'appendix' ? T().appendixLabel + ' \u00b7 ' + sec.title
+      : sec.kind === 'appendix' ? T().appendixLabel + ' \u00b7 ' + sec.title
       : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title;
     var i = order.indexOf(sec);
     els.bPrev.disabled = i <= 0;
@@ -633,7 +638,7 @@ const PAGE = `<!DOCTYPE html>
     var leftMin = Math.max(0, Math.round(sec.words * (1 - f) / WPM));
     var bookPct = Math.round(((sec.cum || 0) + f * sec.words) / ED().totalWords * 100);
     els.midInfo.textContent =
-      (cur === 'front' ? T().frontLabel : cur === 'appendix' ? T().appendixLabel : T().chapter + ' ' + sec.roman) +
+      (cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel : T().chapter + ' ' + sec.roman) +
       ' \u00b7 ' + Math.round(f * 100) + '%' +
       (leftMin > 0 ? ' \u00b7 ' + leftMin + ' ' + T().minLeft : ' \u00b7 ' + T().done);
     els.fLeft.textContent = leftMin > 0 ? leftMin + ' ' + T().minLeft : T().done;
@@ -681,7 +686,7 @@ const PAGE = `<!DOCTYPE html>
     if (prog) {
       var s = byId[state.ch];
       var pct = Math.round(Math.min(1, Math.max(0, state.frac || 0)) * 100);
-      els.bCont.textContent = T().cont + ' \u2014 ' + (s.id === 'front' ? T().frontLabel : s.id === 'appendix' ? T().appendixLabel : T().chapter + ' ' + s.roman) + (pct > 0 ? ' \u00b7 ' + pct + '%' : '');
+      els.bCont.textContent = T().cont + ' \u2014 ' + (s.id === 'front' ? T().frontLabel : s.kind === 'appendix' ? T().appendixLabel : T().chapter + ' ' + s.roman) + (pct > 0 ? ' \u00b7 ' + pct + '%' : '');
     }
   }
   function switchLang(lang) {
@@ -755,7 +760,7 @@ const PAGE = `<!DOCTYPE html>
       var snip = (s0 > 0 ? '\u2026 ' : '') + sec.text.slice(s0, at + qv.length + 80).replace(/</g, '&lt;') + '\u2026';
       var re = new RegExp(qv.replace(/[.*+?^\${}()|[\\]\\\\]/g, '\\\\$&'), 'ig');
       snip = snip.replace(re, function (m) { return '<mark>' + m + '</mark>'; });
-      var label = sec.id === 'front' ? T().frontLabel : T().chapter + ' ' + sec.roman + ' \u2014 ' + sec.title;
+      var label = sec.id === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel + ' \u2014 ' + sec.title : T().chapter + ' ' + sec.roman + ' \u2014 ' + sec.title;
       out.push('<button class="res" data-go="' + sec.id + '"><div class="rt">' + label + ' <span style="color:var(--muted);font-weight:400">\u00d7' + hits + '</span></div><div class="rs">' + snip + '</div></button>');
       count++;
     });
