@@ -22,7 +22,7 @@
 
 **7** Là nghệ thuật của avatar và sự xâm nhập: đi vào mạng lưới qua kết nối chân thực.
 
-**8** Là nghệ thuật của giao hưởng: khuếch đại độ hòa điệu mạch lạc của toàn thể.
+**8** Là nghệ thuật của giao hưởng: khuếch đại độ hòa điệu mạch lạc của toàn thể. Và hãy biết ngay từ lời đầu: mọi quyền năng gọi tên trong chương này đều bị ràng buộc bởi phép thử ở cuối chương, và bởi một cánh cửa luôn để ngỏ. Nơi người bị tác động không được tự do ra đi, không điều gì ở đây còn là thần quyền.
 
 ---
 

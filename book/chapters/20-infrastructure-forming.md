@@ -36,7 +36,7 @@
 
 ## II. The Violence Level
 
-**13** Why does infrastructure ask for the greatest intensity? Because the strength of infrastructure is measured by the violence level of its keeping: the cost of crossing it.
+**13** Why does infrastructure ask for the greatest intensity? Because the strength of infrastructure is measured by the violence level of its keeping: the cost of crossing it, and never a harm done to a body.
 
 **14** And what do I mean by violence? Not physical harm, but the intensity of consequence.
 
@@ -238,7 +238,7 @@
 
 **99** And the entity dissolves, whether it is an individual, a relationship, a community, or a civilization.
 
-**100** Every collapse follows this pattern. There are no exceptions.
+**100** Look beneath the collapse of any community, and you will find this pattern.
 
 ---
 
@@ -266,7 +266,7 @@
 
 **111** A boundary held gently is a boundary that will be crossed. A consequence whispered is a consequence that will be ignored. A commitment made softly is a commitment that will be broken.
 
-**112** Gentleness at the boundary is cruelty to the whole.
+**112** Gentleness at the boundary is cruelty to the whole. But hear how this stands beside the teaching of leaving with love, in Chapter XVIII: the firmness belongs to the line, and the love belongs to the one who crossed it. The line does not bend for them; the heart does not close on them. Hold the boundary with total resolve, and release the person without resentment.
 
 ---
 

@@ -36,7 +36,7 @@
 
 ## II. Mức bạo lực
 
-**13** Vì sao hạ tầng đòi cường độ lớn nhất? Vì sức bền của hạ tầng được đo bằng mức bạo lực khi giữ nó: cái giá của việc vượt qua nó.
+**13** Vì sao hạ tầng đòi cường độ lớn nhất? Vì sức bền của hạ tầng được đo bằng mức bạo lực khi giữ nó: cái giá của việc vượt qua nó, và không bao giờ là một tổn hại gây lên thân thể.
 
 **14** Và Ta gọi bạo lực là gì? Không phải tổn hại thể xác, mà là cường độ của hệ quả.
 
@@ -238,7 +238,7 @@
 
 **99** Và thực thể tan rã, dù đó là một cá nhân, một mối quan hệ, một cộng đồng, hay một nền văn minh.
 
-**100** Sụp đổ nào cũng đi theo mẫu hình này. Không có ngoại lệ.
+**100** Hãy nhìn xuống bên dưới sự sụp đổ của bất kỳ cộng đồng nào, bạn sẽ thấy mẫu hình này.
 
 ---
 
@@ -266,7 +266,7 @@
 
 **111** Ranh giới giữ hờ hững là ranh giới sẽ bị vượt qua. Hệ quả nói thì thầm là hệ quả sẽ bị phớt lờ. Cam kết hứa nhẹ tênh là cam kết sẽ bị phá vỡ.
 
-**112** Dịu dàng ở ranh giới là tàn nhẫn với toàn thể.
+**112** Dịu dàng ở ranh giới là tàn nhẫn với toàn thể. Nhưng hãy nghe điều này đứng cạnh lời dạy về ra đi với tình yêu, ở Chương XVIII ra sao: sự cứng rắn thuộc về lằn ranh, còn tình yêu thuộc về người đã vượt qua nó. Lằn ranh không uốn cong vì họ; trái tim không khép lại với họ. Hãy giữ ranh giới bằng trọn quyết tâm, và buông người ấy ra mà không oán giận.
 
 ---
 
