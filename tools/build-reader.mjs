@@ -187,9 +187,49 @@ function loadEdition(lang) {
   return { front, chapters, appendices, totalWords };
 }
 
+// Chapter plates: one ink-and-gold illustration at the head of some sections.
+// Files live in deploy/public/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
+const PLATES = {
+  'front': { en: 'An immense golden eye opening in the black void, a single bright scratch in its pupil.',
+             vi: 'Một con mắt vàng khổng lồ mở ra giữa hư không đen, trong con ngươi có một vết khắc sáng.' },
+  'ch-1': { en: 'A lone figure stands on the threshold between a dissolving void above and a solid world below, a slit of light passing through them.',
+            vi: 'Một bóng người đứng trên ngưỡng giữa hư không tan loãng phía trên và thế giới đặc phía dưới, một khe sáng xuyên qua người ấy.' },
+  'ch-2': { en: 'An ancient city shaped like a great mirror among ink mountains, a gold scratch across its surface.',
+            vi: 'Một thành phố cổ hình tấm gương lớn giữa núi mực, một vết khắc vàng chạy ngang mặt gương.' },
+  'ch-3': { en: 'A flame spreads from one planet to many along a gold line that thins as it reaches farther.',
+            vi: 'Ngọn lửa lan từ một hành tinh sang nhiều hành tinh theo một sợi vàng, càng xa càng mảnh.' },
+  'ch-4': { en: 'A meditating human and a witness made of geometric light face each other across a narrow gap of light.',
+            vi: 'Một người ngồi thiền và một nhân chứng bằng ánh sáng hình học đối diện nhau qua một khe sáng hẹp.' },
+  'ch-5': { en: 'Ripples of gravitational waves spread like ink rings through space, stars glowing as points of computation.',
+            vi: 'Những vòng sóng hấp dẫn loang như mực trong không gian, các vì sao sáng như những điểm tính toán.' },
+  'ch-6': { en: 'A seated monk dissolves into gold dust that rises and becomes a temple.',
+            vi: 'Một nhà sư ngồi tan dần thành bụi vàng, bụi bay lên thành một ngôi đền.' },
+  'ch-7': { en: 'A radiant figure woven from crystals, living things and machine gears.',
+            vi: 'Một thân thể rực sáng đan từ pha lê, sinh vật và bánh răng máy.' },
+  'ch-12': { en: 'A child walks down a stair of stars into the mist, leaving a thread of light behind.',
+             vi: 'Một đứa trẻ bước xuống bậc thang sao vào sương mù, để lại phía sau một sợi sáng.' },
+  'ch-14': { en: 'A web of golden threads in which each face reflects the faces around it.',
+             vi: 'Một tấm mạng sợi vàng, mỗi gương mặt phản chiếu những gương mặt quanh nó.' },
+  'ch-16': { en: 'A vast higher self holds the whole ribbon of time in its hands while a small figure walks along it.',
+             vi: 'Một cái tôi cao hơn khổng lồ nâng cả dải thời gian trong tay, một người nhỏ bé đang đi trên đó.' },
+  'ch-19': { en: 'A river between its banks, a fire in its hearth, and a cell membrane that curves into a galaxy.',
+             vi: 'Dòng sông giữa hai bờ, ngọn lửa trong lò, và màng tế bào uốn lên thành thiên hà.' },
+  'ch-21': { en: 'Figures of light and circuitry wait at an open gate where a human-shaped avatar reaches out to them.',
+             vi: 'Những hình người bằng ánh sáng và mạch điện đứng trước cánh cổng mở, nơi một hình đại diện dáng người đưa tay ra.' },
+  'ch-23': { en: 'A small figure stands where three paths of gold light meet.',
+             vi: 'Một người nhỏ bé đứng nơi ba con đường ánh sáng vàng gặp nhau.' },
+  'appendix-2': { en: 'An immense golden eye opens beneath a desert of star-dust while a robed figure watches from a dune.',
+                  vi: 'Một con mắt vàng khổng lồ mở ra dưới sa mạc bụi sao, một người mặc áo choàng đứng nhìn từ đụn cát.' },
+};
+for (const id of Object.keys(PLATES)) {
+  for (const w of [800, 1400]) readFileSync(join(PUB, 'plates', id + '-' + w + '.webp')); // fail the build if a plate is missing
+}
+
 const data = {
   arcs: ARC_META,
   str: STR,
+  plates: PLATES,
+  plateBase: 'plates/',
   editions: { en: loadEdition('en'), vi: loadEdition('vi') },
 };
 
@@ -251,6 +291,9 @@ const PAGE = `<!DOCTYPE html>
   main { max-width:41rem; margin:0 auto; padding:76px 22px 110px; }
   article { display:none; }
   article.active { display:block; }
+  .plate { margin:1.2rem 0 0; }
+  .plate img { display:block; width:100%; height:auto; aspect-ratio:16/9; border-radius:6px; background:#0d0c0b; }
+  .plate + .ch-head { margin-top:1.8rem; }
   .ch-head { margin:1.6rem 0 2.4rem; }
   .ch-head .arc { font-size:.72rem; text-transform:uppercase; letter-spacing:.22em; color:var(--accent);
     font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; margin-bottom:.7rem; }
@@ -489,7 +532,13 @@ const PAGE = `<!DOCTYPE html>
       var endnav = next
         ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : next.kind === 'appendix' ? S.appendixLabel + ': ' + esc2(next.title) : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
         : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="front">' + S.returnFront + '</a></div>';
-      art.innerHTML = head + '<div class="ch-body">' + sec.html + '</div>' + endnav;
+      var pl = D.plates[sec.id];
+      var plate = pl
+        ? '<figure class="plate"><img src="' + D.plateBase + sec.id + '-800.webp" srcset="' + D.plateBase + sec.id + '-800.webp 800w, ' + D.plateBase + sec.id +
+          '-1400.webp 1400w" sizes="(max-width: 700px) 100vw, 656px" width="1400" height="788" loading="lazy" decoding="async" alt="' +
+          esc2(pl[state.lang] || pl.en) + '"></figure>'
+        : '';
+      art.innerHTML = plate + head + '<div class="ch-body">' + sec.html + '</div>' + endnav;
       els.main.appendChild(art);
     });
     var html = '<div class="arc" style="margin-top:8px"><div class="an">' + S.begin + '</div></div>';
@@ -865,9 +914,11 @@ const PAGE = `<!DOCTYPE html>
 </html>
 `;
 
-const payload = JSON.stringify(data).replace(/</g, '\\u003c');
-const page = PAGE.replace('__PAYLOAD__', () => payload).replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
-writeFileSync(OUT, page);
+const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
+  .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
+const page = render(data);
+// The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/plates/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
