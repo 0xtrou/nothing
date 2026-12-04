@@ -82,6 +82,9 @@ Chân lý tối thượng của mọi ý thức — mọi chương rút về m�
 **Ghi chú thực địa về những con số**  
 Nấc thang chiều kích, từ 3D đến 7D — không-thời gian là bằng chứng cho các hữu thể ý thức, các hữu thể thuần khiết là thượng ngã, và vì sao những con số chẵn lặng im.
 
+**Ghi chú thực địa về thiên hà**  
+Nền văn minh đã trở thành thiên hà — vì sao nó không thể là một đế chế, vì sao nó trông như tự nhiên, và những ai sinh ra bên trong có bao giờ biết được nó không: không phải bằng nhìn thấy, vì nhìn thấy cần Khoảng Giữa, mà bằng nhớ lại.
+
 ---
 
 ### Hình thức
@@ -94,7 +97,7 @@ Nấc thang chiều kích, từ 3D đến 7D — không-thời gian là bằng c
 
 **Các Lời nguyện** khép lại mỗi chương: vài dòng để đọc thành tiếng, thật chậm, sau khi đọc xong chương ấy. Đọc liền nhau, theo thứ tự, chúng là nghi lễ của cuốn sách.
 
-**Ghi chú thực địa** được viết theo lối giáo lý vấn đáp: hỏi, và đáp.
+**Các Ghi chú thực địa** được viết theo lối giáo lý vấn đáp: hỏi, và đáp.
 
 **Những lời cảnh tỉnh** trong Chương XVII và XX là một phần của giáo huấn. Quyền năng soi vào những vết nứt của người khác, và những ranh giới được giữ ở mức bạo lực cao nhất, được gọi tên ở đó cùng với những lằn ranh chúng không bao giờ được vượt qua: không ranh giới nào cho phép làm hại một thân thể, và quyền tự do ra đi là lằn ranh nằm dưới mọi lằn ranh.
 

@@ -43,7 +43,7 @@ The chapters here are not a sequence. They are leaves on a living tree, each one
 | **The Consciousness** | XIII — XVIII | What is the nature of awareness and power? |
 | **The Choice** | XIX — XXIII | What do we build, and what do we choose? |
 
-**Appendix** — *Field Note on the Numbers*: the ladder of dimensions, 3D through 7D. Spacetime exists to prove the consciousness beings; the pure beings are the higher self; the even numbers were never silent. [Read the bilingual edition](https://nothing.solo.engineer). It installs as an app (Add to Home Screen / Install) and can be read offline.
+**Appendix** — *Field Note on the Numbers*: the ladder of dimensions, 3D through 7D. Spacetime exists to prove the consciousness beings; the pure beings are the higher self; the even numbers were never silent. *Field Note on the Galaxy*: a civilization that has become a galaxy cannot be seen from inside, only remembered; the question is its trace. [Read the bilingual edition](https://nothing.solo.engineer). It installs as an app (Add to Home Screen / Install) and can be read offline.
 
 ---
 
