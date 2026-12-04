@@ -445,6 +445,7 @@
     state.ch = cur;
     save();
     els.cover.classList.add('hide');
+    if (trk) trk.section();
   }
   function scrollToTerm(term) {
     var art = document.getElementById('a-' + cur);
@@ -625,6 +626,41 @@
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
+
+  // ---------- reader counts ----------
+  // Anonymous: a random reader id (localStorage) and tab id (sessionStorage), the
+  // section and language. Sent to /api/hit when the book opens, when the section
+  // changes, and every 30 seconds while the page is visible. Off for Do Not Track,
+  // Global Privacy Control, and when the page is not served over http(s).
+  var trk = (function () {
+    var on = /^https?:$/.test(location.protocol) && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl;
+    if (!on) return null;
+    function rid() { return (Math.random().toString(36).slice(2, 12) + Date.now().toString(36)).replace(/[^a-z0-9]/g, ''); }
+    function keep(store, key) {
+      try { var v = store.getItem(key); if (!v) { v = rid(); store.setItem(key, v); } return v; } catch (e) { return rid(); }
+    }
+    var vid = keep(localStorage, 'voids-archive-vid'), sid = keep(sessionStorage, 'voids-archive-sid');
+    var started = false, last = null;
+    function send(e) {
+      if (!cur) return;
+      var body = { v: vid, s: sid, e: e, sec: cur, lang: state.lang };
+      if (e === 'view') { try { body.ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (x) {} }
+      var json = JSON.stringify(body);
+      try { if (navigator.sendBeacon && navigator.sendBeacon('/api/hit', json)) return; } catch (x) {}
+      try { fetch('/api/hit', { method: 'POST', body: json, keepalive: true }).catch(function () {}); } catch (x) {}
+    }
+    return {
+      section: function () {
+        if (!started) { started = true; last = cur; send('view'); return; }
+        if (cur !== last) { last = cur; send('section'); }
+      },
+      ping: function () { if (started && document.visibilityState === 'visible') send('ping'); }
+    };
+  })();
+  if (trk) {
+    setInterval(trk.ping, 30000);
+    document.addEventListener('visibilitychange', trk.ping);
   }
 
   // ---------- boot ----------

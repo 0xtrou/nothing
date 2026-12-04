@@ -1,10 +1,21 @@
 {
   "name": "the-voids-archive",
+  "main": "src/worker.js",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./public",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "voids-archive-stats",
+      "database_id": "8064f138-2274-4f91-a728-b08f71e5e657",
+      "migrations_dir": "migrations"
+    }
+  ],
   "routes": [
     { "pattern": "nothing.solo.engineer", "custom_domain": true }
   ]
