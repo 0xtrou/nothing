@@ -52,6 +52,7 @@ const STR = {
     minLeft: 'min left', done: 'done', book: 'book', tocSub: 'Chapters XXIII \u00b7 five scrolls \u00b7 one choice',
     searchPh: 'Search the archive\u2026', begin: 'Begin',
     noResults: 'The Void holds no such pattern.',
+    xLabel: 'on X',
     install: 'Install the book', iosHint: 'On iPhone or iPad: tap Share, then \u201cAdd to Home Screen\u201d.',
   },
   vi: {
@@ -65,6 +66,7 @@ const STR = {
     minLeft: 'phút nữa', done: 'xong', book: 'cuốn sách', tocSub: 'XXIII chương \u00b7 năm cuộn \u00b7 một lựa chọn',
     searchPh: 'Tìm trong kho lưu trữ\u2026', begin: 'Khởi đầu',
     noResults: 'Hư Không không giữ mẫu hình ấy.',
+    xLabel: 'trên X',
     install: 'Cài sách vào máy', iosHint: 'Trên iPhone hoặc iPad: chạm Chia sẻ, rồi \u201cThêm vào Màn hình chính\u201d.',
   },
 };
@@ -249,6 +251,7 @@ const PAGE = `<!DOCTYPE html>
 <meta name="apple-mobile-web-app-title" content="Void\u2019s Archive">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="A Protocol for Observers, Witnesses, and Those Who Stand in the Gap \u2014 the bilingual (EN/VI) scripture edition.">
+<meta name="twitter:site" content="@_solo_engineer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap">
@@ -402,6 +405,8 @@ const PAGE = `<!DOCTYPE html>
     #splash .s-star, #splash .s-glow, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
   }
   #cover .cred { position:absolute; bottom:26px; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
+  #cover .cred a { display:block; margin-top:.35rem; color:var(--muted); text-decoration:none; }
+  #cover .cred a:hover { color:var(--accent); }
   .tap { display:none; position:fixed; top:60px; bottom:64px; width:16%; z-index:20; }
   .tap.l { left:0; } .tap.r { right:0; }
   @media (pointer:coarse) { .tap { display:block; } }
@@ -473,7 +478,7 @@ const PAGE = `<!DOCTYPE html>
     <button class="btn" id="bCont" style="display:none">Continue</button>
   </div>
   <div class="inst" id="inst" style="display:none"><button id="bInstall">Install the book</button><p id="iosHint" style="display:none"></p></div>
-  <div class="cred" id="cCred"></div>
+  <div class="cred"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
 </div>
 <script id="book-data" type="application/json">__PAYLOAD__</script>
 <script>
@@ -496,7 +501,7 @@ const PAGE = `<!DOCTYPE html>
 
   var els = {};
   ['main','tTitle','midInfo','pbar','drawer','backdrop','dlist','results','q','cover','bCont','bPrev','bNext',
-   'fLeft','fPct','cTitle','cSub','cEpi','cCred','dTitle','dSub','bLang','cLangEn','cLangVi','bStart']
+   'fLeft','fPct','cTitle','cSub','cEpi','cCred','cX','dTitle','dSub','bLang','cLangEn','cLangVi','bStart']
     .forEach(function (id) { els[id] = document.getElementById(id); });
 
   var order = [], byId = {}, cur = null;
@@ -558,6 +563,7 @@ const PAGE = `<!DOCTYPE html>
     els.cSub.innerHTML = S.subtitle;
     els.cEpi.textContent = S.epigraph;
     els.cCred.textContent = S.cred;
+    els.cX.textContent = S.xLabel;
     els.dTitle.textContent = S.bookTitle;
     els.dSub.textContent = S.tocSub;
     els.q.placeholder = S.searchPh;
