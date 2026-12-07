@@ -122,7 +122,9 @@ Sợi chỉ sáng vẫn uốn lượn trên sườn núi, từ chân núi tới 
 
 Phía trên, đỉnh núi vẫn chìm trong bóng tối.
 
-Từ chỗ tôi, giữa sợi chỉ sáng, có một chấm khăn đỏ nhích lên. Chậm, chậm, nhưng lên.
+Anh quay lại, bước tiếp.
+
+Từ trên cao, tôi nhìn xuống sườn núi. Trong sợi chỉ sáng ấy, đốm đèn gần đỉnh nhất có một chiếc khăn đỏ bay phía sau. Đốm đèn ấy nhích lên. Chậm, chậm, nhưng lên.
 
 ---
 

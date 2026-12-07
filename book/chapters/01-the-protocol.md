@@ -122,7 +122,9 @@ The thread of light still winds along the mountainside, from the foot of the mou
 
 Above, the summit is still lost in darkness.
 
-From where I am, in the middle of that thread of light, a fleck of red scarf moves upward. Slowly, slowly, but upward.
+He turns back and climbs on.
+
+From high above, I look down the mountainside. In that thread of light, the point nearest the top has a red scarf streaming behind it. That point moves upward. Slowly, slowly, but upward.
 
 ---
 
