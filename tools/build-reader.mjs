@@ -305,7 +305,7 @@ const PAGE = `<!DOCTYPE html>
   html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
   @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
   article { display:none; }
-  article.active { display:block; }
+  article.active, article.pgclone { display:block; }
   .plate { margin:1.2rem 0 0; }
   .plate img { display:block; width:100%; height:auto; aspect-ratio:16/9; border-radius:6px; background:#0d0c0b; }
   .plate + .ch-head { margin-top:1.8rem; }
@@ -381,24 +381,14 @@ const PAGE = `<!DOCTYPE html>
   html[data-theme=sepia] #cover { --cv-glow:rgba(255,250,236,.7); }
   html[data-theme=dark] #cover { --cv-glow:rgba(70,66,58,.28); --grain:.12; --seal:#c4503e; --seal-soft:rgba(196,80,62,.5); }
   #cover.hide { opacity:0; pointer-events:none; }
-  /* The book opens: the cover swings about its spine (left edge) in 3D and the first page is revealed beneath; closing is the same in reverse. */
-  #cover.opening, #cover.closing { opacity:1; overflow:visible; transform-style:preserve-3d; transform-origin:0 50%; backface-visibility:hidden; -webkit-backface-visibility:hidden;
-    will-change:transform; pointer-events:none; animation:cv-book 1100ms cubic-bezier(.45,.05,.25,1) both; }
-  #cover.closing { animation-direction:reverse; }
-  #cover.opening > *, #cover.closing > * { backface-visibility:hidden; -webkit-backface-visibility:hidden; }
-  #cover.opening::before, #cover.closing::before { display:none; }
-  /* The inside of the board: endpaper, with a crease at the spine, seen once the cover is past upright. */
-  #cover.opening::after, #cover.closing::after { content:""; position:absolute; inset:0; pointer-events:none; backface-visibility:hidden; -webkit-backface-visibility:hidden; transform:rotateY(180deg);
-    background:linear-gradient(270deg, rgba(0,0,0,.2) 0, rgba(0,0,0,.05) 2.4%, transparent 7%), linear-gradient(90deg, rgba(0,0,0,.06), transparent 30%), var(--bg);
-    box-shadow:inset -3px 0 0 rgba(0,0,0,.07); }
-  @keyframes cv-book { from { transform:perspective(1800px) rotateY(0deg); } to { transform:perspective(1800px) rotateY(-165deg); } }
-  /* A soft shadow sweeps across the page beneath as the board lifts and settles. */
-  #bookShade { position:fixed; inset:0; z-index:59; pointer-events:none; opacity:0; will-change:opacity;
-    background:linear-gradient(90deg, rgba(36,24,10,.34) 0%, rgba(36,24,10,.14) 34%, transparent 72%); }
-  html[data-theme=dark] #bookShade { background:linear-gradient(90deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.26) 34%, transparent 72%); }
-  #bookShade.go { animation:cv-shade 1100ms cubic-bezier(.45,.05,.25,1) both; }
-  #bookShade.go.rev { animation-direction:reverse; }
-  @keyframes cv-shade { 0% { opacity:0; } 30% { opacity:1; } 100% { opacity:0; } }
+  /* Page turns: the page peels from the bottom-right corner. Layout wrappers for the cover; the curl itself is drawn by makeCurl() (clip-path + SVG). */
+  .cv-board, .cv-inner { position:absolute; inset:0; display:flex; flex-direction:column; }
+  #cover.opening, #cover.closing { opacity:1; pointer-events:none; will-change:clip-path; }
+  .pgturn { position:fixed; inset:0; z-index:25; pointer-events:none; overflow:hidden; background:var(--bg); will-change:clip-path; }
+  .pgturn.under { z-index:24; }
+  .pgturn main { position:absolute; left:0; right:0; margin:0 auto; z-index:1; }
+  .pgturn .wash { position:fixed; inset:0; z-index:0; }
+  svg.curl { position:fixed; inset:0; z-index:61; pointer-events:none; overflow:hidden; }
   /* While the cover (one screen, nothing to read) is showing, the page itself must not scroll. Released the moment any other view opens. */
   html.cv-lock, html.cv-lock body { overflow:hidden; overscroll-behavior:none; height:100%; height:100dvh; }
   html.cv-lock body { touch-action:none; }
@@ -580,8 +570,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   <div id="results"></div>
   <div class="dfoot"><span id="fLeft"></span><span id="fPct"></span></div>
 </aside>
-<div id="bookShade" aria-hidden="true"></div>
 <div id="cover">
+  <div class="cv-board"><div class="cv-inner">
   <div class="cv-wrap">
   <figure class="cv-art"><img src="__COVER__" alt="__COVER_ALT__" width="800" height="1200" decoding="async" fetchpriority="high"><div class="cv-print" aria-hidden="true"><span class="t">\u0110\u00f4i ch\u00e2n tr\u1ea7n</span><span class="e">Barefoot</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" fill="currentColor"/><rect x="3.4" y="3.4" width="25.2" height="25.2" rx="1.6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".9"/><g fill="#fff" fill-opacity=".92"><ellipse cx="12.2" cy="17.2" rx="3.5" ry="6" transform="rotate(-9 12.2 17.2)"/><circle cx="9.4" cy="9.3" r="1.1"/><circle cx="12.2" cy="8.2" r="1.1"/><circle cx="15" cy="9" r="1"/><ellipse cx="21.4" cy="15.2" rx="3.2" ry="5.4" transform="rotate(8 21.4 15.2)"/><circle cx="18.9" cy="8.2" r="1"/><circle cx="21.5" cy="7.4" r="1"/><circle cx="24" cy="8.2" r=".9"/></g></svg></div></figure>
   <div class="cv-text">
@@ -602,6 +592,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   </div>
   </div>
   <div class="cred rise" style="--i:8"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
+  </div></div>
 </div>
 <script id="book-data" type="application/json">__PAYLOAD__</script>
 <script>
@@ -824,26 +815,94 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       history[replace ? 'replaceState' : 'pushState'](null, '', want);
     } catch (e) {}
   }
-  // ---------- the book opens and closes ----------
-  var booted = false, bookT = null, bookShade = document.getElementById('bookShade');
-  function bookMotion() { return booted && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) && !!els.cover.animate; }
+  // ---------- page curl: a page peels from the bottom-right corner ----------
+  // The fold line is the perpendicular bisector between the page corner and the dragged corner, so it runs diagonally and the page curls
+  // up and to the left. The part still flat is the page clipped by the fold (clip-path); the lifted part is drawn as its mirror image.
+  var NSV = 'http://www.w3.org/2000/svg', NX = 0.88, NY = 0.475;
+  var nl = Math.sqrt(NX * NX + NY * NY); NX /= nl; NY /= nl;
+  function clipHalf(poly, c, keepLess) {
+    var out = [], n = poly.length;
+    for (var i = 0; i < n; i++) {
+      var a = poly[i], b = poly[(i + 1) % n];
+      var da = a[0] * NX + a[1] * NY - c, db = b[0] * NX + b[1] * NY - c;
+      var ina = keepLess ? da <= 0 : da >= 0, inb = keepLess ? db <= 0 : db >= 0;
+      if (ina) out.push(a);
+      if (ina !== inb) { var t = da / (da - db); out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); }
+    }
+    return out;
+  }
+  function pts(poly) { return poly.map(function (p) { return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' '); }
+  function makeCurl(top, W, H) {
+    var paper = getComputedStyle(document.body).backgroundColor || '#f6efdd';
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    var svg = document.createElementNS(NSV, 'svg');
+    svg.setAttribute('class', 'curl'); svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.innerHTML = '<defs>' +
+      '<linearGradient id="cgFlap" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" stop-opacity="' + (dark ? .55 : .34) + '"/><stop offset=".22" stop-color="#000" stop-opacity="' + (dark ? .18 : .1) + '"/><stop offset=".6" stop-color="#fff" stop-opacity="' + (dark ? .05 : .22) + '"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
+      '<linearGradient id="cgUnder" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#140c04" stop-opacity="' + (dark ? .75 : .45) + '"/><stop offset=".35" stop-color="#140c04" stop-opacity="' + (dark ? .3 : .16) + '"/><stop offset="1" stop-color="#140c04" stop-opacity="0"/></linearGradient>' +
+      '<linearGradient id="cgFront" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#140c04" stop-opacity="' + (dark ? .5 : .26) + '"/><stop offset="1" stop-color="#140c04" stop-opacity="0"/></linearGradient>' +
+      '</defs>' +
+      '<polygon id="cpUnder" fill="url(#cgUnder)"/><polygon id="cpFront" fill="url(#cgFront)"/>' +
+      '<polygon id="cpFlap" fill="' + paper + '"/><polygon id="cpFlapShade" fill="url(#cgFlap)" stroke="rgba(20,12,4,.18)" stroke-width="1"/>';
+    document.body.appendChild(svg);
+    var g = function (id) { return svg.querySelector('#' + id); };
+    var cpUnder = g('cpUnder'), cpFront = g('cpFront'), cpFlap = g('cpFlap'), cpShade = g('cpFlapShade'),
+        gF = g('cgFlap'), gU = g('cgUnder'), gR = g('cgFront');
+    var rect = [[0, 0], [W, 0], [W, H], [0, H]];
+    var sEnd = 2 * (W * NX + H * NY) + 12;
+    function grad(el, x1, y1, x2, y2) { el.setAttribute('x1', x1); el.setAttribute('y1', y1); el.setAttribute('x2', x2); el.setAttribute('y2', y2); }
+    function set(s) {
+      if (s <= 0.5) { top.style.clipPath = ''; svg.style.display = 'none'; return; }
+      svg.style.display = '';
+      var c = W * NX + H * NY - s / 2;
+      var front = clipHalf(rect, c, true), cut = clipHalf(rect, c, false);
+      top.style.clipPath = front.length > 2 ? 'polygon(' + front.map(function (p) { return p[0].toFixed(1) + 'px ' + p[1].toFixed(1) + 'px'; }).join(',') + ')' : 'inset(100%)';
+      // the lifted flap: the cut-away corner reflected across the fold line
+      var flap = cut.map(function (p) { var d = 2 * (p[0] * NX + p[1] * NY - c); return [p[0] - d * NX, p[1] - d * NY]; });
+      flap = clipHalf(flap, c, true);
+      var fx = c * NX, fy = c * NY, len = Math.min(s / 2, 700);
+      cpFlap.setAttribute('points', pts(flap)); cpShade.setAttribute('points', pts(flap));
+      grad(gF, fx, fy, fx - NX * len, fy - NY * len);
+      // cast shadow on the page beneath, beyond the fold; and a soft darkening on the flat page just before the bend
+      cpUnder.setAttribute('points', pts(cut)); grad(gU, fx, fy, fx + NX * 90, fy + NY * 90);
+      var band = clipHalf(front, c - 46, false);
+      cpFront.setAttribute('points', pts(band)); grad(gR, fx, fy, fx - NX * 46, fy - NY * 46);
+    }
+    return { set: set, sEnd: sEnd, destroy: function () { svg.remove(); top.style.clipPath = ''; } };
+  }
+  function easePeel(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+  function runCurl(curl, reverse, ms, done) {
+    var t0 = null, raf = 0, ended = false;
+    function fin() { if (ended) return; ended = true; cancelAnimationFrame(raf); done(); }
+    function step(now) {
+      if (t0 === null) t0 = now;
+      var p = Math.min(1, (now - t0) / ms), e = easePeel(p);
+      curl.set(curl.sEnd * (reverse ? 1 - e : e));
+      if (p < 1) raf = requestAnimationFrame(step); else fin();
+    }
+    curl.set(reverse ? curl.sEnd : 0);
+    raf = requestAnimationFrame(step);
+    return fin;
+  }
+
+  // ---------- the book opens and closes: the cover peels away from the bottom-right corner ----------
+  var booted = false, coverCurl = null;
+  function bookMotion() { return booted && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
   function bookDone() {
-    clearTimeout(bookT);
+    if (coverCurl) { coverCurl.destroy(); coverCurl = null; }
     els.cover.classList.remove('opening', 'closing');
-    bookShade.classList.remove('go', 'rev');
+    els.cover.style.clipPath = '';
     turning = false;
   }
   function bookRun(cls, rev) {
     bookDone();
     els.cover.classList.remove('fade');
     turning = true;
-    bookShade.classList.toggle('rev', !!rev);
-    void bookShade.offsetWidth;
-    bookShade.classList.add('go');
+    coverCurl = makeCurl(els.cover, window.innerWidth, window.innerHeight);
+    coverCurl.set(rev ? coverCurl.sEnd : 0);
     els.cover.classList.add(cls);
-    bookT = setTimeout(bookDone, 1300);
+    runCurl(coverCurl, rev, 1150, bookDone);
   }
-  els.cover.addEventListener('animationend', function (e) { if (e.target === els.cover) bookDone(); });
   function openBook() {
     if (els.cover.classList.contains('hide')) return;
     if (bookMotion()) { els.cover.classList.add('hide'); bookRun('opening', false); }
@@ -1031,34 +1090,51 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   var turning = false;
   var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
   function coverShown() { return !els.cover.classList.contains('hide'); }
-  function go(dir, fromX) {
+  function go(dir) {
     if (turning) return;
     if (coverShown()) { if (dir > 0) turn('front', 1); return; }
     var i = order.findIndex(function (s) { return s.id === cur; });
     var t = order[i + dir];
-    if (t) turn(t.id, dir, fromX);
+    if (t) turn(t.id, dir);
     else if (dir < 0 && cur === 'front') showCover();
   }
-  function turn(id, dir, fromX) {
+  // A frozen copy of the page on screen (at its scroll offset), used as the sheet that peels.
+  function snapshot(withWash, scrollY, cls) {
+    var art = document.querySelector('article.active'), el = document.createElement('div');
+    el.className = 'pgturn' + (cls ? ' ' + cls : '');
+    if (withWash) { var w = washEl.cloneNode(true); w.removeAttribute('id'); w.className = 'wash'; el.appendChild(w); }
+    var m = document.createElement('main');
+    m.style.top = (-scrollY) + 'px';
+    var a = art.cloneNode(true); a.removeAttribute('id'); a.className = 'pgclone';
+    Array.prototype.forEach.call(a.querySelectorAll('[id]'), function (n) { n.removeAttribute('id'); });
+    m.appendChild(a); el.appendChild(m);
+    document.body.appendChild(el);
+    return el;
+  }
+  function turn(id, dir) {
     var m = els.main, reduce = reduceMotion && reduceMotion.matches;
     if (coverShown() || !m.animate) { open(id, { top: true }); return; }
+    if (reduce) {
+      turning = true;
+      var out = m.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120, easing: 'ease-in', fill: 'forwards' });
+      out.onfinish = function () {
+        open(id, { top: true }); window.scrollTo(0, 0);
+        var inn = m.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
+        out.cancel(); inn.onfinish = inn.oncancel = function () { turning = false; };
+      };
+      return;
+    }
     turning = true;
-    var x0 = fromX || 0;
-    var out = m.animate(
-      reduce ? [{ opacity: 1 }, { opacity: 0 }]
-             : [{ transform: 'translate3d(' + x0 + 'px,0,0)', opacity: 1 }, { transform: 'translate3d(' + (-dir * 56) + 'px,0,0)', opacity: 0 }],
-      { duration: reduce ? 120 : 170, easing: 'cubic-bezier(.4,0,.8,.6)', fill: 'forwards' });
-    out.onfinish = function () {
-      m.style.transform = ''; m.style.opacity = '';
-      open(id, { top: true });
-      window.scrollTo(0, 0);
-      var inn = m.animate(
-        reduce ? [{ opacity: 0 }, { opacity: 1 }]
-               : [{ transform: 'translate3d(' + (dir * 72) + 'px,0,0)', opacity: 0 }, { transform: 'translate3d(0,0,0)', opacity: 1 }],
-        { duration: reduce ? 160 : 270, easing: 'cubic-bezier(.22,.61,.36,1)' });
-      out.cancel();
-      inn.onfinish = inn.oncancel = function () { turning = false; };
-    };
+    var W = window.innerWidth, H = window.innerHeight, oldEl = snapshot(true, window.scrollY, dir < 0 ? 'under' : '');
+    open(id, { top: true });
+    window.scrollTo(0, 0);
+    var topEl = oldEl, extra = null;
+    if (dir < 0) { topEl = snapshot(false, 0, ''); extra = oldEl; }
+    var curl = makeCurl(topEl, W, H);
+    curl.set(dir < 0 ? curl.sEnd : 0);
+    runCurl(curl, dir < 0, 900, function () {
+      curl.destroy(); topEl.remove(); if (extra) extra.remove(); turning = false;
+    });
   }
   els.bPrev.addEventListener('click', function () { go(-1); });
   els.bNext.addEventListener('click', function () { go(1); });
@@ -1079,22 +1155,13 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       if (!horiz && Math.abs(dx) > 12 && Math.abs(dx) > 1.5 * Math.abs(dy)) horiz = true;
       if (!horiz) return;
       lastDx = dx;
-      if (!coverShown() && !(reduceMotion && reduceMotion.matches)) {
-        var r = Math.max(-80, Math.min(80, dx * 0.32));
-        els.main.style.transform = 'translate3d(' + r + 'px,0,0)';
-        els.main.style.opacity = String(1 - Math.min(0.35, Math.abs(dx) / 700));
-      }
     }, { passive: true });
     function end(e) {
       if (!live) return; live = false;
       var t = (e.changedTouches && e.changedTouches[0]) || null;
       var dx = t ? t.clientX - sx : lastDx, dy = t ? t.clientY - sy : 0;
       var fire = e.type === 'touchend' && Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy);
-      var cx = Math.max(-80, Math.min(80, lastDx * 0.32));
-      els.main.style.transform = ''; els.main.style.opacity = '';
-      if (fire) { go(dx < 0 ? 1 : -1, cx); return; }
-      if (horiz && els.main.animate && !coverShown())
-        els.main.animate([{ transform: 'translate3d(' + cx + 'px,0,0)' }, { transform: 'translate3d(0,0,0)' }], { duration: 220, easing: 'cubic-bezier(.22,.61,.36,1)' });
+      if (fire) go(dx < 0 ? 1 : -1);
     }
     document.addEventListener('touchend', end, { passive: true });
     document.addEventListener('touchcancel', end, { passive: true });
