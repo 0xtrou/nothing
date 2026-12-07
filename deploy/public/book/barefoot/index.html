@@ -99,9 +99,12 @@
   @keyframes flash { 0%,40% { background:var(--accent); color:var(--bg); } 100% { background:transparent; } }
   .endnav { margin:3.2rem 0 1rem; text-align:center; }
   .endnav .orn { color:var(--muted); letter-spacing:.7em; font-size:.8rem; margin-bottom:1.2rem; }
-  .endnav a { display:inline-block; padding:.65rem 1.4rem; border:1px solid var(--line); border-radius:999px;
-    color:var(--fg); text-decoration:none; font-size:.8rem; background:var(--card); }
-  .endnav a:hover { border-color:var(--accent); color:var(--accent); }
+  .endnav a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.5rem .7rem; border:0; border-radius:6px;
+    color:var(--muted); text-decoration:none; font-size:.98rem; font-style:italic; background-color:transparent;
+    background-image:linear-gradient(currentColor,currentColor); background-repeat:no-repeat; background-position:50% calc(100% - 8px);
+    background-size:34% 1px; transition:background-size .8s cubic-bezier(.2,.7,.2,1), color .3s, background-color .3s; }
+  .endnav a:hover { color:var(--fg); background-size:100% 1px; background-color:color-mix(in srgb, var(--card) 55%, transparent); }
+  .endnav a:focus-visible { outline:0; box-shadow:0 0 0 1px var(--seal-soft), 0 0 14px 2px var(--seal-soft); }
   #backdrop { position:fixed; inset:0; background:rgba(0,0,0,.35); opacity:0; pointer-events:none; transition:opacity .22s; z-index:48; }
   #backdrop.show { opacity:1; pointer-events:auto; }
   #drawer { position:fixed; top:0; bottom:0; left:0; width:min(82vw,340px); z-index:50;
@@ -136,11 +139,11 @@
   .dfoot { border-top:1px solid var(--line); padding:10px 16px; font-size:.7rem; color:var(--muted);
     font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; display:flex; justify-content:space-between; }
   /* ---------- front page: opening a fine art book ---------- */
-  #cover { --cv-glow:rgba(255,255,255,.55); --grain:.4; --seal:#b8321f;
+  #cover { --cv-glow:rgba(255,255,255,.55); --grain:.4; --seal:#b8321f; --seal-soft:rgba(184,50,31,.4);
     position:fixed; inset:0; z-index:60; display:flex; flex-direction:column; overflow-y:auto; -webkit-overflow-scrolling:touch;
     background:radial-gradient(80% 70% at 28% 42%, var(--cv-glow), transparent 72%), var(--bg); transition:opacity .35s; }
   html[data-theme=sepia] #cover { --cv-glow:rgba(255,250,236,.7); }
-  html[data-theme=dark] #cover { --cv-glow:rgba(70,66,58,.28); --grain:.12; --seal:#a82d1c; }
+  html[data-theme=dark] #cover { --cv-glow:rgba(70,66,58,.28); --grain:.12; --seal:#c4503e; --seal-soft:rgba(196,80,62,.5); }
   #cover.hide { opacity:0; pointer-events:none; }
   /* A faint rice-paper grain. */
   #cover::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:var(--grain); mix-blend-mode:multiply;
@@ -173,17 +176,28 @@
   #cover .lang button.on { color:var(--fg); font-weight:650; }
   #cover .lang button.on span { border-bottom:1px solid var(--seal); padding-bottom:3px; }
   #cover .btns { display:flex; flex-direction:column; align-items:center; gap:.7rem; width:100%; }
-  #cover .btn { border:1px solid var(--fg); background:transparent; color:var(--fg); min-width:15.5rem; max-width:100%; padding:.85rem 1.8rem;
-    border-radius:2px; font:inherit; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;
-    font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; transition:background .2s, color .2s, border-color .2s; }
-  #cover .btn:hover { border-color:var(--seal); color:var(--seal); }
-  #cover .btn.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
-  #cover .btn.primary:hover { background:var(--seal); border-color:var(--seal); color:#fff; }
-  #cover .btn .bsub { display:block; margin-top:.3rem; font-size:.7rem; letter-spacing:.04em; text-transform:none; opacity:.75;
-    font-family:var(--serif); font-style:italic; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  #cover .btn.quiet { border-color:transparent; color:var(--muted); letter-spacing:.1em; font-size:.74rem; padding:.45rem 1rem; min-width:0; }
-  #cover .btn.quiet:hover { color:var(--seal); }
-  #cover .btn:focus-visible, #cover .lang button:focus-visible, #cover .inst button:focus-visible { outline:2px solid var(--seal); outline-offset:3px; }
+  /* Calls to action are ink on mist: no fill, a hairline brush stroke that grows on hover, a faint seal dot on the primary. */
+  #cover .btn { position:relative; display:inline-flex; flex-direction:column; align-items:center; justify-content:center; min-width:min(15.5rem,100%); max-width:100%;
+    min-height:48px; padding:.6rem 1.4rem 1rem; border:0; border-radius:8px; background-color:transparent; color:var(--muted); font:inherit;
+    font-size:1.02rem; font-weight:400; letter-spacing:.01em; cursor:pointer; text-align:center;
+    background-image:linear-gradient(currentColor,currentColor); background-repeat:no-repeat; background-position:50% calc(100% - 9px); background-size:0 1px;
+    transition:background-size .8s cubic-bezier(.2,.7,.2,1), color .35s, background-color .35s; }
+  #cover .btn.primary { color:var(--fg); font-size:1.14rem; font-style:italic; background-size:40% 1px; }
+  #cover .btn.primary::before { content:""; position:absolute; left:50%; bottom:6.5px; width:5px; height:5px; margin-left:-2.5px; border-radius:1px;
+    background:var(--seal); opacity:.75; transform:rotate(4deg); }
+  #cover .btn:hover { color:var(--fg); background-size:100% 1px; background-color:color-mix(in srgb, var(--card) 50%, transparent); }
+  #cover .btn:active { background-color:color-mix(in srgb, var(--card) 90%, transparent); }
+  #cover .btn .bsub { display:block; margin-top:.2rem; font-size:.8rem; letter-spacing:.02em; color:var(--muted); font-style:italic; font-weight:400;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; }
+  #cover .btn.quiet { font-size:.92rem; min-width:0; padding:.5rem 1rem .7rem; background-position:50% calc(100% - 7px); }
+  #cover .btn:focus-visible, #cover .lang button:focus-visible, #cover .inst button:focus-visible { outline:0; box-shadow:0 0 0 1px var(--seal-soft), 0 0 16px 2px var(--seal-soft); }
+  @media (prefers-reduced-motion: reduce) { #cover .btn, .endnav a { transition:none; } }
+  /* The title printed on the cover art itself, in HTML. The art is paper-toned in every theme, so the ink is fixed. */
+  #cover .cv-art { container-type:size; }
+  #cover .cv-print { position:absolute; left:0; right:0; top:8%; text-align:center; color:#2a2622; pointer-events:none; }
+  #cover .cv-print .t { display:block; font-family:var(--serif); font-weight:600; font-size:12cqw; line-height:1.1; letter-spacing:-.01em; padding:0 6%; }
+  #cover .cv-print .e { display:block; font-family:var(--serif); font-style:italic; font-size:5.2cqw; color:#5d554b; margin-top:1.2cqw; letter-spacing:.03em; }
+  #cover .cv-print svg { display:block; width:5.2cqw; height:5.2cqw; margin:3.6cqw auto 0; color:#b8321f; transform:rotate(-4deg); opacity:.92; }
   #cover .inst { margin-top:1rem; }
   #cover .inst button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.78rem; letter-spacing:.04em; cursor:pointer; padding:6px 10px; border-radius:2px; }
   #cover .inst button:hover { color:var(--seal); }
@@ -195,6 +209,8 @@
     #cover .cv-wrap { flex-direction:column; gap:1.5rem; padding:28px 24px 8px; width:100%; }
     #cover .cv-art { height:min(40vh,440px); max-width:none; }
     #cover .rule { margin:1.3rem 0 1.2rem; }
+    #cover h1, #cover .alt { display:none; }
+    #cover .rule { margin-top:.2rem; }
     #cover .cv-text { padding-bottom:0; }
   }
   @media (max-width: 760px) and (max-height: 700px) { #cover .epi { display:none; } }
@@ -303,7 +319,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </aside>
 <div id="cover">
   <div class="cv-wrap">
-  <figure class="cv-art"><img src="cover.webp" alt="Cover of Đôi chân trần (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash" width="800" height="1200" decoding="async" fetchpriority="high"></figure>
+  <figure class="cv-art"><img src="cover.webp" alt="Cover of Đôi chân trần (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash" width="800" height="1200" decoding="async" fetchpriority="high"><div class="cv-print" aria-hidden="true"><span class="t">Đôi chân trần</span><span class="e">Barefoot</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" fill="currentColor"/><rect x="3.4" y="3.4" width="25.2" height="25.2" rx="1.6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".9"/><g fill="#fff" fill-opacity=".92"><ellipse cx="12.2" cy="17.2" rx="3.5" ry="6" transform="rotate(-9 12.2 17.2)"/><circle cx="9.4" cy="9.3" r="1.1"/><circle cx="12.2" cy="8.2" r="1.1"/><circle cx="15" cy="9" r="1"/><ellipse cx="21.4" cy="15.2" rx="3.2" ry="5.4" transform="rotate(8 21.4 15.2)"/><circle cx="18.9" cy="8.2" r="1"/><circle cx="21.5" cy="7.4" r="1"/><circle cx="24" cy="8.2" r=".9"/></g></svg></div></figure>
   <div class="cv-text">
   <h1 id="cTitle" class="rise" style="--i:0">Barefoot</h1>
   <p class="alt rise" id="cAlt" style="--i:1"></p>
