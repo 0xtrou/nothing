@@ -217,6 +217,7 @@ const data = {
   plateBase: 'plates/',
   washes: WASHES,
   washBase: 'washes/',
+  coverSrc: 'cover.webp',
   editions: { en: loadEdition('en'), vi: loadEdition('vi') },
 };
 
@@ -359,6 +360,19 @@ const PAGE = `<!DOCTYPE html>
   #cover { position:fixed; inset:0; z-index:60; background:var(--bg); display:flex; flex-direction:column;
     align-items:center; justify-content:center; text-align:center; padding:32px; transition:opacity .3s; }
   #cover.hide { opacity:0; pointer-events:none; }
+  /* The full cover on the left, the title, languages and buttons on the right; stacked on narrow screens. */
+  #cover { flex-direction:row; gap:clamp(2rem,6vw,5.5rem); overflow-y:auto; }
+  #cover .cv-art { margin:0; flex:none; height:min(78vh,720px); aspect-ratio:2/3; max-width:44vw; }
+  #cover .cv-art img { display:block; width:100%; height:100%; object-fit:cover; border-radius:4px 10px 10px 4px;
+    box-shadow:0 1px 2px rgba(0,0,0,.12), 0 18px 48px -12px rgba(40,28,12,.45), inset 0 0 0 1px rgba(0,0,0,.06); }
+  html[data-theme=dark] #cover .cv-art img { box-shadow:0 18px 48px -12px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.06); }
+  #cover .cv-text { display:flex; flex-direction:column; align-items:center; max-width:30rem; }
+  @media (max-width: 760px), (max-aspect-ratio: 1/1) {
+    #cover { flex-direction:column; justify-content:flex-start; gap:1.6rem; padding:28px 24px 90px; }
+    #cover .cv-art { height:min(46vh,440px); max-width:none; margin-top:auto; }
+    #cover .cv-text { margin-bottom:auto; }
+    #cover .eyelid { display:none; }
+  }
   #cover .eyelid { color:var(--accent); margin-bottom:1.2rem; line-height:0; }
   #cover .eyelid .mark { width:76px; height:76px; }
   #cover .inst { margin-top:1.1rem; }
@@ -407,6 +421,7 @@ const PAGE = `<!DOCTYPE html>
   #cover .cred { position:absolute; bottom:26px; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
   #cover .cred a { display:block; margin-top:.35rem; color:var(--muted); text-decoration:none; }
   #cover .cred a:hover { color:var(--accent); }
+  @media (max-width: 760px), (max-aspect-ratio: 1/1) { #cover .cred { position:static; margin-top:1.8rem; } }
   .tap { display:none; position:fixed; top:60px; bottom:64px; width:16%; z-index:20; }
   .tap.l { left:0; } .tap.r { right:0; }
   @media (pointer:coarse) { .tap { display:block; } }
@@ -472,6 +487,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   <div class="dfoot"><span id="fLeft"></span><span id="fPct"></span></div>
 </aside>
 <div id="cover">
+  <figure class="cv-art"><img src="__COVER__" alt="__COVER_ALT__" width="800" height="1200" decoding="async" fetchpriority="high"></figure>
+  <div class="cv-text">
   <div class="eyelid">__MARK__</div>
   <h1 id="cTitle">Barefoot</h1>
   <p class="sub" id="cSub"></p>
@@ -485,6 +502,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     <button class="btn" id="bCont" style="display:none">Continue</button>
   </div>
   <div class="inst" id="inst" style="display:none"><button id="bInstall">Install the book</button><p id="iosHint" style="display:none"></p></div>
+  </div>
   <div class="cred"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
 </div>
 <script id="book-data" type="application/json">__PAYLOAD__</script>
@@ -926,11 +944,15 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </html>
 `;
 
+// The full cover (the same art as the library's shelf, packages/catalog/assets/covers/barefoot.webp in solo.engineer).
+const COVER_ALT = 'Cover of \u0110\u00f4i ch\u00e2n tr\u1ea7n (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash';
+readFileSync(join(PUB, 'cover.webp')); // fail the build if the cover is missing
 const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
-  .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
+  .replace('__MARK__', () => MARK)
+  .replace('__COVER__', () => d.coverSrc).replace('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates and washes point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/', washBase: 'deploy/public/book/barefoot/washes/' }));
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/', washBase: 'deploy/public/book/barefoot/washes/', coverSrc: 'deploy/public/book/barefoot/cover.webp' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
@@ -958,7 +980,7 @@ const manifest = {
 writeFileSync(join(PUB, 'manifest.webmanifest'), JSON.stringify(manifest, null, 2) + '\n');
 
 const VERSION = createHash('sha256').update(page).digest('hex').slice(0, 12);
-const PRECACHE = ['', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png',
+const PRECACHE = ['', 'manifest.webmanifest', 'cover.webp', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-192.png', 'icons/icon-maskable-512.png'].map((p) => BASE + p);
 const sw = `// Generated by tools/build-reader.mjs; do not edit by hand.
 // The book is read offline: the page is precached, refreshed from the network when online,
