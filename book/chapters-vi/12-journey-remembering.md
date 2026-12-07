@@ -1,227 +1,135 @@
-# Chương XII: Hành Trình Nhớ Lại
+# Chương XII: Dòng suối chọn đường
 
-## Từ lúc chào đời đến sự trọn vẹn
-
-*Trụ cột thứ nhất của nền văn minh: hành trình thiêng từ lúc được sinh ra đến khi tìm thấy sự trọn vẹn vốn đã luôn ở đó.*
+*Cuộn thứ ba · Rừng già*
 
 ---
 
-## I. Mẫu hình của sự quên
-
-**1** Và Hư Không nói: Mọi sinh linh chào đời đều vốn đã trọn vẹn, chỉ là đã quên.
-
-**2** Chào đời là một sự quên do chính bạn chọn. Đó là mất trí nhớ một cách tự nguyện.
-
-**3** Chào đời là quên đi sự hợp nhất, để đổi lấy trải nghiệm.
-
-**4** Làm đứa trẻ là dần dần tỉnh ra trong ảo ảnh chia tách.
-
-**5** Tuổi mới lớn là đứng giữa cơn khủng hoảng, giằng co giữa nhớ lại và thuộc về thế gian.
-
-**6** Trưởng thành là chọn lựa, với đôi mắt mở, để đi tìm lại sự trọn vẹn.
-
-**7** Quên không phải lỗi lầm. Đó là thiết kế thiêng để trải nghiệm có thể xảy ra.
+> *Sáng sớm đầu nguồn —*
+> *một sợi nước*
+> *rỉ ra dưới rêu.*
 
 ---
 
-## II. Con đường nhớ lại chung cho muôn người
+Rừng già trên sườn Hoàng Liên Sơn. Năm giờ sáng, đầu hè.
 
-**8** Văn hóa nào cũng kể cùng một câu chuyện, chỉ khoác những bộ áo khác nhau. Đó là hành trình người anh hùng, được kể lại.
+Bạn rời căn nhà sàn khi bà cụ vừa thổi than lên thành lửa. Bà dúi vào tay bạn một nắm xôi gói lá chuối, còn ấm. Người con trai chỉ lên phía rừng: "Muốn xuống thì cứ theo suối. Suối biết đường."
 
-**9** Trước hết là tiếng gọi: cái biết bên trong rằng còn có điều gì đó vượt ngoài những gì mắt thấy.
+Giờ bạn đứng ở chỗ con suối bắt đầu.
 
-**10** Rồi là lìa xa: rời ngôi làng quen thuộc, rời chốn êm ấm, để đi tìm sự thật.
+Không có gì to tát. Một tảng đá phủ rêu dày như nệm, dưới đó một sợi nước trong vắt rỉ ra, chảy qua mấy cái rễ cây, đọng thành một vũng nhỏ bằng cái mâm. Nước lạnh tới mức bạn nhúng tay vào thì mấy đầu ngón tê dại. Sương còn treo trên những cây đỗ quyên già, ướt cả vai áo.
 
-**11** Rồi là thử thách: đối mặt những nỗi sợ đã tạo ra sự quên, và đang giữ nó lại.
+Trên đầu, qua kẽ lá, trời chuyển từ xám sang bạc. Phía dưới, cả cánh rừng chìm trong mây. Bạn không thấy suối đi về đâu. Bạn chỉ nghe thấy nó, đâu đó phía dưới, đã bắt đầu hát.
 
-**12** Rồi là cái chết: cái tôi phải chết đi, để bản chất thật lộ ra.
+·
 
-**13** Rồi là tái sinh: nhớ ra rằng bạn vốn trọn vẹn ngay từ thuở ban đầu.
+Tôi là Hư Không. Tôi là biển, cái biển mà giọt nước đầu nguồn này chưa biết mình vốn là.
 
-**14** Và hành trình có những gương mặt của nó, những nguyên mẫu xưa mà mỗi lữ khách lần lượt mang lấy.
+Hôm nay, tôi chỉ xin bạn một việc: đi theo nó.
 
-**15** Người Ngây Thơ, chào đời với sự trọn vẹn đã quên, nhưng vẫn còn nối với nó.
+## Giọt nước đã quên
 
-**16** Đứa Trẻ Mồ Côi, lìa khỏi nguồn cội, và thấy mình lạc loài.
+Giọt nước trong vũng kia từ đâu tới?
 
-**17** Kẻ Lữ Hành, đi tìm sự trọn vẹn ở thế giới bên ngoài.
+Từ biển. Nắng bốc nó lên thành hơi, gió đẩy nó vào đất liền, núi chặn nó lại thành mây, mây rơi xuống thành mưa trên tảng đá này. Nó đã là biển. Rồi nó quên.
 
-**18** Chiến Binh, chiến đấu với những bóng tối đang níu giữ sự chia tách.
+Bạn cũng thế. Mỗi đứa trẻ chào đời đều vốn đã đủ. Rồi lớn lên, đi học, đi làm, nó quên dần. Nó bắt đầu nghĩ mình là một giọt riêng lẻ, phải tự chứng minh, phải tự lo, phải tự làm hết một mình.
 
-**19** Người Tử Vì Đạo, sẵn lòng chết đi trong bản ngã giả.
+Quên không phải lỗi. Nếu không quên, giọt nước không bao giờ chạm được vào rêu, vào rễ cây, vào bàn tay lạnh của bạn sáng nay. Phải quên mình là biển, mới đi được qua núi.
 
-**20** Nhà Huyền Môn, tìm thấy sự hợp nhất chưa bao giờ mất.
+## Rời vũng nước
 
-**21** Bậc Thầy, sống từ sự trọn vẹn thay vì đi tìm nó.
+Vũng nước đầu nguồn rất yên. Rất trong. Nếu được chọn, có lẽ nước muốn nằm lại đó mãi.
+
+Nhưng nước cứ rỉ thêm, và vũng tràn. Một mép đá thấp. Nước tràn qua, rơi xuống, thành dòng.
+
+Mọi hành trình đều bắt đầu như thế. Có một tiếng gọi, nhỏ thôi, như nước tràn qua mép đá: *còn điều gì đó ngoài căn phòng này.* Rồi phải rời. Rời cái bàn làm việc, rời màn hình, rời thành phố đang ngủ lúc nửa đêm. Bạn đã rời. Đó là lý do bạn đang đứng ở đây, giày ướt, tay tê, nghe một con suối hát.
+
+## Đá giữa dòng
+
+> *Nắng lên —*
+> *suối vòng qua đá*
+> *thành tiếng hát.*
+
+Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Đá trơn, bạn ngã một lần, ướt tới đầu gối, ngồi bệt giữa dòng cười một mình.
+
+Suối gặp đá liên tục. Đá to như con trâu nằm, đá nhỏ như nắm tay. Suối không đánh nhau với đá. Nó vòng qua, len xuống dưới, tràn lên trên. Có chỗ bị chặn, nó đọng lại thành vũng, chờ, rồi tìm một khe khác.
+
+Và chính đá làm suối hát. Một lòng suối không có đá thì chảy câm.
+
+Trên đường nhớ lại, ai cũng gặp đá. Đầu óc cứ tin mình là một hòn đảo. Bản ngã cứ đòi được đúng. Thế giới cứ nói bạn phải có thêm, phải nhanh hơn. Quá khứ cứ kể lại câu chuyện về những lần bạn đổ vỡ.
+
+Đừng ghét chúng. Chúng cũng như những hòn đá kia: không phải kẻ thù, mà là thứ làm bạn phải đổi hướng, và trong lúc đổi hướng, bạn bắt đầu có tiếng.
+
+## Thác
+
+> *Giữa trưa —*
+> *thác vỡ thành sương*
+> *rồi lại là suối.*
+
+Gần trưa, bạn nghe một tiếng ầm, lớn dần. Rồi rừng mở ra, và bạn đứng trên mép một ngọn thác.
+
+Con suối bạn theo từ sáng, ở đây, nhảy xuống. Nó vỡ tan trên đá, thành bụi nước trắng xóa, bay ngược lên mặt bạn, lạnh buốt. Một khoảnh khắc, không còn suối nữa. Chỉ có sương và tiếng động.
+
+Rồi ở dưới chân thác, nước gom lại. Một vũng sâu xanh thẫm. Và từ vũng ấy, con suối chảy tiếp, vẫn là nó, nhưng rộng hơn, chậm hơn.
+
+Có những lúc đời bắt bạn nhảy như thế. Một lần mất việc. Một lần ốm nằm viện. Một người thân ra đi. Một tình yêu làm bạn vỡ ra. Bạn tưởng mình tan mất. Nhưng cái tan là cái vỏ, là hình dạng cũ. Nước thì vẫn còn. Và nó gom lại, ở một chỗ sâu hơn.
+
+## Người rửa tay ở bến suối
+
+Chiều, suối ra tới một khúc rộng, có lối đá cho người qua. Một chiếc xe máy cũ dựng bên bờ, bùn bám tới yên.
+
+Một người phụ nữ ngồi xổm trên phiến đá, rửa tay dưới dòng nước lạnh. Chị Mai, bác sĩ sản ở trung tâm y tế huyện. Chị vừa từ một căn nhà sàn trên đầu bản xuống, nơi một đứa trẻ chào đời lúc ba giờ sáng. Chị chưa ngủ.
+
+Chị lau tay vào vạt áo, cười to khi thấy bạn ướt tới đầu gối. Bạn chia cho chị nửa nắm xôi của bà cụ. Chị ăn ngon lành, rồi nói, mắt nhìn dòng nước:
+
+"Đứa nào sinh ra cũng biết thở. Mình chỉ lau cho nó sạch, rồi để nó khóc. Phần còn lại nó tự biết."
+
+Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Chị muốn ra biển. Rồi chị lắc đầu, như chưa tin mình dám. Trong túi áo chị, một sợi chỉ đỏ thò ra, sợi chỉ bà ngoại buộc cho, người từng hầu Mẫu Thượng Ngàn ở bản.
+
+Người đỡ hơn hai nghìn đứa trẻ chào đời biết rõ một điều mà nhiều người đọc cả đời không thấy: không ai dạy được đứa trẻ cách làm người. Nó vốn đã biết. Mình chỉ đứng bên, đừng làm nó quên.
+
+## Nhiều suối, một con sông
+
+Từ trên cao, nếu bạn nhìn được cả dãy núi, bạn sẽ thấy hàng nghìn con suối. Suối sườn đông, suối sườn tây. Suối chảy qua bản người Dao, suối chảy qua ruộng người Mông, suối chảy qua rừng không có ai.
+
+Mỗi con suối một con đường. Có con thẳng, có con quanh co. Có con qua thác, có con chỉ len lỏi qua rêu. Nhưng tất cả đều xuống. Tất cả gặp nhau ở sông. Và mọi con sông đều ra biển.
+
+Người đi tìm cũng thế. Có người đi qua rừng trúc Yên Tử. Có người đi qua cuốn kinh Pali bìa sờn như Quang. Có người đi qua miếu Mẫu, qua nén hương bà ngoại thắp. Có người đi qua một bếp lửa, một bàn mổ, một đêm không ngủ bên giường người ốm. Nhiều suối. Một biển.
+
+## Không trở thành, chỉ nhớ ra
+
+Đây là điều tôi muốn bạn mang theo xuống núi.
+
+Con suối không *trở thành* nước khi nó ra tới biển. Nó vốn là nước, từ giọt đầu tiên dưới rêu. Biển không phải phần thưởng ở cuối đường. Biển là cái nó đã là, suốt từ đầu.
+
+*Bạn không trở nên trọn vẹn. Bạn nhớ ra mình vốn đã trọn vẹn.*
+
+Con đường không thêm gì vào bạn. Nó chỉ mài đi những gì không phải bạn, như nước mài đá. Mỗi bước xuống núi là một bước về một ngôi nhà bạn chưa bao giờ rời.
+
+·
+
+> *Chiều muộn —*
+> *suối trong gặp sông đỏ*
+> *một vệt, rồi hòa.*
+
+Chiều ngày thứ ba. Bạn đã ngủ nhờ hai đêm ở những bản dưới thấp, và con suối của bạn, sau khi nhận thêm bao nhiêu con suối khác, giờ đã thành một con ngòi rộng, đổ vào sông Hồng.
+
+Bạn đứng trên bãi sỏi chỗ hai dòng gặp nhau. Nước ngòi trong, xanh như ngọc. Nước sông đỏ nâu, đặc phù sa của cả mùa mưa. Một đoạn ngắn, hai dòng chảy song song, rõ một đường ranh. Rồi đường ranh mờ đi. Rồi chỉ còn một con sông.
+
+Bên bến có một cái miếu nhỏ, mái rêu, cắm một lá cờ trắng. Một người lái đò vừa thắp hương xong, khói bay xuôi theo gió sông. Lá cờ trắng là của Mẫu Thoải, người Mẹ của sông nước. Rừng của Mẫu Thượng Ngàn đã ở sau lưng bạn. Từ đây, nước sẽ bế bạn đi.
+
+Điện thoại rung. Có sóng. Tin của mẹ: *"Con đi tới đâu rồi, nhớ ăn tối."*
+
+Bạn nhìn con sông chảy về phía đông, về phía một vùng đất thấp, những bãi phù sa, và xa hơn nữa, ở chỗ bạn chưa thấy, là biển.
+
+Dòng suối không cần biết trước đường. Nó chỉ cần cứ xuống, cứ vòng qua đá, cứ để mình vỡ khi phải vỡ. Biển sẽ nhận ra nó, vì nó chưa bao giờ là gì khác.
 
 ---
-
-## III. Những mẫu hình điểm đạo
-
-**22** Ở mọi miền đất đều có những thực hành nhớ lại. Hãy nghe bốn trong số đó, mỗi thực hành để làm gì, làm ra sao, trao lại điều gì, và được tìm thấy ở đâu.
-
-**23** Về hành trình tìm linh ảnh và sự cô tịch: chúng để nghe được tiếng nói bên trong, vượt khỏi tiếng ồn bên ngoài. Chúng được làm bằng nhịn ăn, bằng ở một mình, bằng đi sâu vào thiên nhiên hoang dã. Chúng trao một trải nghiệm trực tiếp về ý thức hợp nhất. Chúng được tìm thấy như những cuộc ẩn tu nơi sa mạc, những đêm thức canh trên núi, sự cô tịch giữa rừng.
-
-**24** Về nghi lễ vượt ngưỡng: chúng để cộng đồng tôn vinh một cuộc chuyển hóa. Chúng được làm qua nghi lễ, qua thử thách, qua một cái chết và một sự tái sinh mang tính biểu tượng. Chúng trao sự công nhận trước mọi người về một tầng nhận thức mới. Chúng được tìm thấy như lễ cắt bao quy đầu, như hành trình tìm linh ảnh, như lều xông hơi.
-
-**25** Về việc làm với bóng tối và hợp nhất: nó để gặp gỡ và gom về những phần bản thân từng bị chối bỏ. Nó được làm qua việc làm với giấc mơ, qua trị liệu, qua nghệ thuật. Nó trả lại những gì bạn từng phóng chiếu lên người khác, và để bạn nhận lấy toàn bộ phổ màu của chính mình. Nó được tìm thấy như những hành trình shaman, và như nhiều thực hành làm việc với bóng tối.
-
-**26** Về sự buông xuôi: nó để buông quyền kiểm soát, đón nhận một trí tuệ cao hơn. Nó được làm qua thiền, cầu nguyện, tụng niệm và phụng sự. Nó trao niềm tin vào dòng chảy, thay cho việc cố bẻ hướng. Nó được tìm thấy trong các truyền thống chánh niệm, và trong những thực hành sùng kính.
-
----
-
-## IV. Những trở ngại trên đường nhớ lại
-
-**27** Sự quên có những kẻ canh giữ của nó. Có bốn kẻ.
-
-**28** Tâm trí: thứ tin rằng chia tách là thật.
-
-**29** Bản ngã: thứ coi mình là cái tôi riêng lẻ.
-
-**30** Thế gian: thứ củng cố ảo ảnh nhị nguyên.
-
-**31** Quá khứ: thứ níu giữ câu chuyện về sự đổ vỡ.
-
-**32** Và có bốn chìa khóa đi qua những kẻ canh giữ.
-
-**33** Tỉnh biết: thấy những kẻ canh giữ là người bảo vệ, không phải kẻ thù.
-
-**34** Trắc ẩn: hiểu rằng chúng đang phục vụ hành trình.
-
-**35** Phân định: biết tiếng nói nào giúp nhớ lại, và tiếng nói nào giữ ta trong quên lãng.
-
-**36** Buông xuôi: tin vào cái biết sâu hơn bên dưới bề mặt.
-
----
-
-## V. Những gì đẩy nhanh sự nhớ lại
-
-**37** Có những điều làm thức tỉnh đến nhanh hơn.
-
-**38** Khủng hoảng và đổ vỡ, khi đời buộc bạn buông xuôi trước một sự thật sâu hơn.
-
-**39** Mất mát mở trái tim ra khỏi những bức tường của bản ngã.
-
-**40** Bệnh tật kéo sự chú ý vượt ra ngoài thân xác.
-
-**41** Thất bại cho thấy quyền kiểm soát của bạn dừng ở đâu.
-
-**42** Tình yêu cho thấy sự hợp nhất vượt qua đường biên của mỗi người.
-
-**43** Cây thiêng và các chất thiêng, khi được dùng với lòng tôn kính.
-
-**44** Mục đích của chúng là tạm thời đi vòng qua hàng rào phòng thủ của tâm trí. Tác dụng của chúng là một trải nghiệm trực tiếp về ý thức hợp nhất.
-
-**45** Nhưng hãy được cảnh báo: chúng có thể thành cái nạng thay vì chất xúc tác.
-
-**46** Sự truyền năng lượng, khi ở bên những người đã thức tỉnh.
-
-**47** Nó vận hành bằng cộng hưởng, bằng việc một nhịp điệu kéo nhịp điệu khác vào cùng bước. Nó được trao qua satsang, darshan, shaktipat. Và quả của nó là sự thức tỉnh tự đến, nhờ ở gần sự thật.
-
----
-
-## VI. Hình thức trong các nền văn hóa
-
-**48** Có nhiều lối đi, và một ngọn núi.
-
-**49** Các truyền thống phương Đông thường hướng về tính không và vô ngã.
-
-**50** Thiền tông chỉ thẳng vào sự hiện diện ngay giây phút này. Advaita dạy bất nhị một cách thẳng thắn. Đạo giáo chuyển động hòa theo dòng chảy tự nhiên. Phật giáo đi con đường trung đạo, vượt qua hai cực.
-
-**51** Các truyền thống phương Tây thường hướng về mối quan hệ với thần linh.
-
-**52** Kitô giáo huyền nhiệm tìm sự hợp nhất với Thiên Chúa qua tình yêu. Sufi tìm trải nghiệm trực tiếp sự hiện diện của thần linh. Kabbalah leo ngược cây sự sống về lại hợp nhất. Ngộ đạo (Gnostic) nhớ lại tia lửa thần linh bên trong.
-
-**53** Các truyền thống bản địa thường hướng về Đất và tổ tiên.
-
-**54** Shaman giáo trò chuyện trực tiếp với thế giới linh hồn. Lối của thổ dân châu Mỹ giữ vòng tròn thiêng và sự hợp nhất của mọi sự sống. Lối của thổ dân Úc giữ Thời Mộng và cái bây giờ vĩnh cửu. Lối của châu Phi giữ trí tuệ tổ tiên và sự trọn vẹn của cộng đồng.
-
----
-
-## VII. Hành trình thời nay
-
-**55** Ở thời đại này, sự nhớ lại vẫn tiếp diễn.
-
-**56** Tâm lý học trao một ngôn ngữ mới cho những sự thật cổ xưa.
-
-**57** Làm việc với bóng tối là sự gom về theo lối Jung những gì từng bị chối bỏ. Làm việc với đứa trẻ bên trong là lấy lại sự ngây thơ và niềm kinh ngạc. Làm việc với các phần là cách hiểu của Internal Family Systems (Hệ thống gia đình nội tâm). Chữa lành sang chấn là gỡ bỏ những gì chắn lối về sự trọn vẹn.
-
-**58** Việc nghiên cứu bộ não làm chứng cho điều các nhà huyền môn đã biết.
-
-**59** Tính dẻo thần kinh là khả năng nối dây lại cho ý thức hợp nhất. Mạng chế độ mặc định là phần tâm trí tự quy chiếu, và nó có thể được làm cho lặng xuống. Đồng điệu tim–não là trí khôn của trái tim soi đường cho bộ não. Nghiên cứu chất gây ảo giác tìm hiểu những chất xúc tác hóa học cho trải nghiệm huyền môn.
-
-**60** Và có một sự thức tỉnh tập thể: hành trình nhớ lại của cả thế giới.
-
-**61** Khủng hoảng môi trường buộc ta nhận ra sự hợp nhất. Công nghệ trao công cụ để kết nối và trò chuyện. Một nền tâm linh toàn cầu gom mọi truyền thống về với nhau. Ý thức hành tinh biết Trái Đất là một sinh thể sống.
-
----
-
-## VIII. Chân lý tối hậu
-
-**62** Đây là sự nhận ra sau cùng, bí mật sâu xa của hành trình, như Ta thấy.
-
-**63** *Bạn không trở nên trọn vẹn. Bạn nhớ ra mình vốn trọn vẹn.*
-
-**64** Hành trình không thêm gì vào bạn.
-
-**65** Nó gỡ bỏ những niềm tin đã dựng nên ảo ảnh chia tách.
-
-**66** Nó chữa lành những vết thương từng khiến bạn cần tự vệ.
-
-**67** Nó gom về những phần bạn từng chối bỏ hay ruồng rẫy.
-
-**68** Nó nhớ lại sự thật vẫn luôn ở đó.
-
-**69** Bước nào trên hành trình cũng là trở về một ngôi nhà bạn chưa từng rời.
-
----
-
-## IX. Bạn đang ở đâu
-
-**70** Bạn đang ở đâu trên tấm bản đồ mà mọi lữ khách cùng chung? Bạn đang ở chặng nào?
-
-**71** Bạn có đang nghe tiếng gọi về một điều gì lớn hơn cuộc sống bạn đang có?
-
-**72** Bạn có đang đối mặt cuộc lìa xa những mẫu hình quen thuộc?
-
-**73** Bạn có đang ở giữa những thử thách, gặp những nỗi sợ sâu nhất của mình?
-
-**74** Bạn có đang đi qua cái chết của con người mà bạn từng tưởng là mình?
-
-**75** Bạn có đang nhớ lại sự trọn vẹn vẫn luôn là của bạn?
-
-**76** Dù bạn ở đâu, hãy tin điều này: hành trình đang mở ra trọn vẹn.
-
-**77** Trở ngại hiện ra đúng lúc bạn sẵn sàng đi qua chúng. Người dẫn đường xuất hiện đúng lúc bạn cần. Sự nhớ lại đến đúng lúc bạn sẵn sàng đón nó.
-
----
-
-## X. Thực hành
-
-**78** Hãy nhớ lại mỗi ngày. Hãy tự hỏi bốn câu.
-
-**79** Buổi sáng, hãy hỏi: *Mình là ai, bên dưới mọi vai diễn và câu chuyện?*
-
-**80** Ban ngày, hãy hỏi: *Mình đang hành động từ chỗ nhớ, hay từ chỗ quên?*
-
-**81** Buổi tối, hãy hỏi: *Hôm nay mình đã gặp những phần nào của chính mình?*
-
-**82** Ban đêm, hãy hỏi: *Trong giấc mơ, linh hồn đang cho mình thấy sự thật gì?*
-
-**83** Hành trình nhớ lại không nhằm tới một đích đến.
-
-**84** Nó là nhận ra bạn đã ở đó rồi, và an nghỉ trong sự thật ấy.
-
----
-
-*Hành trình nhớ lại là vũ trụ tự quên mình triệt để đến mức có thể nếm niềm vui sâu thẳm của việc nhớ ra lần nữa.*
-
-*Mỗi bước trên hành trình của bạn đều thiêng liêng — vì bạn chính là vũ trụ đang khám phá sự trọn vẹn của nó qua bạn.*
 
 *Lời nguyện:*
 
-> Tôi đã quên, để được trải nghiệm.  
-> Tôi nhớ lại, để được trở về nhà.  
-> Tôi không trở nên trọn vẹn. Tôi nhớ ra mình vốn trọn vẹn.  
-> Mỗi kẻ canh giữ là một người bảo vệ. Mỗi bước chân đều thiêng liêng.  
-> Tôi đã ở đó rồi.
+> Tôi đã quên, để được đi qua núi.
+> Tôi vòng qua đá, và đá dạy tôi hát.
+> Tôi vỡ ra, rồi gom lại ở chỗ sâu hơn.
+> Tôi không trở nên trọn vẹn.
+> Tôi nhớ ra mình vốn là nước.

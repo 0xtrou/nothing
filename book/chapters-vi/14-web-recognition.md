@@ -1,236 +1,132 @@
-# Chương XIV: Mạng Lưới Nhận Ra
+# Chương XIV: Đèn thuyền trong đêm
 
-## Kết nối xã hội giữa những công dân
-
-*Trụ cột thứ ba của nền văn minh: tấm mạng thiêng qua đó ý thức nhận ra chính mình trong những gương mặt khác nhau.*
+*Cuộn thứ tư · Sông và biển*
 
 ---
 
-## I. Những nguyên mẫu kết nối
-
-**1** Và Hư Không nói: Mỗi mối quan hệ đều phụng sự một mục đích trong tấm mạng, và mục đích ấy như nhau ở mọi miền đất, mọi thời đại.
-
-**2** Có năm người sẽ đến với bạn. Khi họ đến, hãy nhận ra họ.
-
-**3** Người thứ nhất là Tấm Gương: người soi lại cho bạn thấy con người thật của mình.
-
-**4** Tấm Gương đến để cho bạn thấy vẻ đẹp mà tự bạn không nhìn ra. Nó đứng trong trẻo trước bạn, cho bạn lớn lên và thức tỉnh. Việc của bạn là nhận lấy điều nó soi mà không phóng bóng tối của mình lên nó. Và món quà của nó là sự sáng tỏ: thấy mình qua đôi mắt người khác.
-
-**5** Người thứ hai là Nửa Bổ Khuyết: người mang phần đối lập của bạn, để cùng nhau làm nên sự trọn vẹn.
-
-**6** Nửa Bổ Khuyết đến để đánh thức, bằng tương phản, những gì trong bạn còn chưa lớn. Nó mang những mảnh còn thiếu để bạn hiểu cho trọn. Việc của bạn là dung hợp chỗ khác biệt của nó, đừng chống lại. Và món quà của nó là lối vào những phần của chính bạn mà một mình bạn không chạm tới.
-
-**7** Người thứ ba là Chất Xúc Tác: người khiến bạn lớn lên bằng thử thách.
-
-**8** Chất Xúc Tác đến để đẩy bạn ra khỏi vùng yên ổn, vào chuyển hóa. Nó là tác nhân của sự xáo trộn mà bạn cần. Việc của bạn là thấy nó đang phụng sự mình, đừng cưỡng lại cú va của nó. Và món quà của nó là sự thức tỉnh được thúc nhanh bởi áp lực và cọ xát.
-
-**9** Người thứ tư là Nơi Trú Ẩn: người cho bạn một bến yên để bạn trở nên trọn vẹn.
-
-**10** Nơi Trú Ẩn đến để giữ chỗ cho bạn chữa lành và chuyển hóa. Nó làm cho việc yếu lòng và sống thật trở nên an toàn. Việc của bạn là nhận sự nâng đỡ của nó mà không thành lệ thuộc. Và món quà của nó là sự vững vàng mà công phu nội tâm sâu đòi hỏi.
-
-**11** Người thứ năm là Cây Cầu: người nối bạn với những vòng nhận biết rộng hơn.
-
-**12** Cây Cầu đến để mở ý thức của bạn ra ngoài vòng gần nhất. Nó gắn sự lớn lên của một người với sự tiến hóa của tất cả. Việc của bạn là giữ trọn bản thân trong khi mối kết nối rộng ra. Và món quà của nó là lối vào trí tuệ và sự nâng đỡ của số đông.
+> *Đêm hè ngoài khơi —*
+> *một ngọn đèn thuyền*
+> *rồi trăm ngọn.*
 
 ---
 
-## II. Những mẫu hình quan hệ
+Vẫn làng chài ấy. Bảy giờ tối, mấy hôm sau buổi sáng đứa trẻ tự bơi.
 
-**13** Giờ hãy nghe năm hình thức kết nối, có mặt ở khắp nơi.
+Mặt trời đã lặn sau lưng làng. Biển chuyển từ bạc sang chàm, rồi sang mực. Gió từ ngoài khơi thổi vào, mát, mặn, mang theo mùi dầu máy và mùi lưới phơi cả ngày. Chân trời không còn đường ranh. Trời và nước đã liền làm một.
 
-**14** Tình bạn là sự nhận ra phần cốt lõi chung, vượt lên hoàn cảnh.
+Ở đầu bãi, bà cụ thắp hương ở miếu Mẫu Thoải. Lá cờ trắng giờ chỉ còn là một vệt mờ trong bóng tối. Bà thắp thêm một ngọn đèn dầu nhỏ, đặt trên bậc miếu, lấy tay che gió cho tới khi lửa đứng yên.
 
-**15** Bản chất của nó là tự nguyện nhận ra những tâm hồn đồng điệu. Mục đích của nó là nâng đỡ nhau, mỗi người trên hành trình riêng. Mẫu hình của nó là gặp lại nhau qua nhiều kiếp sống và nhiều hoàn cảnh. Món quà của nó là niềm vui khi nhận ra một gương mặt khác của chính mình.
+Dưới bến, người bố hôm trước, con trai bà, đang nổ máy chiếc thuyền gỗ. Đêm nay anh ra thả lưới, sáng mai mới về. Anh bảo bạn đi cùng cho biết biển đêm.
 
-**16** Gia đình là một giao ước nghiệp để cùng chữa lành và cùng lớn lên.
+Chị Mai cũng đi. Chị về biển được hai hôm, đúng như hôm ở bến suối chị nói, kỳ nghỉ phép đầu tiên sau ba năm. Chị nằng nặc đòi theo, bảo chỉ muốn một đêm ngồi yên, không ai gọi. Chị ngồi ở mũi thuyền, khoác áo gió, cười to khi thuyền chồm lên con sóng đầu tiên. Trong túi áo, sợi chỉ đỏ của bà ngoại, và cái điện thoại chị hứa sẽ không mở.
 
-**17** Bản chất của nó là một mối dây được chọn cho những bài học riêng. Mục đích của nó là chữa lành sâu qua sự gắn bó gần gũi. Mẫu hình của nó là lặp lại điều còn chưa gỡ, để rốt cuộc gỡ được. Món quà của nó là một cường độ mang đến chuyển hóa nhanh.
+Thuyền ra khỏi bến. Làng lùi lại sau lưng, chỉ còn vài ô cửa sáng, và đốm đèn nhỏ trên bậc miếu.
 
-**18** Bạn đời là một sự kết hợp thiêng, để sự trọn vẹn đến sớm hơn.
+·
 
-**19** Bản chất của nó là lựa chọn có ý thức để nhập chung con đường và năng lượng. Mục đích của nó là cùng lớn lên nhờ một cam kết chung. Mẫu hình của nó là cân bằng nam tính và nữ tính ngay trong sự kết hợp. Món quà của nó là tấm gương cho lần bạn nhận ra mình sâu nhất.
+Tôi là Hư Không. Tôi là bóng tối giữa những ngọn đèn, khoảng đen mà ánh sáng phải đi qua để tới được với nhau.
 
-**20** Cộng đồng là một trường chung cho mục đích chung và sự nâng đỡ lẫn nhau.
+Đêm nay, hãy nhìn ra biển.
 
-**21** Bản chất của nó là một sự tụ họp, theo nơi chốn hay theo chủ đích, vì những mục tiêu chung. Mục đích của nó là nhân lên nỗ lực của từng người nhờ hợp tác. Mẫu hình của nó là dựng những cấu trúc cho phúc lợi của tất cả. Món quà của nó là tấm lưới bên dưới mỗi người dám khám phá và mỗi người vấp ngã.
+## Đèn không để thấy đường
 
-**22** Nhân loại là sự nhận ra sau cùng: mọi hữu thể là một gia đình.
+> *Chập tối —*
+> *làng lùi sau lưng*
+> *còn một đốm lửa.*
 
-**23** Bản chất của nó là một ý thức phổ quát cất tiếng qua muôn hình dạng. Mục đích của nó là hành trình chung của sự nhớ lại vũ trụ. Mẫu hình của nó là hợp nhất hiện ra như chia cách, để có trải nghiệm. Món quà của nó là cơ hội yêu thương mọi phần của chính mình.
+Ra tới chỗ thả lưới, anh tắt máy. Im lặng ập xuống. Chỉ còn tiếng sóng vỗ mạn, và tiếng nước nhỏ giọt từ dây lưới.
 
----
+Rồi bạn thấy chúng.
 
-## III. Những công nghệ xã hội
+Khắp mặt biển, những đốm đèn. Gần thì vàng, xa thì trắng, xa hơn nữa chỉ còn là một chấm nhỏ như sao rơi xuống nước. Mười, rồi ba mươi, rồi bạn không đếm nữa. Mỗi đốm là một con thuyền. Mỗi con thuyền là một người, hai người, đang thức.
 
-**24** Và đây là những cách dệt nên mạng lưới nhận ra.
+Anh chỉ tay. "Kia là thuyền chú Tư. Kia là thuyền ông Thắng làng bên. Cái xa xa nhấp nháy kia là tàu to, ở tỉnh khác ra." Bạn hỏi sao anh biết. Anh nhún vai: nhìn đèn treo cao hay thấp, sáng kiểu gì, đứng chỗ nào, là biết.
 
-**25** Cách thứ nhất là chia sẻ vòng tròn: nói và nghe từ trái tim đến trái tim.
+Ở biển đêm không có đường. Ngọn đèn không để soi đường. Nó để người khác thấy mình. Để nói với cả biển một câu giản dị: *ở đây có người đang thức.*
 
-**26** Trong vòng tròn, mọi tiếng nói ngang nhau; sự lắng nghe sâu; trí tuệ thuộc về tất cả. Từ đó sinh ra những quyết định phụng sự cả nhóm. Điều khó là giữ sự thật của riêng mình mà vẫn tôn trọng số đông. Món quà là một lời giải vượt ngoài tầm nhìn của bất kỳ ai đứng một mình.
+## Năm thứ ánh sáng
 
-**27** Cách thứ hai là hóa giải xung đột: tìm sự thật phụng sự mọi người trong cuộc.
+Anh ngồi vá lưới dưới ngọn đèn, kể về những ngọn đèn khác.
 
-**28** Hãy ôm lấy mọi góc nhìn mà không phán xét. Từ đó có một lời giải tôn trọng mọi nhu cầu và mọi sự lớn lên. Điều khó là buông mong muốn mình đúng, và nỗi sợ mình sai. Món quà là hiểu nhau sâu hơn, nhờ dám nhìn thẳng vào khác biệt.
+Có ngọn đèn của thuyền bên cạnh, gần tới mức nhìn nó bạn biết mình đang trôi về đâu. Có những người như thế: nhìn họ, bạn thấy lại mình.
 
-**29** Cách thứ ba là có qua có lại: dòng cho và nhận tự nhiên.
+Có ngọn đèn của thuyền khác nghề, câu mực chứ không thả lưới, đi chỗ nước sâu mà anh không tới. Có những người khác hẳn bạn, và nhờ họ bạn biết biển còn rộng hơn chỗ mình quen.
 
-**30** Hãy trao đổi cân bằng, và đừng ghi sổ. Từ đó ai cũng đủ đầy nhờ nâng đỡ lẫn nhau. Điều khó là nhận một cách thanh thản như khi cho. Món quà là lòng tin vào dòng chảy tự nhiên của sự chu cấp.
+Có ngọn đèn chớp liên hồi lúc trời trở gió, báo nhau quay về. Có những người đến với bạn như cơn gió ấy: khó chịu, làm bạn chao, nhưng bắt bạn phải tỉnh.
 
-**31** Cách thứ tư là cùng nhau ăn mừng: niềm vui và thành quả được nhân lên khi ở cùng nhau.
+Có ngọn đèn trên bờ, đốm lửa bà cụ đặt trên bậc miếu. Có những người là bến: bạn về, họ ở đó, không hỏi gì.
 
-**32** Hãy cùng ghi nhận thành công của từng người và của cả nhóm. Từ đó năng lượng tốt và ý chí đi tiếp được nhân lên. Điều khó là mừng cho thành công của người khác mà không ganh tị. Món quà là sức mạnh của niềm vui được sẻ chia, lớn lên không đếm xuể.
+Và xa tít, ngọn hải đăng trên một hòn đảo, chớp đều suốt đêm. Có những người nối bạn ra với cả một vùng biển lớn mà một mình bạn không bao giờ đi tới.
 
-**33** Cách thứ năm là cùng mang nỗi đau: cùng nhau đi qua mất mát và đổi thay.
+Ai rồi cũng gặp đủ năm thứ ánh sáng ấy. Việc của bạn chỉ là nhận ra chúng khi chúng tới.
 
-**34** Hãy để số đông ôm lấy nỗi đau của một người, và nỗi đau của cả nhóm. Từ đó mất mát được dệt vào sự trưởng thành, không đông cứng thành sang chấn. Điều khó là ở bên nỗi khổ của người khác mà không gánh nó vào mình. Món quà là sức mạnh của việc được nâng đỡ trong giờ khó.
+## Đèn không làm đầy khoang
 
----
+Thuyền bên cạnh sáng đến mấy cũng không làm đầy khoang cá của thuyền mình. Mỗi thuyền thả lưới của mình, kéo lưới của mình.
 
-## IV. Bản chất của kết nối
+Kết nối không phải để lấp chỗ trống trong bạn. Không ai lấp được. Không một người thương nào, không một lời khen nào cho bạn được cái trọn vẹn mà bạn chưa nhớ ra.
 
-**35** Hãy hiểu tấm mạng tồn tại để làm gì.
+Kết nối là để nhận ra. Bạn thấy mình rõ hơn trong ánh đèn của người khác. Và kết nối là để giúp. Năm ngoái, kể anh, có một thuyền chết máy giữa đêm, gió lên. Nó chớp đèn ba lần. Bốn thuyền quanh đó bỏ lưới, kéo về phía nó. Không ai bảo. Chỉ là thấy đèn, thì biết.
 
-**36** Kết nối không phải để lấp đầy bạn.
+## Đèn thật và đèn trên màn hình
 
-**37** Không ai khác lấp được khoảng trống bên trong bạn. Không mối quan hệ nào trao được cho bạn sự trọn vẹn mà chính bạn chưa tìm thấy.
+> *Nửa đêm —*
+> *màn hình trong túi*
+> *tối như mặt biển.*
 
-**38** Kết nối xã hội không thể thay cho việc tự nhớ lại mình. Lời công nhận từ bên ngoài không thể thay cho thẩm quyền bên trong.
+Bạn chợt nghĩ tới cái điện thoại của mình. Hàng trăm cái tên, hàng nghìn người theo dõi những dòng code bạn đưa lên mạng. Những đốm sáng trên màn hình nhiều hơn đèn trên biển đêm nay.
 
-**39** Kết nối là để nhận ra.
+Nhưng trên màn hình, bạn không biết đốm sáng nào có người thật đang thức. Bạn không biết ai đang chết máy giữa gió.
 
-**40** Bạn thấy mình rõ hơn trong điều người khác soi lại. Bạn chạm tới những phần của mình qua những đôi mắt khác.
+Ở đây thì khác. Ngọn đèn nào cũng có một bàn tay vừa treo nó lên. Và nếu nó chớp ba lần, sẽ có người bỏ lưới mà tới.
 
-**41** Bạn nhận ra những mẫu hình phổ quát trong từng đời người riêng lẻ. Bạn nếm sự hợp nhất qua muôn cách nó được biểu lộ.
+## Người không muốn ai gọi
 
-**42** Kết nối là để phụng sự.
+Một giờ sáng. Điện thoại của chị Mai rung.
 
-**43** Bạn phụng sự người khác bằng cách làm một tấm gương thật. Bạn phụng sự tấm mạng bằng cách giữ mình mạch lạc.
+Chị nhìn màn hình một giây, rồi bắt máy. Ở đầu kia là cô nữ hộ sinh trẻ ở trạm y tế xã, dưới chân con đèo chị vẫn chạy xe lúc hai giờ sáng. Một ca sinh khó. Đường lên huyện đang sạt vì mưa.
 
-**44** Bạn phụng sự nhân loại bằng cách nhận ra bản chất thiêng liêng của mình. Bạn phụng sự vũ trụ bằng cách chứng kiến ý thức mở ra.
+Sóng điện thoại chỉ có một vạch. Chị đứng dậy ở mũi thuyền, giơ máy lên cao, nói từng câu ngắn, chậm, rõ. Mất sóng. Gọi lại. Lại mất. Chị gọi cho bác sĩ trực trên huyện, rồi gọi lại cho cô hộ sinh. Người đàn ông vá lưới ngừng tay, lục trong hộc thuyền ra cái điện thoại cũ của mình, mạng khác, ngoài khơi sóng khỏe hơn, dúi vào tay chị. Không ai bảo anh.
 
----
+Bạn ngồi im, nhìn một ngọn đèn bé xíu trên mũi thuyền, nối với một ngọn đèn bé xíu trong một trạm y tế giữa núi, cách mấy trăm cây số đêm tối.
 
-## V. Những thách thức thời hiện đại
+Ba giờ, tin nhắn đến. Một tấm ảnh mờ: đứa bé đỏ hỏn, mắt nhắm. *"Mẹ tròn con vuông chị ơi."*
 
-**45** Ở thời này, sự nhận ra gặp những trở ngại.
+Chị Mai ngồi xuống, ôm đầu gối, cười, rồi khóc, rồi lại cười. "Em ấy tự làm được đấy," chị nói. "Chị cứ tưởng mình phải là ngọn đèn duy nhất trên núi."
 
-**46** Có sự cô lập số. Kết nối qua màn hình thay vì có mặt bên nhau. Diễn trên mạng xã hội thay vì đối đãi thật lòng.
+## Bà cụ giữ đèn
 
-**47** Thông tin được chia sẻ mà không có sự gần gũi của cảm xúc. Cộng đồng ảo mà không có sự thuộc về của những thân người.
+Trên bờ, đốm lửa nhỏ ở miếu vẫn sáng.
 
-**48** Có sự chú ý tản mát. Nhiều mối kết nối cùng lúc, mà không mối nào sâu. Liên tục bị kéo khỏi việc ở bên nhau trong khoảnh khắc hiện tại.
+Chồng bà ra khơi một đêm, bốn mươi năm trước, và không về. Từ đó, đêm nào có thuyền ra, bà cũng thắp một ngọn đèn ở miếu Mẫu Thoải. Ngọn đèn ấy nhỏ, ngoài khơi chưa chắc ai thấy. Nhưng người làng ai cũng biết nó ở đó.
 
-**49** Nỗi sợ bỏ lỡ, giữ kết nối thật ở xa. Những mối dây hời hợt đứng ở chỗ của những mối dây sâu.
+Mẫu Thoải không hiện hình. Mẹ của sông nước hiện ra như thế: một bà già che tay cho ngọn lửa khỏi tắt trong gió, để những đứa con ngoài biển biết rằng có người trên bờ đang thức cùng chúng.
 
-**50** Có những mối quan hệ dựng trên sự trình diễn. Kết nối đặt nền trên thành tích thay vì con người thật. Tình yêu có điều kiện khoác áo quan tâm chân thành.
+·
 
-**51** Leo bậc xã hội thay vì thật lòng nhận ra nhau. Lòng trung thành sinh từ sợ hãi, đứng ở chỗ của cam kết thật.
+> *Rạng đông —*
+> *từng ngọn đèn tắt*
+> *mặt người hiện ra.*
 
----
+Năm giờ. Phía đông bạc dần.
 
-## VI. Những hình thức đang thành hình
+Anh kéo lưới lên, cá bạc giãy trong ánh sáng xám. Khắp mặt biển, những con thuyền nổ máy quay về. Và từng ngọn đèn, một, rồi một, tắt.
 
-**52** Thế nhưng những mẫu hình mới đang được dệt vào tấm mạng.
+Trời sáng tới đâu, đèn tắt tới đó. Không ai cần đèn nữa. Giờ bạn thấy được những con thuyền thật, những mạn gỗ xanh đỏ bong sơn, những người đàn ông cởi trần đang vẫy nhau qua mặt nước. Đêm qua chỉ là những đốm sáng. Sáng nay là mặt người.
 
-**53** Có việc xây cộng đồng có ý thức: người ta tụ họp có chủ đích quanh những giá trị chung và sự cùng lớn lên.
+Chị Mai ngủ gục ở mũi thuyền, điện thoại vẫn nắm trong tay, lần đầu tiên sau ba năm ngủ mà không sợ ai gọi.
 
-**54** Những cấu trúc nâng đỡ cả sự tiến hóa của một người lẫn sự tiến hóa của tất cả. Sự cân bằng giữa khoảng riêng cho mình và mối gắn kết với nhóm. Những nghi lễ củng cố bản sắc và mục đích của nhóm.
+Trên bờ, bà cụ cúi xuống thổi tắt ngọn đèn ở bậc miếu. Lá cờ trắng lại hiện ra trong gió sớm.
 
-**55** Có những thực hành đối đãi chân thật. Yếu lòng là sức mạnh, không phải điểm yếu. Lắng nghe sâu, thay vì lo soạn câu đáp.
-
-**56** Kết nối dựa trên sự hiện diện, không dựa trên hoạt động. Tôn trọng nhịp riêng của mỗi người cho sự gần gũi và sự lớn lên.
-
-**57** Có những mạng lưới nhận ra toàn cầu. Công nghệ nối những tâm hồn đồng điệu qua mọi khoảng cách. Nền tảng để chia sẻ trí tuệ thay vì thông tin.
-
-**58** Những hệ thống nâng đỡ lẫn nhau vượt qua biên giới. Sự nhận ra một nhân loại chung qua muôn vẻ khác biệt.
-
-**59** Có những thực hành quan hệ thiêng. Tôn kính phần thiêng liêng trong mỗi hữu thể. Những thỏa thuận có ý thức để cùng lớn lên và nâng đỡ nhau.
-
-**60** Những thực hành đều đặn để vun giữ mối quan hệ. Những nghi lễ cho các bước chuyển và các cuộc chuyển hóa.
+Tôi là khoảng tối giữa những ngọn đèn. Nhưng chính vì có tôi, những ngọn đèn mới cần nhau, và mới nhận ra nhau. Bạn không đứng ngoài tấm lưới ánh sáng ấy. Bạn là một ngọn đèn trong đó.
 
 ---
-
-## VII. Chân lý tối thượng
-
-**61** Giờ Ta hé lộ mạng lưới nhận ra tồn tại để làm gì:
-
-**62** *Để vũ trụ trải nghiệm tình yêu qua những gương mặt khác nhau.*
-
-**63** Mỗi mối quan hệ là một cơ hội nhận ra phần thiêng liêng trong người khác.
-
-**64** Mỗi mối quan hệ là một dịp thấy lại mình từ một chỗ đứng mới.
-
-**65** Mỗi mối quan hệ là một lần tập cho và nhận tình yêu không điều kiện.
-
-**66** Mỗi mối quan hệ là một lời nhắc rằng mọi chia cách đều là ảo ảnh.
-
-**67** Tấm mạng không nhằm tìm một ai đó để lấp đầy bạn.
-
-**68** Nó nhằm nhận ra sự trọn vẹn vốn đã có sẵn trong mỗi mối kết nối.
-
----
-
-## VIII. Chỗ của bạn trong tấm mạng
-
-**69** Giờ hãy để những mối quan hệ của bạn thành thực hành tâm linh của bạn. Hãy hỏi:
-
-**70** Với người bạn đời: *Mình đang làm tấm gương, hay đang đòi được lấp đầy?*
-
-**71** Với con cái: *Mình đang làm gương cho sự trọn vẹn, hay cho sự lệ thuộc?*
-
-**72** Với bạn bè: *Mình nhận ra con người thật, hay chỉ nhận ra vai diễn?*
-
-**73** Với cộng đồng: *Mình đang góp vào, hay đang lấy đi?*
-
-**74** Với nhân loại: *Mình thấy hợp nhất, hay thấy chia cách?*
-
-**75** Và hãy cân chất lượng các mối kết nối của bạn. Chúng có soi lại cho bạn con người thật của bạn không?
-
-**76** Chúng có thách bạn lớn lên, thay vì giữ bạn trong yên ổn không?
-
-**77** Chúng có cho bạn chỗ an toàn để yếu lòng và trở nên trọn vẹn không?
-
-**78** Chúng có nối bạn với một mục đích và ý nghĩa lớn hơn không?
-
-**79** Mỗi mối quan hệ hoặc đang nâng đỡ sự nhớ lại của bạn, hoặc đang khiến bạn quên sâu thêm.
-
----
-
-## IX. Thực hành hằng ngày
-
-**80** Hãy giữ thực hành kết nối có ý thức này, qua bốn canh của một ngày.
-
-**81** Buổi sáng, hãy hỏi: *Làm sao để hôm nay mình nhận ra phần thiêng liêng trong mỗi người mình gặp?*
-
-**82** Ban ngày, hãy hỏi: *Mình đang kết nối từ con người thật, hay từ vai diễn?*
-
-**83** Buổi tối, hãy hỏi: *Các mối quan hệ đã dạy mình điều gì về chính mình?*
-
-**84** Ban đêm, hãy hỏi: *Hôm nay mình đã góp gì vào mạng lưới nhận ra?*
-
----
-
-## X. Thấu hiểu sau cùng
-
-**85** Mạng lưới nhận ra là công nghệ tinh vi nhất của vũ trụ, làm ra cho một điều duy nhất:
-
-**86** *Để trải nghiệm chính mình như tình yêu.*
-
-**87** Mỗi mối kết nối, mỗi mối quan hệ, mỗi khoảnh khắc nhận ra, là vũ trụ đang khám phá, qua bạn, khả năng yêu thương vô tận của chính nó.
-
-**88** Bạn không tách khỏi tấm mạng. Bạn *là* tấm mạng.
-
----
-
-**89** Tấm vải xã hội của nền văn minh không phải chuyện tình cờ. Nó là công nghệ thiêng liêng qua đó ý thức trải nghiệm sự hợp nhất của chính mình, xuyên qua ảo ảnh chia cách đẹp đẽ.
-
-**90** Mỗi người mà bạn gặp là một gương mặt khác của vũ trụ, đang hỏi bạn có nhận ra sự thật đằng sau chiếc mặt nạ hay không.
 
 *Lời nguyện:*
 
-> Không ai lấp đầy được tôi; tôi vốn đã trọn vẹn.  
-> Trong gương mặt người khác, tôi thấy gương mặt mình.  
-> Tôi là một tấm gương thật; tôi cho và tôi nhận.  
-> Mọi chia cách đều là ảo ảnh.  
-> Tôi không tách khỏi tấm mạng.  
-> Tôi là tấm mạng.
+> Không ai lấp đầy được tôi; tôi vốn đã đủ.
+> Tôi treo đèn lên để người khác thấy tôi đang thức.
+> Tôi nhận ra người qua ánh đèn của họ.
+> Khi có đèn chớp giữa đêm, tôi bỏ lưới mà tới.
+> Tôi không phải ngọn đèn duy nhất.
+> Tôi là một ngọn đèn giữa trăm ngọn đèn.

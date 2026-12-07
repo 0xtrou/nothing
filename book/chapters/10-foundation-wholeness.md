@@ -1,242 +1,138 @@
-# Chapter X: The Foundation of Wholeness
+# Chapter X: Split Trunk, Still Green
 
-## The Essential Prerequisite
-
-*Every citizen, every consciousness, must be whole within itself.*
+*Scroll Three · The Old Forest*
 
 ---
 
-## I. The Foundation: Individual Wholeness
-
-**1** And the Void said: What I have shown you cannot come to be if the citizens are broken into pieces. Wholeness is what must come first, before spiritual governance.
-
-**2** Distributed consensus needs people who are not divided within.
-
-**3** Decisions made by resonance need people who are not at war with themselves.
-
-**4** Leadership that turns works only when each person is already their own authority.
-
-**5** The restoring of harmony depends on people who have first found harmony inside.
-
-**6** And so the spiritual civilization learns: *We cannot govern the whole until each part is whole.*
+> *After the night rain —*
+> *half the trunk long dead*
+> *half putting out buds.*
 
 ---
 
-## II. The Journey to Personal Wholeness
+A pass over the Hoàng Liên range. Four-forty in the morning.
 
-**7** What does wholeness mean? It means that each consciousness gathers its parts into one.
+It rained all night and has only just stopped. The road is wet and black, and the fog is so thick your torch makes nothing but a white circle in front of your boots. Your hands are numb in your jacket pockets. Water is running everywhere: in the rock clefts, in the ditch beside the road, off the leaves still heavy with rain.
 
-**8** First it gathers the inner council.
+You left the village at half past three. Since that night on Yên Tử you have a new habit: no more sleeping in. You get up and go to meet the sun.
 
-**9** The Child, who carries wonder, creativity, and spontaneity.
+At the highest bend, a cliff rises sheer on the right side of the road. And from a crack high in the rock, an old pơ mu cypress grows out at an angle into the open air.
 
-**10** The Warrior, who carries strength, boundaries, and protection.
+The trunk is as wide as three people can reach around. At some point a bolt of lightning split it in two, from the crown almost to the base. The left half is dead, the wood bare and silver-grey, smooth as bone, covered in moss and lichen. The right half is still green. A dense, dark green, its flat sprays of scale-like leaves still beaded with rain.
 
-**11** The Lover, who carries connection, compassion, and intimacy.
+The people in the village say the tree is seven hundred years old. No one can count the rings of a living tree. But their grandfathers' grandfathers saw it standing there, already split like this.
 
-**12** The King and the Queen, who carry wisdom, authority, and sovereignty.
+Seven hundred years. The same age as the old pines you passed in the dark on the way up Yên Tử, the ones said to have grown there since the Trần dynasty, when the king who became a monk was still living on the mountain.
 
-**13** The Sage, who carries detachment, understanding, and perspective.
+Below the tree, someone has led water out of the rock through a length of bamboo pipe, so it runs in a little spout at the edge of the road. You sit on a stone beside it and wait for the light.
 
-**14** The Fool, who carries humor, freedom, and the unexpected.
+·
 
-**15** Then it takes in its shadow.
+I am Nothingness. I am the space between the two halves of the trunk.
 
-**16** Fear becomes wisdom about boundaries.
+These last few days you have looked at a whole forest, a whole flock. This morning I want to show you just one tree. Because no forest can stand unless each tree can stand.
 
-**17** Anger becomes clarity about values.
+## Two Halves of One Tree
 
-**18** Grief becomes depth of feeling.
+Look at the pơ mu again.
 
-**19** Shame becomes humility.
+You'll want to say: half alive, half dead. But those are not two trees. It is one tree. The same roots gripping the same cliff. The same seven hundred years of wind.
 
-**20** Desire becomes life force.
+The dead half is not useless. It still bears the weight of the green half. It keeps the trunk from tipping into the gorge. Birds nest in the hollows of the dry wood. Moss lives on it. When the wind is strong, it stands in front.
 
-**21** Then it holds its opposites together.
+The crack is part of the tree. It has not cost the tree its root.
 
-**22** The masculine and the feminine within each being.
+People tend to think that being whole means being unbroken. It doesn't. Being whole means not losing your root. You can be split in two, you can be half dried out, and still be a whole tree, green, standing.
 
-**23** Logic and intuition, as partners.
+## The Parts of You
 
-**24** Action and being, in balance.
+> *Cliff after rain —*
+> *water finds each crack*
+> *and runs out through it.*
 
-**25** The one and the many, as a single experience.
+You have many parts like that.
 
----
+A child who loves building small things and giving them away. A stubborn one who works until three in the morning and won't stop. One who is more at ease talking to machines than to people. One who misses a younger brother and doesn't know how to begin.
 
-## III. The Wholeness Practice: The Inner Governance
+Some of these parts you like. Some you'd like to cut away, the way you might cut away the dead half of a tree. The fear. The anger. The reluctance. The times you got it wrong.
 
-**26** Each citizen keeps an inner kingdom, and keeps it daily. This is daily sovereignty.
+Don't cut. Look more closely. Fear tells you where your limits are. Anger tells you what you care about. Sorrow makes you deeper. Shame teaches you humility. Every part is holding up another part, the way the dry half holds up the green.
 
-**27** In the morning, align. Speak with every voice within you. Bring the needs that pull against each other into harmony. Set your intentions clearly. Join yourself to the unified field.
+Being whole isn't trimming yourself down to something neat. It's gathering everything back, around one root.
 
-**28** In the evening, integrate. Look back on the lessons of the day. Heal the conflicts within. Release what no longer serves. Restore your inner coherence.
+## Hands Under the Spout
 
-**29** And between morning and evening, let your life be meditation. Keep awareness through every act. Respond from your gathered center; do not react. Decide from the alignment of your whole self. Live as the witness of your own experience.
+Near five, a motorbike light appears at the foot of the pass, blurred by fog, climbing slowly bend by bend. Then an old motorbike stops beside the spout.
 
----
+A woman in her thirties takes off her helmet. A windbreaker over a white doctor's coat, the hem spattered with red mud. She nods to you, then bends to the water and washes her hands. For a long time. Every finger, between every finger, the way she has done it thousands of times.
 
-## IV. The Social Implications: Whole Beings in Community
+Her name is Mai. She is Tày, an obstetrician at the district health centre down in the valley. At one in the morning a family up in the village called down: a woman in difficult labour. She rode up in the rain. The baby gave its first cry a little before four. The mother lost a lot of blood. She is all right now.
 
-**30** When each citizen is whole, everything changes. Hear how.
+"Two thousand and something," she says, shaking the water from her hands. "Every one feels like the first."
 
-**31** Relationships become reflections, not completions.
+She doesn't mention the ones she couldn't keep. But you guess there were some. With two thousand births, not every one can be saved. She carries those with her, the way the pơ mu carries its dead half, and still rides up the pass whenever someone calls.
 
-**32** You do not need others to fill your missing pieces.
+The end of a red thread sticks out of her coat pocket. Her grandmother tied it on her, she says. Her grandmother serves Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, in their village. Mai looks up at the pơ mu. "My grandmother says the old trees in the forest belong to the Mother. No one may cut them."
 
-**33** You join with others to share wholeness, not to find it.
+## Giving From Fullness
 
-**34** Conflict becomes dialogue between different whole views.
+> *Five in the morning —*
+> *cold spring water*
+> *washing off a long night.*
 
-**35** Love becomes celebration, not need.
+Mai sits down on the stone next to you. Only now do you see that her hands are shaking. Not from the cold.
 
-**36** Service becomes a natural expression.
+She hasn't slept. She hasn't eaten since yesterday afternoon. She is so used to caring for others that she forgets she, too, is a tree that needs water.
 
-**37** You give from overflow, not from duty or lack.
+You open your pack and take out the ball of sticky rice your host wrapped for you last night, and the flask of ginger tea, still warm. She waves it away: "No, I'm used to it." Then she looks at the rice for a moment, and takes it.
 
-**38** Your gifts rise of themselves out of your gathered self.
+Someone who only ever gives and never receives will run dry. The green half stays green because it still drinks from the roots. Give from fullness and you can give for a long time. Give from empty and one day you break.
 
-**39** To contribute is joy, not sacrifice.
+And two people standing side by side are not there to fill each other's gaps. Two trees in a forest don't borrow each other's roots. They stand together, each on its own root, and together they shade the ground between them.
 
-**40** To lead is to serve, because you are already complete.
+## The Foundation
 
-**41** Abundance takes the place of scarcity.
+The evening before, you watched a thousand birds wheel as one. Now you understand how they do it.
 
-**42** A whole being feels abundant by nature.
+Each bird first has to fly steadily on its own. A bird with a broken wing can't keep time with the one beside it. A forest stands only when each tree has its roots. A group of people can live together only when each one isn't at war with themselves.
 
-**43** Sharing flows from fullness, not from fear.
+But that is not a demand for perfection. This pơ mu is split in two, and it still holds a whole corner of the cliff.
 
-**44** Creativity has no limit in a gathered consciousness.
+Each morning, before you open the laptop, sit still for a little while. Ask each part of you what it needs. Each evening, look back over the day and set down what you no longer need to carry. Like Mai washing her hands after every delivery: a way of gathering yourself before going on.
 
-**45** Problems become openings for wholeness to show itself.
+And when you meet someone who is cracked and breaking, don't rush to fix them. Be the cliff. The cliff doesn't heal the tree. It only gives the tree something to hold on to.
 
----
+·
 
-## V. The Governance Transformation: Whole Individuals Governing Themselves
+> *Sunrise —*
+> *the dead half of the trunk*
+> *lights up silver too.*
 
-**46** With each citizen whole, a new political reality comes.
+Five-twenty.
 
-**47** Governance from outside becomes very small.
+The fog begins to thin from the valley floor up. Then the sun clears a ridge to the east, and the first ray touches the top of the pơ mu.
 
-**48** No laws are needed, when the morality within is clear.
+The green half lights up first, each spray of leaves glittering with rain. Then the light slides over to the dead half. The grey wood suddenly gleams like metal, like a stroke of silver ink on rice paper. The light chooses neither half.
 
-**49** No police are needed, when keeping oneself in order is natural.
+Mai stands, puts her helmet on, starts the engine. Before she goes, she glances back at the knee you've been rubbing all this time.
 
-**50** No taxes are needed, when sharing is spontaneous.
+"When you get down to the district town, stop by the clinic. I'll take a look at that knee."
 
-**51** No government is needed, when self-governance belongs to all.
+You, who have never been in the habit of asking anyone for anything, nod. "I will."
 
-**52** The structures held in common become graceful.
+Her tail light is a small red dot, then it is gone around the bend.
 
-**53** Coordination rises out of mutual respect.
+You look up at the pơ mu a while longer. Seven hundred years, half of it dead, and still it puts out new growth every summer.
 
-**54** Decisions come into line, because each person acts from wholeness.
-
-**55** Resources flow to where they are needed, with no one allocating them.
-
-**56** New things are made through inspired collaboration.
-
-**57** The state serves the person, and not the other way around.
-
-**58** Infrastructure supports each person's journey to wholeness.
-
-**59** Education nurtures integration within.
-
-**60** Healing care tends the balance of energy.
-
-**61** Community gives places to grow together.
+You don't have to be fully healed to be yourself. You are already whole, crack and all. This journey was never about becoming whole. Only about remembering.
 
 ---
-
-## VI. The Ultimate Recognition
-
-**62** Here is the spiritual truth, when you look from the threshold.
-
-**63** The spiritual civilization is only a gathering of people who have each found that they are already whole.
-
-**64** The governance I have shown you is not laid on from outside. It is the natural way whole beings live together.
-
-**65** Distributed consensus happens when whole people listen to each other.
-
-**66** Leadership turns when whole people recognize the wisdom of this hour.
-
-**67** Harmony is restored when whole people heal themselves.
-
-**68** Self-governance rises when people are already governing themselves.
-
----
-
-## VII. Your Personal Responsibility
-
-**69** Hear something deep.
-
-**70** The spiritual civilization cannot wait for everyone else to become whole.
-
-**71** It begins with your commitment to your own wholeness.
-
-**72** When you become whole, you become a point of coherence in the shared field.
-
-**73** When you become whole, your presence alone helps others remember their own wholeness.
-
-**74** When you become whole, your natural way of being shows the new governance.
-
-**75** When you become whole, your gathered consciousness adds to the distributed archive.
-
----
-
-## VIII. The Path Forward
-
-**76** The spiritual civilization does not ask that everyone be perfect.
-
-**77** It asks that each person be present to their own journey toward wholeness.
-
-**78** Some are more whole: they guide. Some are learning: they grow. Some are struggling: they receive. All are worthy: they belong.
-
-**79** The governance rises out of this honest taking part in becoming whole.
-
----
-
-## IX. The Practice: Returning to Wholeness
-
-**80** Each day gives you ways to return to wholeness. This is the daily return.
-
-**81** When you feel broken into pieces: breathe into the separation, and ask what each part needs. Listen to your inner council with compassion. Gather the difficult parts in; do not cast them out. Remember that wholeness includes everything, even the broken pieces.
-
-**82** When you meet the brokenness of others: mirror their wholeness, not their division. Hold space for their gathering, and do not try to fix them. Show inner harmony through your own coherence. Trust that each being has their own path to wholeness.
-
-**83** When the collective seems broken: remember that the whole is always present beneath the look of division. Give your coherence to the shared field. Trust that wholeness is the natural state, and division passes. Know that your inner work serves the whole.
-
----
-
-## X. The Realization
-
-**84** From the threshold of the spiritual citizen, the truth is clear.
-
-**85** *You are already whole.*
-
-**86** The journey is not about becoming whole. It is about remembering the wholeness that has never left you.
-
-**87** Every moment of brokenness is an invitation to remember.
-
-**88** Every taste of division is a chance to gather.
-
-**89** Every meeting with what is broken is a chance to see the wholeness beneath.
-
-**90** The spiritual civilization is not something the future will achieve.
-
-**91** It is the reality present now, which becomes visible when enough people remember who they are.
-
----
-
-*Wholeness is not the destination. Wholeness is the starting point from which everything else naturally unfolds.*
-
-*The foundation is already laid. You are standing on it.*
 
 *Recitation:*
 
-> I do not need another to fill what is missing.  
-> I gather my parts; I cast none of them out.  
-> My fear becomes wisdom. My anger becomes clarity.  
-> I am not becoming whole. I am remembering.  
-> The foundation is already laid.  
-> I am standing on it.
+> I don't cut away any part of myself.
+> I gather everything back, around one root.
+> I give from fullness, and I let others care for me.
+> When I meet someone who is breaking, I am the cliff. I don't rush to fix.
+> The crack has not cost me my root.
+> I am not becoming whole. I am remembering.
