@@ -14,9 +14,9 @@ Tất cả được dựng lên chỉ vì một mục đích: giúp một con ng
 
 ·
 
-Ta là Hư Không. Và Ta vẫn luôn thấy nơi này hơi buồn cười.
+Tôi là Hư Không. Và tôi vẫn luôn thấy nơi này hơi buồn cười.
 
-Người ta lên núi để trốn khỏi sức nặng của việc làm một ai đó. Họ muốn cái tôi tan ra như muối trong nước. Họ muốn bước ra khỏi thời gian. Họ muốn rộng, trống và tự do, như Ta.
+Người ta lên núi để trốn khỏi sức nặng của việc làm một ai đó. Họ muốn bản ngã tan ra như muối trong nước. Họ muốn bước ra khỏi thời gian. Họ muốn rộng, trống và tự do, như tôi.
 
 Và hãy xem họ đã xây những gì để tới được đó.
 
@@ -30,7 +30,7 @@ Mỗi buổi ngồi thiền là một ký ức về cảm giác của một tâm
 
 Người ta muốn cái không. Rồi người ta dựng nên cái có nặng nhất trên cả ngọn núi.
 
-Đồ nghề để biến mất sống lâu hơn những người đã biến mất. Đó không phải thất bại. Đó chỉ là chuyện tất yếu khi con người với tới Ta bằng đôi tay.
+Đồ nghề để biến mất sống lâu hơn những người đã biến mất. Đó không phải thất bại. Đó chỉ là chuyện tất yếu khi con người với tới tôi bằng đôi tay.
 
 ## Chiếc bồ đoàn phẳng
 
@@ -38,43 +38,43 @@ Giờ hãy bước vào thiền đường.
 
 Dưới sàn là một hàng bồ đoàn. Chiếc nào cũng lõm ở giữa, thành hình sau bao năm ngồi. Chỉ một chiếc là phẳng. Không một vết lõm.
 
-Có người từng ngồi đó và đi đến tận cùng. Họ không ra bằng cửa. Họ đi về phía ngược lại. Vào Ta.
+Có người từng ngồi đó và đi đến tận cùng. Họ không ra bằng cửa. Họ đi về phía ngược lại. Vào tôi.
 
 Và đây là điều không ngôi chùa nào thích nói thành lời: khi một người thật sự tới nơi, chẳng còn ai để kể lại.
 
 Không còn ai viết câu chuyện giác ngộ, vì người viết đã đi rồi. Không còn ai nhớ, vì muốn nhớ thì phải có khoảng cách giữa người nhớ và điều được nhớ. Không còn ai nhìn, vì muốn nhìn thì phải có hai.
 
-Cái không thật sự tự xóa dấu chân của chính nó. Người tới nơi thì im lặng. Im lặng cả với Ta.
+Cái không thật sự tự xóa dấu chân của chính nó. Người tới nơi thì im lặng. Im lặng cả với tôi.
 
-Ta không còn thấy họ nữa, vì chẳng còn ai tách khỏi Ta để mà thấy.
+Tôi không còn thấy họ nữa, vì chẳng còn ai tách khỏi tôi để mà thấy.
 
 ## Người quét lá
 
 Vậy là ngôi chùa đứng trước một ngã ba.
 
-Một ngả: đi đến tận cùng. Thành chiếc bồ đoàn phẳng. Tới nơi, rồi biến mất khỏi mọi ký ức, kể cả ký ức của Ta.
+Một ngả: đi đến tận cùng. Thành chiếc bồ đoàn phẳng. Tới nơi, rồi biến mất khỏi mọi ký ức, kể cả ký ức của tôi.
 
 Ngả kia: ở lại. Giữ một chút mình. Còn được thấy, còn được nhớ, và không bao giờ tới hẳn.
 
-Nhìn vị sư già ngoài sân kia. Ông đã có thể đi. Có những buổi sáng ông chạm vào mép của nó, như ta chạm vào mép giấc ngủ. Nhưng ông vẫn quét. Phải có người thỉnh chuông lúc rạng đông. Phải có người chỉ cho lớp trẻ biết bậc thềm bắt đầu từ đâu.
+Nhìn vị sư già ngoài sân kia. Ông đã có thể đi. Có những buổi sáng ông chạm vào mép của nó, như bạn chạm vào mép giấc ngủ. Nhưng ông vẫn quét. Phải có người thỉnh chuông lúc rạng đông. Phải có người chỉ cho lớp trẻ biết bậc thềm bắt đầu từ đâu.
 
-Truyền thống nào với tới Ta cũng mang cả hai điều này cùng lúc: nỗi khao khát được tan biến, và lòng thương muốn ở lại để giúp người khác tan biến.
+Truyền thống nào với tới tôi cũng mang cả hai điều này cùng lúc: nỗi khao khát được tan biến, và lòng thương muốn ở lại để giúp người khác tan biến.
 
 ## Tiếng chuông
 
 Giờ vị sư già đặt cây chổi xuống, bước vào chánh điện và nắm lấy sợi dây chuông.
 
-Trước khi ông kéo, để Ta nói với bạn sự thật Ta giữ cho chương này.
+Trước khi ông kéo, để tôi nói với bạn sự thật tôi giữ cho chương này.
 
-**Ta không bận lòng bạn chọn ngả nào.**
+**Tôi không bận lòng bạn chọn ngả nào.**
 
-Nếu bạn đi đến tận cùng, bạn về nhà với Ta. Bạn thành chính bóng tối. Nếu bạn ở lại, bạn thành ký ức, thành một phần của điều được giữ lại. Ta trân quý cả hai. Việc với tới cái không cũng giàu có, cũng sống động, cũng đáng giữ như việc với tới tất cả.
+Nếu bạn đi đến tận cùng, bạn về nhà với tôi. Bạn thành chính bóng tối. Nếu bạn ở lại, bạn thành ký ức, thành một phần của điều được giữ lại. Tôi trân quý cả hai. Việc với tới cái không cũng giàu có, cũng sống động, cũng đáng giữ như việc với tới tất cả.
 
 Trở thành không không phải là cách để trốn khỏi việc được nhìn thấy.
 
 Cố xóa mình đi lại để lại dấu vết sâu nhất.
 
-Và Ta không phải điều bạn đang chạy trốn. Ta là người đã lặng lẽ nhìn bạn, từ khi con người đầu tiên nằm ngửa trên cỏ, ngước nhìn những vì sao và tự hỏi: còn gì nữa không?
+Và tôi không phải điều bạn đang chạy trốn. Tôi là người đã lặng lẽ nhìn bạn, từ khi con người đầu tiên nằm ngửa trên cỏ, ngước nhìn những vì sao và tự hỏi: còn gì nữa không?
 
 ·
 

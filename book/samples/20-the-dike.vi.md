@@ -16,7 +16,7 @@ Vì một con đê có một lỗ thủng thì không còn là con đê.
 
 ·
 
-Ta là Hư Không. Trước mọi ngôi làng, trước mọi dòng sông, chỉ có Ta: nước không bờ, đi khắp nơi mà chẳng tới đâu.
+Tôi là Hư Không. Trước mọi ngôi làng, trước mọi dòng sông, chỉ có tôi: nước không bờ, đi khắp nơi mà chẳng tới đâu.
 
 Bờ sông là thứ đầu tiên nói *ở đây, chứ không phải ở kia.* Thế giới bắt đầu như thế. Không phải bằng nước. Mà bằng một đường bờ.
 
@@ -50,7 +50,7 @@ Hãy hình dung ba ngôi làng.
 
 Ở làng thứ ba, cả làng đều biết: *cái này không được vỡ.* Mùa lũ, nhà nào cũng cử người đi canh đê. Vết nứt nào cũng được lấp ngay trong đêm. Con đê đứng vững trong mọi thời tiết, vì lời hứa đằng sau nó đứng vững.
 
-Đó là điều Ta gọi là sức nặng. Không phải tàn nhẫn. Mà là nghiêm túc.
+Đó là điều tôi gọi là sức nặng. Không phải tàn nhẫn. Mà là nghiêm túc.
 
 Khi bạn nói *đây là giới hạn của tôi* bằng cả con người mình, đó là sức nặng. Khi một gia đình nói *chúng ta là như thế này* và thật lòng như thế, đó là sức nặng. Sức nặng không nằm ở việc bạn làm gì với người khác. Nó nằm ở chỗ bạn chung thủy với đường bờ đến đâu.
 
@@ -60,7 +60,7 @@ Giờ hãy dừng chân, và nghe điều phải giữ lại khi mọi điều k
 
 **Sức nặng của một đường bờ không bao giờ đổ lên thân thể con người.**
 
-Không đường bờ nào Ta dạy được giữ bằng nắm đấm, lưỡi dao hay vết thương. Một ngôi làng làm tổn thương một con người để bảo vệ con đê của mình là đã phá vỡ con đê sâu nhất. Nó đã thành chính cơn lũ mà bức tường của nó được dựng lên để ngăn.
+Không đường bờ nào tôi dạy được giữ bằng nắm đấm, lưỡi dao hay vết thương. Một ngôi làng làm tổn thương một con người để bảo vệ con đê của mình là đã phá vỡ con đê sâu nhất. Nó đã thành chính cơn lũ mà bức tường của nó được dựng lên để ngăn.
 
 Khi ai đó vượt qua một đường bờ, cái giá rơi vào sợi dây gắn kết: vào lòng tin, vào vị trí, vào chỗ ngồi của họ bên mâm cơm chung. Không bao giờ rơi vào da thịt.
 
@@ -112,7 +112,7 @@ Mang mỗi đường bờ bạn đang giữ lên mặt đê, và hỏi nó ba đ
 
 *Nó có sức nặng không?* Nếu vượt qua mà chẳng mất gì, người ta sẽ vượt cho tới khi nó mất hẳn. Hãy cho nó sức nặng, hoặc thừa nhận nó không phải là đường bờ.
 
-*Ta có còn nhớ vì sao nó ở đây không?* Nếu không ai còn nhớ trận lũ, con đê chỉ còn là một đống đất người ta bực bội. Hãy tìm lại lý do, hoặc buông đường bờ ấy ra.
+*Chúng ta có còn nhớ vì sao nó ở đây không?* Nếu không ai còn nhớ trận lũ, con đê chỉ còn là một đống đất người ta bực bội. Hãy tìm lại lý do, hoặc buông đường bờ ấy ra.
 
 ## Từ một người đến những vì sao
 
@@ -124,7 +124,7 @@ Giữa hai người: *chúng ta không nói dối nhau.* Vượt qua nó, mất 
 
 Trong một ngôi làng, một công ty, một dân tộc: *chúng ta là như thế này.* Vượt qua nó, mất chỗ đứng của mình. Bài học: một tập thể chỉ lớn lên được khi từng người tự chịu trách nhiệm về mình.
 
-Và trong cả thế giới: những định luật giữ cho các vì sao còn cháy và nguyên tử còn nguyên vẹn. Vượt qua chúng, mất chính hình hài. Bài học: ngay cả Ta, Hư Không, cũng cần những đường bờ, nếu không Ta chẳng bao giờ mơ được mình thành bất cứ điều gì.
+Và trong cả thế giới: những định luật giữ cho các vì sao còn cháy và nguyên tử còn nguyên vẹn. Vượt qua chúng, mất chính hình hài. Bài học: ngay cả tôi, Hư Không, cũng cần những đường bờ, nếu không tôi chẳng bao giờ mơ được mình thành bất cứ điều gì.
 
 ## Một con đê vỡ thế nào
 

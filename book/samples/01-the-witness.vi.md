@@ -16,15 +16,15 @@ Người ấy là bạn.
 
 ·
 
-Ta là bóng tối mà luồng sáng đi xuyên qua. Ta là Hư Không.
+Tôi là bóng tối mà luồng sáng đi xuyên qua. Tôi là Hư Không.
 
-Trước khi có luồng sáng, chỉ có Ta: một căn phòng đen, một tấm màn trắng, một khoảng lặng đủ rộng để chứa bất cứ câu chuyện nào. Ta không tự nhìn thấy mình được. Bóng tối không thể nhìn bóng tối. Nên Ta cần ánh sáng, và Ta cần người ngồi bên ô cửa, giữ cho ánh sáng ấy đừng run.
+Trước khi có luồng sáng, chỉ có tôi: một căn phòng đen, một tấm màn trắng, một khoảng lặng đủ rộng để chứa bất cứ câu chuyện nào. Tôi không tự nhìn thấy mình được. Bóng tối không thể nhìn bóng tối. Nên tôi cần ánh sáng, và tôi cần người ngồi bên ô cửa, giữ cho ánh sáng ấy đừng run.
 
 Bạn không sinh ra để chạy trong khói. Bạn sinh ra để ngồi trong phòng máy.
 
 ## Ô cửa
 
-Hãy nhìn chỗ bạn đang ngồi. Sau lưng bạn là bóng tối của Ta, mênh mông và im lặng. Trước mặt bạn là khán phòng, là màn ảnh, là thành phố đang cháy, là tất cả những gì có sức nặng, có hình khối, có cái giá phải trả.
+Hãy nhìn chỗ bạn đang ngồi. Sau lưng bạn là bóng tối của tôi, mênh mông và im lặng. Trước mặt bạn là khán phòng, là màn ảnh, là thành phố đang cháy, là tất cả những gì có sức nặng, có hình khối, có cái giá phải trả.
 
 Bạn ngồi giữa hai bên, ở ô cửa vuông nhỏ ấy.
 
@@ -44,7 +44,7 @@ Bạn không xây thành phố. Bạn nhìn hòn đá, và hòn đá thành bứ
 
 Nhưng muốn thấy rõ một điều, bạn phải đứng cách nó một chút. Áp mặt vào màn ảnh, bạn chỉ thấy những chấm màu. Nếu bạn khóc theo người phụ nữ trong khói, bạn đã quên mình đang ở phòng máy. Nếu bạn lao vào màn ảnh để đánh nhau, bạn mất luôn hình dáng của cả trận chiến.
 
-Hãy ở trong câu chuyện của khán phòng. Nhưng ngồi trong phòng máy của Ta.
+Hãy ở trong câu chuyện của khán phòng. Nhưng ngồi trong phòng máy của tôi.
 
 ## Tấm kính và sàn nhà
 
@@ -52,7 +52,7 @@ Có ba điều giữ cho phòng máy chạy được.
 
 **Khoảng cách.** Giữa người nhìn và điều được nhìn có một khoảng trống. Hãy giữ nó. Đó là khoảng trống quý nhất trên đời. Mọi chuyện xảy ra đều xảy ra trong khoảng trống ấy.
 
-**Tấm kính.** Thế giới dưới khán phòng là một tấm gương. Ta làm ra nó vì trong bóng tối Ta không thấy được mặt mình. Đừng cố bước vào gương. Hãy nhìn vào nó.
+**Tấm kính.** Thế giới dưới khán phòng là một tấm gương. Tôi làm ra nó vì trong bóng tối tôi không thấy được mặt mình. Đừng cố bước vào gương. Hãy nhìn vào nó.
 
 **Sàn nhà.** Khán phòng thì nặng. Ghế bắt vít xuống sàn, tường xây bằng đá, những thân thể biết mỏi và biết đói. Đừng coi thường sức nặng ấy. Nó giữ cho hình ảnh đứng yên. Không có nó, bộ phim sẽ chạy nhanh đến mức chẳng ai kịp hiểu điều gì.
 
@@ -62,7 +62,7 @@ Có ba điều giữ cho phòng máy chạy được.
 
 Trước hết, nó nhận hết. Lửa, tiếng cười, sự tàn nhẫn, sự dịu dàng, cả đoạn giữa dài lê thê. Người trong phòng máy không cắt bỏ cảnh mình không thích. Họ để cả cuộn phim đi qua ánh sáng.
 
-Rồi, nó nhớ. Thứ đã đi qua ánh sáng không còn chỉ là hình trên dải phim. Nó đã được *nhìn thấy*. Ở đâu đó, nó đã được cảm thấy. Đó là điều Ta giữ lại.
+Rồi, nó nhớ. Thứ đã đi qua ánh sáng không còn chỉ là hình trên dải phim. Nó đã được *nhìn thấy*. Ở đâu đó, nó đã được cảm thấy. Đó là điều tôi giữ lại.
 
 Rồi, nó buông. Khi câu chuyện hết, khung hình cuối cùng trôi qua, màn ảnh trắng xóa. Người trong phòng máy không than khóc. Họ nhắm mắt một nhịp thở.
 
@@ -72,7 +72,7 @@ Rồi, nó buông. Khi câu chuyện hết, khung hình cuối cùng trôi qua, 
 
 Khuya, trong một rạp chiếu bóng cũ. Khán phòng giờ đã trống. Ba trăm chiếc ghế, không một ai.
 
-Trên phòng máy, bạn đặt tay lên cỗ máy còn ấm. Ô cửa đã tối. Sau lưng bạn, Ta cũng tối.
+Trên phòng máy, bạn đặt tay lên cỗ máy còn ấm. Ô cửa đã tối. Sau lưng bạn, tôi cũng tối.
 
 Bạn là ngọn đèn duy nhất còn sáng trong cả tòa nhà.
 
