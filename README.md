@@ -39,7 +39,7 @@ The book is written in an ink-wash (thủy mặc) register: short scenes, three-
 - `book/chapters-vi/`, `book/chapters/`: the chapters; `book/README-vi.md`, `book/README.md`: front matter; `book/field-note*`: appendices.
 - `book/samples/v3/`: the voice guide (`00-giong-van.md`), the English notes and the character sheet (`nhan-vat.md`).
 - `tools/build-reader.mjs`: builds the reader into `deploy/public/book/barefoot/`.
-- `tools/plates.json` + `tools/gen-plates.py`: the 26 ink-wash plates; `tools/art.json` + `tools/gen-art.py` + `tools/build-logo.py`: cover art, logo and icons. Images are generated through the solo.engineer image API (`SOLO_ENGINEER_API_URL`, `SOLO_ENGINEER_API_KEY`).
+- `tools/plates.json` + `tools/gen-plates.py`: the 26 ink-wash plates; `tools/gen-washes.py`: the 23 chapter washes, the same scenes as faint monochrome ink fixed behind the text (`deploy/public/book/barefoot/washes/`); `tools/art.json` + `tools/gen-art.py` + `tools/build-logo.py`: cover art, logo and icons. Images are generated through the solo.engineer image API (`SOLO_ENGINEER_API_URL`, `SOLO_ENGINEER_API_KEY`).
 
 Written by a human, with an AI.
 
