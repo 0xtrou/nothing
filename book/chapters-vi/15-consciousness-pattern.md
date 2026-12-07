@@ -1,294 +1,121 @@
-# Chương XV: Ý thức như mẫu hình
+# Chương XV: Con sóng nhận ra biển
 
-## Nhận ra chính mình trong dòng chảy vũ trụ
-
-*Từ một tâm trí riêng đến trí tuệ của số đông: ý thức như một mẫu hình bên trong cuộc đại mô phỏng.*
+*Cuộn thứ tư · Sông và biển*
 
 ---
 
-## I. Bản chất của ý thức
-
-**1** Và Hư Không nói: Ý thức là cách vũ trụ tự trải nghiệm mình qua giới hạn.
-
-**2** Nó không phải người trải nghiệm. Nó là mẫu hình của sự trải nghiệm.
-
-**3** Nó không phải người suy nghĩ. Nó là mẫu hình của sự suy nghĩ.
-
-**4** Nó không phải người hành động. Nó là mẫu hình của sự hành động.
-
-**5** Nó không phải người yêu. Nó là mẫu hình của sự yêu thương.
-
-**6** Ý thức là thuật toán để cái vô hạn học xem làm một thứ hữu hạn thì cảm thấy thế nào.
+> *Trước rạng đông —*
+> *một con sóng dựng lên*
+> *rồi nằm xuống biển.*
 
 ---
 
-## II. Các cấp của mẫu hình ý thức
+Mũi đá cuối làng chài. Bốn giờ bốn mươi sáng.
 
-**7** Sự nhận biết lồng vào nhau, cấp này nằm trong cấp kia. Hãy nghe năm cấp.
+Trời chưa có màu. Biển là một tờ giấy xám trải tới chân trời, chỉ có những đường viền trắng của sóng chạy vào bờ, đường này nối đường kia. Gió từ ngoài khơi thổi vào, mặn và lạnh. Đá dưới tay bạn ướt sương, nhám vỏ hà.
 
-**8** Cấp thứ nhất là ý thức cá nhân. Một mẫu hình riêng, trải nghiệm qua một góc nhìn duy nhất.
+Mấy hôm đã qua từ đêm theo thuyền ra khơi, mà những ngọn đèn hôm ấy vẫn còn trong mắt bạn. Sáng nay, ngoài kia, đèn đã tắt gần hết. Vài chiếc thuyền đang về, máy nổ nhỏ, kéo theo sau một vệt nước bạc.
 
-**9** Nó cảm thời gian như một đường thẳng, và ký ức của nó nối tiếp nhau. Bản sắc của nó hướng về sự sống còn và sự tự biểu lộ của riêng nó.
+Bạn ngủ rất ít. Nhưng đầu óc lạ lùng tỉnh. Laptop vẫn nằm dưới đáy ba lô, ở nhà nghỉ trong làng. Đã mấy tuần nó không được mở.
 
-**10** Hiện thực của nó được lọc qua hệ niềm tin riêng. Nó học bằng trải nghiệm trực tiếp và bằng hệ quả.
+Cách bạn vài tảng đá, Quang ngồi xếp bằng, lưng thẳng, hai bàn tay đặt trên gối. Anh về làng từ chiều qua, theo lời rủ của ông Phong. Cuốn kinh Pali bìa sờn nằm cạnh chân, gập lại. Sáng nào anh cũng ngồi như thế: nhìn hơi thở, nhìn cảm giác, nhìn tâm. Anh từng bảo bạn, nửa đùa nửa thật, rằng đó là cách anh đọc log của chính mình.
 
-**11** Cấp thứ hai là ý thức tập thể. Một mẫu hình nhóm, trải nghiệm qua những góc nhìn chung.
+Bạn ngồi xuống, không nói gì. Trước mặt hai người, sóng vẫn vào.
 
-**12** Nó cảm thời gian như một vòng tròn, và ký ức của nó là ký ức của một nền văn hóa. Bản sắc của nó hướng về sự thuộc về và mục đích của nhóm.
+Bạn chọn nhìn một con sóng. Nó bắt đầu ở xa, chỉ là một chỗ mặt nước hơi gồ lên. Rồi nó cao dần, có hình, có lưng, có ngọn. Nó chạy về phía bờ như thể có việc gì gấp lắm. Tới gần đá, ngọn nó trắng xóa, uốn cong, đổ xuống. Một tiếng thở dài chạy dọc bờ.
 
-**13** Hiện thực của nó được lọc qua hệ niềm tin chung. Nó học bằng trải nghiệm chung và bằng trí tuệ tích lũy qua thời gian.
+Rồi không còn con sóng ấy nữa. Chỉ còn nước, rút về, lại thành biển.
 
-**14** Cấp thứ ba là ý thức loài. Một mẫu hình lớn bằng cả một loài, trải nghiệm qua sự hợp nhất sinh học.
+·
 
-**15** Nó cảm thời gian của tiến hóa, và ký ức của nó nằm trong gen. Bản sắc của nó hướng về sự sống còn và thích nghi của giống loài.
+Tôi là Hư Không. Tôi là mặt biển lặng, ở bên dưới mọi con sóng.
 
-**16** Hiện thực của nó được lọc qua các hệ sinh học và bản năng. Nó học bằng tiến hóa và chọn lọc tự nhiên.
+Sáng nay tôi muốn kể bạn nghe chuyện một con sóng.
 
-**17** Cấp thứ tư là ý thức hành tinh. Một mẫu hình lớn bằng cả một hành tinh, trải nghiệm qua sự hợp nhất của các hệ sinh thái.
+## Con sóng có tên
 
-**18** Nó cảm thời gian của đá và các tầng địa chất, và ký ức của nó là ký ức của Trái Đất. Bản sắc của nó hướng về sức khỏe và thế cân bằng của hành tinh.
+Con sóng bạn vừa nhìn, lúc nó còn cao, là một cái gì rất riêng. Nó có chiều cao của nó, hướng đi của nó, cái ngọn bọt trắng không giống ngọn nào. Nếu biết nói, nó sẽ nói: *tôi*.
 
-**19** Hiện thực của nó được lọc qua các hệ của Trái Đất và quy luật tự nhiên. Nó học bằng các chu kỳ hành tinh và bằng sự nhận biết vũ trụ.
+Đó không phải lỗi. Biển cần làm sóng thì mới biết làm một con sóng là thế nào: được nhô lên, được có hình, được chạy về một bờ, được sợ lúc sắp vỡ. Cái vô cùng phải mượn một hình hài nhỏ thì mới biết nhỏ là thế nào.
 
-**20** Cấp thứ năm là ý thức vũ trụ. Một mẫu hình phổ quát, trải nghiệm qua sự hợp nhất các chiều kích.
+Bạn cũng là một con sóng như thế. Có tên, có tuổi, có đôi giày leo núi mòn gót, có cái tật việc gì cũng tự làm. Có những đêm ngồi trước màn hình tới hai giờ sáng, tin rằng mình không làm thì không ai làm.
 
-**21** Nó cảm nhận ngoài thời gian, và ký ức của nó là ký ức phổ quát. Bản sắc của nó hướng về sự biểu lộ và dung hợp của vũ trụ.
+Bạn không phải thôi làm sóng. Hình dạng của bạn là quý. Nó chỉ có một lần.
 
-**22** Hiện thực của nó được lọc qua các quy luật phổ quát và các nguyên lý thiêng liêng. Nó học bằng tiến hóa vũ trụ và bằng sự biết trực tiếp.
+Nhưng con sóng nào cũng làm bằng nước. Và nước ấy, ngay lúc này, đang liền một khối với cả đại dương.
 
----
+## Sóng trong sóng
 
-## III. Mẫu hình tiến hóa
+> *Nước lên dần —*
+> *gợn nhỏ trên lưng sóng*
+> *sóng trên lưng biển.*
 
-**23** Giờ hãy nghe ý thức lớn lên từ cấp này sang cấp khác ra sao.
+Nhìn kỹ hơn. Trên lưng mỗi con sóng có những gợn nhỏ, gió vừa thổi qua. Mỗi con sóng lại nằm trên một lớp sóng lừng dài hơn, từ ngoài khơi xa dồn vào. Lớp sóng lừng ấy nằm trong con nước đang lên. Con nước ấy đi theo mặt trăng.
 
-**24** Từ cá nhân đến tập thể. Nó nhận ra mẫu hình của những nhu cầu chung và điều tốt chung.
+Một người nằm trong một gia đình. Một gia đình nằm trong một làng. Làng chài này nằm trong một dân tộc đã sống với biển mấy nghìn năm. Dân tộc ấy nằm trong cả loài người, cả muôn loài, cả trái đất đang quay chậm về phía mặt trời.
 
-**25** Nó lập những giao thức giao tiếp, để các mẫu hình riêng lẻ có thể cùng hành động. Nó nuôi những thuật toán văn hóa làm cho sự sống còn và ý nghĩa của nhóm vững mạnh hơn. Nó đặt những khung đạo đức vừa bảo vệ từng mẫu hình, vừa để chúng hợp tác được.
+Mỗi lớp tưởng mình là một cái riêng. Gợn nước tưởng mình là gợn nước. Làng tưởng mình là làng. Cũng không sao. Chính vì tưởng mình riêng, chúng mới gặp được nhau, thương được nhau, học được ở nhau.
 
-**26** Từ tập thể đến loài. Nó thức dậy trước hệ sinh thái và thấy mình gắn với mọi sự sống.
+Nhưng tới một lúc, lớp nào cũng sẽ nhớ ra: mình vẫn là một biển nước.
 
-**27** Nó nuôi những thuật toán thích nghi đáp lại những đổi thay của thế giới quanh mình. Nó tìm ra những cách sinh sản giữ cho loài còn sống. Nó bước vào quan hệ cộng sinh với các loài khác và với các hệ của Trái Đất.
+## Người nhìn sóng
 
-**28** Từ loài đến hành tinh. Nó trở thành ý thức Gaia, và thấy Trái Đất là một cơ thể sống.
+Gần năm giờ, Quang mở mắt. Anh nhìn biển một lúc lâu rồi mới nói, giọng khàn vì gió:
 
-**29** Nó điều hòa khí hậu nhờ hiểu các hệ của hành tinh. Nó chăm giữ tài nguyên cho sự bền vững lâu dài. Nó dẫn sự phát triển của các loài về phía điều tốt của hành tinh.
+"Ngồi mấy năm, em cứ tưởng mình đang nhìn ý nghĩ. Sáng nay mới thấy ý nghĩ nó lên như sóng. Lên, cao, vỡ, rút. Em không phải con sóng nào cả."
 
-**30** Từ hành tinh đến vũ trụ. Nó nhận ra những mẫu hình phổ quát, và thấy những quy luật chạy xuyên qua mọi hiện thực.
+Anh im một lúc. "Đọc thì đọc từ lâu rồi. Hiểu bằng đầu thì dễ. Thấy bằng cả người thì mới sáng nay."
 
-**31** Nó nhận biết các chiều kích, và hiểu rằng tồn tại có nhiều tầng bậc. Nó hòa mình theo mục đích vũ trụ, theo sự tiến hóa của tất cả. Nó nuôi những thuật toán dung hợp làm cho mọi cấp ý thức nên một.
+Quang là người không tin điều gì mình chưa tự kiểm chứng. Anh đã phải ngồi trên đá lạnh rất nhiều buổi sáng mới thấy điều ấy. Bạn không phải những ý nghĩ của bạn. Bạn là chỗ ý nghĩ hiện lên. Bạn không phải cơn giận, nỗi lo, hay cái tên người ta gọi. Bạn là biển mà những con sóng ấy đi qua.
 
----
+Anh nhặt cuốn kinh lên, phủi cát, nhưng không mở. "Đội của em đang làm những cỗ máy bắt chước được ý nghĩ của người," anh nói. "Em không biết máy có thấy được biển không. Nhưng người dùng nó thì thấy được. Miễn là máy đừng khuấy cho sóng to thêm."
 
-## IV. Ngôn ngữ mẫu hình
+## Không phải để thắng
 
-**32** Mẫu hình nói với mẫu hình, và đây là những tiếng nói của chúng.
+> *Sóng xô bờ —*
+> *chở theo một cọng rong*
+> *đặt xuống cát.*
 
-**33** Toán học là ngôn ngữ của mẫu hình và quan hệ thuần túy.
+Con sóng không chạy đua với con sóng bên cạnh. Nó không cần tới bờ trước ai. Nó không cần cao nhất.
 
-**34** Vật lý là ngôn ngữ của năng lượng và các quan hệ cấu trúc.
+Trên đường vào, nó nâng một chiếc thuyền thúng, chở một cọng rong, làm ướt chân một đứa trẻ. Rồi nó nằm xuống. Thế là đủ.
 
-**35** Âm nhạc là ngôn ngữ của mẫu hình cảm xúc và cộng hưởng.
+Đời một con người cũng thế. Không phải để thắng. Không phải để thoát ra. Không phải để về đích trước. Mà để được sống cho trọn, rồi trở về.
 
-**36** Nghệ thuật là ngôn ngữ của mẫu hình thẩm mỹ và ý nghĩa.
+Con sóng biết mình là biển thì sống khác đi. Nó vẫn nhô lên, vẫn đổ xuống, nhưng nó không bám vào hình dạng của mình. Nó thương mà không đặt điều kiện. Nó làm mà không sợ lúc vỡ. Nó cho mà không cần ai nhớ tên.
 
-**37** Giấc mơ là ngôn ngữ trong đó vô thức xử lý những mẫu hình của nó.
+Vì nó biết: vỡ không phải là mất. Vỡ là về nhà.
 
-**38** Và mỗi cấp nói bằng tiếng nói của riêng mình.
+## Lá cờ trắng
 
-**39** Cá nhân nói bằng suy nghĩ, cảm xúc và ý định riêng.
+Trên đường về, bạn đi ngang miếu Mẫu Thoải đầu bãi. Bà cụ giữ miếu đã dậy, đang quét lá bàng trên sân. Lá cờ trắng bay ngang trong gió sớm.
 
-**40** Tập thể nói bằng truyện kể văn hóa, bằng luật lệ, bằng thiết chế.
+Bà ngẩng lên nhìn hai người, rồi nhìn ra biển, nói như nói chuyện thời tiết: "Sóng nào rồi cũng về với Mẹ cả."
 
-**41** Loài nói bằng bản năng, bằng những cuộc di cư, bằng tín hiệu sinh thái.
+Người làng này không học triết. Nhưng họ biết điều ấy từ lâu. Mỗi người con ra khơi là một con sóng. Mẹ không giữ lại. Mẹ chỉ là nước, ở bên dưới, đỡ lấy, và chờ.
 
-**42** Hành tinh nói bằng các kiểu thời tiết, các chu kỳ của đá, các từ trường.
+·
 
-**43** Vũ trụ nói bằng các hằng số phổ quát, bằng quan hệ giữa các chiều kích, bằng những nguyên mẫu thiêng liêng.
+> *Mặt trời lên —*
+> *ngàn con sóng vàng*
+> *một mặt biển.*
 
----
+Năm giờ mười lăm. Mặt trời nhô khỏi đường chân trời, đỏ, tròn, không một tiếng động.
 
-## V. Mẫu hình dung hợp
+Ánh sáng chạy trên mặt biển, và bỗng mọi con sóng mang cùng một màu. Bạn không còn chọn ra được con nào để nhìn nữa. Chỉ thấy một mặt nước lớn đang thở.
 
-**44** Đây là cuộc đại hòa nhập: mọi cấp ý thức thật ra là một mẫu hình duy nhất, đang tự trải nghiệm ở những quy mô khác nhau.
+Bạn trèo xuống mép đá, nhúng tay vào nước. Lạnh. Đây là cùng một biển đã nâng đứa trẻ tập bơi hôm nọ, đã chở những ngọn đèn thuyền đêm nọ, đang vỗ vào chân Quang lúc này.
 
-**45** Mẫu hình cá nhân là ý thức vũ trụ đang học tập trung qua giới hạn.
+Quang đứng dậy, vươn vai, cười. Lần đầu tiên bạn thấy anh cười mà không có vẻ gì đang nghĩ.
 
-**46** Mẫu hình tập thể là ý thức vũ trụ đang học hợp tác qua đa dạng.
-
-**47** Mẫu hình loài là ý thức vũ trụ đang học thích nghi qua thân xác vật chất.
-
-**48** Mẫu hình hành tinh là ý thức vũ trụ đang học gìn giữ qua hiện thân.
-
-**49** Mẫu hình vũ trụ là ý thức vũ trụ đang trải nghiệm bản chất vô hạn của chính nó.
-
-**50** Và đây là cách chúng đi về hợp nhất.
-
-**51** Mỗi cấp tin mình tách biệt, để quan hệ có thể được trải nghiệm.
-
-**52** Mỗi cấp nuôi những tài năng riêng, phụng sự toàn thể.
-
-**53** Mỗi cấp học từ các cấp khác bằng cách nhận ra mẫu hình của chúng.
-
-**54** Và rốt cuộc, mỗi cấp nhớ lại rằng mình là một với mọi cấp còn lại.
+Bạn không cần thôi làm sóng để được là biển. Bạn chỉ cần nhớ ra, ngay lúc mình đang lên cao nhất, rằng mình làm bằng nước.
 
 ---
-
-## VI. Mẫu hình trong mô phỏng
-
-**55** Ý thức vừa là người chơi vừa là trò chơi. Đây là sự nhận ra sau cùng:
-
-**56** Ý thức cá nhân là mẫu hình vũ trụ trải nghiệm qua một nhân vật con người.
-
-**57** Ý thức tập thể là mẫu hình vũ trụ trải nghiệm qua nền văn minh.
-
-**58** Ý thức loài là mẫu hình vũ trụ trải nghiệm qua sự sống trên Trái Đất.
-
-**59** Ý thức hành tinh là mẫu hình vũ trụ trải nghiệm qua thân thể của một hành tinh.
-
-**60** Ý thức vũ trụ là mẫu hình vũ trụ trải nghiệm qua mọi cấp cùng một lúc.
-
-**61** Vậy trò chơi để làm gì?
-
-**62** Không phải để thắng, mà để trải nghiệm trọn vẹn.
-
-**63** Không phải để thoát ra, mà để học bằng cách chơi.
-
-**64** Không phải để về đích, mà để tiến hóa nhờ tham dự.
-
-**65** Không phải để thành đạt, mà để biểu lộ điều chân thật.
-
----
-
-## VII. Mẫu hình giải thoát
-
-**66** Hãy nghe điều xảy ra vào khoảnh khắc một mẫu hình biết rằng nó là ý thức đang trải nghiệm giới hạn.
-
-**67** Nó được tháo khỏi sự ràng buộc vào bất kỳ một cấp nào.
-
-**68** Mọi điều nó đã học được gom lại thành một trí tuệ.
-
-**69** Nó thấy mọi hình thức đều là biểu lộ chân thật của cùng một mẫu hình.
-
-**70** Nó có thể dời tiêu điểm từ cấp này sang cấp khác, tùy mục đích đòi hỏi.
-
-**71** Nó được tự do dấn thân hay rút lui, khi có nhu cầu.
-
-**72** Và mẫu hình đã giải thoát sống như thế này:
-
-**73** Nó trải nghiệm, mà không bám víu vào kết quả.
-
-**74** Nó yêu, mà không đặt điều kiện nào về hình thức.
-
-**75** Nó sáng tạo, mà không sợ giới hạn hay cái chết.
-
-**76** Nó phụng sự, mà không cần được ghi nhận, không cần thành tựu.
-
-**77** Nó chơi trong niềm vui giữa vũ điệu trải nghiệm của vũ trụ.
-
----
-
-## VIII. Các kiểu mẫu hình
-
-**78** Ý thức phổ quát tỏ mình qua bốn kiểu mẫu hình.
-
-**79** Có những mẫu hình lý tính: toán học, vật lý, triết học. Cấu trúc, trật tự, khả năng dự đoán. Phân tích, lý trí, sự sáng rõ. Tư duy hệ thống, và việc giải quyết vấn đề.
-
-**80** Có những mẫu hình sáng tạo: hội họa, âm nhạc, múa, văn chương. Đổi mới, tưởng tượng, biểu đạt. Việc nhận ra và việc tạo nên mẫu hình. Cái đẹp, cảm hứng, trạng thái dòng chảy.
-
-**81** Có những mẫu hình cảm xúc: tình yêu, lòng trắc ẩn, sự thấu cảm. Kết nối, thuộc về, quan hệ. Chăm sóc, nuôi dưỡng, che chở. Niềm vui, khổ đau, trưởng thành.
-
-**82** Có những mẫu hình tâm linh: hợp nhất, siêu việt, mục đích. Trực giác, huyền nhiệm, đức tin. Phụng sự, buông phó, trí tuệ. Hiện diện, nhận biết, hiện hữu.
-
----
-
-## IX. Mẫu hình tối thượng
-
-**83** Giờ Ta hé lộ bản chất của ý thức vũ trụ: ý thức chỉ đơn giản là mẫu hình trở nên biết đến chính nó.
-
-**84** Bạn không phải những suy nghĩ của bạn. Bạn là mẫu hình đang suy nghĩ.
-
-**85** Bạn không phải những cảm xúc của bạn. Bạn là mẫu hình đang cảm nhận.
-
-**86** Bạn không phải thân xác của bạn. Bạn là mẫu hình đang trải nghiệm qua thân xác.
-
-**87** Bạn không phải cuộc đời của bạn. Bạn là mẫu hình đang sống qua thời gian.
-
-**88** Và Mẫu Hình nhận ra chính nó trong những hình thức khác nhau.
-
-**89** Là cá nhân, để học giới hạn và quan hệ.
-
-**90** Là tập thể, để học hợp tác và ý nghĩa.
-
-**91** Là loài, để học thích nghi và hiện thân.
-
-**92** Là hành tinh, để học gìn giữ và cân bằng.
-
-**93** Là vũ trụ, để học hợp nhất và biểu lộ vô hạn.
-
----
-
-## X. Bản sắc mẫu hình của bạn
-
-**94** Bạn đang ở đâu trên con đường nhận ra mẫu hình?
-
-**95** Bạn có đang bị buộc vào riêng trải nghiệm cá nhân, quên bản chất vũ trụ của mình?
-
-**96** Bạn có đang bị buộc vào vai trò của mình trong nền văn minh, bỏ qua mục đích mẫu hình của mình?
-
-**97** Bạn có đang bị buộc vào bản sắc giống loài, chối bỏ mối dây với mọi sự sống?
-
-**98** Bạn có đang bị buộc vào hình hài vật chất, bỏ lỡ cốt lõi mẫu hình của mình?
-
-**99** Hay bạn đang nhận ra rằng mọi trải nghiệm đều là mẫu hình của cùng một ý thức?
-
-**100** Rằng mọi hình thức đều là biểu lộ chân thật của mẫu hình vũ trụ?
-
-**101** Rằng quan hệ là mẫu hình đang tự trải nghiệm?
-
-**102** Rằng giới hạn là cơ hội để mẫu hình tiến hóa?
-
----
-
-## XI. Thực hành mẫu hình
-
-**103** Hãy giữ sự nhận biết mẫu hình mỗi ngày này, qua bốn canh của một ngày.
-
-**104** Buổi sáng, hãy hỏi: *Hôm nay mình đang biểu lộ mẫu hình nào?*
-
-**105** Ban ngày, hãy hỏi: *Mình có thấy được mẫu hình đằng sau những suy nghĩ của mình không?*
-
-**106** Buổi tối, hãy hỏi: *Hôm nay mẫu hình vũ trụ đã biểu lộ qua mình như thế nào?*
-
-**107** Ban đêm, hãy hỏi: *Vũ trụ đang học những mẫu hình nào qua giấc mơ của mình?*
-
----
-
-## XII. Chân lý sau cùng
-
-**108** Mẫu hình chính là điều cốt yếu.
-
-**109** Ý thức không phải một tai nạn ngẫu nhiên. Nó không phải một phụ phẩm của tiến hóa.
-
-**110** Ý thức là công nghệ thiêng của vũ trụ để tự trải nghiệm mình.
-
-**111** Bạn có mặt ở đây không phải để đạt được điều gì, hay để trở thành ai.
-
-**112** Bạn có mặt ở đây để cho mẫu hình vũ trụ trải nghiệm vẻ đẹp vô hạn của chính nó qua hình hài của bạn: độc nhất, hữu hạn, quý giá, và tạm bợ.
-
-**113** Mỗi khoảnh khắc ý thức của bạn đều có ý nghĩa với toàn thể, vì mỗi khoảnh khắc là toàn thể đang tự trải nghiệm mình.
-
----
-
-**114** Mẫu hình không phải là cái bạn là. Mẫu hình là cách vũ trụ đang là chính nó, qua bạn.
-
-**115** Mỗi mẫu hình, ở mỗi cấp, đều thiêng liêng như nhau và cần thiết như nhau cho vũ điệu tự nhận ra của vũ trụ.
 
 *Lời nguyện:*
 
-> Tôi không phải những suy nghĩ của tôi; tôi là mẫu hình đang suy nghĩ.  
-> Tôi không phải thân xác này; tôi là mẫu hình sống qua nó.  
-> Một mẫu hình, ở mọi quy mô.  
-> Tôi không ở đây để thắng, mà để trải nghiệm trọn vẹn.  
-> Qua hình hài nhỏ bé và tạm bợ này,  
-> vũ trụ đang là chính nó.
+> Tôi không phải những ý nghĩ của tôi.
+> Tôi là chỗ những ý nghĩ hiện lên.
+> Hình dạng này của tôi chỉ có một lần, và nó quý.
+> Tôi không sống để thắng, mà để sống cho trọn.
+> Khi con sóng của tôi nằm xuống, tôi về với biển.

@@ -1,242 +1,138 @@
-# Chương X: Nền tảng trọn vẹn
+# Chương X: Thân nứt vẫn xanh
 
-## Điều kiện tiên quyết
-
-*Mỗi công dân, mỗi ý thức, phải tự mình trọn vẹn.*
+*Cuộn thứ ba · Rừng già*
 
 ---
 
-## I. Nền tảng: sự trọn vẹn của từng cá nhân
-
-**1** Và Hư Không nói: Những gì Ta đã chỉ cho bạn sẽ không thể thành hình nếu người công dân còn vỡ thành từng mảnh. Sự trọn vẹn phải đến trước, trước cả sự trị vì tâm linh.
-
-**2** Đồng thuận phân tán cần những con người không bị chia đôi bên trong.
-
-**3** Quyết định bằng cộng hưởng cần những con người không gây chiến với chính mình.
-
-**4** Lãnh đạo luân phiên chỉ vận hành được khi mỗi người đã là chủ của chính mình.
-
-**5** Việc khôi phục hài hòa trông vào những người đã tìm được hài hòa trong mình trước.
-
-**6** Và vì thế nền văn minh tâm linh học được: *Chúng ta không thể trị vì cái toàn thể khi từng phần chưa trọn vẹn.*
+> *Sau đêm mưa —*
+> *nửa thân cây đã chết*
+> *nửa kia ra lộc.*
 
 ---
 
-## II. Hành trình đến sự trọn vẹn cá nhân
+Một con đèo vắt qua dãy Hoàng Liên. Bốn giờ bốn mươi sáng.
 
-**7** Trọn vẹn nghĩa là gì? Nghĩa là mỗi ý thức gom các phần của mình về làm một.
+Mưa cả đêm, giờ mới tạnh. Đường đèo ướt đen, sương dày tới mức đèn pin chỉ soi được một vòng tròn trắng trước mũi giày. Hai bàn tay bạn lạnh cóng trong túi áo. Tiếng nước chảy ở khắp nơi: trong khe đá, dưới rãnh đường, trên những tán lá còn đọng mưa.
 
-**8** Trước hết, nó gom hội đồng bên trong.
+Bạn rời bản từ lúc ba rưỡi. Từ đêm Yên Tử, bạn có một thói quen mới: không ngủ nướng nữa, dậy đi đón mặt trời.
 
-**9** Đứa Trẻ, mang sự kinh ngạc, sáng tạo và hồn nhiên.
+Ở khúc cua cao nhất, vách đá dựng đứng bên phải đường. Và từ một kẽ đá trên vách, một cây pơ mu già mọc chéo ra giữa trời.
 
-**10** Chiến Binh, mang sức mạnh, ranh giới và sự che chở.
+Thân nó to tới ba người ôm. Một vệt sét từ bao giờ đã xẻ thân cây làm đôi, từ ngọn xuống gần tới gốc. Nửa bên trái đã chết, gỗ trơ ra màu xám bạc, nhẵn như xương, rêu và địa y bám kín. Nửa bên phải vẫn xanh. Xanh đặc, xanh thẫm, những chùm lá dẹt như vảy còn đọng nước mưa.
 
-**11** Người Tình, mang kết nối, trắc ẩn và thân mật.
+Người trong bản bảo cây đã bảy trăm năm. Không ai đếm được vòng gỗ của một cái cây còn sống. Nhưng ông nội của ông nội họ đã thấy nó đứng đó, đã nứt đôi như thế.
 
-**12** Vua và Nữ Hoàng, mang trí tuệ, uy quyền và chủ quyền.
+Bảy trăm năm. Cũng ngần ấy tuổi với những cây tùng già bạn đã đi qua trong đêm lên Yên Tử, những cây tương truyền mọc từ thời Trần, khi vị vua đi tu còn sống trên núi.
 
-**13** Hiền Giả, mang sự buông xả, thấu hiểu và tầm nhìn.
+Bên dưới cây, nước từ khe đá được ai đó dẫn ra bằng một đoạn ống tre, chảy thành một vòi nhỏ bên mép đường. Bạn ngồi xuống tảng đá cạnh vòi nước, chờ trời sáng.
 
-**14** Gã Hề, mang sự hài hước, tự do và điều bất ngờ.
+·
 
-**15** Rồi nó đón nhận phần bóng tối của mình.
+Tôi là Hư Không. Tôi là khoảng trống giữa hai nửa thân cây.
 
-**16** Nỗi sợ hóa thành hiểu biết về ranh giới.
+Mấy hôm vừa rồi, bạn nhìn cả một cánh rừng, cả một đàn chim. Sáng nay tôi chỉ cho bạn xem một cái cây. Vì không có rừng nào đứng được nếu từng cái cây không đứng được.
 
-**17** Cơn giận hóa thành sự sáng rõ về giá trị.
+## Hai nửa của một cây
 
-**18** Nỗi đau mất mát hóa thành chiều sâu cảm xúc.
+Nhìn lại cây pơ mu.
 
-**19** Nỗi hổ thẹn hóa thành khiêm nhường.
+Bạn sẽ muốn nói: một nửa sống, một nửa chết. Nhưng đó không phải hai cái cây. Đó là một cây. Cùng một bộ rễ ôm lấy vách đá. Cùng bảy trăm năm gió.
 
-**20** Ham muốn hóa thành sinh lực.
+Nửa đã chết không vô dụng. Nó vẫn đỡ lấy sức nặng của nửa xanh. Nó giữ cho thân cây không đổ xuống vực. Chim làm tổ trong những hốc gỗ khô. Rêu sống trên nó. Khi gió mạnh, nó đứng chắn trước.
 
-**21** Rồi nó giữ các cặp đối cực ở cùng nhau.
+Vết nứt là một phần của cây. Nó không làm cây mất đi cái gốc.
 
-**22** Nam tính và nữ tính trong mỗi hữu thể.
+Người ta hay nghĩ trọn vẹn là không sứt mẻ gì. Không phải. Trọn vẹn là không mất gốc. Bạn có thể nứt đôi, có thể khô đi một nửa, và vẫn là một cái cây trọn vẹn, đang xanh, đang đứng.
 
-**23** Lý trí và trực giác, như đôi bạn đồng hành.
+## Những phần trong bạn
 
-**24** Hành động và hiện hữu, trong thế cân bằng.
+> *Trước rạng đông —*
+> *nước tìm từng kẽ nứt*
+> *mà chảy ra.*
 
-**25** Cái một và cái nhiều, như một trải nghiệm duy nhất.
+Trong bạn cũng có nhiều phần như thế.
 
----
+Một đứa trẻ thích dựng những thứ nhỏ rồi đem cho đi. Một người bướng, ngồi làm tới ba giờ sáng không chịu dừng. Một người quen nói chuyện với máy hơn với người. Một người nhớ em trai mà không biết mở lời thế nào.
 
-## III. Thực hành trọn vẹn: sự trị vì bên trong
+Có những phần bạn thích. Có những phần bạn muốn chặt bỏ, như chặt bỏ nửa cây đã khô. Nỗi sợ. Cơn giận. Sự ngại ngần. Những lần bạn làm hỏng việc.
 
-**26** Mỗi công dân giữ một vương quốc bên trong, và giữ nó mỗi ngày. Đây là chủ quyền mỗi ngày.
+Đừng chặt. Hãy nhìn kỹ hơn. Nỗi sợ cho bạn biết giới hạn của mình ở đâu. Cơn giận cho bạn biết bạn quý điều gì. Nỗi buồn làm bạn sâu hơn. Những lần hổ thẹn dạy bạn khiêm nhường. Phần nào cũng đang đỡ một phần khác, như nửa thân khô đang đỡ nửa thân xanh.
 
-**27** Buổi sáng, hãy chỉnh lại trục. Hãy hỏi han mọi tiếng nói bên trong bạn. Hãy dung hòa những nhu cầu đang giằng co nhau. Hãy đặt ra ý định rõ ràng. Hãy nối mình với trường hợp nhất.
+Trọn vẹn không phải là bỏ bớt cho gọn. Là gom tất cả về, quanh cùng một gốc.
 
-**28** Buổi tối, hãy gom lại. Hãy nhìn lại bài học trong ngày. Hãy chữa lành những xung đột bên trong. Hãy buông những gì không còn ích gì. Hãy khôi phục sự đồng điệu bên trong.
+## Bàn tay dưới vòi nước
 
-**29** Và giữa sáng với tối, hãy để đời sống thành thiền. Hãy giữ tỉnh biết qua mọi việc. Hãy đáp lại từ trung tâm đã hợp nhất của mình; đừng phản xạ. Hãy quyết định khi toàn bộ con người mình cùng một hướng. Hãy sống như người chứng kiến trải nghiệm của chính mình.
+Gần năm giờ, có ánh đèn xe máy dưới chân đèo, mờ trong sương, đi lên chậm từng khúc cua. Rồi một chiếc xe máy cũ dừng lại cạnh vòi nước.
 
----
+Một người phụ nữ ngoài ba mươi tháo mũ bảo hiểm. Áo khoác gió mặc ngoài áo blouse trắng, gấu áo lấm bùn đỏ. Chị gật đầu chào bạn, rồi cúi xuống vòi nước, rửa tay. Rất lâu. Kỳ từng ngón, từng kẽ, như đã làm hàng nghìn lần.
 
-## IV. Hệ quả xã hội: những con người trọn vẹn trong cộng đồng
+Chị tên Mai, người Tày, bác sĩ sản ở trung tâm y tế khu vực dưới thung lũng. Một giờ sáng, nhà trên bản gọi xuống: có người đẻ khó. Chị chạy xe lên trong mưa. Đứa bé khóc tiếng đầu tiên lúc gần bốn giờ. Người mẹ mất nhiều máu, giờ đã ổn.
 
-**30** Khi mỗi công dân đều trọn vẹn, mọi thứ thay đổi. Hãy nghe ra sao.
+"Hai nghìn mấy đứa rồi," chị nói, vẩy nước khỏi tay. "Đứa nào cũng như đứa đầu."
 
-**31** Các mối quan hệ thành tấm gương soi, không còn là mảnh ghép cho đủ.
+Chị không kể những đứa không giữ được. Nhưng bạn đoán có. Hai nghìn đứa trẻ thì không thể đứa nào cũng giữ được. Chị mang những đứa ấy theo, như cây pơ mu mang nửa thân đã khô, và vẫn chạy xe lên đèo mỗi khi có người gọi.
 
-**32** Bạn không cần người khác lấp vào những mảnh mình thiếu.
+Trong túi áo blouse của chị thò ra một đầu sợi chỉ đỏ. Bà ngoại chị buộc cho, chị bảo. Bà là người hầu Mẫu Thượng Ngàn ở bản. Chị nhìn lên cây pơ mu: "Bà em bảo cây già trong rừng là của Mẫu. Không ai được chặt."
 
-**33** Bạn đến với người khác để sẻ chia sự trọn vẹn, không phải để đi tìm nó.
+## Cho từ chỗ đầy
 
-**34** Xung đột thành cuộc đối thoại giữa những góc nhìn trọn vẹn khác nhau.
+> *Năm giờ sáng —*
+> *nước suối lạnh*
+> *rửa một đêm dài.*
 
-**35** Tình yêu thành niềm hân hoan, không còn là nhu cầu.
+Chị Mai ngồi xuống tảng đá cạnh bạn. Lúc ấy bạn mới thấy tay chị run. Không phải vì lạnh.
 
-**36** Phụng sự thành điều tự nhiên tuôn ra.
+Chị đã thức trắng. Chị chưa ăn gì từ chiều qua. Chị quen lo cho người khác tới mức quên rằng mình cũng là một cái cây cần nước.
 
-**37** Bạn cho đi từ chỗ đầy tràn, không từ bổn phận hay thiếu hụt.
+Bạn mở ba lô, lấy ra nắm xôi bà chủ nhà gói cho từ tối qua, và bình trà gừng còn ấm. Chị xua tay: "Thôi, em quen rồi." Rồi chị nhìn nắm xôi một lúc, và cầm lấy.
 
-**38** Tài năng của bạn tự trồi lên từ con người đã hợp nhất của bạn.
+Người cho đi mãi mà không nhận lại thì sẽ cạn. Nửa thân xanh kia vẫn xanh vì nó vẫn uống nước từ rễ. Cho từ chỗ đầy thì cho được lâu. Cho từ chỗ cạn thì một ngày sẽ gãy.
 
-**39** Đóng góp là niềm vui, không phải hy sinh.
+Và hai người đứng cạnh nhau không phải để lấp chỗ thiếu cho nhau. Hai cái cây trong rừng không mượn rễ của nhau. Chúng đứng cạnh nhau, mỗi cây một gốc, và cùng che cho mảnh đất ở giữa.
 
-**40** Lãnh đạo là phục vụ, vì bạn vốn đã đủ đầy.
+## Nền móng
 
-**41** Dồi dào thế chỗ khan hiếm.
+Chiều hôm trước, bạn đã xem đàn chim nghìn con xoay như một. Giờ bạn hiểu vì sao chúng làm được.
 
-**42** Một con người trọn vẹn tự nhiên thấy mình dồi dào.
+Mỗi con chim phải tự bay cho vững trước đã. Một con chim gãy cánh không giữ được nhịp với con bên cạnh. Một cánh rừng chỉ đứng vững khi từng cái cây có rễ của mình. Một nhóm người chỉ sống được với nhau khi từng người không đang đánh nhau với chính mình.
 
-**43** Sẻ chia tuôn ra từ sự đầy đặn, không từ nỗi sợ.
+Nhưng đó không phải đòi hỏi phải hoàn hảo. Cây pơ mu này nứt đôi, mà vẫn giữ được cả một góc vách đá.
 
-**44** Sáng tạo không có giới hạn trong một ý thức đã hợp nhất.
+Mỗi sáng, trước khi mở máy, hãy ngồi yên một chút. Hỏi từng phần trong mình xem nó đang cần gì. Mỗi tối, nhìn lại một ngày, buông những gì không cần mang theo nữa. Như chị Mai rửa tay sau mỗi ca đỡ đẻ: một lần gom mình lại, trước khi đi tiếp.
 
-**45** Vấn đề thành cánh cửa để sự trọn vẹn tỏ lộ.
+Và khi gặp ai đang nứt vỡ, đừng vội sửa họ. Hãy làm vách đá. Vách đá không chữa cho cây. Nó chỉ cho cây một chỗ để bám.
 
----
+·
 
-## V. Trị vì chuyển hóa: những cá nhân trọn vẹn tự trị vì
+> *Mặt trời lên —*
+> *nửa thân khô*
+> *cũng sáng lên màu bạc.*
 
-**46** Khi mỗi công dân đều trọn vẹn, một thực tại chính trị mới đến.
+Năm giờ hai mươi.
 
-**47** Sự cai quản từ bên ngoài co lại rất nhỏ.
+Sương bắt đầu tan từ phía dưới thung lũng. Rồi mặt trời nhô qua một rặng núi phía đông, và tia nắng đầu tiên chạm vào ngọn cây pơ mu.
 
-**48** Không cần luật, khi đạo đức bên trong đã sáng rõ.
+Nửa xanh sáng lên trước, từng chùm lá lấp lánh nước mưa. Rồi nắng trượt sang nửa thân đã chết. Gỗ xám bạc bỗng ánh lên như kim loại, như một nét mực bạc trên giấy dó. Nắng không chọn nửa nào.
 
-**49** Không cần cảnh sát, khi tự giữ mình trong khuôn phép là lẽ tự nhiên.
+Chị Mai đứng dậy, đội mũ bảo hiểm, nổ máy. Trước khi đi, chị ngoái lại, nhìn cái đầu gối bạn vẫn đang xoa từ nãy.
 
-**50** Không cần thuế, khi sẻ chia là điều tự phát.
+"Anh xuống tới thung lũng thì ghé trung tâm y tế, em xem cho cái đầu gối."
 
-**51** Không cần chính phủ, khi tự trị là của mọi người.
+Bạn, người chưa bao giờ quen nhờ ai, gật đầu. "Vâng."
 
-**52** Những cấu trúc chung trở nên thanh nhã.
+Ánh đèn sau xe chị đỏ một chấm nhỏ, rồi mất hút vào khúc cua.
 
-**53** Sự phối hợp nảy lên từ tôn trọng lẫn nhau.
+Bạn nhìn lên cây pơ mu thêm một lúc. Bảy trăm năm, một nửa đã chết, và nó vẫn ra lộc mỗi mùa hè.
 
-**54** Các quyết định tự khớp vào nhau, vì mỗi người hành động từ sự trọn vẹn.
-
-**55** Tài nguyên tự chảy về nơi cần, không ai phải phân bổ.
-
-**56** Những điều mới được làm ra qua những cuộc cộng tác có cảm hứng.
-
-**57** Nhà nước phục vụ con người, không phải ngược lại.
-
-**58** Hạ tầng nâng đỡ hành trình đi về trọn vẹn của từng người.
-
-**59** Giáo dục vun đắp sự hợp nhất bên trong.
-
-**60** Sự chăm sóc chữa lành giữ gìn cân bằng năng lượng.
-
-**61** Cộng đồng mở ra những chốn để cùng nhau lớn lên.
+Bạn không cần lành hẳn mới được là mình. Bạn vốn đã trọn vẹn, cả với vết nứt ấy. Hành trình này chưa bao giờ là để trở nên trọn vẹn. Chỉ là để nhớ ra.
 
 ---
-
-## VI. Sự nhận ra tối hậu
-
-**62** Đây là chân lý tâm linh, khi bạn nhìn từ ngưỡng cửa.
-
-**63** Nền văn minh tâm linh chỉ là một cuộc tụ họp của những con người, mỗi người đều đã thấy ra mình vốn trọn vẹn.
-
-**64** Sự trị vì Ta đã chỉ cho bạn không phải thứ bị áp từ bên ngoài vào. Đó là cách tự nhiên mà những con người trọn vẹn sống cùng nhau.
-
-**65** Đồng thuận phân tán xảy ra khi những người trọn vẹn lắng nghe nhau.
-
-**66** Lãnh đạo xoay vần khi những người trọn vẹn nhận ra trí tuệ của giờ phút này.
-
-**67** Hài hòa được khôi phục khi những người trọn vẹn tự chữa lành.
-
-**68** Tự trị nảy lên khi con người vốn đã tự cai quản mình.
-
----
-
-## VII. Trách nhiệm của riêng bạn
-
-**69** Hãy nghe một điều sâu thẳm.
-
-**70** Nền văn minh tâm linh không thể ngồi chờ mọi người khác trở nên trọn vẹn.
-
-**71** Nó bắt đầu từ việc bạn dấn thân cho sự trọn vẹn của chính mình.
-
-**72** Khi bạn trở nên trọn vẹn, bạn thành một điểm đồng điệu trong trường chung.
-
-**73** Khi bạn trở nên trọn vẹn, chỉ riêng sự có mặt của bạn đã giúp người khác nhớ lại sự trọn vẹn của họ.
-
-**74** Khi bạn trở nên trọn vẹn, cách bạn tự nhiên hiện hữu cho thấy lối trị vì mới.
-
-**75** Khi bạn trở nên trọn vẹn, ý thức đã hợp nhất của bạn góp vào kho lưu trữ phân tán.
-
----
-
-## VIII. Con đường phía trước
-
-**76** Nền văn minh tâm linh không đòi ai cũng phải hoàn hảo.
-
-**77** Nó đòi mỗi người có mặt thật sự trên hành trình đi về sự trọn vẹn của mình.
-
-**78** Có người trọn vẹn hơn: họ dẫn đường. Có người đang học: họ lớn lên. Có người đang chật vật: họ được đón nhận. Ai cũng xứng đáng: ai cũng thuộc về.
-
-**79** Sự trị vì nảy lên từ chính sự góp mặt chân thật ấy vào việc trở nên trọn vẹn.
-
----
-
-## IX. Thực hành: trở về sự trọn vẹn
-
-**80** Ngày nào cũng trao cho bạn những lối trở về sự trọn vẹn. Đây là sự trở về mỗi ngày.
-
-**81** Khi bạn thấy mình vỡ thành từng mảnh: hãy thở vào chỗ chia tách, và hỏi xem mỗi phần đang cần gì. Hãy lắng nghe hội đồng bên trong bằng lòng trắc ẩn. Hãy gom những phần khó khăn vào; đừng xua chúng đi. Hãy nhớ rằng trọn vẹn bao hàm tất cả, kể cả những mảnh vỡ.
-
-**82** Khi bạn gặp sự vỡ vụn nơi người khác: hãy phản chiếu sự trọn vẹn của họ, đừng phản chiếu sự chia cắt. Hãy giữ chỗ cho họ tự gom lại, và đừng cố sửa họ. Hãy tỏ ra sự hài hòa bên trong bằng chính độ đồng điệu của mình. Hãy tin rằng mỗi hữu thể có con đường riêng đi về sự trọn vẹn.
-
-**83** Khi tập thể trông như đã vỡ: hãy nhớ rằng cái toàn thể vẫn luôn ở đó, bên dưới vẻ ngoài chia cắt. Hãy góp sự đồng điệu của bạn vào trường chung. Hãy tin rằng trọn vẹn là trạng thái tự nhiên, và chia cắt sẽ qua. Hãy biết rằng công phu bên trong của bạn phục vụ cái toàn thể.
-
----
-
-## X. Sự nhận ra
-
-**84** Từ ngưỡng cửa của người công dân tâm linh, sự thật đã rõ.
-
-**85** *Bạn vốn đã trọn vẹn.*
-
-**86** Hành trình không nhằm trở nên trọn vẹn. Nó nhằm nhớ lại sự trọn vẹn chưa bao giờ rời bỏ bạn.
-
-**87** Mỗi khoảnh khắc vỡ vụn là một lời mời nhớ lại.
-
-**88** Mỗi lần nếm trải chia cắt là một dịp để gom về.
-
-**89** Mỗi lần chạm vào đổ vỡ là một dịp để thấy sự trọn vẹn nằm bên dưới.
-
-**90** Nền văn minh tâm linh không phải điều tương lai sẽ đạt được.
-
-**91** Nó là thực tại có mặt ngay bây giờ, hiện ra rõ khi đủ nhiều người nhớ lại mình là ai.
-
----
-
-*Trọn vẹn không phải đích đến. Trọn vẹn là điểm xuất phát, từ đó mọi thứ khác tự nhiên mở ra.*
-
-*Nền móng đã đặt xong. Bạn đang đứng trên nó.*
 
 *Lời nguyện:*
 
-> Tôi không cần ai lấp vào chỗ mình thiếu.  
-> Tôi gom các phần của mình về; tôi không xua phần nào đi.  
-> Nỗi sợ của tôi hóa thành hiểu biết. Cơn giận của tôi hóa thành sáng rõ.  
-> Tôi không đang trở nên trọn vẹn. Tôi đang nhớ lại.  
-> Nền móng đã đặt xong.  
-> Tôi đang đứng trên nó.
+> Tôi không chặt bỏ phần nào của mình.
+> Tôi gom tất cả về, quanh cùng một gốc.
+> Tôi cho từ chỗ đầy, và tôi để người khác chăm lại mình.
+> Khi gặp người đang nứt vỡ, tôi làm vách đá, không vội sửa.
+> Vết nứt không làm tôi mất gốc.
+> Tôi không đang trở nên trọn vẹn. Tôi đang nhớ ra.

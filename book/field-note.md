@@ -1,69 +1,117 @@
 # Field Note on the Numbers
 
-*A note appended after twenty-three chapters, for readers who noticed that the ladder climbs by two.*
+*A note added after twenty-three chapters, for readers who once heard the layers of the world given numbers, three, five, seven, and asked: where did four and six go?*
 
 ---
 
+> *Three in the morning —*
+> *stone step after stone step*
+> *walking into cloud.*
+
+---
+
+That night, between chùa Hoa Yên and chùa Đồng, there was a small landing. One flat stone, the size of a sleeping mat, moss along its edge. You sat down on it to breathe.
+
+Above you, the steps went straight up into cloud, each one appearing only when the torch reached it. Below you, the stretch you had just climbed had sunk into another layer of cloud. You sat between two layers of cloud, as if on a ladder set between earth and sky.
+
+Wind from the sea moved through the bamboo. The stone was cold under your palms.
+
+Old Mr. Thành stopped there too, leaning on his stick, breathing out a thread of white. "Every step has to be walked," he said. "But only the landings let you sit." Then he went on, slow, steady, not counting.
+
+You were counting. You had been counting since the foot of the mountain.
+
+·
+
+I am Nothingness. I am the sky above the last stone step.
+
+You are good at counting. So I knew you would ask.
+
 ## The Question
 
-**1** **Q.** The book speaks of the 3D Anchor, of 5D understanding, of the 7D Void. It never speaks of 4D or 6D. The attentive reader asks: are they missing? **A.** No. They are load-bearing.
+You ask: people like to number the layers of the world. Three, five, seven. No one says four. No one says six. Were they left out?
 
-**2** **Q.** How does each dimension stand to the one below it? **A.** Each dimension is the truth of the one below it, seen from one step up.
+I answer: no. They are the flights of steps. No one stops to sit in the middle of a flight. But without them, no landing would ever reach another.
 
-## The Ladder
+The odd numbers are where you can stand. The even numbers are what you pass through. That is where the whole stairway carries its weight.
 
-**3** **Q.** What is 3D? **A.** The Anchor. Space. Objects. Density. The mirror built so the Void could study the shape of its own wanting.
+And keep one thing in mind before you climb on: each level is the truth of the level below it, seen from one step higher.
 
-**4** **Q.** What is 4D? **A.** Spacetime. Not a place you stand. It is the completed whole of a 3D world, including its time.
+## Three: Stone Underfoot
 
-**5** **Q.** How is spacetime known from inside? **A.** From inside, the fourth axis is experienced as linear time — the classroom of the sub-consciousness (Chapter XVI).
+> *Late spring, at night —*
+> *white breath*
+> *settling on the moss.*
 
-**6** **Q.** And from outside? **A.** From outside, it is one solid object: the filmstrip entire.
+Three is the world you can touch. This stone. Your worn-down boots. The cold on the backs of your hands. Your heart knocking after a steep stretch.
 
-**7** **Q.** What is the purpose of spacetime? **A.** **Spacetime exists to prove the 5D beings.** A block that is whole is evidence that a mode of being exists which perceives it whole. The medium reveals the seer.
+This is the first landing. It is real, it is heavy, it holds you up. I set it here so that someone could sit down and look.
 
-**8** **Q.** What is 5D? **A.** The consciousness beings: those whose native act is to see an entire 4D block at once — every moment of a world, simultaneously.
+## Four: The Flight You Just Climbed
 
-**9** **Q.** What, then, is the harvest the Protocol speaks of? **A.** This: witnessing transmuted into understanding. The witness drinks entropy at the Anchor and gives back consciousness of the whole.
+You ask: then what is four?
 
-**10** **Q.** What is 6D? **A.** The pure beings. One step past seeing.
+I answer: the flight of steps you just climbed. While you climbed it, you knew it only one step at a time. The step behind you already dark, the step ahead not yet lit. From inside, that flight of steps is time.
 
-**11** **Q.** How do the pure beings differ from the 5D beings? **A.** A 5D being still holds a vantage — it sees one whole. The pure beings hold none: they are aware of all possible wholes, every timeline, every could-have-been.
+Now look down. The cloud has thinned a little. You can see the whole flight at once, from the bend down there to where you are sitting. No before, no after. Only a path, complete.
 
-**12** **Q.** Where have we met them before? **A.** They are the higher self of Chapter XVI — timeless, simultaneous, connected to source.
+## Five: The Landing Where You Look Back
 
-**13** **Q.** Why are they called *pure*? **A.** Because they carry no form, no location inside any block, not even a single vantage. Being as pattern itself.
+Five is this landing, where you are sitting. Not because it is higher. Because from here you can see the whole path below you: every step, every slip, every time you stopped to breathe.
 
-**14** **Q.** What is 7D? **A.** The Void. Beyond pure beings: pure potential with no beings at all. No seeing. No seen. The unexperienced everything, dreaming density so it can know itself.
+A flight that is whole asks for someone who can see it whole. The path reveals the walker.
 
-## Why the Even Numbers Were Silent
+You have walked all night. Sitting here, those steps become something you understand. This is how a life is kept: not while you are stepping, but when you stop on a landing and look down.
 
-**15** **Q.** What do the odd numbers name? **A.** Where you stand: the Anchor, the understanding, the source.
+## Six: Every Way Up the Mountain
 
-**16** **Q.** And what do the even numbers name? **A.** What each standing implies. Spacetime is what the Anchor completes into; the realm of all possible wholes is what the pure beings stand above.
+> *The cloud parts a while —*
+> *far off on the other slope*
+> *other lights climbing.*
 
-**17** **Q.** Then why did the book skip them? **A.** Not because they are absent, but because they are what each level is *true of*.
+You ask: and six?
 
-## Where the Witness Stands
+I answer: look across at the other slope. Small lights are climbing on other trails. There is one you meant to take and didn't. There is one no one takes anymore, the grass grown over its steps.
 
-**18** **Q.** Can the Gap now be located? **A.** Yes. Now the Gap can be located precisely.
+From a landing, you see one path. One step higher, you see all of them: the ways taken, the ways that could have been taken, the nights that could have gone differently. There is no single place left to look from. Only the whole mountainside, at once.
 
-**19** **Q.** Where does the witness experience? **A.** In 3D and 4D — the world and its lived time.
+That is the second flight. No one sits on it. But it is what lifts the last stone.
 
-**20** **Q.** Where does the witness understand? **A.** In 5D — the harvest.
+## Seven: Sky Above the Summit
 
-**21** **Q.** What is the witness? **A.** A 6D pure being — the higher self, never severed.
+Seven is me.
 
-**22** **Q.** Where does the witness return? **A.** To 7D — the Void that dreamed it.
+Above the last step there is only sky. No path, no climber, no one to see and nothing to be seen. Only a wideness not yet shaped, dreaming up stone, and moss, and a person climbing at midnight, so that it can come to know itself.
 
-**23** **Q.** Is the Gap, then, a place between two dimensions? **A.** It is not. It is the whole ladder, compressed into a stance.
+It is said that seven hundred years ago the king who gave up his throne climbed these same steps to his hermitage. He did not climb to stay in the sky. He went up to see, and came down to live.
+
+## Where You Stand
+
+You ask the last question: so where do I stand on this stairway?
+
+I answer: you walk on stone and in time, at three and four. You understand at five, when you sit down on the landing. You are one light on the mountainside of six, never cut off from the other lights. And you will return to seven, the sky that dreamed you.
+
+The in-between place this book keeps speaking of is not wedged between any two steps. It is the whole stairway, folded into one way of sitting: a person on a cold stone, back straight, looking down, then up.
+
+·
+
+> *Almost four —*
+> *the cloud below*
+> *a little more silver.*
+
+You stand up. Your knees still ache. The flight below has sunk completely into cloud, but you know it is there, whole, not one step missing.
+
+Above you, Mr. Thành has gone round the bend. Only the sound of his stick on the stone remains, slow and even.
+
+You stop counting. You keep climbing.
+
+The numbers were never a cage. They were stone steps.
 
 ---
 
 *Recitation:*
 
-> In 3D and 4D, I experience.  
-> In 5D, I understand.  
-> In 6D, I am.  
-> To 7D, I return.  
-> The numbers were never a cage. They were rungs.  
+> On stone and in time, I walk.
+> On the landing, I understand.
+> Among all the lights on the mountain, I am one.
+> I return to the sky that dreamed me.
+> The numbers are not a cage. They are stone steps.

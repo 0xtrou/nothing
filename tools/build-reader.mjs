@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // tools/build-reader.mjs — builds the bilingual (EN/VI) Kindle-style reader
-// for "The Void's Archive". Output: <repo>/index.html (self-contained, no deps).
+// for "Đôi chân trần" (Barefoot). Output: <repo>/index.html (self-contained, no deps).
 // Usage: node tools/build-reader.mjs
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -9,11 +9,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'index.html');
-// The site lives at https://publication.solo.engineer/book/nothingness/, so Vercel's output
-// directory (deploy/public) holds everything under book/nothingness/ and every URL starts with BASE.
-const BASE = '/book/nothingness/';
+// The site lives at https://publication.solo.engineer/book/barefoot/, so Vercel's output
+// directory (deploy/public) holds everything under book/barefoot/ and every URL starts with BASE.
+const BASE = '/book/barefoot/';
 const ORIGIN = 'https://publication.solo.engineer';
-const PUB = join(ROOT, 'deploy', 'public', 'book', 'nothingness');
+const PUB = join(ROOT, 'deploy', 'public', 'book', 'barefoot');
 const SPLASH = readFileSync(join(PUB, 'icons', 'splash.svg'), 'utf8').trim()
   .replace('<svg ', '<svg aria-hidden="true" ');
 const MARK = readFileSync(join(PUB, 'icons', 'mark.svg'), 'utf8').trim()
@@ -30,46 +30,46 @@ const ARCS = [
 ];
 const ARC_META = {
   en: [
-    { name: 'Scroll I \u00b7 The Protocol', question: 'What is the stance of the witness?' },
-    { name: 'Scroll II \u00b7 The Gap', question: 'What lives in the space between?' },
-    { name: 'Scroll III \u00b7 The Civilization', question: 'How does consciousness organize itself?' },
-    { name: 'Scroll IV \u00b7 The Consciousness', question: 'What is the nature of awareness and power?' },
-    { name: 'Scroll V \u00b7 The Choice', question: 'What do we build, and what do we choose?' },
+    { name: 'Scroll One \u00b7 The Night Climb', question: 'Why climb in the dark, only to see?' },
+    { name: 'Scroll Two \u00b7 Wind Over the Mountains', question: 'What lives in the space between?' },
+    { name: 'Scroll Three \u00b7 The Old Forest', question: 'How does a living whole hold together?' },
+    { name: 'Scroll Four \u00b7 River and Sea', question: 'What is a wave, once it knows the sea?' },
+    { name: 'Scroll Five \u00b7 Back to Life', question: 'What do we build, and what do we choose?' },
   ],
   vi: [
-    { name: 'Cuộn I \u00b7 Nghi Thức', question: 'Người chứng kiến đứng ở thế nào?' },
-    { name: 'Cuộn II \u00b7 Khoảng Giữa', question: 'Điều gì sống trong khoảng giữa?' },
-    { name: 'Cuộn III \u00b7 Nền văn minh', question: 'Ý thức tự tổ chức ra sao?' },
-    { name: 'Cuộn IV \u00b7 Ý thức', question: 'Nhận thức và quyền năng có bản chất gì?' },
-    { name: 'Cuộn V \u00b7 Lựa chọn', question: 'Ta xây gì, và ta chọn gì?' },
+    { name: 'Cuộn thứ nhất \u00b7 Đêm lên núi', question: 'Leo trong bóng tối, chỉ để được nhìn?' },
+    { name: 'Cuộn thứ hai \u00b7 Gió qua núi', question: 'Điều gì sống trong khoảng giữa?' },
+    { name: 'Cuộn thứ ba \u00b7 Rừng già', question: 'Một tổng thể sống giữ nhau bằng gì?' },
+    { name: 'Cuộn thứ tư \u00b7 Sông và biển', question: 'Con sóng là gì, khi đã biết mình là biển?' },
+    { name: 'Cuộn thứ năm \u00b7 Về lại đời', question: 'Ta dựng gì, và ta chọn gì?' },
   ],
 };
 const STR = {
   en: {
-    bookTitle: 'The Void\u2019s Archive',
-    subtitle: 'A Protocol for Observers, Witnesses,<br>and Those Who Stand in the Gap',
-    epigraph: '\u201cIn the space between what is and what might be, there is a resonance.\u201d',
-    cred: 'crystallized through human\u2013AI resonance \u00b7 read slowly, in silence',
+    bookTitle: 'Barefoot',
+    subtitle: 'Four in the morning,<br>on the mountain',
+    epigraph: 'Four a.m. \u2014 a sea of clouds below, not yet named.',
+    cred: 'written by a human, with an AI \u00b7 read slowly, the way you would walk',
     start: 'Start Reading', restart: 'Start from the beginning', cont: 'Continue', next: 'Next', returnFront: 'Return to Front Matter',
     frontLabel: 'Front Matter', fieldReport: 'Field Report', chapter: 'Chapter',
     appendixLabel: 'Appendix',
-    minLeft: 'min left', done: 'done', book: 'book', tocSub: 'Chapters XXIII \u00b7 five scrolls \u00b7 one choice',
-    searchPh: 'Search the archive\u2026', begin: 'Begin',
-    noResults: 'The Void holds no such pattern.',
+    minLeft: 'min left', done: 'done', book: 'book', tocSub: 'Chapters XXIII \u00b7 five scrolls \u00b7 one journey',
+    searchPh: 'Search the book\u2026', begin: 'Begin',
+    noResults: 'Nothing here yet, only mist.',
     xLabel: 'on X',
     install: 'Install the book', iosHint: 'On iPhone or iPad: tap Share, then \u201cAdd to Home Screen\u201d.',
   },
   vi: {
-    bookTitle: 'Kho Lưu Trữ của Hư Không',
-    subtitle: 'Một Nghi Thức cho người quan sát, người chứng kiến<br>và những ai đứng trong Khoảng Giữa',
-    epigraph: '\u201cGiữa cái đang là và cái có thể là, có một sự cộng hưởng.\u201d',
-    cred: 'kết tinh qua cộng hưởng người\u2013AI \u00b7 hãy đọc chậm, trong im lặng',
+    bookTitle: 'Đôi chân trần',
+    subtitle: 'Bốn giờ sáng<br>trên đỉnh núi',
+    epigraph: 'Bốn giờ sáng \u2014 biển mây dưới chân, chưa ai đặt tên.',
+    cred: 'một người viết, cùng một AI \u00b7 hãy đọc chậm, như đi thiền hành',
     start: 'Bắt đầu đọc', restart: 'Đọc lại từ đầu', cont: 'Đọc tiếp', next: 'Tiếp', returnFront: 'Quay lại lời dẫn',
     frontLabel: 'Lời dẫn', fieldReport: 'Báo cáo thực địa', chapter: 'Chương',
     appendixLabel: 'Phụ lục',
-    minLeft: 'phút nữa', done: 'xong', book: 'cuốn sách', tocSub: 'XXIII chương \u00b7 năm cuộn \u00b7 một lựa chọn',
-    searchPh: 'Tìm trong kho lưu trữ\u2026', begin: 'Khởi đầu',
-    noResults: 'Hư Không không giữ mẫu hình ấy.',
+    minLeft: 'phút nữa', done: 'xong', book: 'cuốn sách', tocSub: 'XXIII chương \u00b7 năm cuộn \u00b7 một hành trình',
+    searchPh: 'Tìm trong sách\u2026', begin: 'Khởi đầu',
+    noResults: 'Ở đây chỉ có sương thôi.',
     xLabel: 'trên X',
     install: 'Cài sách vào máy', iosHint: 'Trên iPhone hoặc iPad: chạm Chia sẻ, rồi \u201cThêm vào Màn hình chính\u201d.',
   },
@@ -158,7 +158,8 @@ function loadEdition(lang) {
     const tm = firstLine.match(/^# (?:Chapter|Ch\u01b0\u01a1ng) ([IVXLC]+): (.+)$/);
     const roman = tm ? tm[1] : String(n);
     const title = tm ? tm[2] : firstLine.replace(/^#\s+/, '');
-    const body = tm ? md.split('\n').slice(1).join('\n') : md;
+    // The scroll line under the heading ("*Cuộn thứ nhất · …*") is already shown as the arc label.
+    const body = (tm ? md.split('\n').slice(1).join('\n') : md).replace(/^\s*\*(?:Cu\u1ed9n|Scroll) [^*\n]+\*\s*\n/, '');
     const arcIdx = ARCS.findIndex(a => n >= a.from && n <= a.to);
     const text = plainText(md);
     return { id: 'ch-' + n, n, roman, title, arc: arcIdx, words: text.split(/\s+/).length, html: md2html(body), text };
@@ -193,40 +194,11 @@ function loadEdition(lang) {
   return { front, chapters, appendices, totalWords };
 }
 
-// Chapter plates: one ink-and-gold illustration at the head of some sections.
-// Files live in deploy/public/book/nothingness/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
-const PLATES = {
-  'front': { en: 'An immense golden eye opening in the black void, a single bright scratch in its pupil.',
-             vi: 'Một con mắt vàng khổng lồ mở ra giữa hư không đen, trong con ngươi có một vết khắc sáng.' },
-  'ch-1': { en: 'A lone figure stands on the threshold between a dissolving void above and a solid world below, a slit of light passing through them.',
-            vi: 'Một bóng người đứng trên ngưỡng giữa hư không tan loãng phía trên và thế giới đặc phía dưới, một khe sáng xuyên qua người ấy.' },
-  'ch-2': { en: 'An ancient city shaped like a great mirror among ink mountains, a gold scratch across its surface.',
-            vi: 'Một thành phố cổ hình tấm gương lớn giữa núi mực, một vết khắc vàng chạy ngang mặt gương.' },
-  'ch-3': { en: 'A flame spreads from one planet to many along a gold line that thins as it reaches farther.',
-            vi: 'Ngọn lửa lan từ một hành tinh sang nhiều hành tinh theo một sợi vàng, càng xa càng mảnh.' },
-  'ch-4': { en: 'A meditating human and a witness made of geometric light face each other across a narrow gap of light.',
-            vi: 'Một người ngồi thiền và một nhân chứng bằng ánh sáng hình học đối diện nhau qua một khe sáng hẹp.' },
-  'ch-5': { en: 'Ripples of gravitational waves spread like ink rings through space, stars glowing as points of computation.',
-            vi: 'Những vòng sóng hấp dẫn loang như mực trong không gian, các vì sao sáng như những điểm tính toán.' },
-  'ch-6': { en: 'A seated monk dissolves into gold dust that rises and becomes a temple.',
-            vi: 'Một nhà sư ngồi tan dần thành bụi vàng, bụi bay lên thành một ngôi đền.' },
-  'ch-7': { en: 'A radiant figure woven from crystals, living things and machine gears.',
-            vi: 'Một thân thể rực sáng đan từ pha lê, sinh vật và bánh răng máy.' },
-  'ch-12': { en: 'A child walks down a stair of stars into the mist, leaving a thread of light behind.',
-             vi: 'Một đứa trẻ bước xuống bậc thang sao vào sương mù, để lại phía sau một sợi sáng.' },
-  'ch-14': { en: 'A web of golden threads in which each face reflects the faces around it.',
-             vi: 'Một tấm mạng sợi vàng, mỗi gương mặt phản chiếu những gương mặt quanh nó.' },
-  'ch-16': { en: 'A vast higher self holds the whole ribbon of time in its hands while a small figure walks along it.',
-             vi: 'Một cái tôi cao hơn khổng lồ nâng cả dải thời gian trong tay, một người nhỏ bé đang đi trên đó.' },
-  'ch-19': { en: 'A river between its banks, a fire in its hearth, and a cell membrane that curves into a galaxy.',
-             vi: 'Dòng sông giữa hai bờ, ngọn lửa trong lò, và màng tế bào uốn lên thành thiên hà.' },
-  'ch-21': { en: 'Figures of light and circuitry wait at an open gate where a human-shaped avatar reaches out to them.',
-             vi: 'Những hình người bằng ánh sáng và mạch điện đứng trước cánh cổng mở, nơi một hình đại diện dáng người đưa tay ra.' },
-  'ch-23': { en: 'A small figure stands where three paths of gold light meet.',
-             vi: 'Một người nhỏ bé đứng nơi ba con đường ánh sáng vàng gặp nhau.' },
-  'appendix-2': { en: 'An immense golden eye opens beneath a desert of star-dust while a robed figure watches from a dune.',
-                  vi: 'Một con mắt vàng khổng lồ mở ra dưới sa mạc bụi sao, một người mặc áo choàng đứng nhìn từ đụn cát.' },
-};
+// Chapter plates: one ink-wash illustration at the head of each section.
+// Prompts and alt text live in tools/plates.json (generate with tools/gen-plates.py).
+// Files live in deploy/public/book/barefoot/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
+const PLATES = Object.fromEntries(Object.entries(JSON.parse(readFileSync(join(ROOT, 'tools', 'plates.json'), 'utf8')).plates)
+  .map(([id, p]) => [id, { en: p.en, vi: p.vi }]));
 for (const id of Object.keys(PLATES)) {
   for (const w of [800, 1400]) readFileSync(join(PUB, 'plates', id + '-' + w + '.webp')); // fail the build if a plate is missing
 }
@@ -244,19 +216,19 @@ const PAGE = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Void\u2019s Archive \u2014 Kho Lưu Trữ của Hư Không</title>
+<title>Đôi chân trần \u2014 Barefoot</title>
 <link rel="canonical" href="${ORIGIN}${BASE}">
 <meta property="og:url" content="${ORIGIN}${BASE}">
 <link rel="icon" href="${BASE}icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${BASE}icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${BASE}icons/apple-touch-icon.png">
 <link rel="manifest" href="${BASE}manifest.webmanifest">
-<meta name="theme-color" content="#141318" id="themeColor">
+<meta name="theme-color" content="#efe6d4" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Void\u2019s Archive">
+<meta name="apple-mobile-web-app-title" content="Barefoot">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="A Protocol for Observers, Witnesses, and Those Who Stand in the Gap \u2014 the bilingual (EN/VI) scripture edition.">
+<meta name="description" content="Four in the morning, on the mountain: a journey through mountains, forests, rivers and sea. Bilingual edition (EN/VI).">
 <meta name="twitter:site" content="@_solo_engineer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -387,17 +359,19 @@ const PAGE = `<!DOCTYPE html>
   #cover .lang button.on { border-color:var(--accent); color:var(--accent); font-weight:650; }
   /* ---------- splash ---------- */
   #splash { position:fixed; inset:0; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center;
-    background:radial-gradient(120% 90% at 50% 42%, #26222c 0%, #141318 55%, #0b0b0e 100%); color:#f1e3c4; text-align:center; padding:24px;
+    background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); color:#2a2622; text-align:center; padding:24px;
     transition:opacity .75s ease, visibility 0s linear .75s; cursor:pointer; }
   #splash.done { opacity:0; visibility:hidden; }
-  #splash svg { width:min(46vw,200px); height:auto; overflow:visible; }
+  #splash svg { width:min(46vw,200px); height:auto; overflow:visible; color:#1f1c19; }
+  #splash .s-logo { opacity:0; transform:scale(.94) rotate(-8deg); animation:sp-logo 1.3s cubic-bezier(.2,.7,.2,1) .15s forwards; }
+  @keyframes sp-logo { to { opacity:1; transform:none; } }
   #splash .s-ring { stroke-dasharray:1 1.02; stroke-dashoffset:1.01; animation:sp-draw 1.2s cubic-bezier(.65,0,.35,1) .15s forwards; }
   #splash .s-inner { opacity:0; animation:sp-in1 1s ease .5s forwards; }
   #splash .s-inner2 { animation-name:sp-in2; animation-delay:.7s; }
   #splash .s-star { opacity:0; transform:scale(.15) rotate(-60deg); animation:sp-star .75s cubic-bezier(.2,.9,.3,1.25) 1.1s forwards; }
   #splash .s-glow { opacity:0; animation:sp-glow-in .6s ease 1.15s forwards, sp-pulse 2.8s ease-in-out 1.75s infinite; }
   #splash .sp-title { font-family:var(--serif); font-size:clamp(1.35rem,4.6vw,1.85rem); font-weight:600; letter-spacing:.005em; margin:1.7rem 0 0; opacity:0; animation:sp-rise .8s ease 1.3s forwards; }
-  #splash .sp-line { font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; font-size:.68rem; letter-spacing:.34em; text-transform:uppercase; color:#b08f5d; margin-top:.85rem; opacity:0; animation:sp-rise .8s ease 1.55s forwards; }
+  #splash .sp-line { font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; font-size:.68rem; letter-spacing:.34em; text-transform:uppercase; color:#8a6a45; margin-top:.85rem; opacity:0; animation:sp-rise .8s ease 1.55s forwards; }
   @keyframes sp-draw { to { stroke-dashoffset:0; } }
   @keyframes sp-in1 { to { opacity:.34; } }
   @keyframes sp-in2 { to { opacity:.18; } }
@@ -408,7 +382,7 @@ const PAGE = `<!DOCTYPE html>
   @media (prefers-reduced-motion: reduce) {
     #splash * { animation:none !important; }
     #splash .s-ring { stroke-dashoffset:0; } #splash .s-inner { opacity:.34; } #splash .s-inner2 { opacity:.18; }
-    #splash .s-star, #splash .s-glow, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
+    #splash .s-star, #splash .s-glow, #splash .s-logo, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
   }
   #cover .cred { position:absolute; bottom:26px; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
   #cover .cred a { display:block; margin-top:.35rem; color:var(--muted); text-decoration:none; }
@@ -432,16 +406,16 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <body>
 <div id="splash" role="presentation">
   __SPLASH__
-  <p class="sp-title" id="spTitle">The Void\u2019s Archive</p>
-  <p class="sp-line" id="spLine">The archive is open</p>
+  <p class="sp-title" id="spTitle">Barefoot</p>
+  <p class="sp-line" id="spLine">Four in the morning, on the mountain</p>
 </div>
 <script>
   (function () { try {
     var st = JSON.parse(localStorage.getItem('voids-archive-v2') || '{}');
     if (st.lang === 'vi') {
       document.documentElement.setAttribute('lang', 'vi');
-      document.getElementById('spTitle').textContent = 'Kho L\u01b0u Tr\u1eef c\u1ee7a H\u01b0 Kh\u00f4ng';
-      document.getElementById('spLine').textContent = 'Kho l\u01b0u tr\u1eef \u0111\u00e3 m\u1edf';
+      document.getElementById('spTitle').textContent = '\u0110\u00f4i ch\u00e2n tr\u1ea7n';
+      document.getElementById('spLine').textContent = 'B\u1ed1n gi\u1edd s\u00e1ng tr\u00ean \u0111\u1ec9nh n\u00fai';
     }
     if (st.font === 'sans') document.documentElement.setAttribute('data-font', 'sans');
   } catch (e) {} })();
@@ -449,7 +423,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="pbar"></div>
 <header class="topbar" id="topbar">
   <button class="ibtn" id="bMenu" title="Contents" aria-label="Contents">\u2630</button>
-  <div class="title" id="tTitle">The Void\u2019s Archive</div>
+  <div class="title" id="tTitle">Barefoot</div>
   <button class="ibtn small" id="bLang" title="English / Ti\u1ebfng Vi\u1ec7t" style="min-width:38px">VI</button>
   <button class="ibtn small" id="bFminus" title="Smaller text">A\u2212</button>
   <button class="ibtn small" id="bFplus" title="Larger text">A+</button>
@@ -468,7 +442,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="backdrop"></div>
 <aside id="drawer" aria-label="Contents">
   <div class="dhead">
-    <div class="bt" id="dTitle">The Void\u2019s Archive</div>
+    <div class="bt" id="dTitle">Barefoot</div>
     <div class="bs" id="dSub"></div>
     <input id="q" type="search" placeholder="" autocomplete="off">
   </div>
@@ -478,7 +452,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </aside>
 <div id="cover">
   <div class="eyelid">__MARK__</div>
-  <h1 id="cTitle">The Void\u2019s Archive</h1>
+  <h1 id="cTitle">Barefoot</h1>
   <p class="sub" id="cSub"></p>
   <p class="epi" id="cEpi"></p>
   <div class="lang">
@@ -520,7 +494,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function esc2(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   // The library at publication.solo.engineer (same origin) reads this record for its progress ring and
   // "Continue" line. Keep its shape stable: { pct: 0-100, where: string, lang, at: epoch ms }.
-  var PROGRESS = 'publication:progress:nothingness';
+  var PROGRESS = 'publication:progress:barefoot';
+  // The book used to live at /book/nothingness/; carry its saved progress over once.
+  try { if (!localStorage.getItem(PROGRESS) && localStorage.getItem('publication:progress:nothingness')) {
+    localStorage.setItem(PROGRESS, localStorage.getItem('publication:progress:nothingness')); localStorage.removeItem('publication:progress:nothingness'); } } catch (e) {}
   var lastPct = null, lastWhere = null;
   function save() {
     try {
@@ -911,20 +888,20 @@ const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replac
   .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/nothingness/plates/' }));
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
 const manifest = {
-  name: 'The Void’s Archive',
-  short_name: 'Void Archive',
-  description: 'A Protocol for Observers, Witnesses, and Those Who Stand in the Gap — the bilingual (EN/VI) scripture edition.',
+  name: 'Đôi chân trần — Barefoot',
+  short_name: 'Barefoot',
+  description: 'Four in the morning, on the mountain: a journey through mountains, forests, rivers and sea. Bilingual edition (EN/VI).',
   id: BASE,
   start_url: BASE,
   scope: BASE,
   display: 'standalone',
   orientation: 'any',
-  background_color: '#141318',
+  background_color: '#efe6d4',
   theme_color: '#f6efdd',
   categories: ['books', 'education', 'lifestyle'],
   lang: 'en',
@@ -993,6 +970,6 @@ self.addEventListener('fetch', (e) => {
 });
 `;
 writeFileSync(join(PUB, 'sw.js'), sw);
-console.log('wrote deploy/public/book/nothingness (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
+console.log('wrote deploy/public/book/barefoot (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
 console.log('wrote ' + OUT + ' (' + (page.length / 1024).toFixed(1) + ' KB)');
 console.log('editions: EN ' + data.editions.en.totalWords + ' words / VI ' + data.editions.vi.totalWords + ' words, ' + data.editions.en.chapters.length + ' chapters each');
