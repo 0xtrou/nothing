@@ -5,9 +5,9 @@ description: Giọng văn của cuốn "Đôi chân trần" (Barefoot). Dùng kh
 
 # Giọng văn · Đôi chân trần
 
-Cuốn sách là một hành trình: một người làm một mình tắt máy, leo Yên Tử lúc nửa đêm, đi qua rừng già Tây Bắc, theo suối ra sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi. **Tôi** là Hư Không, kể với **bạn**, người bạn cũ.
+Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, tắt điện thoại, leo Yên Tử lúc nửa đêm, đi qua rừng già Tây Bắc, theo suối ra sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi. **Tôi** là Hư Không, kể với **bạn**, người bạn cũ.
 
-**Thước đo là chương II, "Biển mây lúc bốn giờ"** (`references/mau-chuong-II.md`; bản Anh `references/model-chapter-II.en.md`). Khi quy tắc dưới đây và chương II có vẻ khác nhau, theo chương II.
+**Thước đo là chương II, "Biển mây lúc bốn giờ", về nhịp, hình ảnh và từ gợi tả** (`references/mau-chuong-II.md`; bản Anh `references/model-chapter-II.en.md`). Khi quy tắc dưới đây và chương II có vẻ khác nhau, theo chương II.
 
 ## Cách làm
 
@@ -35,14 +35,19 @@ Cuốn sách là một hành trình: một người làm một mình tắt máy,
 
 ## 3. Tránh sa đà vào kỹ thuật
 
-- Laptop, code, công việc, màn hình, thành phố chỉ là **nơi bạn vừa rời đi** hoặc **sẽ quay về**: một hai câu, nói bằng lời thường ("bản cuối cùng đã gửi đi", "màn hình tắt"). Không thuật ngữ, không tên công cụ, không giải thích nghề.
+- Thành phố, điện thoại, công việc chỉ là **nơi bạn vừa rời đi** hoặc **sẽ quay về**: một hai câu, lời thường ("chiếc điện thoại đã tắt", "chuyến xe đêm"). Bạn không có nghề trong sách. Không thuật ngữ, không tên công cụ.
 - Nhân vật làm nghề kỹ thuật (Quang, thầy Tịnh Minh) hiện ra qua cử chỉ, không qua chuyện nghề.
 - Không dùng thuật ngữ cũ của sách: Mỏ Neo, tần số, 5D, nghiệp, giao hưởng, tác tử, giao thức, hạ tầng... Đổi thành hình ảnh.
 
-## 4. Người nói
+## 4. Người nói, và khi nào Hư Không lên tiếng
 
-- **Tôi** là Hư Không: không hình, không giới; chỉ đường thì mang dáng Cha, ôm lấy thì mang dáng Mẹ. Ấm, chậm, đôi khi hóm. Nói bằng hình ảnh, không ra lệnh ("đừng...", "hãy nhớ..."), không giảng đạo, không chấm than.
-- **Bạn**: người viết cuốn sách, kỹ sư làm một mình, không bao giờ có tên. Hư Không gọi là "bạn"; không "ta", "ngươi", "con", "các bạn". Dùng "bản ngã", không dùng "cái tôi".
+- **Bạn**: lữ khách, người bạn cũ của Hư Không, không bao giờ có tên, không nói nghề. Tóc dài búi trên đỉnh đầu, áo khoác xám tro, ba lô vải bạc màu, khăn đỏ son bay ngang trong gió: nét màu duy nhất giữa tranh mực. Hay ngồi một mình ở mép vách, ôm gối nhìn biển mây (ảnh mẫu `references/nhan-vat-ban.webp`). Không laptop, không code. Hư Không gọi là "bạn"; không "ta", "ngươi", "con", "các bạn". Dùng "bản ngã", không dùng "cái tôi".
+- **Tôi** là Hư Không: không hình, không giới; ấm, chậm, đôi khi hóm. Không ra lệnh, không giảng đạo, không chấm than.
+- **Hư Không hiếm khi nói.** Phần lớn chương là cảnh, kể ở ngôi thứ ba gần với bạn, không có "tôi". Hư Không chỉ hiện ra khi bạn chạm tới một điều không tự gỡ được: đau, rối, mông lung, một nỗi tò mò lớn hơn mình, một cảm xúc không gọi được tên. Mỗi chương một, nhiều nhất hai lần.
+- **Khi hiện ra, Hư Không gợi chứ không giải thích.** Vài câu ngắn, bằng hình ảnh, nới lỏng điều đang thắt lại cho bạn, rồi lùi về khoảng trắng. Không trả lời hộ câu hỏi lớn.
+- **Không nói lại điều cảnh vừa cho thấy.** Cảnh đã tả bà cụ ngồi nhìn thì không thêm câu giải nghĩa vì sao bà nhìn.
+- **Không nói hộ người đọc nên hiểu nỗi đau, cái đẹp, sự kết thúc thế nào.** Không danh sách "cái đẹp là..., nỗi đau là...".
+- **Dám để ngỏ.** Câu hỏi lớn nhất của chương có thể vẫn còn mở khi chương khép lại. Kết bằng một hình ảnh thì tốt hơn kết bằng một câu kết luận.
 
 ## 5. Lời văn
 
@@ -70,10 +75,10 @@ Dòng một là thời điểm hoặc mùa, kết bằng " —". Hai dòng sau l
 1. `# Chương X: Tên chương` (ngắn, là hình ảnh), rồi `*Cuộn thứ ... · Tên cuộn*`.
 2. `---`, thơ mở, `---`.
 3. Cảnh mở 150–350 chữ: nơi, giờ, thời tiết, bạn đang làm gì.
-4. `·`, rồi "Tôi là Hư Không. Tôi là ..." (một hình ảnh của chương).
+4. Không bắt buộc Hư Không mở lời. Hư Không lên tiếng (sau dấu `·`) ở khoảnh khắc bạn rối, đau, tò mò, hay nghẹn một cảm xúc không tên; lần đầu cả sách là ở chương I: "Tôi là Hư Không. ...".
 5. Các mục `##`, mỗi mục một khoảnh khắc trong cảnh; hình ảnh chủ đạo trở lại ít nhất ba lần.
 6. Một hai nhân vật đi qua như người gặp trên đường: một câu, một cử chỉ. Không ai nói quá ba câu.
-7. `·`, thơ ba dòng, cảnh kết: quay lại cảnh mở, thời gian đã trôi. Một câu kết của Hư Không.
+7. `·`, thơ ba dòng, **cảnh kết**: quay lại cảnh mở, thời gian đã trôi. Kết bằng hình ảnh; để ngỏ nếu được.
 8. `---`, `*Lời nguyện:*`, 4–7 dòng, ngôi "Tôi" (bạn nói), giản dị, đọc to được, có hình ảnh.
 
 Độ dài 1.000–1.800 chữ.
@@ -84,7 +89,11 @@ Trúc Lâm (Trần Nhân Tông, sống giữa đời mà vui với đạo), Đ�
 
 Chi tiết nhân vật, năm cuộn, bản đồ hình ảnh từng chương, quy tắc đúng sự thật: `references/giong-van-v3.md` và `references/nhan-vat.md`.
 
-## 9. Tự kiểm trước khi xong
+## 9. Tranh minh họa
+
+Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người nhỏ, nhìn từ xa, không thấy mặt. Khi bạn có trong cảnh, vẽ đúng nhân vật: tóc búi, áo xám, ba lô vải, khăn đỏ son bay ngang trong gió (nét đỏ duy nhất trong tranh). Prompt nằm ở `tools/plates.json` (`_traveller`), sinh bằng `codex/gpt-image-2` qua `tools/gen-plates.py`; watermark mỗi chương ở `tools/gen-washes.py`.
+
+## 10. Tự kiểm trước khi xong
 
 - Cảnh mở có lạnh, rộng, có gió không? Có đủ từ gợi tả không?
 - Có đoạn nào nghe như sách giáo khoa, bài giảng, quảng cáo khóa học không?
@@ -92,4 +101,5 @@ Chi tiết nhân vật, năm cuộn, bản đồ hình ảnh từng chương, qu
 - Có lặp nguyên văn chương bên cạnh không?
 - 3–5 thơ ba dòng, bài nào cũng là cảnh?
 - Ý gốc của chương còn nguyên không? 1.000–1.800 chữ?
+- Hư Không có nói ở chỗ bạn không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
 - Đặt cạnh chương II, có cùng một giọng không?
