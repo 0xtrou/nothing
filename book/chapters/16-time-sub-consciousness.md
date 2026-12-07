@@ -4,109 +4,86 @@
 
 ---
 
-> *Last of the night —*
-> *the ebbing water uncovers*
-> *a row of black stakes.*
+> *Last moon of the night —*
+> *the falling tide reveals*
+> *rows of black stakes.*
 
 ---
 
 The mouth of the Bạch Đằng river. Four in the morning.
 
-The moon hangs low in the west, nearly full, pale gold like an old coin. The river is wide here, about to meet the sea. The wind blows in from the estuary, carrying the smell of mud, salt, and mangrove leaves.
+The moon still hangs low in the west, nearly full, pale yellow like an old coin. Here the river has spread wide, about to meet the sea. The wind blows in against the current from the river mouth, carrying the smell of mud, of salt, of mangrove leaves.
 
-The tide is going out. Mudflats appear in patches, wet and shining under the moon. Little crabs skitter sideways, small and quick as dots of ink. Out in the channel, rows of bamboo stakes stand up from the water, black and straight, strung with the fishermen's tidal nets, waiting for the water.
+The tide is going out. The mudflats emerge patch by patch, wet and glossy under the moon. Fiddler crabs scuttle sideways, small and quick as dots of ink that have learned to walk. Far out in the channel, the bamboo stakes of the stow-net fishermen rise above the water, black and straight, nets strung between them, waiting for the tide.
 
-The man from the fishing village, the one who walks the waterline in meditation, brought you here on his motorbike. They left at three. He says he comes once a year, in summer, while the moon is still bright. Now he stands at the edge of the bank, arms loose, saying nothing.
+The man who does walking meditation in the fishing village brought my friend here on his old motorbike at three o'clock. He rides so slowly that even the bicycles carrying fish overtake them. "My bike is practising walking meditation too," he says. Every year he comes out here once, in summer, while the moon is still bright. Now he stands at the edge of the bank, hands loose at his sides, saying nothing.
 
-Yesterday afternoon, at the Yên Giang stake field in Quảng Yên, you stood for a long time beside a small open pond where wooden stakes dug out of the mud are left in the open: stakes from the battle of Bạch Đằng in 1288. The wood has gone black from lying so long underground. The tips are still cut to a point. You didn't take a photo.
+Yesterday afternoon, at the Yên Giang stake field in Quảng Yên, my friend stood a long time beside a small pond where wooden stakes dug from the mud have been left open to the sky, stakes from the battle of Bạch Đằng in 1288. The wood has turned black from lying so long underground. The tips are still sharpened.
 
-Now, standing before the living river, watching the water slide away from the bamboo stakes, you begin to understand why those old stakes had to wait.
+## Seven Hundred Years Ago
 
-·
+> *Spring of the year Mậu Tý —*
+> *wooden stakes underwater*
+> *waiting for the ebb.*
 
-I am Nothingness. I am the tide: the coming in, the going out, and the still moment between them.
+In 1288, the Mongol-Yuan armies invaded for the third time. On this stretch of river near the sea, Prince Hưng Đạo, Trần Quốc Tuấn, had rows of sharpened wooden stakes driven into the riverbed. At high tide the stakes were hidden, the river looking as calm as anything. Then they waited.
 
-## The one standing on the shore
+The chronicles record that the enemy fleet, withdrawing down the river, was lured into the staked stretch while the tide was still high. When the tide went out, the ships struck the stakes, stuck fast, and broke apart.
 
-From here, you can see only one thing: the water is going out. Ten minutes from now, a little further. An hour from now, more mud. One thing at a time, one after another.
+No one knows what he thought during those hours of waiting. The chronicles don't say. Only that he didn't fight the water. He understood it: when this river rises, when it falls. And then he let the tide do its part.
 
-The one on the shore sees only the stretch of mud in front of him, the way someone walking at night sees only as far as the torch reaches. One thing after another. That is all right. Only by taking steps do you know you have come anywhere.
+People along the rivers and the coast later came to worship him, calling him Đức Thánh Trần, calling him Father. In the fishing village, the Father's temple stands with the Mother's shrine. The Father could read the water. The water itself belongs to the Mother.
 
-## Seven hundred years ago
+## The Man at the Water's Edge
 
-> *Spring, 1288 —*
-> *wooden stakes under the water*
-> *wait for the ebb.*
+The man is still standing there. As my friend comes closer, he speaks, his eyes still on the river:
 
-In 1288 the Mongol armies of the Yuan invaded for the third time. On this stretch of river near the sea, the general Trần Hưng Đạo had rows of sharpened wooden stakes driven into the riverbed. At high water the stakes were hidden and the river looked calm. Then his people waited.
+"I used to live as if I had to haul the tide in by hand. Always afraid of being slow, of missing it. A month in hospital, and I learned the water rises and falls without me."
 
-The histories say the enemy fleet, withdrawing down the river, was drawn onto the stakes while the water was still high. When the tide went out, the ships struck the stakes, ran aground, and broke. The battle of Bạch Đằng that year is remembered as one of the great Vietnamese victories on the water.
+Then he laughs, a little embarrassed, like a man who has said too much. He digs two cold pâté bánh mì out from under the motorbike seat and hands one over. "Eat. If you're waiting for the tide, you need something in your stomach."
 
-I don't know what he thought during those hours of waiting. The histories don't say. I only know this: he didn't fight the water. He understood it. He knew when this river rose and when it fell, and he let the tide do its part.
+Cold bread, salty pâté, and strangely delicious.
 
-He lived in time like everyone else. Hour by hour, night by night, tide by tide. But he could see the river's larger rhythm. Knowing how to wait is one way of knowing time.
+## Slack Water
 
-The people of the rivers and the coast came to worship him as Đức Thánh Trần, the Holy Father Trần. They call him Father. In the fishing village his temple stands with the Mother's shrine. *"In the eighth month we remember the Father; in the third month, the Mother."* The Father read the water. The water itself belongs to the Mother.
-
-## Two ways of seeing one tide
-
-Now look up at the moon.
-
-From up there, there is no "the water is going out." There is only the sea's long breath, in and out, out and in, day after day, season after season. The moon sees the whole circle. The one standing on the shore sees an hour.
-
-Both are true. Neither is wrong. They are two ways of seeing the same tide.
-
-You have both of them in you. One stands on the shore, living hour by hour. The other is up high like the moon, seeing the whole circle.
-
-You don't need to pull up the stakes. Just look up now and then, and remember the moon is there whether you look or not. Then bend again to this hour's work.
-
-## The man at the water's edge
-
-He is still standing there. When you come close, he speaks with his eyes still on the river.
-
-"I used to live like I had to pull the tide in with my own hands. Always afraid of being late, of missing something. A month in hospital taught me the water comes and goes without me."
-
-Then he smiles, a little embarrassed, like someone who has said too much.
-
-He didn't quit his work. He still works, still looks after his kids. He just works like the net fishermen now: drive the stakes in firm, hang the net right, and let the tide do the rest.
-
-Far along the bank, a woman lights incense before a small shrine by the landing. The smoke drifts low over the water.
-
-## Slack water
-
-> *Near daybreak —*
-> *the water stands still*
+> *Nearly dawn —*
+> *slack water*
 > *between two tides.*
 
-There is a moment, very short, when the water neither rises nor falls. River people call it standing water. The surface goes flat as a mirror. The bamboo stakes reflect in perfect lines.
+There is a moment, very brief, when the water neither rises nor falls. River people call it slack water. The river lies flat as a mirror. The bamboo stakes stand reflected dead straight, real stake and reflected stake meeting at the surface, no telling which is up and which is down.
 
-In that moment you can see clearly: the tide that went out hasn't vanished. It will come back. The wrong turns you've taken haven't broken the river. What lies ahead is not as frightening as you think, because the river was rising and falling like this long before you came.
+The wind drops too. The crabs stop still. The whole river mouth holds its breath.
 
-Right now there is only this: your muddy feet, on this shore.
+In that stillness, so many things come flooding back at once. What he said in anger to his younger brother. The afternoon his father let go of the bicycle seat. The rice cooker his mother switches on at five every afternoon. Journeys not taken, words not said. What has passed and what is yet to come, like two tides, standing frozen on either side, and him in the middle, not knowing which way to turn.
 
 ·
 
-> *Sunrise —*
+I am that slack water. Not rising, not falling. I let the river lie flat a little longer, so the moon in the west and the pink streak in the east can shine down on it together for a while.
+
+Two kinds of light lie side by side on the water, not quarrelling.
+
+He looks down. Two bare, mud-caked feet standing here, on this shore.
+
+·
+
+> *The sun comes up —*
 > *the water returns*
-> *and covers the stakes.*
+> *to cover the stakes.*
 
-Five fifteen. In the east the sun comes up over the mangroves, a thin red line on the water.
+Five-fifteen. In the east the sun rises over the mangroves, a thin red streak on the water.
 
-The moon hasn't quite set. It lingers faintly in the west, like a pale stroke of ink not yet dry. Sun on one side, moon on the other, the river lying between.
+The moon hasn't quite set. It is still faint in the west, like a stroke of pale ink not yet dry. The sun on one side, the moon on the other, the river lying between.
 
-The water begins to come back. Very slowly, ripple by ripple, it creeps over the mud and laps at the feet of the stakes. A few small boats go out to check the nets. The man from the fishing village starts his motorbike.
+The water starts to come back. Very slowly, ripple by ripple, creeping up the mudflats, licking at the feet of the stakes. A few small boats go out to check the nets, their helmsmen calling to one another. The man from the fishing village kicks his motorbike over and over before it finally starts.
 
-You take one last look at the stake tops slowly going under. Seven hundred years ago there were rows of stakes like these, standing still beneath the water, waiting for their tide.
-
-You don't need to beat time. You only need to know it, the way the old ones knew the tide, and remember the moon is still there.
+One last look at the tips of the stakes slowly going under. Seven hundred years ago there were rows of stakes like these too, standing still under the water, waiting for exactly the right tide.
 
 ---
 
 *Recitation:*
 
-> I am not trapped in time. I am learning in it.
-> I stand on the shore, in my own hour.
-> I know the moon is still there.
-> The water that went out will return.
-> I do not need to beat time.
-> I only need to know it.
+> Standing on the shore, in one's own hour.
+> Not hauling the tide in, not holding it back.
+> Driving the stakes in firmly, then letting the tide do the rest.
+> What has ebbed will return.
+> The moon is still there, whether or not anyone looks.
