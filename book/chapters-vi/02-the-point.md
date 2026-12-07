@@ -10,43 +10,27 @@
 
 ---
 
-Yên Tử. Đỉnh cao một nghìn không trăm sáu mươi tám mét.
+Yên Tử. Đỉnh núi, một nghìn không trăm sáu mươi tám mét. Bốn giờ sáng.
 
-Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa.
+Chiếc khăn đỏ lên tới đỉnh trước, gió giật nó lên trước cả người. Rồi tới búi tóc ướt sương, đôi vai còn thở dốc, đôi đầu gối run run sau hơn sáu nghìn bậc đá.
 
-Đoạn gần chùa Hoa Yên, bạn đã vượt qua đoàn áo lam ấy. Mười mấy người, chỉ một ngọn đèn nhỏ ở đầu đoàn do một thầy tu trẻ cầm, không ai nói câu nào. Họ đang thiền hành. Họ đã đi từ chiều hôm qua.
+Cạnh chùa Đồng, gió từ phía biển thổi lên, lạnh buốt, mang mùi nhựa thông và đá ướt. Trời chưa sáng.
 
-Bạn leo vội qua họ, thở dốc. Một cô gái trong đoàn, chắc cũng chỉ trạc tuổi bạn, khẽ nghiêng người nhường lối và mỉm cười. Cô không vội. Cô không cần tới đỉnh trước ai.
+Anh bạn của tôi đứng sững lại.
 
-Giờ bạn đứng cạnh chùa Đồng. Gió từ phía biển thổi lên, lạnh buốt, mang mùi nhựa thông và đá ướt.
+Dưới chân không có núi, không có rừng, không có đường về. Chỉ có mây. Một biển mây trắng trải tới tận chân trời, phẳng lặng như vừa được ai là phẳng, mênh mông, vời vợi, không một gợn. Thỉnh thoảng một đỉnh núi xa nhô lên như hòn đảo đen. Phía đông, một vệt sáng mỏng như nét mực đầu tiên trên giấy dó.
 
-Trời chưa sáng.
+Đêm qua tôi là bóng tối. Lúc này, là khoảng trời ấy: chưa xanh, chưa hồng, chưa có gì để gọi tên.
 
-Dưới chân bạn không có núi, không có rừng, không có đường về. Chỉ có mây. Một biển mây trắng trải tới tận chân trời, phẳng lặng như vừa được ai đó là phẳng. Thỉnh thoảng một đỉnh núi xa nhô lên như hòn đảo đen.
+## Cà phê trên đỉnh núi
 
-Phía đông, một vệt sáng mỏng như nét mực đầu tiên trên giấy dó.
+Cách vài bước, một ông trạc năm mươi, áo khoác dày, mũ len sụp tới lông mày, ngồi xổm cạnh một cái bình giữ nhiệt to như cái phích nhà quê. Ông rót cà phê ra mấy cái cốc giấy, đưa cho bất cứ ai đứng gần, như chủ nhà đón khách giữa sân.
 
-Cách bạn vài bước, một ông trạc năm mươi, áo khoác dày, đang ngồi xổm cạnh một cái bình giữ nhiệt. Ông rót cà phê ra mấy cái cốc giấy, đưa cho bất cứ ai đứng gần. Tới lượt bạn, ông chìa cốc ra: "Cà phê Tây Nguyên đấy. Uống cho tỉnh. Lên tới đây mà còn ngủ thì phí." Ông tên Phong. Sau này bạn mới biết ông là người dựng nên một hãng cà phê mà ai cũng từng uống qua.
+"Cà phê Tây Nguyên đấy. Uống cho tỉnh. Lên tới đây mà còn ngủ thì phí."
 
-Trên tảng đá bên cạnh, một người đàn ông trẻ hơn đang đọc sách dưới ánh đèn đeo trán. Cuốn sách nhỏ, bìa sờn, chữ Pali và chữ Việt song song. Anh tên Quang, giám đốc công nghệ của một công ty AI. Anh lên núi để hỏi một câu mà ở dưới kia không ai có thời gian nghe.
+Cà phê đặc, đắng, thơm khét như mùi rẫy đốt. Hơi nóng bốc lên thành một làn khói trắng, tan ngay vào gió. Ông tên Phong. Phải lâu sau mới biết ông là người dựng nên một hãng cà phê mà ai cũng từng uống qua. Lúc này ông chỉ là một ông già lắm chuyện, khoe đã lên đây mười một lần. "Lần nào mây cũng khác. Như bà nhà tôi, sáng nắng chiều mưa." Mấy người đứng gần bật cười, tiếng cười tan ngay vào gió.
 
-·
-
-Tôi là Hư Không. Tôi là khoảng trời này, trước khi có màu.
-
-Tôi và bạn là bạn cũ. Chỉ là bạn chưa bao giờ ngồi đủ yên để nghe tôi.
-
-Bạn đã leo cả đêm để tới đây. Hãy ngồi xuống. Tôi muốn trả lời câu hỏi bạn mang theo suốt sáu nghìn bậc đá.
-
-## Câu hỏi
-
-Ở dưới kia, trong thành phố, bạn hay hỏi câu này vào những đêm không ngủ, khi màn hình là thứ duy nhất còn sáng:
-
-*Rốt cuộc, tất cả để làm gì? Làm một mình thế này, cho ai?*
-
-Những tòa nhà, những cuộc chiến, những bài hát ru, những năm tháng đi làm. Mấy nghìn năm con người xây rồi phá, phá rồi xây.
-
-Ở dưới ấy câu hỏi nghe nặng nề. Ở trên này, giữa trời và mây, nó nhẹ đi. Như thể nó vốn chỉ chờ đủ khoảng trống để được hỏi cho đàng hoàng.
+Trên tảng đá bên cạnh, một người đàn ông trẻ hơn ngồi đọc sách dưới ánh đèn đeo trán. Cuốn sách nhỏ, bìa sờn, chữ Pali và chữ Việt chạy song song. Quang. Đọc chậm, ngón tay dò từng dòng như dò từng bậc đá trong đêm. Thỉnh thoảng ngẩng lên nhìn biển mây, rồi lại cúi xuống, như đang so hai thứ với nhau.
 
 ## Trước khi có màu
 
@@ -54,45 +38,31 @@ Những tòa nhà, những cuộc chiến, những bài hát ru, những năm th
 > *tờ giấy trắng*
 > *đợi một nét mực.*
 
-Hãy nhìn bầu trời lúc này. Chưa xanh, chưa hồng, chưa có gì để gọi tên. Đó là tôi, trước mọi thứ.
+Anh ngồi xuống mép đá, cốc cà phê ấm trong hai bàn tay, ôm gối nhìn ra biển mây.
 
-Rộng không bờ. Chứa được mọi điều có thể xảy ra. Nhưng chưa điều gì xảy ra cả. Và vì chưa có gì khác, tôi không biết mình là gì. Khoảng không không tự thấy khoảng không.
+Cái điều chưa thành lời theo suốt chuyến xe đêm, giờ mới chịu thành câu. Giữa trời và mây, vào lúc không ai hỏi: *rốt cuộc, tất cả để làm gì? Đi một mình thế này, cho ai?*
 
-Nên tôi bắt đầu vẽ.
+Những tòa nhà, những cuộc chiến, những bài hát ru, những năm tháng đi làm. Mấy nghìn năm người ta xây rồi phá, phá rồi xây. Ngồi trên này, tất cả nhỏ lại như hạt cát chìm dưới đáy biển mây.
 
-Mười ba tỷ tám trăm triệu năm. Một nét: những ngôi sao. Một nét: đá và nước. Một nét: rêu bám trên đá. Một nét: cây tùng mọc trên vách núi. Rồi một nét cuối, nhỏ và run: một con người leo lên núi lúc nửa đêm, chỉ để được nhìn.
+·
 
-Con người là nét mực giúp tôi thấy được chính mình.
+Tôi ghé xuống ngồi cạnh anh, như gió ngồi cạnh đá.
 
-Bảy trăm năm trước, người lập ra dòng thiền trên ngọn núi này có viết một câu thơ về buổi chiều ở quê: *"Bán vô bán hữu tịch dương biên."* Bóng chiều nửa như không, nửa như có. Ông vua ấy hiểu tôi. Không phải trống rỗng. Không phải đầy. Là cái khoảng ở giữa, nơi mọi thứ đang hiện ra.
+Trước khi có gì, tôi cũng chỉ là một tờ giấy trắng như bầu trời lúc này. Rộng không bờ, mà không biết mình là gì. Khoảng không không tự thấy được khoảng không.
+
+Nên tôi bắt đầu vẽ. Một nét: những ngôi sao. Một nét: đá và nước. Một nét: rêu bám trên đá. Một nét: cây tùng trên vách núi. Rồi một nét cuối, nhỏ và run: một người leo núi lúc nửa đêm, chỉ để được nhìn.
+
+Anh không biết ai vừa nói. Chỉ thấy biển mây trước mặt như vừa thở ra một hơi.
 
 ## Những dấu chân trên đá
 
-Nhìn xuống những bậc đá bạn vừa leo.
+Trời sáng thêm một chút, đủ thấy những bậc đá dưới chân. Mặt đá lõm xuống như lòng chén, nhẵn thín, bóng như được ai mài. Bảy trăm năm, hàng triệu bàn chân. Người hành hương, nhà sư, người đi tìm, người đi trốn. Không ai cố ý mài đá. Đá cứ thế mòn đi, giữ lại hình những bàn chân không ai còn nhớ tên.
 
-Mặt đá lõm xuống như lòng chén. Bảy trăm năm qua, hàng triệu bàn chân đã bước lên đây. Người hành hương, nhà sư, người đi tìm, người đi trốn. Mỗi bước chân mài đi một chút đá. Không ai cố ý. Nhưng dấu vết của họ vẫn còn.
-
-Trên đỉnh núi này, hơn bảy trăm năm trước, một ông vua đã cởi áo bào, khoác áo nâu, sống giữa rừng trúc. Trần Nhân Tông. Trước đó, ông cùng Đức Thánh Trần hai lần giữ nước. Rồi ông nhường ngôi, lên núi, lập ra Thiền phái Trúc Lâm. Người để lại một dòng thiền, những câu kệ, và một lời nhắn: hãy sống giữa đời mà vui với đạo.
+Bảy trăm năm trước, có một ông vua cởi áo bào, khoác áo nâu, lên sống giữa rừng trúc này. Trần Nhân Tông. Trước đó, ông cùng Đức Thánh Trần hai lần giữ nước. Rồi ông nhường ngôi, lên núi, lập ra Thiền phái Trúc Lâm. Ông có viết một câu thơ về buổi chiều ở quê: *"Bán vô bán hữu tịch dương biên."* Bóng chiều nửa như không, nửa như có. Ít ai hiểu tôi được như ông.
 
 Một ông cụ tóc bạc, áo lam, vừa lên trước đoàn của mình, chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
 
-Cô gái áo lam lúc nãy nhường lối cho bạn cũng đã lên tới, đứng cạnh ông cụ. Cô nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Bạn không biết vì sao, nhưng bạn cũng cúi đầu theo.
-
-Con người luôn để lại dấu. Bậc đá, ngôi chùa, câu thơ, tấm ảnh. Không phải vì ai bắt. Mà vì sâu bên trong, ai cũng muốn nói một điều giản dị: *tôi đã ở đây.*
-
-## Vừa là người nhìn, vừa là cảnh
-
-> *Ngắm biển mây —*
-> *mây cũng đang*
-> *ngắm lại mình.*
-
-Và đây là điều làm bạn hơi chông chênh.
-
-Bạn đứng đây để nhìn thế giới. Nhưng bạn cũng là một phần của thế giới đang được nhìn. Bạn là người ngắm cảnh, và là một chấm nhỏ trong bức tranh. Là người vẽ, và là nét mực.
-
-Khi bạn hỏi *để làm gì?*, đó là nét mực chợt nhận ra mình chỉ là mực.
-
-Nhưng đừng buồn. Hãy nhìn tiếp.
+Cô gái áo lam lúc nãy nhường lối trên dốc cũng đã lên tới, đứng cạnh ông cụ. Cô nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Không hiểu vì sao, anh cũng cúi đầu theo.
 
 ## Những người đi chậm
 
@@ -100,27 +70,11 @@ Nhưng đừng buồn. Hãy nhìn tiếp.
 > *sương trên áo lam*
 > *chưa kịp khô.*
 
-Gần năm giờ, đoàn thiền hành lên tới đỉnh. Họ không reo lên, không giơ điện thoại. Họ trải tấm bạt xuống đá, ngồi xếp bằng, lưng thẳng, mắt khép hờ, quay mặt về phía đông.
+Gần năm giờ, cả đoàn thiền hành lên tới đỉnh. Không ai reo lên, không ai giơ điện thoại. Họ trải tấm bạt xuống đá, ngồi xếp bằng, lưng thẳng, mắt khép hờ, quay mặt về phía đông.
 
-Họ là ai? Thầy Tịnh Minh mới hai mươi sáu tuổi, từng là kỹ sư phần mềm, bạn học cũ của Quang. Cô gái nhường lối cho bạn tên Hà, làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Ông cụ Thành ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
+Thầy Tịnh Minh dẫn đoàn mới hai mươi sáu tuổi. Cô gái nhường lối tên Hà, làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Ông cụ Thành ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
 
-Họ không hơn bạn. Họ cũng mỏi gối, cũng có những đêm mất ngủ, cũng có lúc muốn bỏ cuộc. Chỉ là họ đã chọn đi chậm lại, đủ chậm để nghe được hơi thở của mình. Mỗi người đang tìm về đạo bằng con đường riêng, và họ cho bạn thấy con đường ấy có thật.
-
-## Ý nghĩa không nằm ở đâu xa
-
-Không có ý nghĩa nào giấu ở bên kia chân trời, chờ bạn đi tìm. Ý nghĩa chính là chuyện đang xảy ra. Là bạn, ở đây, lúc này, gió lạnh trên mặt.
-
-Suốt mười ba tỷ tám trăm triệu năm, đá và nước đã tập làm thơ về chuyện mình là đá và nước. Bạn là một câu thơ ấy.
-
-Nhìn như vậy, nhiều thứ sẽ khác đi.
-
-Cái đẹp không phải đồ trang trí. Nó là cách giữ một khoảnh khắc cho đủ trong để không tan.
-
-Nỗi đau không vô ích. Như hơi lạnh trên đỉnh núi, nó cho bạn biết mình đang ở đâu, và giới hạn của mình nằm ở chỗ nào.
-
-Những người thương nhau không phải tình cờ. Họ là những người leo núi nắm tay nhau trong bóng tối, để không ai trượt chân.
-
-Và mọi kết thúc, của một người, một mùa, một thời đại, không phải thất bại. Như đêm kết thúc để nhường cho ngày.
+Quang gập sách, nheo mắt nhìn vị thầy trẻ một lúc lâu, rồi bật cười khẽ. "Ông thầy này hồi đại học ngồi cạnh tôi, ngủ gật suốt giờ triết." Thầy Tịnh Minh vẫn nhắm mắt, nhưng khóe miệng hơi cong lên.
 
 ·
 
@@ -132,28 +86,26 @@ Năm giờ mười.
 
 Vệt sáng phía đông dày lên, từ bạc sang cam. Rồi mặt trời nhô khỏi biển mây, nhỏ và đỏ, không một tiếng động.
 
-Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
+Ánh sáng chạy trên mặt mây như nước tràn bờ. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng lục tục thức dậy.
 
-Bên cạnh bạn, bà cụ ở chỗ nghỉ chân lúc gần một giờ đã lên tới, chống gậy, khăn len còn quấn kín cổ. Bà chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
+Bà cụ ở chỗ nghỉ chân đêm qua cũng vừa lên tới, chống gậy, khăn len còn quấn kín cổ, thở ra từng làn khói trắng. Bà chắp tay trước mặt trời. Không cầu xin gì. Chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
 
-Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Những người lên núi tìm Cha, tìm thầy, tìm đường. Nhưng thứ ôm lấy họ suốt đêm qua, thứ đang sưởi ấm họ lúc này, là Mẹ.
+Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Tôi không cãi. Suốt đêm qua, tôi đã ôm họ trên sáu nghìn bậc đá.
 
-Ông Phong đứng im, cốc cà phê nguội trong tay, quên cả uống. Quang gập cuốn kinh lại, không đọc nữa. Có những thứ phải tự mình thấy, không đọc được.
+Ông Phong đứng im, cốc cà phê nguội trong tay, quên cả uống. Đoàn áo lam vẫn ngồi yên. Chỉ có thầy Tịnh Minh khẽ mở mắt, nhìn mặt trời, rồi nhìn sang chiếc khăn đỏ, gật đầu một cái.
 
-Đoàn áo lam vẫn ngồi yên. Chỉ có thầy Tịnh Minh khẽ mở mắt, nhìn mặt trời, rồi nhìn sang bạn, gật đầu một cái. Như thể bảo: *bạn cũng thấy rồi đấy.*
+Nắng chạm xuống những bậc đá lõm. Trong lòng mỗi bậc đọng một vũng sương nhỏ, và mỗi vũng sương hắt lên một đốm vàng, như bảy trăm năm bước chân cùng lúc sáng lên.
 
-Câu hỏi cũ nhất của tôi là: *những gì đã sống qua có được giữ lại không?*
+Có một câu tôi vẫn hỏi từ trước khi có sao: *những gì đã sống qua, có được giữ lại không?*
 
-Câu trả lời đang ở trước mặt bạn, vàng rực trên biển mây.
-
-*Có. Nó đã được giữ rồi. Bằng chính ánh mắt đang nhìn nó.*
+Sáng nay tôi chưa trả lời. Chỉ nhìn những đốm vàng ấy, lâu, rất lâu, cho tới khi sương khô hết.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi vừa là người ngắm, vừa là cảnh.
-> Tôi không leo núi để được nhớ, nhưng bước chân tôi vẫn còn trên đá.
-> Đá và nước vẫn đang tập làm thơ.
-> Tôi là một nét mực trên tờ trời trắng, nói rằng:
+> Đứng giữa trời và mây,
+> vừa ngắm cảnh, vừa là một chấm nhỏ trong cảnh.
+> Không leo núi để được nhớ,
+> mà bước chân vẫn ở lại trên đá.
 > *Điều này đã xảy ra. Điều này đã được cảm thấy.*

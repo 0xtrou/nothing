@@ -10,119 +10,71 @@
 
 ---
 
-Yên Tử. The summit stands at one thousand and sixty-eight metres.
+Yên Tử. The summit, one thousand and sixty-eight metres. Four in the morning.
 
-At eleven last night you were still sitting in the car, laptop on your knees, sending off the final version of a project nobody pays you for. Then you closed the lid, shut it down completely, and stuffed it into the bottom of your pack. The first time in a very long while.
+The red scarf reaches the top first, the wind hauling it up ahead of the man. Then the topknot wet with dew, the shoulders still heaving, the knees trembling after more than six thousand stone steps.
 
-You have been climbing since midnight. More than six thousand stone steps, through bamboo forest, past pine trees more than seven hundred years old, past chùa Hoa Yên while the mist was still thick as milk. Your flashlight reached only three steps ahead. Behind you, only the sound of your own breathing.
+Beside chùa Đồng, the bronze temple at the very top, the wind comes up from the sea, bitterly cold, smelling of pine resin and wet stone. It isn't light yet.
 
-Near chùa Hoa Yên you overtook a group of people walking very slowly. A dozen or so, in áo lam, the grey-blue robes of lay practitioners, with a single small lamp at the front and not a word between them. A young monk carried the lamp ahead. Each step was one breath: breathe in, lift the foot; breathe out, set it down. They were doing walking meditation. They had been walking since yesterday afternoon.
+My friend stops dead.
 
-You hurried past them, panting. A young woman in the group, probably about your age, leaned aside to let you through and smiled. She wasn't in a hurry. She didn't need to reach the top before anyone.
+Below him there is no mountain, no forest, no way home. Only clouds. A white sea of them reaching to the horizon, as smooth as if someone had just ironed it flat, vast, endless, without a ripple. Here and there a distant peak rises out of it like a black island. In the east, a line of light, thin as the first stroke of ink on handmade paper.
 
-Now you stand beside chùa Đồng, the bronze temple at the very top. The wind comes up from the direction of the sea, bitterly cold, carrying the smell of pine resin and wet stone.
+Last night I was the dark. Now I am that sky: not yet blue, not yet pink, nothing yet to call it by.
 
-It isn't light yet.
+## Coffee on the Summit
 
-Below you there is no mountain, no forest, no way home. Only clouds. A white sea of them reaching to the horizon, as still as if someone had just smoothed it flat. Here and there a distant peak rises out of it like a black island.
+A few steps away, a man of about fifty in a heavy coat, a wool hat pulled down to his eyebrows, is crouched beside a thermos as big as a village water flask. He pours coffee into paper cups and hands them to whoever is near, like a host welcoming guests in his own yard.
 
-In the east, a line of light, thin as the first stroke of ink on handmade paper.
+"Coffee from the Central Highlands. Drink up and wake up. Coming all this way just to stay asleep would be a waste."
 
-A few steps away, a man of about fifty in a heavy coat is crouched beside a thermos. He pours coffee into paper cups and hands them to whoever is standing near. When it's your turn, he holds one out. "Coffee from the Central Highlands. Drink it and wake up. Coming all this way just to stay asleep would be a waste." His name is Phong. Only later do you learn he built a coffee company everyone has had a cup from at least once.
+The coffee is thick and bitter, with a scorched smell like a burning hillside field. Its steam rises in a white wisp and is gone into the wind. His name is Phong. Much later it turns out he built a coffee company everyone has had a cup from at least once. Right now he is just a talkative old man, boasting that this is his eleventh time up here. "The clouds are different every time. Like my wife. Sunshine in the morning, rain by the afternoon." The people nearby burst out laughing, and the laughter blows away too.
 
-On the rock beside him, a younger man is reading by the light of a headlamp. A small book with a worn cover, Pali on one side and Vietnamese on the other. His name is Quang, chief technology officer of an AI company. He came up the mountain to ask a question that nobody down below has time to hear.
+On the rock beside him, a younger man is reading by the light of a headlamp. A small book with a worn cover, Pali and Vietnamese running side by side. Quang. He reads slowly, a finger feeling along each line the way a foot feels for each step in the dark. Now and then he looks up at the sea of clouds, then down again, as if comparing the two.
+
+## Before the Colour
+
+> *Nothing yet —*
+> *a sheet of white paper*
+> *waiting for ink.*
+
+My friend sits down on the edge of the rock, the warm cup in both hands, knees drawn up, looking out at the clouds.
+
+The thing with no words that rode with him all the way on the night bus finally becomes a question, here between sky and cloud, when nobody is asking: *what is all of it for? Walking alone like this, for whom?*
+
+The buildings, the wars, the lullabies, the years of going to work. Thousands of years of building and tearing down, tearing down and building. From up here, all of it shrinks to grains of sand sunk at the bottom of the sea of clouds.
 
 ·
 
-I am Nothingness. I am this sky, before it has any colour.
+I come down and sit beside him, the way wind sits beside stone.
 
-You and I are old friends. You have just never sat still long enough to hear me.
+Before there was anything, I was only a sheet of white paper, like the sky right now. Boundless, and with no idea what I was. Emptiness cannot see emptiness.
 
-You climbed all night to get here. Sit down. I want to answer the question you have carried up six thousand stone steps.
+So I began to paint. One stroke: the stars. One stroke: stone and water. One stroke: moss on the stone. One stroke: a pine on a cliff. And a last stroke, small and shaking: someone climbing a mountain at midnight, just to be able to look.
 
-## The Question
-
-Down there, in the city, you ask it on the nights you can't sleep, when the screen is the only thing still lit:
-
-*What is it all for, in the end? Working alone like this, for whom?*
-
-The buildings, the wars, the lullabies, the years of going to work. For thousands of years people have built and torn down, torn down and built again.
-
-Down there, the question feels heavy. Up here, between sky and cloud, it gets lighter. As if it had only been waiting for enough open space to be asked properly.
-
-## Before There Was Colour
-
-> *Nothing yet —*
-> *a blank white page*
-> *waiting for a stroke of ink.*
-
-Look at the sky right now. Not blue, not pink, nothing you could name. That is me, before everything.
-
-Boundless. Able to hold anything that might ever happen. But nothing has happened yet. And because there is nothing else, I don't know what I am. Empty space cannot see empty space.
-
-So I began to paint.
-
-Thirteen point eight billion years. One stroke: the stars. One stroke: stone and water. One stroke: moss on the stone. One stroke: a pine growing out of a cliff. And then one last stroke, small and trembling: a human being climbing a mountain at midnight, just to be able to look.
-
-People are the stroke of ink that lets me see myself.
-
-Seven hundred years ago, the man who founded the line of Zen on this mountain wrote a line of poetry about evening in the countryside: *"Bán vô bán hữu tịch dương biên."* Roughly: at the edge of the setting sun, half nothing, half something. That king understood me. Not empty. Not full. The space in between, where everything is coming into view.
+He doesn't know who spoke. Only that the sea of clouds in front of him seems to have breathed out.
 
 ## Footprints in the Stone
 
-Look down at the steps you just climbed.
+The light grows a little, enough to see the steps underfoot. Each stone is hollowed like the inside of a bowl, smooth and polished as if someone had ground it. Seven hundred years, millions of feet. Pilgrims, monks, people searching, people running away. No one meant to wear the stone down. It simply wore away, keeping the shape of feet whose names no one remembers.
 
-The stone is worn hollow, like the inside of a bowl. For seven hundred years, millions of feet have climbed here. Pilgrims, monks, people searching, people running away. Each step wore away a little stone. No one meant to. But their traces are still here.
+Seven hundred years ago, a king took off his robes of state, put on brown cloth and came to live in the bamboo forest on this mountain. Trần Nhân Tông. Before that, he and Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, had twice held the country against invaders. Then he gave up the throne, climbed the mountain and founded the Trúc Lâm school of Zen. He once wrote a line about evening in the countryside: *"Bán vô bán hữu tịch dương biên."* At the edge of the setting sun, half nothing, half something. Few people have understood me as well as he did.
 
-On this summit, more than seven hundred years ago, a king took off his royal robes, put on the brown robe of a monk, and lived in the bamboo forest. Trần Nhân Tông. Before that, together with Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, he had twice defended the country. Then he gave up the throne, climbed the mountain, and founded the Trúc Lâm school of Zen, the Bamboo Forest school. He left behind a line of teaching, his verses, and a message: live in the middle of the world, and find joy in the Way.
+An old man with white hair, in áo lam, the grey-blue robes of lay practitioners, has come up ahead of his group. He points to a far silver gleam in the south-east, where the clouds are thinning. "That way is Bạch Đằng. Đức Thánh Trần drove stakes into the river there and waited for the tide to go out." One man went up the mountain, one held the river. The same age, the same land.
 
-A white-haired old man in grey-blue robes, who has climbed ahead of his group, points toward a far silver gleam to the southeast, where the clouds are starting to thin. "That way is Bạch Đằng. Đức Thánh Trần planted stakes in the river and waited for the tide to go out." One man climbed the mountain, one held the river. The same age, the same land.
-
-The young woman who let you pass has come up too, and stands beside him. She adds, quietly, "And this forest belongs to the Mother. My grandmother back home says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go into the woods." She bows her head to the dark forest below. You don't know why, but you bow too.
-
-People always leave a mark. A stone step, a temple, a poem, a photograph. Not because anyone makes them. But because deep down, everyone wants to say something very simple: *I was here.*
-
-## Both the One Who Sees and the View
-
-> *Watching the clouds —*
-> *the clouds, too,*
-> *are watching me.*
-
-And here is the part that makes you a little dizzy.
-
-You are standing here to look at the world. But you are also part of the world being looked at. You are the one taking in the view, and a small dot in the painting. The painter, and the ink.
-
-When you ask *what is it for?*, that is the stroke of ink suddenly noticing it is only ink.
-
-But don't be sad. Keep looking.
+The young woman in áo lam who stepped aside for him on the slope has arrived too, and stands beside the old man. She adds, quietly: "And this forest belongs to the Mother. My grandmother says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go in." She bows to the dark forest below. Without knowing why, he bows too.
 
 ## The Slow Walkers
 
 > *One step, one breath —*
-> *dew on the grey-blue robes*
+> *the dew on grey-blue robes*
 > *not yet dry.*
 
-Close to five, the walking group reaches the summit. They don't cheer. They don't raise their phones. They spread a tarp on the stone and sit cross-legged, backs straight, eyes half closed, facing east.
+Close to five, the whole walking group reaches the summit. No one cheers, no one raises a phone. They spread a tarp on the stone and sit cross-legged, backs straight, eyes half closed, facing east.
 
-Who are they? Brother Tịnh Minh is only twenty-six, a former software engineer, an old classmate of Quang's. The young woman who let you pass is Hà, an accountant in Hà Nội, who takes one weekend off every month to come up here. Old Mr. Thành is past seventy; he comes every year, and this year he is a little slower than last.
+The young monk leading them, Tịnh Minh, is only twenty-six. The woman who stepped aside is called Hà; she keeps accounts for a firm in Hà Nội and takes one weekend off every month to come up here. Old Mr. Thành is past seventy, comes every year, and this year is a little slower than last.
 
-They are no better than you. Their knees ache too. They have sleepless nights too, and times they want to give up. They have simply chosen to walk more slowly, slowly enough to hear their own breath. Each of them is finding the way by a road of their own, and they show you that the road is real.
-
-## The Meaning Is Not Far Away
-
-There is no meaning hidden beyond the horizon, waiting for you to go and find it. The meaning is what is happening. It is you, here, now, the cold wind on your face.
-
-For thirteen point eight billion years, stone and water have been learning to write poems about being stone and water. You are one of those poems.
-
-Seen this way, many things change.
-
-Beauty is not decoration. It is a way of holding a moment clear enough that it doesn't dissolve.
-
-Pain is not useless. Like the cold on a summit, it tells you where you are, and where your limits lie.
-
-People who love each other are not an accident. They are climbers holding hands in the dark, so that no one slips.
-
-And every ending, of a person, a season, an age, is not a failure. It is like night ending to make room for day.
+Quang closes his book, squints at the young monk for a long moment, then laughs under his breath. "That monk sat next to me at university. Slept through every philosophy class." Tịnh Minh's eyes stay closed, but the corner of his mouth lifts.
 
 ·
 
@@ -132,30 +84,28 @@ And every ending, of a person, a season, an age, is not a failure. It is like ni
 
 Ten past five.
 
-The line of light in the east thickens, from silver to orange. Then the sun rises out of the sea of clouds, small and red, without a sound.
+The light in the east thickens, silver turning to orange. Then the sun lifts out of the sea of clouds, small and red, without a sound.
 
-Light runs across the clouds like spilling water. The black peaks suddenly have colour. Down in the valley a bird starts to sing, then a second, then the whole forest wakes.
+Light runs across the clouds like water over a bank. The black peaks suddenly have colour. Down in the valley one bird starts to sing, then a second, then the whole forest stirs awake.
 
-Beside you, an old woman with a walking stick, who has been climbing since yesterday, puts her palms together before the sun. She asks for nothing. She just stands there, squinting, smiling, and says softly, as if to family: "Good morning, Mother."
+The old woman from the resting place last night has just arrived, leaning on her stick, her wool shawl still wrapped tight around her neck, each breath a white puff. She puts her palms together before the sun. She asks for nothing. She only stands there, squinting, smiling, and says softly, the way one speaks to family: "Good morning, Mother."
 
-People long ago called the sky a Mother. Mẫu Thượng Thiên, the Mother of the Sky, of clouds and rain and light. People climb mountains looking for a father, a teacher, a road. But what held them all through the night, what is warming them now, is the Mother.
+People of old called the sky Mother. Mẫu Thượng Thiên, the Mother of the Sky, of cloud, rain and light. I don't argue. All last night I held them, up six thousand stone steps.
 
-Mr. Phong stands motionless, the coffee cooling in his hand, forgetting to drink. Quang closes his book and stops reading. Some things you have to see for yourself; they can't be read.
+Mr. Phong stands still, the coffee gone cold in his hand, forgetting to drink it. The group in áo lam sits on, unmoving. Only Tịnh Minh opens his eyes a little, looks at the sun, then over at the red scarf, and gives a single nod.
 
-The group in grey-blue robes sits on in stillness. Only Brother Tịnh Minh opens his eyes, looks at the sun, then looks at you and nods once. As if to say: *you've seen it too.*
+The sunlight reaches down into the hollowed steps. In each one a small pool of dew has gathered, and each pool throws back a spot of gold, as if seven hundred years of footsteps had lit up at once.
 
-My oldest question is: *is what has been lived kept?*
+There is a question I have been asking since before there were stars: *is what has been lived kept, somewhere?*
 
-The answer is right in front of you, gold across the sea of clouds.
-
-*Yes. It is already kept. By the very eyes that are looking at it.*
+This morning I don't answer it. I only watch those spots of gold, a long, long time, until the dew has dried.
 
 ---
 
 *Recitation:*
 
-> I am both the one who looks and the view.
-> I did not climb to be remembered, yet my footsteps stay in the stone.
-> Stone and water are still learning to write poems.
-> I am a stroke of ink on the white page of the sky, saying:
+> Standing between sky and cloud,
+> looking at the view, and a small dot inside it.
+> Not climbing to be remembered,
+> and still the footsteps stay on the stone.
 > *This happened. This was felt.*
