@@ -56,6 +56,8 @@ Each one has a small notch cut across it, stopped with a fist of mud or a stone.
 
 That is the secret of the terraces: banks firm enough to hold, open enough to give.
 
+I have seen every kind of field.
+
 A field with no bank: water passes through and never stays. No harvest ever comes.
 
 A field with a weak bank: it holds in a calm year, and in a hard rain it breaks and drags the field below down with it.

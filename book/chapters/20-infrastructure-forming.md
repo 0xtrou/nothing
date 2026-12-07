@@ -116,9 +116,9 @@ But remember what last summer's boat taught. The firmness belongs to the line. T
 
 Two nights later, the storm comes. Not a big one, but the waves rise higher than any day before and pound the cliff all night like a drum. The boats lie side by side in the cove. Every house keeps a lamp lit. Nobody sleeps.
 
-In the morning the sky is washed clean, blue as porcelain glaze. The cliff is still there, dark with wet, a few new streaks of salt on its face. On top, the incense at Đức Thánh Trần's temple is rising again. The new stretch of wall, its stones paler than the old, is whole. A child runs along the top of it with arms spread like a plane, all the way to the foot of the cliff and back.
+In the morning the sky is washed clean, blue as porcelain glaze. The sea is still cloudy, but breathing slowly again. The cliff is still there, dark with wet, a few new streaks of salt on its face. On top, the incense at Đức Thánh Trần's temple is rising again. The new stretch of wall, its stones paler than the old, is whole. A child runs along the top of it with arms spread like a plane, all the way to the foot of the cliff and back.
 
-Mr. Phong stands watching, a few fingers bandaged. He says nothing about his company. He says only: "This village has a good wall."
+Mr. Phong stands watching, bandages on both hands. He says nothing about his company. He says only: "This village has a good wall."
 
 What is built right in calm weather stands when the weather is no longer calm.
 
