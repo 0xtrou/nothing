@@ -46,7 +46,7 @@ Chương này nói về khoảng nước ấy.
 
 Bà cụ thắp hương xong, ngồi xuống bậc miếu, nhìn ra chỗ hai bố con.
 
-Sáu mươi năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Giờ con trai bà dạy cháu bà. Biển vẫn thế. Câu dặn vẫn thế: *"Đừng chống lại sóng. Cứ để nó nâng con lên."*
+Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Giờ con trai bà dạy cháu bà. Biển vẫn thế. Câu dặn vẫn thế: *"Đừng chống lại sóng. Cứ để nó nâng con lên."*
 
 Bà kể với bạn, lúc bạn ngồi xuống cạnh bậc miếu: "Làng này thờ cả Mẫu cả Cha. Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha là Đức Thánh Trần. Ngày xưa Ngài thắng giặc trên sông Bạch Đằng vì hiểu nước: biết lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế," bà nói. "Không thắng được biển. Chỉ hiểu được biển thôi."
 
@@ -70,7 +70,7 @@ Họ là tấm lưới của người đánh cá giăng bên dưới. Không ph�
 
 Nhìn dọc bãi biển.
 
-Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện bão năm nào. Ông Phong. Tuần trước ông còn ở Yên Tử, tuần này ông về biển. Ông không nói chuyện làm ăn. Ông chỉ hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
+Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện bão năm nào. Ông Phong. Mùa xuân ông còn ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển. Ông không nói chuyện làm ăn. Ông chỉ hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
 
 Mấy chú ngư dân vừa về bến, đang kéo lưới, một chú hét: "Giỏi quá con ơi!" Thằng bé lớn hơn nhà bên đang chèo thử chiếc thuyền thúng, xoay vòng vòng, cả bãi cười. Con bé sáu tuổi nhìn nó như nhìn một người hùng.
 

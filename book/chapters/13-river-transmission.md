@@ -46,7 +46,7 @@ This chapter is about that water.
 
 When the incense is lit, the old woman sits down on the shrine step and watches the father and child.
 
-Sixty years ago she taught her own son to swim on this same beach. Her husband taught her to read the waves: long swells mean calm weather, short crowded ones mean wind is coming. Now her son is teaching her granddaughter. The sea is the same, and so is the advice: *"Don't fight the wave. Let it lift you."*
+Thirty-five years ago she taught her own son to swim on this same beach. Her husband taught her to read the waves: long swells mean calm weather, short crowded ones mean wind is coming. Now her son is teaching her granddaughter. The sea is the same, and so is the advice: *"Don't fight the wave. Let it lift you."*
 
 When you sit down beside the step, she tells you: "This village worships both the Mother and the Father. In the third month we remember the Mother, in the eighth month the Father." The Father is Đức Thánh Trần. Long ago he defeated the invaders on the Bạch Đằng River because he understood water: when the tide would come in, when it would go out. "Fishermen are the same," she says. "You can't beat the sea. You can only understand it."
 
@@ -70,7 +70,7 @@ They are the fisherman's net spread underneath. Not a cage.
 
 Look along the beach.
 
-At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of some year long ago. Mr. Phong. Last week he was at Yên Tử; this week he has come to the sea. He doesn't talk business. He only asks: "Back then, how did you teach your children to go to sea?"
+At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of some year long ago. Mr. Phong. In spring he was at Yên Tử, in early summer up in the northwest forests; now he has come to the sea. He doesn't talk business. He only asks: "Back then, how did you teach your children to go to sea?"
 
 A fisherman hauling his net shouts: "Well done, little one!" The bigger boy from next door is spinning in circles in a basket boat, and the whole beach laughs. The six-year-old watches him like a hero.
 
