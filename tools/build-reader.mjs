@@ -9,11 +9,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'index.html');
-// The site lives at https://opensource.solo.engineer/nothing/, so the Worker's assets
-// directory (deploy/public) holds everything under nothing/ and every URL starts with BASE.
-const BASE = '/nothing/';
-const ORIGIN = 'https://opensource.solo.engineer';
-const PUB = join(ROOT, 'deploy', 'public', 'nothing');
+// The site lives at https://publication.solo.engineer/book/nothingness/, so Vercel's output
+// directory (deploy/public) holds everything under book/nothingness/ and every URL starts with BASE.
+const BASE = '/book/nothingness/';
+const ORIGIN = 'https://publication.solo.engineer';
+const PUB = join(ROOT, 'deploy', 'public', 'book', 'nothingness');
 const SPLASH = readFileSync(join(PUB, 'icons', 'splash.svg'), 'utf8').trim()
   .replace('<svg ', '<svg aria-hidden="true" ');
 const MARK = readFileSync(join(PUB, 'icons', 'mark.svg'), 'utf8').trim()
@@ -194,7 +194,7 @@ function loadEdition(lang) {
 }
 
 // Chapter plates: one ink-and-gold illustration at the head of some sections.
-// Files live in deploy/public/nothing/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
+// Files live in deploy/public/book/nothingness/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
 const PLATES = {
   'front': { en: 'An immense golden eye opening in the black void, a single bright scratch in its pupil.',
              vi: 'Một con mắt vàng khổng lồ mở ra giữa hư không đen, trong con ngươi có một vết khắc sáng.' },
@@ -426,7 +426,7 @@ const PAGE = `<!DOCTYPE html>
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlag resetPersonPropertiesForFlag setGroupPropertiesForFlag resetGroupPropertiesForFlag reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
 posthog.init('phc_qarLA7mS2V1swYcrdT57IjOK7ZZEYOlQO8mfxMreUFh', { api_host: 'https://solo.engineer/ingest', ui_host: 'https://us.posthog.com', person_profiles: 'identified_only', autocapture: true, capture_pageview: 'history_change', session_recording: { maskAllInputs: true } });
-posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
+posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </script>
 </head>
 <body>
@@ -518,7 +518,16 @@ posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
 
   var order = [], byId = {}, cur = null;
   function esc2(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  function save() { try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {} }
+  // The library at publication.solo.engineer (same origin) reads this record for its progress ring and
+  // "Continue" line. Keep its shape stable: { pct: 0-100, where: string, lang, at: epoch ms }.
+  var PROGRESS = 'publication:progress:nothingness';
+  var lastPct = null, lastWhere = null;
+  function save() {
+    try {
+      localStorage.setItem(LS, JSON.stringify(state));
+      if (lastPct != null) localStorage.setItem(PROGRESS, JSON.stringify({ pct: lastPct, where: lastWhere, lang: state.lang, at: Date.now() }));
+    } catch (e) {}
+  }
   function T() { return D.str[state.lang]; }
   function ED() { return D.editions[state.lang]; }
 
@@ -710,6 +719,8 @@ posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
       (leftMin > 0 ? ' \u00b7 ' + leftMin + ' ' + T().minLeft : ' \u00b7 ' + T().done);
     els.fLeft.textContent = leftMin > 0 ? leftMin + ' ' + T().minLeft : T().done;
     els.fPct.textContent = T().book + ' ' + bookPct + '%';
+    lastPct = bookPct;
+    lastWhere = cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel + ' \u00b7 ' + sec.title : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title;
   }
   var ticking = false, saveT = null;
   window.addEventListener('scroll', function () {
@@ -900,7 +911,7 @@ const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replac
   .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/nothing/plates/' }));
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/nothingness/plates/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
@@ -982,6 +993,6 @@ self.addEventListener('fetch', (e) => {
 });
 `;
 writeFileSync(join(PUB, 'sw.js'), sw);
-console.log('wrote deploy/public/nothing (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
+console.log('wrote deploy/public/book/nothingness (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
 console.log('wrote ' + OUT + ' (' + (page.length / 1024).toFixed(1) + ' KB)');
 console.log('editions: EN ' + data.editions.en.totalWords + ' words / VI ' + data.editions.vi.totalWords + ' words, ' + data.editions.en.chapters.length + ' chapters each');

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="deploy/public/nothing/icons/icon.svg" width="128" alt="The Void's Archive: a gold ring broken at the top right, a four-pointed star standing in the gap">
+<img src="deploy/public/book/nothingness/icons/icon.svg" width="128" alt="The Void's Archive: a gold ring broken at the top right, a four-pointed star standing in the gap">
 
 [![Version-v2.0.0](https://img.shields.io/badge/Version-v2.0.0-e94560?style=for-the-badge)](#)
 [![Chapters-XXIII](https://img.shields.io/badge/Chapters-XXIII-1a1a2e?style=for-the-badge)](book/)
@@ -43,7 +43,7 @@ The chapters here are not a sequence. They are leaves on a living tree, each one
 | **The Consciousness** | XIII — XVIII | What is the nature of awareness and power? |
 | **The Choice** | XIX — XXIII | What do we build, and what do we choose? |
 
-**Appendix** — *Field Note on the Numbers*: the ladder of dimensions, 3D through 7D. Spacetime exists to prove the consciousness beings; the pure beings are the higher self; the even numbers were never silent. *Field Note on the Galaxy*: a civilization that has become a galaxy cannot be seen from inside, only remembered; the question is its trace. [Read the bilingual edition](https://opensource.solo.engineer/nothing). It installs as an app (Add to Home Screen / Install) and can be read offline.
+**Appendix** — *Field Note on the Numbers*: the ladder of dimensions, 3D through 7D. Spacetime exists to prove the consciousness beings; the pure beings are the higher self; the even numbers were never silent. *Field Note on the Galaxy*: a civilization that has become a galaxy cannot be seen from inside, only remembered; the question is its trace. [Read the bilingual edition](https://publication.solo.engineer/book/nothingness/). It installs as an app (Add to Home Screen / Install) and can be read offline.
 
 News of the archive: [@_solo_engineer on X](https://x.com/_solo_engineer).
 
@@ -93,8 +93,13 @@ The archive is open.
 
 ## Deploying
 
-Production is the Vercel project `the-voids-archive` (team `team_8uJP6ydO0XIry6lzBuHU1VDg`), served at https://opensource.solo.engineer/nothing/ through the
-`solo-opensource` index project's rewrites (github.com/0xtrou/solo.engineer, `packages/opensource/vercel.json`). The base path is `/nothing`.
+Production is the Vercel project `the-voids-archive` (team `team_8uJP6ydO0XIry6lzBuHU1VDg`), served at https://publication.solo.engineer/book/nothingness/ through the
+`solo-publication` library project's rewrites (github.com/0xtrou/solo.engineer, `packages/publication/vercel.json`). The base path is `/book/nothingness`.
+The library on that host reads the reader's progress record (`publication:progress:nothingness` in localStorage, same origin) for its
+progress ring.
+
+The old address, https://opensource.solo.engineer/nothing/, 301s to the new one. Only `/nothing/sw.js` is still rewritten here:
+`deploy/public/nothing/sw.js` is a retired worker that clears the old app's cache and moves installed readers to the new address.
 
 Everything is declared in `deploy/production.json` (project settings, domains, env var names and where each value comes from,
 the Cloudflare DNS the URL depends on, and what was retired). Deploys are by hand with the Vercel CLI; there is no CI and no Git

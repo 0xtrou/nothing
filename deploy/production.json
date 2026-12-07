@@ -1,9 +1,9 @@
 {
   "$comment": "Every resource this repo owns. Applied by scripts/deploy.mjs, diffed live by `check`. Ids are not secrets; no secret values live here. Deploys are manual (Vercel CLI), the Git link is disconnected.",
   "public_urls": [
-    "https://opensource.solo.engineer/nothing/"
+    "https://publication.solo.engineer/book/nothingness/"
   ],
-  "base_path": "/nothing",
+  "base_path": "/book/nothingness",
   "vercel": {
     "team_id": "team_8uJP6ydO0XIry6lzBuHU1VDg",
     "token_env": "VERCEL_API_KEY",
@@ -19,7 +19,7 @@
     "domains": [
       "the-voids-archive.vercel.app"
     ],
-    "domains_note": "Only the project's own vercel.app alias. The public URL is reached through the solo-opensource index project's rewrites (github.com/0xtrou/solo.engineer packages/opensource/vercel.json). No custom domain belongs here; the old legacy hostname was dropped (no redirect).",
+    "domains_note": "Only the project's own vercel.app alias. The public URL is reached through the solo-publication library project's rewrites (github.com/0xtrou/solo.engineer packages/publication/vercel.json). The old URL opensource.solo.engineer/nothing/ is a 301 there (packages/opensource/vercel.json), except /nothing/sw.js, still rewritten here to the retired service worker at deploy/public/nothing/sw.js. No custom domain belongs here.",
     "env": [],
     "git_link": "disconnected"
   },
@@ -30,10 +30,10 @@
         "zone": "solo.engineer",
         "zone_id": "04c8962c262cd2ceece2fea6271d8c69",
         "type": "CNAME",
-        "name": "opensource.solo.engineer",
+        "name": "publication.solo.engineer",
         "content": "cname.vercel-dns.com",
         "proxied": true,
-        "$comment": "Host of the public URL. Owned by github.com/0xtrou/solo.engineer (project solo-opensource), which rewrites /nothing to this project."
+        "$comment": "Host of the public URL. Owned by github.com/0xtrou/solo.engineer (project solo-publication), which rewrites /book/nothingness to this project."
       }
     ]
   },
@@ -54,6 +54,12 @@
       "deploy/wrangler.json",
       "deploy/src/worker.js",
       "deploy/migrations/0001_stats.sql"
-    ]
+    ],
+    "moved": {
+      "date": "2026-12-07",
+      "from": "https://opensource.solo.engineer/nothing/",
+      "to": "https://publication.solo.engineer/book/nothingness/",
+      "comment": "301 kept by solo-opensource; /nothing/sw.js stays served for installed readers."
+    }
   }
 }
