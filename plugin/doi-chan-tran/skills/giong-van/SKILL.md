@@ -44,7 +44,7 @@ Cuốn sách là một hành trình, do Hư Không kể về "anh bạn của t�
 ## 3. Tránh sa đà vào kỹ thuật
 
 - Thành phố, điện thoại, công việc chỉ là **nơi anh vừa rời đi** hoặc **sẽ quay về**: một hai câu, lời thường ("chiếc điện thoại đã tắt", "chuyến xe đêm"). Anh không có nghề trong sách. Không thuật ngữ, không tên công cụ.
-- Nhân vật làm nghề kỹ thuật (Quang, thầy Tịnh Minh) hiện ra qua cử chỉ, không qua chuyện nghề.
+- Không nhân vật nào nói chuyện nghề; Quang, thầy Tịnh Minh hiện ra qua cử chỉ.
 - Không dùng thuật ngữ cũ của sách: Mỏ Neo, tần số, 5D, nghiệp, giao hưởng, tác tử, giao thức, hạ tầng... Đổi thành hình ảnh.
 
 ## 4. Người kể và góc nhìn
@@ -113,3 +113,9 @@ Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người n
 - Hư Không có nói thẳng với anh ở chỗ anh không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
 - Tỷ lệ có khoảng 70% thủy mặc, 30% đời sống không? Có khoảnh khắc ấm, hóm, có hơi người không?
 - Đặt cạnh chương II, có cùng một giọng không?
+
+## 11. Từ dùng
+
+- "Chỗ nghỉ chân", không bao giờ "chiếu nghỉ". Bản Anh: "resting spot".
+- Không giọng rùng rợn, u ám; ví von chọn hình ấm (khói bếp, không khăn tang).
+- Tỉ lệ khoảng 70% thủy mặc hùng vĩ, 30% đời thường ấm áp: món ăn, câu đùa, lời thoại.

@@ -11,11 +11,11 @@
 
 There is a question that will not lie still: *what is all of it for?*
 
-This book looks for the answer on the road, not in a library. It follows someone who builds things alone and lives in the city. One late-spring night they switch off their laptop and climb Yên Tử, a sacred mountain in northern Vietnam, starting at midnight. From the summit the journey runs through the old forests of the northwest, follows streams down to the river and out to the sea, climbs the rice terraces, and comes back to the summit at dawn, and down.
+This book looks for the answer on the road, not in a library. It follows a traveller, hair in a topknot, a red scarf at his neck, who has come from the city. One late-spring night he switches off his phone and climbs Yên Tử, a sacred mountain in northern Vietnam, starting at midnight. From the summit the journey runs through the old forests of the northwest, follows streams down to the river and out to the sea, climbs the rice terraces, and comes back to the summit at dawn, and down.
 
-Some stretches of the road ask you to take off your shoes. Wading a stream near its source, walking the wet sand at the edge of the surf, stepping along the muddy bank of a rice field. Bare feet are the truest way to know where you stand: cold stone, biting water, soft earth, nothing between you and the ground. This book is those steps.
+Some stretches of the road ask him to take off his shoes. Wading a stream near its source, walking the wet sand at the edge of the surf, stepping along the muddy bank of a rice field. Bare feet are the truest way to know where one stands: cold stone, biting water, soft earth, nothing between a person and the ground. This book is those steps.
 
-A voice walks the whole way. It has no shape and no name of its own. The old ones called it Nothingness. It says "I" and calls the traveller "you", the way two old friends talk.
+A voice walks the whole way. It has no shape and no name of its own. The old ones called it Nothingness. It says "I" and speaks of the traveller as "my friend", an old friend. It rarely speaks: only when he is in pain, lost, or holding a feeling that has no name.
 
 ### Five scrolls
 
@@ -38,13 +38,13 @@ Terraces Holding Water · The Cliff Before the Storms · A Stranger at the Villa
 
 ### Companions
 
-On the road you meet people looking in their own way: lay practitioners in grey-blue robes doing walking meditation, very slowly; a chief technology officer who reads the Pali Canon; a coffee maker who pours for strangers at four in the morning; a highland doctor who delivers babies in the middle of the night; an old woman who keeps the Mother's shrine in a fishing village. They are fictional.
+On the road he meets people looking in their own way: lay practitioners in grey-blue robes doing walking meditation, very slowly; a man who meditates by the river, a bánh mì in his pocket each morning; a coffee maker who pours for strangers at four in the morning; a highland doctor who delivers babies in the middle of the night; an old woman who keeps the Mother's shrine in a fishing village. They are fictional.
 
 And there are those who walked ahead, seven hundred years ago. Trần Nhân Tông, the king who went up Yên Tử to found the Trúc Lâm school of Zen, and came down again to teach. Đức Thánh Trần, who held the Bạch Đằng river. Beside the Fathers are the Mothers of Vietnamese folk faith: the Mothers of the sky, the forest, the waters and the earth. The Father shows the way; the Mother gives you the strength to walk it.
 
 ### How to read
 
-Each chapter opens with a three-line poem and a scene: a place, an hour, a wind. Nothingness speaks only after you have had time to look. Each chapter ends with a short *Recitation*, to read aloud, slowly.
+Each chapter opens with a three-line poem and a scene: a place, an hour, a wind. The reader sees first and understands later; Nothingness speaks only when the scene has said all it can. Each chapter ends with a short *Recitation*, to read aloud, slowly.
 
 Read it the way you would walk in meditation. One step, one breath. There is no hurry to reach the top.
 
