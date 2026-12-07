@@ -40,7 +40,9 @@ Ruộng bậc thang giữ nước · Vách đá trước mùa bão · Người l
 
 Trên đường, anh gặp những người đang đi tìm theo cách của mình: đoàn áo lam đi thiền hành thật chậm, một người đàn ông ngồi thiền bên sông, mỗi sáng một ổ bánh mì pa tê, một người làm cà phê pha cho người lạ lúc bốn giờ sáng, một bác sĩ vùng cao đỡ đẻ giữa đêm, một bà cụ giữ miếu Mẫu ở làng chài. Họ đều là người hư cấu.
 
-Và có những người đã đi trước bảy trăm năm. Trần Nhân Tông, vị vua lên Yên Tử lập Thiền phái Trúc Lâm rồi lại xuống núi dạy dân. Đức Thánh Trần, người giữ sông Bạch Đằng. Bên cạnh dòng Cha là dòng Mẹ: các Thánh Mẫu của trời, rừng, nước và đất. Cha chỉ hướng, Mẹ cho sức để đi.
+Và có những người đã đi trước bảy trăm năm. Đạo của Cha là Thiền phái Trúc Lâm: Trần Nhân Tông, vị vua lên Yên Tử lập dòng thiền rồi lại xuống núi dạy dân, sống giữa đời mà vui với đạo. Cùng nhà Trần ấy có Đức Thánh Trần, người giữ sông Bạch Đằng. Đạo của Mẹ là Đạo Mẫu: các Thánh Mẫu của trời, rừng, nước và đất. Cha dẫn đường, Mẹ nuôi dưỡng. Sách mở và khép trên núi của Cha; ở giữa là rừng, sông, biển, ruộng của Mẹ.
+
+Trong đời anh cũng thế: người bố đã khuất, chỉ còn lại chiếc đèn pin và một buổi chiều buông tay khỏi yên xe; người mẹ vẫn cắm nồi cơm lúc năm giờ chiều.
 
 ### Cách đọc
 

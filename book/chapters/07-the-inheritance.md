@@ -70,6 +70,8 @@ My friend sits down beside the fallen tree and watches the saplings for a long t
 
 Who laid those stones? Nobody knows their names. The canvas backpack on his shoulders, who wove it? The lullaby his mother sang, who made it up? This morning's path, how many pairs of plastic sandals pressed it into a path? A whole life of walking alone, and not one step taken where no one had walked before.
 
+Even the way he carries a flashlight at night, tilting the beam behind him so whoever follows can see the step. Who taught him that? His father. Though his father never taught it. He only walked ahead.
+
 Something rises in his chest, a tightness. Not quite gratitude, not quite sorrow. Like wanting to bow to a crowd without being able to see a single face.
 
 ·

@@ -40,7 +40,9 @@ Terraces Holding Water · The Cliff Before the Storms · A Stranger at the Villa
 
 On the road he meets people looking in their own way: lay practitioners in grey-blue robes doing walking meditation, very slowly; a man who meditates by the river, a bánh mì in his pocket each morning; a coffee maker who pours for strangers at four in the morning; a highland doctor who delivers babies in the middle of the night; an old woman who keeps the Mother's shrine in a fishing village. They are fictional.
 
-And there are those who walked ahead, seven hundred years ago. Trần Nhân Tông, the king who went up Yên Tử to found the Trúc Lâm school of Zen, and came down again to teach. Đức Thánh Trần, who held the Bạch Đằng river. Beside the Fathers are the Mothers of Vietnamese folk faith: the Mothers of the sky, the forest, the waters and the earth. The Father shows the way; the Mother gives you the strength to walk it.
+And there are those who walked ahead, seven hundred years ago. The Father's way is the Trúc Lâm school of Zen: Trần Nhân Tông, the king who went up Yên Tử to found it, then came down again to teach, living in the world and finding joy in the Way. Of the same house of Trần is Đức Thánh Trần, who held the Bạch Đằng river. The Mother's way is Đạo Mẫu, the Vietnamese faith of the Mothers of the sky, the forest, the waters and the earth. The Father leads; the Mother nourishes. The book opens and closes on the Father's mountain; in between lie the Mother's forests, rivers, sea and fields.
+
+So too in the traveller's own life: a father now gone, who left a flashlight and an afternoon of letting go of a bicycle seat; a mother who still switches on the rice cooker at five.
 
 ### How to read
 

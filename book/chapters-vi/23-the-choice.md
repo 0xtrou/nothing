@@ -47,6 +47,8 @@ Anh đứng dậy.
 
 Con đường xuống núi khác con đường lên. Trời đã sáng, thấy rõ từng phiến đá lõm như lòng chén, từng búi rêu, từng tia nắng xuyên qua rừng trúc thành những sợi chỉ vàng. Chim hót khắp nơi, lanh lảnh, ríu rít. Một con suối chảy róc rách bên cạnh lối đi, cũng đang xuống núi cùng.
 
+Chiếc đèn pin của bố nằm trong túi áo, đã tắt. Đêm qua nó soi đường lên. Giờ trời sáng, tự thấy đường mà xuống.
+
 Một đoạn, đi sau đoàn áo lam. Họ vẫn đi chậm, mỗi bước một hơi thở. Lúc đầu thấy sốt ruột. Rồi chẳng biết từ lúc nào, mình cũng đi chậm lại. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Tiếng suối, tiếng chim, tiếng chân mình trên đá.
 
 Ông cụ Thành đi cuối đoàn, một tay vịn vai Hà. Năm nay ông chậm hơn năm ngoái một chút. Ông ngoái lại, nhận ra chiếc khăn đỏ, gật đầu như gặp người quen cũ.
@@ -111,7 +113,7 @@ Từ trên cao, tôi nhìn xuống sườn núi. Giữa dòng người đang xu�
 
 Tôi không giữ lại. Tôi chưa bao giờ giữ ai.
 
-Đêm nay, ở một căn bếp chật dưới phố, có thể sẽ có hai đôi đũa.
+Đêm nay, ở một căn bếp chật dưới phố, có thể sẽ có hai đôi đũa, và một nén hương trên bàn thờ bố.
 
 ---
 

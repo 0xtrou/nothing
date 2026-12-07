@@ -32,7 +32,9 @@ Sử chép rằng đoàn thuyền giặc rút qua sông, bị nhử vào khúc c
 
 Không ai biết ông đã nghĩ gì trong những giờ chờ ấy. Sử không ghi. Chỉ biết ông không đánh nhau với nước. Ông hiểu nước: sông này lên lúc nào, rút lúc nào. Rồi để con nước làm phần việc của nó.
 
-Người ven sông, ven biển về sau thờ ông, gọi là Đức Thánh Trần, gọi là Cha. Ở làng chài, đền Cha đứng cùng miếu Mẹ. Cha đọc được nước. Còn bản thân nước là của Mẹ.
+Người ven sông, ven biển về sau thờ ông, gọi là Đức Thánh Trần. Ở làng chài, đền ông đứng cùng miếu Mẹ. Ông đọc được nước. Còn bản thân nước là của Mẹ.
+
+Trận ấy đánh dưới thời vua Trần Nhân Tông. Hơn mười năm sau, nhà vua lên Yên Tử đi tu, lập dòng thiền Trúc Lâm, con đường anh đã leo lúc nửa đêm. Cùng một nhà Trần: một người giữ sông, một người mở đường lên núi.
 
 ## Người đứng ở mép bờ
 

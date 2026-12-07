@@ -24,6 +24,8 @@ At night Yên Tử is not the gentle mountain of pilgrimage photographs. It wear
 
 Topknot pulled tight. Flashlight on. The first stone step.
 
+The flashlight was his father's. Aluminium casing, the paint flaking, the switch needing two flicks before it catches. When he was small, the first time he followed his father out at night along the dyke to the edge of the village, his father walked ahead, the beam pointed at his own feet, never looking back, only tilting the light a little behind him so the child could see where to step. The whole length of the dyke, his father didn't say a word.
+
 ## The Mountain's Temper
 
 > *Halfway up the slope —*
@@ -102,11 +104,11 @@ He doesn't know who spoke. Only that his breath comes a little longer.
 
 ## The Pines
 
-The mist thins. Old pines appear, their trunks twisted like giant ropes someone braided seven hundred years ago and stood upright in the mountain. Their roots crawl across the steps like hands.
+The mist thins. Old pines appear, their trunks twisted like giant ropes someone braided seven hundred years ago and stood upright in the mountain. People say this forest dates from the time of the king who became a monk, the one who founded the Trúc Lâm school of Zen on the summit. Their roots crawl across the steps like hands.
 
 A hand rests on a trunk. The bark is cold, damp, and as steady as the mountain.
 
-Ahead, a line of people in áo lam, the grey-blue robes of lay practitioners, walks very slowly. Breathe in, lift the foot. Breathe out, set it down. No one speaks. The red scarf follows them a while, then passes.
+Ahead, a line of people in áo lam, the grey-blue robes of lay practitioners, walks very slowly. Breathe in, lift the foot. Breathe out, set it down. No one speaks, no one looks back. The lamp of the one in front tilts down, throwing its light behind for whoever follows to see the step. The red scarf follows them a while, then passes.
 
 ·
 
