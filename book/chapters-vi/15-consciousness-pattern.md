@@ -14,7 +14,7 @@ Mũi đá cuối làng chài. Bốn giờ bốn mươi sáng.
 
 Trời chưa có màu. Biển là một tờ giấy xám trải tới chân trời, chỉ có những đường viền trắng của sóng chạy vào bờ, đường này nối đường kia. Gió từ ngoài khơi thổi vào, mặn và lạnh. Đá dưới tay bạn ướt sương, nhám vỏ hà.
 
-Những ánh đèn thuyền đêm qua vẫn còn trong mắt bạn. Giờ chúng đã tắt gần hết. Vài chiếc thuyền đang về, máy nổ nhỏ, kéo theo sau một vệt nước bạc.
+Mấy hôm đã qua từ đêm theo thuyền ra khơi, mà những ngọn đèn hôm ấy vẫn còn trong mắt bạn. Sáng nay, ngoài kia, đèn đã tắt gần hết. Vài chiếc thuyền đang về, máy nổ nhỏ, kéo theo sau một vệt nước bạc.
 
 Bạn ngủ rất ít. Nhưng đầu óc lạ lùng tỉnh. Laptop vẫn nằm dưới đáy ba lô, ở nhà nghỉ trong làng. Đã mấy tuần nó không được mở.
 
@@ -104,7 +104,7 @@ Năm giờ mười lăm. Mặt trời nhô khỏi đường chân trời, đỏ,
 
 Ánh sáng chạy trên mặt biển, và bỗng mọi con sóng mang cùng một màu. Bạn không còn chọn ra được con nào để nhìn nữa. Chỉ thấy một mặt nước lớn đang thở.
 
-Bạn trèo xuống mép đá, nhúng tay vào nước. Lạnh. Đây là cùng một biển đã nâng đứa trẻ tập bơi hôm nọ, đã chở những ngọn đèn thuyền đêm qua, đang vỗ vào chân Quang lúc này.
+Bạn trèo xuống mép đá, nhúng tay vào nước. Lạnh. Đây là cùng một biển đã nâng đứa trẻ tập bơi hôm nọ, đã chở những ngọn đèn thuyền đêm nọ, đang vỗ vào chân Quang lúc này.
 
 Quang đứng dậy, vươn vai, cười. Lần đầu tiên bạn thấy anh cười mà không có vẻ gì đang nghĩ.
 

@@ -14,7 +14,7 @@ The rocky point at the far end of the fishing village. Four forty in the morning
 
 The sky has no colour yet. The sea is a sheet of grey paper running out to the horizon, marked only by the white edges of waves coming in, one after another. The wind off the water is salty and cold. The rock under your hand is wet with dew and rough with barnacles.
 
-The boat lights from last night are still in your eyes. Most of them are out now. A few boats are coming home, engines low, each pulling a thin silver wake.
+It has been a few days since the night you went out with the boats, and those lights are still in your eyes. This morning, out on the water, most of them are already out. A few boats are coming home, engines low, each pulling a thin silver wake.
 
 You barely slept. Your head is strangely clear. The laptop is still at the bottom of your pack, back at the guesthouse. It has not been opened in weeks.
 
@@ -104,7 +104,7 @@ Five fifteen. The sun lifts off the horizon, red and round, without a sound.
 
 Light runs across the water, and suddenly every wave is the same colour. You can't pick one out to watch anymore. There is only one great surface, breathing.
 
-You climb down to the edge of the rocks and put your hand in the water. Cold. This is the same sea that held up the little girl learning to swim, that carried last night's boat lights, that is washing over Quang's feet right now.
+You climb down to the edge of the rocks and put your hand in the water. Cold. This is the same sea that held up the little girl learning to swim, that carried the boat lights the other night, that is washing over Quang's feet right now.
 
 Quang stands, stretches, and laughs. It is the first time you have seen him laugh without looking like he was thinking about something.
 
