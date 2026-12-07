@@ -2,9 +2,9 @@
   "name": "The Void’s Archive",
   "short_name": "Void Archive",
   "description": "A Protocol for Observers, Witnesses, and Those Who Stand in the Gap — the bilingual (EN/VI) scripture edition.",
-  "id": "/nothing/",
-  "start_url": "/nothing/",
-  "scope": "/nothing/",
+  "id": "/book/nothingness/",
+  "start_url": "/book/nothingness/",
+  "scope": "/book/nothingness/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#141318",
@@ -17,31 +17,31 @@
   "lang": "en",
   "icons": [
     {
-      "src": "/nothing/icons/icon-192.png",
+      "src": "/book/nothingness/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/nothing/icons/icon-512.png",
+      "src": "/book/nothingness/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/nothing/icons/icon-maskable-192.png",
+      "src": "/book/nothingness/icons/icon-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/nothing/icons/icon-maskable-512.png",
+      "src": "/book/nothingness/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/nothing/icons/icon.svg",
+      "src": "/book/nothingness/icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

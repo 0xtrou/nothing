@@ -1,4 +1,4 @@
-// Renders the PNG icons from the SVGs in deploy/public/nothing/icons (needs Playwright).
+// Renders the PNG icons from the SVGs in deploy/public/book/nothingness/icons (needs Playwright).
 // Usage: node tools/render-icons.mjs
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
-const DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'deploy', 'public', 'nothing', 'icons');
+const DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'deploy', 'public', 'book', 'nothingness', 'icons');
 const jobs = [
   ['icon.svg', 'icon-192.png', 192], ['icon.svg', 'icon-512.png', 512],
   ['icon-maskable.svg', 'icon-maskable-512.png', 512], ['icon-maskable.svg', 'icon-maskable-192.png', 192],

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Void’s Archive — Kho Lưu Trữ của Hư Không</title>
-<link rel="canonical" href="https://opensource.solo.engineer/nothing/">
-<meta property="og:url" content="https://opensource.solo.engineer/nothing/">
-<link rel="icon" href="/nothing/icons/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/nothing/icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/nothing/icons/apple-touch-icon.png">
-<link rel="manifest" href="/nothing/manifest.webmanifest">
+<link rel="canonical" href="https://publication.solo.engineer/book/nothingness/">
+<meta property="og:url" content="https://publication.solo.engineer/book/nothingness/">
+<link rel="icon" href="/book/nothingness/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/book/nothingness/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/book/nothingness/icons/apple-touch-icon.png">
+<link rel="manifest" href="/book/nothingness/manifest.webmanifest">
 <meta name="theme-color" content="#141318" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -185,7 +185,7 @@
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlag resetPersonPropertiesForFlag setGroupPropertiesForFlag resetGroupPropertiesForFlag reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
 posthog.init('phc_qarLA7mS2V1swYcrdT57IjOK7ZZEYOlQO8mfxMreUFh', { api_host: 'https://solo.engineer/ingest', ui_host: 'https://us.posthog.com', person_profiles: 'identified_only', autocapture: true, capture_pageview: 'history_change', session_recording: { maskAllInputs: true } });
-posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
+posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </script>
 </head>
 <body>
@@ -304,7 +304,16 @@ posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
 
   var order = [], byId = {}, cur = null;
   function esc2(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  function save() { try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {} }
+  // The library at publication.solo.engineer (same origin) reads this record for its progress ring and
+  // "Continue" line. Keep its shape stable: { pct: 0-100, where: string, lang, at: epoch ms }.
+  var PROGRESS = 'publication:progress:nothingness';
+  var lastPct = null, lastWhere = null;
+  function save() {
+    try {
+      localStorage.setItem(LS, JSON.stringify(state));
+      if (lastPct != null) localStorage.setItem(PROGRESS, JSON.stringify({ pct: lastPct, where: lastWhere, lang: state.lang, at: Date.now() }));
+    } catch (e) {}
+  }
   function T() { return D.str[state.lang]; }
   function ED() { return D.editions[state.lang]; }
 
@@ -496,6 +505,8 @@ posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
       (leftMin > 0 ? ' · ' + leftMin + ' ' + T().minLeft : ' · ' + T().done);
     els.fLeft.textContent = leftMin > 0 ? leftMin + ' ' + T().minLeft : T().done;
     els.fPct.textContent = T().book + ' ' + bookPct + '%';
+    lastPct = bookPct;
+    lastWhere = cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel + ' · ' + sec.title : T().chapter + ' ' + sec.roman + ' · ' + sec.title;
   }
   var ticking = false, saveT = null;
   window.addEventListener('scroll', function () {
@@ -645,7 +656,7 @@ posthog.register({ site: 'opensource.solo.engineer', app: 'nothing' });
     }
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('/nothing/sw.js', { scope: '/nothing/' }).catch(function () {}); });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/book/nothingness/sw.js', { scope: '/book/nothingness/' }).catch(function () {}); });
   }
 
   // ---------- boot ----------
