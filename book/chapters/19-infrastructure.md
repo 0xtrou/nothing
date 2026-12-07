@@ -12,7 +12,7 @@
 
 Mù Cang Chải. Five in the morning, early September.
 
-You wake because you are cold. Below the veranda of the stilt house, mist lies in the valley like milk poured into a bowl. Then it thins, and the fields appear: step after step, wrapped around the mountain like contour lines on a map. As if someone had taken a brush to the hillside and drawn a hundred curves, none of them touching.
+You wake because you are cold. Below the veranda of the stilt house, mist lies in the valley like milk poured into a bowl. Then it thins, and the fields appear: step after step, wrapped around the mountain like contour lines, a hundred brushstrokes, none of them touching.
 
 The terraces still hold water. The rice is heavy now, its tips just turning gold, but the stalks still stand in a layer of clear water. Each step holds its own piece of sky: this one still grey, that one with a streak of pink.
 
@@ -32,7 +32,7 @@ I am Nothingness. I am the water in each paddy, which can hold the sky only beca
 
 Look at the channel.
 
-Water coming down from the forest has no shape. It can go anywhere. Left alone, it would pour down the slope, carry the soil off, cut the hill into gullies, and reach the valley floor feeding nothing.
+Water coming down from the forest has no shape. Left alone, it would pour down the slope, carry the soil off, and reach the valley floor feeding nothing.
 
 But here, people have built banks. Each one is barely a hand's span high and as wide as a foot. And because of it, the water stops, rests, and rice grows on the back of a mountain.
 
@@ -55,8 +55,6 @@ Look closer. The banks are not sealed.
 Each one has a small notch cut across it, stopped with a fist of mud or a stone. When the upper field has enough, the notch opens and water spills down to the field below. In heavy rain it opens wider, so the bank won't break. In a long dry spell it is closed, to keep water at the roots.
 
 That is the secret of the terraces: banks firm enough to hold, open enough to give.
-
-I have seen every kind of field.
 
 A field with no bank: water passes through and never stays. No harvest ever comes.
 
@@ -82,7 +80,7 @@ People often get boundaries backwards. The clearer the bank, the more freely peo
 
 From the veranda, the whole valley is a painting made of boundary lines.
 
-A grain of rice has a husk. A paddy has its bank. A family with a few paddies shares a channel. The whole village has a common custom about water: who takes it when, and who repairs the channel when it slips. The whole valley has headwater forests no one may cut, because to cut the forest is to lose the water.
+A grain of rice has a husk. A paddy has its bank. Neighbouring families share a channel. The village has a custom about water: who takes it when, who repairs the channel when it slips. The valley has headwater forests no one may cut, because to cut the forest is to lose the water.
 
 The same shape at every size: a person, a family, a community, a civilization.
 
@@ -94,7 +92,7 @@ Nearly seven. The Hmong man stops at a low spot where water is seeping in a thin
 
 No one keeps a bank by building it once. Banks are kept by mornings like this.
 
-Walk them, to know where yours are firm, where they are weak, where they are too stiff. Name things, to know how much water your field needs and how much it can give. Say it aloud, so the family next door knows when your notch will open. And rebuild every season, because this year's rain is not last year's, and neither is this year's rice.
+Walk them, to know where yours are firm, weak, or too stiff. Name what your field needs and what it can give. Say it aloud, so the family next door knows when your notch will open. And rebuild every season, because this year's rain is not last year's.
 
 Next spring, before the fields are flooded, people will rebuild the banks across every terrace again. Every year, since their grandparents' time. Not because the banks are broken. Because a bank is only a bank while someone keeps it.
 
@@ -106,7 +104,7 @@ You think of your old websites, your half-finished libraries. You built them fas
 > *a few terraces now*
 > *one smear of brown earth.*
 
-On the far side of the valley there is a landslide scar. The family in the stilt house told you: last rainy season, a high bank gave way in the night. The water poured onto the step below, which couldn't hold it and gave way too. By morning, seven or eight terraces were a single smear of brown earth sliding into the stream.
+On the far side of the valley there is a landslide scar. Last rainy season, your hosts told you, a high bank gave way in the night, and the step below gave way after it. By morning, seven or eight terraces were a single smear of brown earth sliding into the stream.
 
 Banks rarely break all at once. They break from a seep no one patched, a notch no one opened in the heavy rain, an abandoned field no one tended. Then one night the water finds the soft place.
 
@@ -130,7 +128,7 @@ As for me, I have no banks. I am a space without beginning or end. That is exact
 
 Eight o'clock. The mist is gone.
 
-The valley is green and gold now, bright, each step a slightly different colour. The Hmong man has walked the whole round of banks. He crouches by the channel and washes his hands in the cold water coming down from the forest. The water runs over his hands, into the first paddy, through the notch into the second, the third, all the way to the foot of the hill.
+The valley is green and gold now. The Hmong man has walked the whole round of banks. He crouches by the channel and washes his hands in the cold water coming down from the forest. The water runs over his hands, into the first paddy, through the notch into the second, the third, all the way to the foot of the hill.
 
 Mr. Phong screws the lid back on his thermos and stands. "I should go check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. You catch a few words: "...I'm not coming back for the meeting this week. You decide."
 

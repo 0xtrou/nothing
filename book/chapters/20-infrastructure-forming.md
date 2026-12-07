@@ -14,13 +14,13 @@ A small fishing village tucked under a sea cliff on the northern coast. Half pas
 
 The wind has turned. Gone is the warm, damp south wind of summer. Today's wind is cool, clean, salty, coming in off the water in long gusts. Out in the South China Sea there is a low-pressure system. The radio says in a few days it may become a storm.
 
-The cliff stands at the head of the village, dark, more than thirty metres high, its face streaked white with salt. Waves run in from the horizon, rise, strike its foot, burst into white spray, and fall back. The cliff does not move. It stood like this before there was a village, before there were people.
+The cliff stands at the head of the village, dark, more than thirty metres high, streaked white with salt. Waves run in, strike its foot, burst into spray, and fall back. The cliff does not move. It stood like this before there was a village, before there were people.
 
 On top of the cliff is a small temple to Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped. Its tiles are mossy; incense smoke blows sideways in the wind.
 
 Below the cliff, the whole village is out on the sea wall.
 
-The stone wall curves around the little cove where the boats moor. Last storm season the waves tore out a stretch about twenty metres long. Now they are rebuilding it, before the last storms of the year can arrive. A truck has dumped stone at the bottom of the slope. From there to the wall, people stand in a line and pass the stones hand to hand. Men, women, a few teenagers. At the end of the line, an old man with white hair sets each stone in its place.
+The stone wall curves around the little cove where the boats moor. Last storm season the waves tore out a stretch about twenty metres long. Now they are rebuilding it before the last storms of the year arrive. From a pile of stone at the bottom of the slope, people stand in a line and pass the stones hand to hand. At the end of the line, an old man with white hair sets each stone in its place.
 
 In the middle of the line is Mr. Phong, jacket tied round his waist, both palms red. He came here to visit an old friend, meaning to stay two days. This morning, without anyone asking, he went down to the wall.
 
@@ -40,7 +40,7 @@ A wall with a hole in it is decoration. A promise that bends when you push it is
 
 So at the boundary there are only two words: *yes*, and *no*.
 
-That isn't harshness. When the line is clear, no one has to guess. When it is the same every day, people can trust it. All the tangle of life happens on the inside of the wall: weddings, quarrels, debts, the sharing of the catch. At the wall itself there is one question.
+That isn't harshness. When the line is clear and the same every day, no one has to guess, and people can trust it. All the tangle of life happens on the inside of the wall: weddings, quarrels, debts, the sharing of the catch. At the wall itself there is one question.
 
 The wall can move. In the old man's time it was lower and shorter. In his son's time it grew longer. A boundary can change over the years. It is only that on any given storm night, it holds, or it doesn't.
 
@@ -64,7 +64,7 @@ Why must the wall be so thick, so high? Why not a low bank, enough for an ordina
 
 Because a boundary is only as strong as what people are willing to give to keep it.
 
-Some villages build a low wall that children climb over and no one minds, and it wears away until the year of the big water. Some build a wall that is good enough: *we keep the wall, unless it gets too hard*. Then a hard year comes. And some are like this village, where everyone knows *this one does not break*. Every household sends someone. Every crack is filled the same day.
+Some villages build a low wall that wears away until the year of the big water. Some build one that is good enough: *we keep the wall, unless it gets too hard*. Then a hard year comes. And some are like this village, where everyone knows *this one does not break*. Every household sends someone. Every crack is filled the same day.
 
 That is weight. Not cruelty. Seriousness.
 
@@ -116,9 +116,7 @@ But remember what last summer's boat taught. The firmness belongs to the line. T
 
 Two nights later, the storm comes. Not a big one, but the waves rise higher than any day before and pound the cliff all night like a drum. The boats lie side by side in the cove. Every house keeps a lamp lit. Nobody sleeps.
 
-In the morning the sky is washed clean, blue as porcelain glaze. The sea is still murky, but breathing slower now.
-
-The cliff is still there, dark with wet, a few new streaks of salt on its face. On top, the incense at Đức Thánh Trần's temple is rising again. The new stretch of wall, its stones paler than the old, is whole. A child runs along the top of it with arms spread like a plane, all the way to the foot of the cliff and back.
+In the morning the sky is washed clean, blue as porcelain glaze. The cliff is still there, dark with wet, a few new streaks of salt on its face. On top, the incense at Đức Thánh Trần's temple is rising again. The new stretch of wall, its stones paler than the old, is whole. A child runs along the top of it with arms spread like a plane, all the way to the foot of the cliff and back.
 
 Mr. Phong stands watching, a few fingers bandaged. He says nothing about his company. He says only: "This village has a good wall."
 
