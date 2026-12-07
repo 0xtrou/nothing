@@ -48,7 +48,7 @@ Một bà cụ ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá
 
 "Ngồi đây một tí đã con. Dốc còn dài."
 
-Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
 
 Tôi biết bà từ hồi tóc bà còn xanh. Năm nào bà cũng lên, mỗi năm chậm hơn một chút. Bà thuộc ngọn núi này như người chèo đò thuộc từng con nước: bậc nào lung lay, quãng nào gió cắt ngang, chỗ nào phải nghỉ trước đoạn dốc dựng. Bà không thắng ngọn núi. Bà đi cùng nó, nhún nhường mà không sợ, như người ta đi cạnh một ông cụ khó tính trong họ.
 

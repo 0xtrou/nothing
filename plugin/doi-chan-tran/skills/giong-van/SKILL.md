@@ -25,6 +25,9 @@ Cuốn sách là một hành trình, do Hư Không kể về "anh bạn của t�
 - **Hùng vĩ**: thiên nhiên lớn và già hơn con người, nhưng đỡ lấy con người.
 - **Thủy mặc**: ít nét, nhiều khoảng trắng. Một cây tùng, một mái chùa, sương. Để người đọc tự vẽ nốt.
 
+**Tỷ lệ: khoảng 70% thủy mặc, 30% đời sống.** Thủy mặc trọn vẹn thì cứng như tranh treo tường. Phần thủy mặc: khoảng trắng, sương, mực, ít nét, câu ngắn. Phần đời sống: hơi người và hơi ấm, chuyện trò, một câu hóm, tiếng cười móm mém, mùi khoai luộc, trà gừng, khói bếp, một chút màu, những câu thong thả kể chuyện. Mỗi chương cần cả hai; cảnh lớn thì thủy mặc, khoảnh khắc người với người thì đời thường, ấm và cụ thể.
+- *Ví dụ:* giữa đêm núi thủy mặc, bà cụ bẻ đôi củ khoai lang luộc, dúi nửa to hơn vào tay anh, nhìn cái búi tóc mà cười: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ."
+
 ## 2. Từ gợi tả, giọng hùng vĩ
 
 - **Dùng nhiều từ láy, từ gợi hình, gợi âm**: chênh vênh, thăm thẳm, heo hút, chập chùng, lãng đãng, mịt mùng, lặng lẽ, rì rào, lạnh buốt, sừng sững, chơi vơi, lô xô, vời vợi, hun hút, ầm ào. Mỗi đoạn tả cảnh nên có một hai từ như vậy, đặt đúng chỗ, không chất chồng.
@@ -108,4 +111,5 @@ Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người n
 - Ý gốc của chương còn nguyên không? 1.000–1.800 chữ?
 - Đếm: "tôi" dưới 10, "anh" dưới 15, không còn chữ "bạn" gọi nhân vật.
 - Hư Không có nói thẳng với anh ở chỗ anh không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
+- Tỷ lệ có khoảng 70% thủy mặc, 30% đời sống không? Có khoảnh khắc ấm, hóm, có hơi người không?
 - Đặt cạnh chương II, có cùng một giọng không?

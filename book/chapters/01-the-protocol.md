@@ -48,7 +48,7 @@ An old woman sits on a raincoat folded in two, her back against a mossy slab of 
 
 "Sit a minute, child. It's a long climb yet."
 
-She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
+She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. Then she rummages in a bag, pulls out a boiled sweet potato still a little warm, breaks it in two and presses the bigger half into his hand. She eyes his topknot and laughs a toothless laugh: "With hair like that, I took you for an old scholar come up the mountain to beg a word of calligraphy." She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
 
 I have known her since her hair was black. Every year she comes, a little slower each year. She knows this mountain the way a boatman knows every current of his river: which steps rock, where the wind cuts across, where to rest before the steep part. She doesn't conquer the mountain. She walks with it, humble but unafraid, the way one walks beside a difficult old uncle.
 
