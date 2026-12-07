@@ -50,7 +50,7 @@ const STR = {
     subtitle: 'Four in the morning,<br>on the mountain',
     epigraph: 'Four a.m. \u2014 a sea of clouds below, not yet named.',
     cred: 'written by a human, with an AI \u00b7 read slowly, the way you would walk',
-    start: 'Start Reading', restart: 'Start from the beginning', cont: 'Continue', next: 'Next', returnFront: 'Return to Front Matter',
+    altTitle: 'Đôi chân trần', start: 'Begin reading', restart: 'Start from the beginning', cont: 'Continue at', next: 'Next', returnFront: 'Return to Front Matter',
     frontLabel: 'Front Matter', fieldReport: 'Field Report', chapter: 'Chapter',
     appendixLabel: 'Appendix',
     minLeft: 'min left', done: 'done', book: 'book', tocSub: 'Chapters XXIII \u00b7 five scrolls \u00b7 one journey',
@@ -64,7 +64,7 @@ const STR = {
     subtitle: 'Bốn giờ sáng<br>trên đỉnh núi',
     epigraph: 'Bốn giờ sáng \u2014 biển mây dưới chân, chưa ai đặt tên.',
     cred: 'một người viết, cùng một AI \u00b7 hãy đọc chậm, như đi thiền hành',
-    start: 'Bắt đầu đọc', restart: 'Đọc lại từ đầu', cont: 'Đọc tiếp', next: 'Tiếp', returnFront: 'Quay lại lời dẫn',
+    altTitle: 'Barefoot', start: 'Bắt đầu đọc', restart: 'Đọc lại từ đầu', cont: 'Đọc tiếp tại', next: 'Tiếp', returnFront: 'Quay lại lời dẫn',
     frontLabel: 'Lời dẫn', fieldReport: 'Báo cáo thực địa', chapter: 'Chương',
     appendixLabel: 'Phụ lục',
     minLeft: 'phút nữa', done: 'xong', book: 'cuốn sách', tocSub: 'XXIII chương \u00b7 năm cuộn \u00b7 một hành trình',
@@ -204,10 +204,11 @@ for (const id of Object.keys(PLATES)) {
 }
 
 // Chapter washes: the chapter's scene again, as a faint monochrome ink wash fixed behind the text
-// (tools/gen-washes.py). Greyscale on white: multiplied on the light themes, inverted and screened on dark.
+// (tools/gen-washes.py; landscape and portrait). Greyscale on white: multiplied on the light themes, inverted and screened on dark.
 const WASHES = Object.keys(PLATES).filter(id => id.startsWith('ch-'));
 for (const id of WASHES) {
-  for (const w of [900, 1600]) readFileSync(join(PUB, 'washes', id + '-' + w + '.webp')); // fail the build if a wash is missing
+  // Landscape for wide screens, portrait (<id>-p-) for tall ones; fail the build if either is missing.
+  for (const f of ['-900', '-1600', '-p-720', '-p-1080']) readFileSync(join(PUB, 'washes', id + f + '.webp'));
 }
 
 const data = {
@@ -286,9 +287,10 @@ const PAGE = `<!DOCTYPE html>
   #wash i { position:absolute; inset:0; background:no-repeat center 62% / cover; opacity:0; transition:opacity 1.4s ease;
     mix-blend-mode:multiply; }
   #wash i.on { opacity:var(--wash); }
-  html[data-theme=light] { --wash:.62; }
-  html[data-theme=sepia] { --wash:.58; }
-  html[data-theme=dark]  { --wash:.38; }
+  #wash i.p { background-position:center; }
+  html[data-theme=light] { --wash:.78; }
+  html[data-theme=sepia] { --wash:.74; }
+  html[data-theme=dark]  { --wash:.48; }
   html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
   @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
   article { display:none; }
@@ -357,40 +359,81 @@ const PAGE = `<!DOCTYPE html>
   .res mark { background:var(--sel); }
   .dfoot { border-top:1px solid var(--line); padding:10px 16px; font-size:.7rem; color:var(--muted);
     font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; display:flex; justify-content:space-between; }
-  #cover { position:fixed; inset:0; z-index:60; background:var(--bg); display:flex; flex-direction:column;
-    align-items:center; justify-content:center; text-align:center; padding:32px; transition:opacity .3s; }
+  /* ---------- front page: opening a fine art book ---------- */
+  #cover { --cv-glow:rgba(255,255,255,.55); --grain:.4; --seal:#b8321f;
+    position:fixed; inset:0; z-index:60; display:flex; flex-direction:column; overflow-y:auto; -webkit-overflow-scrolling:touch;
+    background:radial-gradient(80% 70% at 28% 42%, var(--cv-glow), transparent 72%), var(--bg); transition:opacity .35s; }
+  html[data-theme=sepia] #cover { --cv-glow:rgba(255,250,236,.7); }
+  html[data-theme=dark] #cover { --cv-glow:rgba(70,66,58,.28); --grain:.12; --seal:#a82d1c; }
   #cover.hide { opacity:0; pointer-events:none; }
-  /* The full cover on the left, the title, languages and buttons on the right; stacked on narrow screens. */
-  #cover { flex-direction:row; gap:clamp(2rem,6vw,5.5rem); overflow-y:auto; }
-  #cover .cv-art { margin:0; flex:none; height:min(78vh,720px); aspect-ratio:2/3; max-width:44vw; }
-  #cover .cv-art img { display:block; width:100%; height:100%; object-fit:cover; border-radius:4px 10px 10px 4px;
-    box-shadow:0 1px 2px rgba(0,0,0,.12), 0 18px 48px -12px rgba(40,28,12,.45), inset 0 0 0 1px rgba(0,0,0,.06); }
-  html[data-theme=dark] #cover .cv-art img { box-shadow:0 18px 48px -12px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.06); }
-  #cover .cv-text { display:flex; flex-direction:column; align-items:center; max-width:30rem; }
-  @media (max-width: 760px), (max-aspect-ratio: 1/1) {
-    #cover { flex-direction:column; justify-content:flex-start; gap:1.6rem; padding:28px 24px 90px; }
-    #cover .cv-art { height:min(46vh,440px); max-width:none; margin-top:auto; }
-    #cover .cv-text { margin-bottom:auto; }
-    #cover .eyelid { display:none; }
-  }
-  #cover .eyelid { color:var(--accent); margin-bottom:1.2rem; line-height:0; }
-  #cover .eyelid .mark { width:76px; height:76px; }
-  #cover .inst { margin-top:1.1rem; }
-  #cover .inst button { border:0; background:transparent; color:var(--accent); font:inherit; font-size:.82rem; letter-spacing:.04em; cursor:pointer; padding:6px 10px; border-radius:8px; }
-  #cover .inst button:hover { background:var(--card); }
+  /* A faint rice-paper grain. */
+  #cover::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:var(--grain); mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .24 .9 0 0 0 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  html[data-theme=dark] #cover::before { mix-blend-mode:screen; }
+  #cover .cv-wrap { position:relative; margin:auto; display:flex; align-items:center; justify-content:center;
+    gap:clamp(2.4rem,7vw,6.5rem); padding:clamp(24px,5vh,56px) clamp(24px,5vw,64px) 24px; }
+  #cover .cv-art { position:relative; margin:0; flex:none; height:min(82vh,800px); aspect-ratio:2/3; max-width:46vw; }
+  #cover .cv-art img { display:block; width:100%; height:100%; object-fit:cover; border-radius:2px 5px 5px 2px;
+    box-shadow:0 1px 2px rgba(40,28,12,.18), 0 24px 56px -18px rgba(40,28,12,.5), 0 6px 14px -6px rgba(40,28,12,.25); }
+  /* The spine: a soft crease down the left edge of the cover. */
+  #cover .cv-art::after { content:""; position:absolute; inset:0; border-radius:2px 5px 5px 2px; pointer-events:none;
+    background:linear-gradient(90deg, rgba(0,0,0,.22) 0, rgba(255,255,255,.14) 1.4%, rgba(0,0,0,.06) 3.2%, transparent 7%); }
+  html[data-theme=dark] #cover .cv-art img { box-shadow:0 26px 60px -18px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.07); }
+  #cover .cv-text { display:flex; flex-direction:column; align-items:center; text-align:center; max-width:27rem; }
+  #cover h1 { font-size:clamp(2.5rem,6.6vw,4.4rem); font-weight:500; line-height:1.04; margin:0; letter-spacing:.005em; }
+  #cover .alt { margin:.9rem 0 0; font-size:.8rem; letter-spacing:.42em; text-transform:uppercase; color:var(--muted); padding-left:.42em;
+    font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; }
+  #cover .rule { display:flex; align-items:center; gap:14px; width:min(100%,15rem); margin:1.7rem 0 1.5rem; color:var(--line); }
+  #cover .rule::before, #cover .rule::after { content:""; flex:1; height:1px; background:currentColor; opacity:.9; }
+  html[data-theme=dark] #cover .rule { color:#3a3a40; }
+  #cover .seal { width:30px; height:30px; flex:none; display:block; transform:rotate(-4deg); color:var(--seal); filter:drop-shadow(0 1px 0 rgba(0,0,0,.08)); }
+  #cover .sub { font-size:1.12rem; font-style:italic; color:var(--fg); opacity:.82; max-width:30ch; line-height:1.5; margin:0 auto 1.1rem; }
+  #cover .epi { max-width:36ch; margin:0 auto 2rem; color:var(--muted); font-size:.86rem; line-height:1.6; }
+  #cover .lang { display:flex; gap:0; margin-bottom:1.5rem; font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; }
+  #cover .lang button { border:0; background:transparent; color:var(--muted); padding:.35rem .9rem; font:inherit; font-size:.74rem;
+    letter-spacing:.16em; text-transform:uppercase; cursor:pointer; border-bottom:1px solid transparent; }
+  #cover .lang button + button { border-left:1px solid var(--line); }
+  #cover .lang button:hover { color:var(--fg); }
+  #cover .lang button.on { color:var(--fg); font-weight:650; }
+  #cover .lang button.on span { border-bottom:1px solid var(--seal); padding-bottom:3px; }
+  #cover .btns { display:flex; flex-direction:column; align-items:center; gap:.7rem; width:100%; }
+  #cover .btn { border:1px solid var(--fg); background:transparent; color:var(--fg); min-width:15.5rem; max-width:100%; padding:.85rem 1.8rem;
+    border-radius:2px; font:inherit; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;
+    font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; transition:background .2s, color .2s, border-color .2s; }
+  #cover .btn:hover { border-color:var(--seal); color:var(--seal); }
+  #cover .btn.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+  #cover .btn.primary:hover { background:var(--seal); border-color:var(--seal); color:#fff; }
+  #cover .btn .bsub { display:block; margin-top:.3rem; font-size:.7rem; letter-spacing:.04em; text-transform:none; opacity:.75;
+    font-family:var(--serif); font-style:italic; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #cover .btn.quiet { border-color:transparent; color:var(--muted); letter-spacing:.1em; font-size:.74rem; padding:.45rem 1rem; min-width:0; }
+  #cover .btn.quiet:hover { color:var(--seal); }
+  #cover .btn:focus-visible, #cover .lang button:focus-visible, #cover .inst button:focus-visible { outline:2px solid var(--seal); outline-offset:3px; }
+  #cover .inst { margin-top:1rem; }
+  #cover .inst button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.78rem; letter-spacing:.04em; cursor:pointer; padding:6px 10px; border-radius:2px; }
+  #cover .inst button:hover { color:var(--seal); }
   #cover .inst p { margin:.4rem auto 0; font-size:.78rem; color:var(--muted); max-width:34ch; }
-  #cover h1 { font-size:clamp(1.9rem,5.5vw,3.1rem); font-weight:650; margin:0 0 .7rem; letter-spacing:-.015em; }
-  #cover .sub { font-size:.92rem; color:var(--muted); max-width:38ch; line-height:1.55; margin:0 auto 1.8rem; }
-  #cover .epi { font-style:italic; max-width:42ch; margin:0 auto 2.2rem; color:var(--fg); opacity:.85; font-size:.95rem; }
-  #cover .btns { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
-  .btn { border:1px solid var(--line); background:var(--card); color:var(--fg); padding:.7rem 1.5rem;
-    border-radius:999px; font:inherit; font-size:.85rem; cursor:pointer; }
-  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
-  .btn:hover { border-color:var(--accent); }
-  #cover .lang { display:flex; gap:8px; margin-bottom:2rem; }
-  #cover .lang button { border:1px solid var(--line); background:transparent; color:var(--muted);
-    padding:.35rem 1rem; border-radius:999px; font:inherit; font-size:.78rem; cursor:pointer; }
-  #cover .lang button.on { border-color:var(--accent); color:var(--accent); font-weight:650; }
+  #cover .cred { position:relative; flex:none; padding:0 24px 24px; text-align:center; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
+  #cover .cred a { display:block; margin-top:.3rem; color:var(--muted); text-decoration:none; }
+  #cover .cred a:hover { color:var(--seal); }
+  @media (max-width: 760px), (max-aspect-ratio: 1/1) {
+    #cover .cv-wrap { flex-direction:column; gap:1.5rem; padding:28px 24px 8px; width:100%; }
+    #cover .cv-art { height:min(40vh,440px); max-width:none; }
+    #cover .rule { margin:1.3rem 0 1.2rem; }
+    #cover .cv-text { padding-bottom:0; }
+  }
+  @media (max-width: 760px) and (max-height: 700px) { #cover .epi { display:none; } }
+  /* Entrance: the book is set down, then the title and actions rise through the mist, one after another. */
+  #cover:not(.ready) .rise, #cover:not(.ready) .cv-art { opacity:0; }
+  #cover.ready .cv-art { animation:cv-art 1.3s cubic-bezier(.2,.7,.2,1) both; }
+  #cover.ready .rise { animation:cv-rise .95s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(.35s + var(--i, 0) * .11s); }
+  @keyframes cv-art { from { opacity:0; transform:translateY(14px) scale(.985); filter:blur(5px); } to { opacity:1; transform:none; filter:none; } }
+  @keyframes cv-rise { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+  @keyframes cv-seal { from { opacity:0; transform:scale(1.5) rotate(-12deg); } to { opacity:1; transform:rotate(-4deg); } }
+  #cover.ready .seal { animation:cv-seal .6s cubic-bezier(.3,1.3,.5,1) 1.15s both; }
+  @media (prefers-reduced-motion: reduce) {
+    #cover:not(.ready) .rise, #cover:not(.ready) .cv-art { opacity:1; }
+    #cover.ready .cv-art, #cover.ready .rise, #cover.ready .seal { animation:none; }
+  }
   /* ---------- splash ---------- */
   #splash { position:fixed; inset:0; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center;
     background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); color:#2a2622; text-align:center; padding:24px;
@@ -418,10 +461,6 @@ const PAGE = `<!DOCTYPE html>
     #splash .s-ring { stroke-dashoffset:0; } #splash .s-inner { opacity:.34; } #splash .s-inner2 { opacity:.18; }
     #splash .s-star, #splash .s-glow, #splash .s-logo, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
   }
-  #cover .cred { position:absolute; bottom:26px; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
-  #cover .cred a { display:block; margin-top:.35rem; color:var(--muted); text-decoration:none; }
-  #cover .cred a:hover { color:var(--accent); }
-  @media (max-width: 760px), (max-aspect-ratio: 1/1) { #cover .cred { position:static; margin-top:1.8rem; } }
   .tap { display:none; position:fixed; top:60px; bottom:64px; width:16%; z-index:20; }
   .tap.l { left:0; } .tap.r { right:0; }
   @media (pointer:coarse) { .tap { display:block; } }
@@ -487,23 +526,26 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   <div class="dfoot"><span id="fLeft"></span><span id="fPct"></span></div>
 </aside>
 <div id="cover">
+  <div class="cv-wrap">
   <figure class="cv-art"><img src="__COVER__" alt="__COVER_ALT__" width="800" height="1200" decoding="async" fetchpriority="high"></figure>
   <div class="cv-text">
-  <div class="eyelid">__MARK__</div>
-  <h1 id="cTitle">Barefoot</h1>
-  <p class="sub" id="cSub"></p>
-  <p class="epi" id="cEpi"></p>
-  <div class="lang">
-    <button id="cLangEn">English</button>
-    <button id="cLangVi">Ti\u1ebfng Vi\u1ec7t</button>
+  <h1 id="cTitle" class="rise" style="--i:0">Barefoot</h1>
+  <p class="alt rise" id="cAlt" style="--i:1"></p>
+  <div class="rule rise" style="--i:2"><svg class="seal" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" fill="currentColor"/><rect x="3.4" y="3.4" width="25.2" height="25.2" rx="1.6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".9"/><g fill="#fff" fill-opacity=".92"><ellipse cx="12.2" cy="17.2" rx="3.5" ry="6" transform="rotate(-9 12.2 17.2)"/><circle cx="9.4" cy="9.3" r="1.1"/><circle cx="12.2" cy="8.2" r="1.1"/><circle cx="15" cy="9" r="1"/><ellipse cx="21.4" cy="15.2" rx="3.2" ry="5.4" transform="rotate(8 21.4 15.2)"/><circle cx="18.9" cy="8.2" r="1"/><circle cx="21.5" cy="7.4" r="1"/><circle cx="24" cy="8.2" r=".9"/></g></svg></div>
+  <p class="sub rise" id="cSub" style="--i:3"></p>
+  <p class="epi rise" id="cEpi" style="--i:4"></p>
+  <div class="lang rise" style="--i:5">
+    <button id="cLangEn"><span>English</span></button>
+    <button id="cLangVi"><span>Ti\u1ebfng Vi\u1ec7t</span></button>
   </div>
-  <div class="btns">
-    <button class="btn primary" id="bStart">Start Reading</button>
+  <div class="btns rise" style="--i:6">
+    <button class="btn primary" id="bStart">Begin reading</button>
     <button class="btn" id="bCont" style="display:none">Continue</button>
   </div>
-  <div class="inst" id="inst" style="display:none"><button id="bInstall">Install the book</button><p id="iosHint" style="display:none"></p></div>
+  <div class="inst rise" id="inst" style="display:none;--i:7"><button id="bInstall">Install the book</button><p id="iosHint" style="display:none"></p></div>
   </div>
-  <div class="cred"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
+  </div>
+  <div class="cred rise" style="--i:8"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
 </div>
 <script id="book-data" type="application/json">__PAYLOAD__</script>
 <script>
@@ -526,7 +568,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 
   var els = {};
   ['main','tTitle','midInfo','pbar','drawer','backdrop','dlist','results','q','cover','bCont','bPrev','bNext',
-   'fLeft','fPct','cTitle','cSub','cEpi','cCred','cX','dTitle','dSub','bLang','cLangEn','cLangVi','bStart']
+   'fLeft','fPct','cTitle','cAlt','cSub','cEpi','cCred','cX','dTitle','dSub','bLang','cLangEn','cLangVi','bStart']
     .forEach(function (id) { els[id] = document.getElementById(id); });
 
   var order = [], byId = {}, cur = null;
@@ -572,8 +614,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       var i = order.indexOf(sec);
       var next = i < order.length - 1 ? order[i + 1] : null;
       var endnav = next
-        ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : next.kind === 'appendix' ? S.appendixLabel + ': ' + esc2(next.title) : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
-        : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#" data-go="front">' + S.returnFront + '</a></div>';
+        ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#' + next.id + '" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : next.kind === 'appendix' ? S.appendixLabel + ': ' + esc2(next.title) : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
+        : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#front" data-go="front">' + S.returnFront + '</a></div>';
       var pl = D.plates[sec.id];
       var plate = pl
         ? '<figure class="plate"><img src="' + D.plateBase + sec.id + '-800.webp" srcset="' + D.plateBase + sec.id + '-800.webp 800w, ' + D.plateBase + sec.id +
@@ -597,6 +639,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     }
     els.dlist.innerHTML = html;
     els.cTitle.textContent = S.bookTitle;
+    els.cAlt.textContent = S.altTitle;
     els.cSub.innerHTML = S.subtitle;
     els.cEpi.textContent = S.epigraph;
     els.cCred.textContent = S.cred;
@@ -612,7 +655,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     if (typeof paintInstall === 'function' && document.getElementById('bInstall')) try { paintInstall(); } catch (e) {}
   }
   function tocItem(id, rn, title) {
-    return '<a class="toc-i" id="toc-' + id + '" data-go="' + id + '" href="#"><span class="rn">' + rn + '</span><span>' + esc2(title) + '</span><span class="dot">\u25cf</span></a>';
+    return '<a class="toc-i" id="toc-' + id + '" data-go="' + id + '" href="#' + id + '"><span class="rn">' + rn + '</span><span>' + esc2(title) + '</span><span class="dot">\u25cf</span></a>';
   }
 
   // ---------- navigation ----------
@@ -706,7 +749,40 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     state.ch = cur;
     save();
     els.cover.classList.add('hide');
+    document.title = (cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? sec.title : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title) + ' \u2014 ' + BOOKTITLE;
+    if (!opts.noUrl) setUrl(cur, opts.replaceUrl);
   }
+  // ---------- deep links ----------
+  // Every section has its own address: /book/barefoot/#ch-3, #front, #appendix, #appendix-2. The bare path is
+  // the front page (the cover). Moving between sections pushes a history entry, so back and forward work.
+  var BOOKTITLE = '\u0110\u00f4i ch\u00e2n tr\u1ea7n \u2014 Barefoot';
+  function hashId() {
+    var h = '';
+    try { h = decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (e) {}
+    return byId[h] ? h : null;
+  }
+  function setUrl(id, replace) {
+    try {
+      var want = id ? '#' + id : location.pathname + location.search;
+      if (id ? location.hash === want : !location.hash) return;
+      history[replace ? 'replaceState' : 'pushState'](null, '', want);
+    } catch (e) {}
+  }
+  function showCover(opts) {
+    opts = opts || {};
+    if (cur && els.cover.classList.contains('hide')) savePos();
+    hadState = true; updateCont();
+    els.cover.classList.add('ready');
+    els.cover.classList.remove('hide');
+    document.title = BOOKTITLE;
+    closeDrawer();
+    if (!opts.noUrl) setUrl(null);
+  }
+  window.addEventListener('popstate', function () {
+    var id = hashId();
+    if (id) open(id, { top: true, noUrl: true });
+    else showCover({ noUrl: true });
+  });
   function scrollToTerm(term) {
     var art = document.getElementById('a-' + cur);
     var nodes = art.querySelectorAll('p, li, td, th, h2, h3, blockquote p');
@@ -724,23 +800,37 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 
   // ---------- progress ----------
   // ---------- wash ----------
-  var washEl = document.getElementById('wash'), washLayers = washEl.querySelectorAll('i'), washId = null, washTop = 0;
+  var washEl = document.getElementById('wash'), washLayers = washEl.querySelectorAll('i'), washKey = null, washTop = 0;
+  // Tall screens get the portrait painting (forms at the top and bottom edges, calm middle); wide ones the landscape.
+  function washPortrait() { return window.innerHeight > window.innerWidth; }
   function setWash(id) {
-    var has = D.washes.indexOf(id) >= 0;
-    if (id === washId) return;
-    washId = id;
+    var has = D.washes.indexOf(id) >= 0, portrait = washPortrait();
+    var key = id + (portrait ? '-p' : '');
+    if (key === washKey) return;
+    washKey = key;
     var prev = washLayers[washTop], next = washLayers[1 - washTop];
     prev.classList.remove('on');
     if (!has) return;
-    var w = (window.innerWidth || 800) * (window.devicePixelRatio || 1) > 1100 ? 1600 : 900;
-    var url = D.washBase + id + '-' + w + '.webp';
+    var px = (window.innerWidth || 800) * (window.devicePixelRatio || 1);
+    var w = portrait ? (px > 720 ? 1080 : 720) : (px > 1100 ? 1600 : 900);
+    var url = D.washBase + id + (portrait ? '-p-' : '-') + w + '.webp';
     var img = new Image();
-    img.onload = function () { if (washId !== id) return; next.style.backgroundImage = 'url("' + url + '")'; next.classList.add('on'); };
+    img.onload = function () {
+      if (washKey !== key) return;
+      next.classList.toggle('p', portrait);
+      next.style.backgroundImage = 'url("' + url + '")'; next.classList.add('on');
+    };
     img.src = url;
     washTop = 1 - washTop;
   }
-  // Faint as you enter the chapter, fullest a little before the middle, fading again toward its end.
-  function washLevel(f) { return 0.3 + 0.7 * Math.sin(Math.PI * Math.pow(Math.min(1, Math.max(0, f)), 0.75)); }
+  // Re-pick the painting when the screen turns (or the window is resized across the portrait/landscape line).
+  var washResizeT = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(washResizeT);
+    washResizeT = setTimeout(function () { if (cur && washKey && (washKey.slice(-2) === '-p') !== washPortrait()) setWash(cur); }, 150);
+  });
+  // Present as you enter the chapter, fullest a little before the middle, easing (never vanishing) toward its end.
+  function washLevel(f) { return 0.55 + 0.45 * Math.sin(Math.PI * Math.pow(Math.min(1, Math.max(0, f)), 0.75)); }
 
   function updateBars() {
     if (!cur) return;
@@ -792,16 +882,19 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function hasProgress() {
     return hadState && byId[state.ch] && (state.ch !== 'front' || state.frac > 0.02 || state.visited.length > 0);
   }
+  function secLabel(s) { return s.id === 'front' ? T().frontLabel : s.kind === 'appendix' ? T().appendixLabel : T().chapter + ' ' + s.roman; }
   function updateCont() {
     var prog = hasProgress();
     els.bCont.style.display = prog ? '' : 'none';
     els.bCont.classList.toggle('primary', prog);
     els.bStart.classList.toggle('primary', !prog);
+    els.bStart.classList.toggle('quiet', prog);
     els.bStart.textContent = prog ? T().restart : T().start;
     if (prog) {
       var s = byId[state.ch];
       var pct = Math.round(Math.min(1, Math.max(0, state.frac || 0)) * 100);
-      els.bCont.textContent = T().cont + ' \u2014 ' + (s.id === 'front' ? T().frontLabel : s.kind === 'appendix' ? T().appendixLabel : T().chapter + ' ' + s.roman) + (pct > 0 ? ' \u00b7 ' + pct + '%' : '');
+      els.bCont.innerHTML = esc2(T().cont + ' ' + secLabel(s)) + '<span class="bsub">' +
+        esc2(s.id === 'front' ? '' : s.title) + (pct > 0 ? (s.id === 'front' ? '' : ' \u00b7 ') + pct + '%' : '') + '</span>';
     }
   }
   function switchLang(lang) {
@@ -814,18 +907,15 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     save();
     buildEdition();
     cur = null;
-    open(state.ch, { anchor: keep, frac: keepF });
+    open(state.ch, { anchor: keep, frac: keepF, noUrl: true });
     hadState = true;
     updateCont();
     if (!reading) els.cover.classList.remove('hide');
   }
   document.getElementById('bMenu').addEventListener('click', openDrawer);
   els.backdrop.addEventListener('click', closeDrawer);
-  document.getElementById('bHome').addEventListener('click', function () {
-    savePos(); hadState = true; updateCont();
-    els.cover.classList.remove('hide');
-  });
-  els.bStart.addEventListener('click', function () { open(hasProgress() ? 'front' : (state.ch && byId[state.ch] ? state.ch : 'front'), { top: true }); });
+  document.getElementById('bHome').addEventListener('click', function () { showCover(); });
+  els.bStart.addEventListener('click', function () { open('front', { top: true }); });
   els.bCont.addEventListener('click', function () { open(state.ch || 'front', { anchor: state.anchor, frac: state.frac }); });
   els.bPrev.addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i > 0) open(order[i - 1].id, { top: true }); });
   els.bNext.addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i >= 0 && i < order.length - 1) open(order[i + 1].id, { top: true }); });
@@ -911,13 +1001,23 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   }
 
   // ---------- boot ----------
+  // A section address (#ch-3) opens straight there; the bare path always opens the front page (cover), with
+  // "Continue" offered if there is saved progress.
   applySettings();
   buildEdition();
-  var bootAnchor = state.anchor, bootFrac = state.frac;
-  open(state.ch || 'front', { anchor: bootAnchor, frac: bootFrac });
-  state.anchor = bootAnchor; state.frac = bootFrac;
-  updateCont();
-  els.cover.classList.remove('hide');
+  var bootAnchor = state.anchor, bootFrac = state.frac, bootId = hashId();
+  if (bootId) {
+    var same = bootId === state.ch;
+    open(bootId, same ? { anchor: bootAnchor, frac: bootFrac, noUrl: true } : { top: true, noUrl: true });
+    if (!same) { bootAnchor = null; bootFrac = 0; }
+    updateCont();
+  } else {
+    open(state.ch || 'front', { anchor: bootAnchor, frac: bootFrac, noUrl: true });
+    state.anchor = bootAnchor; state.frac = bootFrac;
+    updateCont();
+    els.cover.classList.remove('hide');
+    document.title = BOOKTITLE;
+  }
 
   // ---------- splash: hold for the animation on first open, briefly on later loads ----------
   (function () {
@@ -931,6 +1031,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     function hide() {
       if (gone) return; gone = true;
       sp.classList.add('done'); setThemeColor();
+      els.cover.classList.add('ready');
       try { sessionStorage.setItem('va-splash', '1'); } catch (e) {}
       setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); }, 900);
     }
@@ -948,7 +1049,6 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 const COVER_ALT = 'Cover of \u0110\u00f4i ch\u00e2n tr\u1ea7n (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash';
 readFileSync(join(PUB, 'cover.webp')); // fail the build if the cover is missing
 const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
-  .replace('__MARK__', () => MARK)
   .replace('__COVER__', () => d.coverSrc).replace('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates and washes point into deploy/public.
