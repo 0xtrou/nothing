@@ -10,7 +10,7 @@
 
 ---
 
-Yên Tử. The summit stands at one thousand and sixty-eight meters.
+Yên Tử. The summit stands at one thousand and sixty-eight metres.
 
 At eleven last night you were still sitting in the car, laptop on your knees, pushing the final update to a project nobody pays you for. Then you closed the lid, shut it down completely, and stuffed it into the bottom of your pack. The first time in a very long while.
 
@@ -34,7 +34,7 @@ On the rock beside him, a younger man is reading by the light of a headlamp. A s
 
 ·
 
-I am Nothingness. I am this sky, before it has any color.
+I am Nothingness. I am this sky, before it has any colour.
 
 You and I are old friends. You have just never sat still long enough to hear me.
 
@@ -50,7 +50,7 @@ The buildings, the wars, the lullabies, the years of going to work. For thousand
 
 Down there, the question feels heavy. Up here, between sky and cloud, it gets lighter. As if it had only been waiting for enough open space to be asked properly.
 
-## Before There Was Color
+## Before There Was Colour
 
 > *Nothing yet —*
 > *a blank white page*
@@ -134,7 +134,7 @@ Ten past five.
 
 The line of light in the east thickens, from silver to orange, from orange to gold. Then the sun rises out of the sea of clouds, round and red, without a sound.
 
-Light runs across the clouds like spilling water. The black peaks suddenly have color. Down in the valley a bird starts to sing, then a second, then the whole forest wakes.
+Light runs across the clouds like spilling water. The black peaks suddenly have colour. Down in the valley a bird starts to sing, then a second, then the whole forest wakes.
 
 Beside you, an old woman with a walking stick, who has been climbing since yesterday, puts her palms together before the sun. She asks for nothing. She just stands there, squinting, smiling, and says softly, as if to family: "Good morning, Mother."
 

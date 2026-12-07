@@ -46,7 +46,7 @@ Hơn bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan n
 
 Nhưng dưới cái lý do khôn ngoan ấy còn một lý do khác, sâu hơn.
 
-Đá không lan ra. Sao không đi lập làng. Chỉ những gì biết nhìn mới muốn được nhìn lại.
+Đá không lan ra. Những vì sao không đi lập làng. Chỉ những gì biết nhìn mới muốn được nhìn lại.
 
 Ở đâu đó giữa đá và người, một câu hỏi đã thành hình: *nếu ngoài mình ra không còn ai thấy thì sao?* Con người mở đường tới bờ biển mới, gửi tín hiệu về phía những vì sao, viết sách cho những người chưa sinh ra. Nhìn từ xa, giống như đi chinh phục. Nhìn gần, đó là nỗi cô đơn đang đi tìm bạn.
 

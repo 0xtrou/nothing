@@ -20,7 +20,7 @@ You push the laptop to the bottom of your pack, under a thin raincoat and a bott
 
 At midnight, you start to climb.
 
-Down here the air is still damp. Frogs in the rice fields, a stream running somewhere in the dark, the smell of wet earth after an afternoon rain. The first stone step is colder than you expected. Your flashlight reaches three steps ahead. Above those three steps is a whole black mountain, more than a thousand meters of it, and no summit in sight.
+Down here the air is still damp. Frogs in the rice fields, a stream running somewhere in the dark, the smell of wet earth after an afternoon rain. The first stone step is colder than you expected. Your flashlight reaches three steps ahead. Above those three steps is a whole black mountain, more than a thousand metres of it, and no summit in sight.
 
 You are not sure why you came. You only know there is a question that won't lie still: *working alone like this, what is it all for, and for whom?*
 

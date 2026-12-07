@@ -90,7 +90,7 @@ But that in-between is where you are real. Not the reaching. Not the falling. Th
 
 Six o'clock. The light has reached the deepest valleys. The sea of clouds breaks into ribbons, showing green forest, ravines, roofs as small as grains of rice. To the southeast, a silver line glitters. Someone says it is the sea.
 
-The light doesn't pick a favorite peak. The high places get it first, the valleys later, but in the end every place has its share. People here have long called that the heart of the Mother of the Sky.
+The light doesn't pick a favourite peak. The high places get it first, the valleys later, but in the end every place has its share. People here have long called that the heart of the Mother of the Sky.
 
 Mr. Phong slings his thermos over his shoulder, claps you once on the back, and heads for the steps.
 
