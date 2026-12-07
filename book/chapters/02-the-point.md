@@ -12,7 +12,7 @@
 
 Yên Tử. The summit stands at one thousand and sixty-eight metres.
 
-At eleven last night you were still sitting in the car, laptop on your knees, pushing the final update to a project nobody pays you for. Then you closed the lid, shut it down completely, and stuffed it into the bottom of your pack. The first time in a very long while.
+At eleven last night you were still sitting in the car, laptop on your knees, sending off the final version of a project nobody pays you for. Then you closed the lid, shut it down completely, and stuffed it into the bottom of your pack. The first time in a very long while.
 
 You have been climbing since midnight. More than six thousand stone steps, through bamboo forest, past pine trees more than seven hundred years old, past chùa Hoa Yên while the mist was still thick as milk. Your flashlight reached only three steps ahead. Behind you, only the sound of your own breathing.
 
@@ -132,7 +132,7 @@ And every ending, of a person, a season, an age, is not a failure. It is like ni
 
 Ten past five.
 
-The line of light in the east thickens, from silver to orange, from orange to gold. Then the sun rises out of the sea of clouds, round and red, without a sound.
+The line of light in the east thickens, from silver to orange. Then the sun rises out of the sea of clouds, small and red, without a sound.
 
 Light runs across the clouds like spilling water. The black peaks suddenly have colour. Down in the valley a bird starts to sing, then a second, then the whole forest wakes.
 

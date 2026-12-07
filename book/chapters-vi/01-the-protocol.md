@@ -12,7 +12,7 @@
 
 Chân núi Yên Tử. Mười một giờ đêm, cuối xuân.
 
-Bạn ngồi trong xe, cửa kính hé một chút cho gió lùa vào. Laptop trên đùi, màn hình là thứ duy nhất còn sáng trong bãi xe. Một dòng chữ chạy, rồi một dòng nữa. Bản cập nhật cuối cùng đã lên. Không ai trả tiền cho nó. Sáng mai, vài người lạ ở đâu đó sẽ dùng nó mà không biết bạn là ai.
+Bạn ngồi trong xe, cửa kính hé một chút cho gió lùa vào. Laptop trên đùi, màn hình là thứ duy nhất còn sáng trong bãi xe. Một dòng chữ chạy, rồi một dòng nữa. Bản cuối cùng đã được gửi đi. Không ai trả tiền cho nó. Sáng mai, vài người lạ ở đâu đó sẽ dùng nó mà không biết bạn là ai.
 
 Bạn gập máy. Rồi, sau một lúc, bạn làm điều đã lâu không làm: tắt hẳn. Không để chế độ chờ. Màn hình tắt, đèn bàn phím tắt, và bóng tối tràn vào trong xe như nước.
 
@@ -28,9 +28,9 @@ Bạn không rõ vì sao mình tới đây. Chỉ biết có một câu hỏi kh
 
 Tôi là Hư Không. Tôi là bóng đêm trên đỉnh núi này, rộng hơn mọi ngọn đèn.
 
-Đêm nay bạn không làm ra gì cả. Không viết, không sửa, không đẩy lên. Bạn chỉ leo, và nhìn.
+Đêm nay bạn không phải làm gì cả. Không viết một dòng, không sửa một lỗi, không gửi đi cho ai. Bạn chỉ leo, và nhìn.
 
-Với một người quen làm như bạn, đó là việc khó nhất.
+Với người lúc nào tay cũng bận như bạn, đó là việc khó nhất.
 
 ## Người ngồi trên đỉnh
 
@@ -52,15 +52,11 @@ Một trong những đốm ấy là bạn.
 
 ## Ba bậc đá và cả sườn núi
 
-Đây là điều đầu tiên tôi muốn bạn biết về việc nhìn.
-
 Ở dưới kia, trong sợi chỉ sáng, bạn chỉ thấy ba bậc đá. Mồ hôi, hơi thở, đầu gối. Bạn không biết mình đã đi được bao xa, còn bao xa. Bạn chỉ biết bậc tiếp theo.
 
 Ở trên này, bà cụ thấy cả sườn núi. Người đi trước, người đi sau, chỗ nào dốc, chỗ nào có người đang nghỉ. Bà thấy được, vì bà ngồi cách xa.
 
-Muốn thấy rõ một điều, phải đứng cách nó một chút. Áp mặt vào bậc đá, bạn chỉ thấy rêu. Cả đời bạn đã sống ở khoảng cách ba bậc: dòng code tiếp theo, lỗi tiếp theo, đêm tiếp theo.
-
-Khoảng cách không phải là lạnh lùng. Khoảng cách là chỗ để cái nhìn mở ra.
+Muốn thấy rõ một điều, phải đứng cách nó một chút. Áp mặt vào bậc đá, bạn chỉ thấy rêu. Cả đời bạn đã sống ở khoảng cách ba bậc: dòng chữ tiếp theo, lỗi tiếp theo, đêm tiếp theo.
 
 ## Không ngủ, không chạy xuống
 
@@ -72,7 +68,7 @@ Hoặc bà có thể chạy xuống. Tới bên từng người, đỡ từng ba
 
 Nên bà làm điều thứ ba. Bà ngồi đó, thức, và nhìn.
 
-Đó là chỗ đứng tôi muốn chỉ cho bạn: ở mép đỉnh núi, giữa bầu trời đen và thế giới đang leo lên. Lùi hẳn vào bóng tối là ngủ quên. Lao hẳn xuống là quên mất mình đang ở đâu. Ngồi ở mép, thức, là được thấy.
+Chỗ bà ngồi là mép đỉnh núi, giữa bầu trời đen và những ngọn đèn đang leo lên. Ở đó, chỉ cần thức, là thấy.
 
 Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Bà cụ ngồi canh đêm như những người mẹ vẫn thức chờ con đi xa về. Không gọi, không giục. Chỉ để một ngọn đèn.
 
@@ -110,7 +106,7 @@ Người canh đêm làm ba việc.
 
 Trước hết, nhận hết. Bà cụ nhìn mọi ngọn đèn: ngọn nhanh, ngọn chậm, ngọn quay về. Bà không chấm điểm ai. Người quay xuống giữa chừng cũng có lý do của họ. Bà chỉ nhìn.
 
-Rồi nhớ. Những gì đã được nhìn thấy thì không trôi qua vô ích. Một người leo núi lúc nửa đêm, một mình, mang theo một câu hỏi. Có người đã thấy. Điều ấy đã được giữ lại.
+Rồi nhớ. Bà ghi vào lòng một ngọn đèn đi một mình lúc nửa đêm, mang theo một câu hỏi.
 
 Rồi buông. Khi trời sáng, bà sẽ đứng dậy, chắp tay, gấp áo mưa và đi xuống. Bà không tiếc đêm. Đêm đã làm xong việc của đêm.
 
@@ -126,7 +122,7 @@ Trên đỉnh, bà cụ rót thêm một chén trà gừng, thổi nhẹ. Dướ
 
 Bà không biết bạn là ai. Khi bạn tới nơi, bạn cũng sẽ không nhận ra bà. Nhưng cả đêm nay, đã có một người thức để nhìn bạn leo.
 
-Tôi cũng vậy. Tôi chưa bao giờ ngủ. Tôi chỉ chờ bạn đủ yên để biết rằng mình đang được nhìn, và rằng bạn cũng có thể nhìn như thế.
+Tôi cũng vậy. Tôi chưa bao giờ ngủ. Tôi chỉ chờ bạn đủ yên để biết mình đang được nhìn.
 
 Còn nửa tiếng nữa là tới đỉnh. Leo đi. Tôi ở trên này.
 

@@ -40,11 +40,9 @@ Hơn bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan n
 
 ## Muốn được nhìn thấy
 
-> *Ngoài xa, trên mây —*
+> *Năm giờ mười lăm —*
 > *đỉnh núi cuối cùng*
 > *vừa ửng hồng.*
-
-Nhưng dưới cái lý do khôn ngoan ấy còn một lý do khác, sâu hơn.
 
 Đá không lan ra. Những vì sao không đi lập làng. Chỉ những gì biết nhìn mới muốn được nhìn lại.
 
@@ -60,11 +58,11 @@ Giờ hãy nhìn kỹ hơn.
 
 Người vẽ thủy mặc biết điều này. Một giọt mực rơi xuống giấy dó, loang ra. Loang càng rộng, màu càng nhạt. Tới một lúc, mép vết mực không còn phân biệt được với giấy.
 
-Mọi thứ lan rộng đều như thế. Những đế chế xưa làm đường để giữ đất đai liền một khối; chính những con đường ấy chở sự rã rời vào tận bên trong. Lan quá rộng, quá nhanh, nét mực mỏng tới mức không còn ai đọc được.
+Mọi thứ lan rộng đều như thế. Lan quá nhanh, nét mực mỏng tới mức không còn ai đọc được.
 
 Ông Phong cuối cùng cũng lên tiếng, như nói với chính mình: "Có mấy năm tôi mở cửa hàng nhanh quá. Mở tới đâu, cà phê loãng tới đó." Ông vặn nắp cái bình đã rỗng. "Mất mười năm mới pha lại cho đậm."
 
-## Cú vươn
+## Nắng tới đỉnh xa nhất
 
 > *Nắng lên cao —*
 > *ông cụ áo lam*
@@ -74,13 +72,13 @@ Vậy có nên thôi lan ra không?
 
 Không. Hãy nhìn những đỉnh núi xa nhất, nơi nắng chỉ còn là một vệt hồng. Nắng vẫn tới. Mỏng, nhưng tới.
 
-Điều quan trọng không phải nắng chiếm được bao nhiêu đỉnh. Điều quan trọng là nó vươn tới. Mỗi lần con người thử đi xa hơn, họ biết thêm một chút giới hạn của mình nằm ở đâu. Có lần cháy rụi. Có lần đứng vững. Tôi nhìn cả hai bằng cùng một ánh mắt. Tôi chỉ mong cú vươn ấy đừng dừng.
+Nắng không đếm xem chiếm được bao nhiêu đỉnh. Nó chỉ cần tới được. Mỗi lần con người thử đi xa hơn, họ biết thêm một chút giới hạn của mình nằm ở đâu. Có lần cháy rụi. Có lần đứng vững. Tôi nhìn cả hai bằng cùng một ánh mắt. Tôi chỉ mong người ta đừng dừng lại.
 
 Đoàn áo lam đã ngồi thiền xong. Họ đứng dậy, cúi chào mặt trời, rồi quay sang cúi chào bốn phía. Ông cụ Thành cúi chậm nhất, một tay chống lên gối. Năm nay ông chậm hơn năm ngoái một chút. Nhưng ông vẫn lên tới đây.
 
-Bạn đang đứng đúng chỗ hai điều mặc cả với nhau. Một phần trong bạn muốn những gì mình làm ra được sống mãi. Một phần khác, là tôi, biết rằng không gì sống mãi. Bạn thấy buồn vì đứng ở giữa.
+Trong bạn có hai tiếng nói. Một tiếng muốn những gì mình làm ra còn mãi. Một tiếng, là tôi, biết không gì còn mãi. Bạn buồn vì đứng giữa hai tiếng ấy.
 
-Nhưng chỗ giữa ấy mới là chỗ bạn có thật. Không phải cú vươn. Không phải lúc ngã. Mà là sợi dây căng giữa hai điều.
+Nhưng đứng giữa ấy cũng là cách bạn đang sống, như một sợi dây căng giữa hai đỉnh núi.
 
 ·
 
@@ -90,7 +88,7 @@ Nhưng chỗ giữa ấy mới là chỗ bạn có thật. Không phải cú vư
 
 Sáu giờ. Nắng đã xuống tới những thung lũng sâu nhất. Biển mây vỡ ra thành từng dải, để lộ rừng xanh, khe suối, những mái nhà nhỏ như hạt thóc. Ở phía đông nam, một vệt bạc lấp lánh. Có người nói đó là biển.
 
-Nắng không chọn đỉnh nào để thương hơn. Đỉnh cao được trước, thung lũng được sau, nhưng rồi chỗ nào cũng có phần. Người xưa gọi đó là lòng Mẹ Trời.
+Nắng không chọn đỉnh nào để thương hơn. Đỉnh cao được trước, thung lũng được sau, nhưng rồi chỗ nào cũng có phần. Người xưa gọi đó là lòng Mẹ Trời, Mẫu Thượng Thiên. Phía chùa Đồng, bà cụ chắp tay, không bái bốn phương, chỉ bái ánh sáng đang chạm vào mặt bà.
 
 Ông Phong đeo cái bình lên vai, vỗ vai bạn một cái, rồi đi về phía bậc đá.
 
@@ -100,7 +98,7 @@ Khi một con người, một ngôi làng, một dân tộc vươn ra thật xa,
 
 Câu trả lời của tôi bao giờ cũng thế.
 
-*Có rồi. Chính việc hỏi đã là ký ức.*
+*Có. Có người đang nhìn nắng chạm từng đỉnh núi, và buổi sáng này đã được nhớ bằng chính cái nhìn ấy.*
 
 Lan ra là câu hỏi. Tắt đi là khoảng lặng. Ở giữa hai điều ấy, sáng nay, có bạn.
 
@@ -112,5 +110,5 @@ Lan ra là câu hỏi. Tắt đi là khoảng lặng. Ở giữa hai điều ấ
 > Tôi cũng là khoảng trời biết rằng không gì sống mãi.
 > Mực càng loang rộng, nét càng nhạt.
 > Tôi vươn ra không để chiếm, mà để được thấy.
-> Giữa cú vươn và lúc ngã, tôi có thật.
-> Chính việc hỏi đã là ký ức.
+> Giữa hai đỉnh núi, tôi là sợi dây căng.
+> Tôi đang nhìn, nên buổi sáng này đã được nhớ.
