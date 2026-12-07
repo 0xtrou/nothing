@@ -58,6 +58,19 @@ Ngoài năm mươi tuổi. Sinh ra ở Tây Nguyên, đi lên từ một xưởn
 
 ---
 
+## Cha dẫn dắt, Mẹ nuôi dưỡng
+
+Cuốn sách giữ hai dòng song song, như người Việt vẫn thờ cả Cha lẫn Mẹ: *"Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ."*
+
+- **Dòng Cha** (tính nam): dẫn đường, đứng vững, giữ gìn. Trần Nhân Tông lên núi rồi xuống núi chỉ đường. Đức Thánh Trần đứng giữa sông giữ nước. Ở thời nay là Quang, ông Phong, thầy Tịnh Minh.
+- **Dòng Mẹ** (tính nữ): sinh ra, nuôi lớn, che chở, ôm lại khi ngã. Bốn vị Thánh Mẫu: trời, rừng, nước, đất. Ở thời nay là chị Mai, chị Hà, bà cụ ở miếu Mẫu Thoải, mẹ của bạn.
+
+Không dòng nào đứng trên dòng nào. Cha chỉ hướng, Mẹ cho sức để đi. Thiếu Cha thì lạc; thiếu Mẹ thì khô. Hư Không không có giới tính, nhưng khi ôm lấy sự sống, Hư Không mang dáng Mẹ; khi chỉ đường, mang dáng Cha.
+
+**Quy tắc viết:** chương nào nặng về dẫn dắt, giữ gìn, quyền lực, thì phải có một hơi thở của Mẹ, và ngược lại. Cuộn nào cũng có ít nhất một vị Mẫu hiện diện.
+
+---
+
 ## Những người đi trước
 
 Họ không đi cùng bạn trên con đường. Họ đã đi trước, bảy trăm năm. Họ hiện ra qua núi, sông, đền, thơ và câu chuyện người ta còn kể. Hư Không nhắc đến họ như nhắc về những người bạn cũ.
@@ -90,6 +103,54 @@ Vị tướng ba lần đánh thắng quân Nguyên Mông, người trận Bạc
 
 ---
 
+## Các Thánh Mẫu · những người Mẹ
+
+Đạo Mẫu là tín ngưỡng thờ Mẹ của người Việt: Mẹ là nguồn sinh ra và nuôi dưỡng muôn loài. Năm 2016, *Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt* được UNESCO ghi danh là di sản văn hóa phi vật thể đại diện của nhân loại. Các Mẫu cai quản các cõi (phủ) của thế giới. Trong sách, các Mẫu không nói, không hiện hình. Các Mẫu hiện ra qua chính cõi mình nuôi: bầu trời lúc rạng đông, cánh rừng, dòng nước, mảnh đất; và qua những người phụ nữ đang thắp hương, đang nuôi con, đang chữa bệnh.
+
+Mỗi Mẫu gắn với một cuộn sách:
+
+### Mẫu Thượng Thiên · Mẹ của bầu trời (sắc đỏ)
+
+Cai quản Thiên phủ: trời, mưa, gió, sấm, ánh sáng. Người Việt thường đồng nhất vị Mẫu đứng đầu với Mẫu Liễu Hạnh, một trong Tứ bất tử, thờ chính ở Phủ Dầy (Nam Định), giỗ mùng ba tháng Ba.
+
+**Trong sách:** bầu trời lúc bốn giờ sáng trước khi có màu, rồi chuyển hồng, chuyển đỏ. Cơn mưa đầu mùa. Bà cụ chắp tay trước mặt trời trên đỉnh Yên Tử. **Cuộn thứ nhất: Đêm lên núi.**
+
+### Mẫu Thượng Ngàn · Mẹ của núi rừng (sắc xanh)
+
+Cai quản Nhạc phủ: núi non, rừng già, muông thú, cây thuốc. Người đi rừng, người làm nương rẫy xin phép Mẹ trước khi vào rừng.
+
+**Trong sách:** rừng già, cây đổ làm đất cho cây non, rễ cây nuôi cả cánh rừng, mùa hoa cà phê trắng đồi đất đỏ của ông Phong. Mẹ che cho cả cánh rừng, không chọn cây nào. **Cuộn thứ hai và thứ ba: Gió qua núi, Rừng già.**
+
+### Mẫu Thoải · Mẹ của sông nước (sắc trắng)
+
+Cai quản Thoải phủ: sông, hồ, biển, mạch nước. Ngư dân, người đi sông thắp hương Mẹ trước khi ra khơi.
+
+**Trong sách:** miếu Mẫu Thoải đầu làng chài với lá cờ trắng; con sóng đầu tiên nâng đứa trẻ; dòng suối chọn đường xuống núi. Mẹ đỡ, rồi để con tự nổi. **Cuộn thứ tư: Sông và biển.**
+
+### Mẫu Địa · Mẹ của đất (sắc vàng)
+
+Cai quản Địa phủ: đất đai, mùa màng, nơi muôn loài trở về.
+
+**Trong sách:** ruộng bậc thang giữ nước trên lưng núi, bờ ruộng đứa trẻ tập đi, mảnh đất nhận lại chiếc lá rụng. Đất không hỏi ai giàu ai nghèo, ai cũng được ăn từ đất và về với đất. **Cuộn thứ năm: Về lại đời.**
+
+---
+
+## Chị Mai · bác sĩ vùng cao
+
+Ba mươi lăm tuổi, người Tày, bác sĩ sản ở một trung tâm y tế huyện vùng cao phía Bắc. Đã đỡ hơn hai nghìn đứa trẻ chào đời. Học y ở Hà Nội, rồi chọn về bản.
+
+**Con người.** Ít nói, tay rất vững, cười to. Không lý thuyết về lòng thương; chị thức trắng đêm vì nó. Bà ngoại chị là người hầu Mẫu Thượng Ngàn ở bản; chị không đi lễ nhiều, nhưng giữ trong túi áo blouse một sợi chỉ đỏ bà buộc cho.
+
+**Vì sao chị ở trong sách.** Chị là dòng Mẹ ở thời nay, cân với Quang và ông Phong: họ nghĩ lớn, chị giữ cho từng đứa trẻ thở được hơi đầu tiên. Chị là người hỏi Quang câu khó nhất: *"Máy của anh có thức trắng đêm với ai bao giờ chưa?"*
+
+**Vết nứt.** Cho đi quá nhiều, quên nghỉ. Bài học của chị là để người khác chăm lại mình.
+
+**Hình ảnh gắn với chị.** Chiếc xe máy cũ chạy đường đèo lúc hai giờ sáng. Tiếng khóc đầu tiên của một đứa trẻ trong căn nhà sàn. Đôi bàn tay rửa dưới vòi nước suối lạnh.
+
+**Đậm hơn một chút ở:** Chương X (nền tảng của sự trọn vẹn), XII, XIII–XIV, XXII (những bước phát triển). Rải rác ở các chương khác.
+
+---
+
 ## Những người khác
 
 - **Thầy Tịnh Minh**, hai mươi sáu tuổi, thầy tu trẻ ở Yên Tử, từng là kỹ sư phần mềm. Dẫn đoàn thiền hành. Là bạn cũ của Quang từ thời đại học.
@@ -97,3 +158,4 @@ Vị tướng ba lần đánh thắng quân Nguyên Mông, người trận Bạc
 - **Ông cụ Thành**, ngoài bảy mươi, năm nào cũng leo Yên Tử, năm sau chậm hơn năm trước một chút.
 - **Người đàn ông ở làng chài**, từng làm giám đốc xây dựng, sau một lần nằm viện thì về sống bên biển và thiền hành dọc mép sóng.
 - **Bà cụ ở miếu Mẫu Thoải**, người giữ bản đồ của biển.
+- **Mẹ của bạn**, chỉ xuất hiện qua tin nhắn và cuộc gọi: *"Con xuống chưa, nhớ ăn sáng."* Dòng Mẹ gần nhất của bạn.

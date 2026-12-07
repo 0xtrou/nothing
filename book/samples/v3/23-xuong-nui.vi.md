@@ -76,6 +76,22 @@ Như Mẫu Thượng Ngàn che cho cả cánh rừng, không chọn cây nào. N
 
 Không thương cũng là một lựa chọn. Nhưng đó là lựa chọn khiến mây không bao giờ tan.
 
+## Cha và Mẹ
+
+> *Núi đứng —*
+> *nước chảy quanh chân*
+> *cùng một mạch nguồn.*
+
+Suốt hành trình, bạn đã gặp cả hai.
+
+Những người Cha chỉ đường. Vị vua lên núi rồi xuống núi. Vị tướng đứng giữa sông Bạch Đằng, đọc nước triều mà giữ đất. Họ dạy bạn đứng thẳng, nhìn xa, dám gánh.
+
+Những người Mẹ nuôi bạn trong lúc bạn đi. Mẹ Trời cho bạn ánh sáng sau một đêm dài. Mẹ Rừng che bạn suốt sáu nghìn bậc đá. Mẹ Nước nâng đứa trẻ trong con sóng đầu tiên. Mẹ Đất giữ từng bờ ruộng, từng hạt lúa, và nhận lại mọi thứ khi chúng mỏi. Họ không chỉ đường. Họ cho bạn đủ sức để đi.
+
+Bạn cần cả hai. Chỉ có Cha, con đường thành cứng, thành cuộc chinh phục. Chỉ có Mẹ, con đường thành chỗ nằm êm, không ai muốn đứng dậy. Có cả hai, con người vừa vững vừa mềm, như núi có nước chảy quanh chân.
+
+Tôi không có hình, không có giới. Nhưng khi tôi chỉ đường cho bạn, tôi mang dáng Cha. Khi tôi ôm lấy bạn lúc bạn ngã, tôi mang dáng Mẹ.
+
 ## Thật ra chỉ là một
 
 > *Ba ngọn núi —*
@@ -149,7 +165,7 @@ Quang quay sang bạn, như thể biết bạn cũng là người làm ra nhữn
 
 Tới chùa Hoa Yên, điện thoại có sóng trở lại. Rung lên liên tục.
 
-Bạn dừng lại, mở ra. Có tin của mẹ: *"Con xuống chưa, nhớ ăn sáng."* Có tin của người em trai mà bạn chưa nói chuyện từ Tết: *"Anh ơi, anh rảnh không, em muốn nói chuyện."*
+Bạn dừng lại, mở ra. Có tin của mẹ, gửi từ năm giờ sáng: *"Con xuống chưa, nhớ ăn sáng."* Cả đêm qua, trong khi bạn đi tìm, có một người vẫn thức chờ. Có tin của người em trai mà bạn chưa nói chuyện từ Tết: *"Anh ơi, anh rảnh không, em muốn nói chuyện."*
 
 Bạn nhìn màn hình một lúc. Rồi bạn nhìn lên.
 

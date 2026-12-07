@@ -50,6 +50,8 @@ Sáu mươi năm trước, chính bà dạy con trai mình bơi ở đúng bãi 
 
 Bà kể với bạn, lúc bạn ngồi xuống cạnh bậc miếu: "Làng này thờ cả Mẫu cả Cha. Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha là Đức Thánh Trần. Ngày xưa Ngài thắng giặc trên sông Bạch Đằng vì hiểu nước: biết lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế," bà nói. "Không thắng được biển. Chỉ hiểu được biển thôi."
 
+Rồi bà nhìn ra chỗ hai bố con. "Cha dạy mình đứng cho vững. Mẹ dạy mình nổi được. Thiếu bên nào cũng chìm."
+
 Người lớn tuổi là người giữ bản đồ. Họ biết chỗ nào có đá ngầm, mùa nào có dòng xoáy. Nhưng họ không bơi thay bạn. Họ không bắt bạn phải bơi theo đúng con đường họ đã bơi.
 
 Mỗi đứa trẻ có con nước riêng của nó. Có đứa bốn tuổi đã lội ra xa. Có đứa mười tuổi vẫn đứng ở mép sóng. Ép sớm, đứa trẻ chỉ học được một điều: biển đáng sợ.

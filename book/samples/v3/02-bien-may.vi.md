@@ -78,6 +78,8 @@ Trên đỉnh núi này, hơn bảy trăm năm trước, một ông vua đã c�
 
 Ông Thành chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
 
+Hà nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Bạn không biết vì sao, nhưng bạn cũng cúi đầu theo.
+
 Con người luôn để lại dấu. Bậc đá, ngôi chùa, câu thơ, tấm ảnh. Không phải vì ai bắt. Mà vì sâu bên trong, ai cũng muốn nói một điều giản dị: *tôi đã ở đây.*
 
 ## Vừa là người nhìn, vừa là cảnh
@@ -134,7 +136,9 @@ Vệt sáng phía đông dày lên, từ bạc sang cam, từ cam sang vàng. R�
 
 Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
 
-Bên cạnh bạn, một bà cụ chống gậy, đã leo từ hôm qua, chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười.
+Bên cạnh bạn, một bà cụ chống gậy, đã leo từ hôm qua, chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
+
+Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Những người lên núi tìm Cha, tìm thầy, tìm đường. Nhưng thứ ôm lấy họ suốt đêm qua, thứ đang sưởi ấm họ lúc này, là Mẹ.
 
 Ông Phong đứng im, cốc cà phê nguội trong tay, quên cả uống. Quang gập cuốn kinh lại, không đọc nữa. Có những thứ phải tự mình thấy, không đọc được.
 
