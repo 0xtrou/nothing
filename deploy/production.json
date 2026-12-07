@@ -19,7 +19,7 @@
     "domains": [
       "the-voids-archive.vercel.app"
     ],
-    "domains_note": "Only the project's own vercel.app alias. The public URL is reached through the solo-opensource index project's rewrites (github.com/0xtrou/solo.engineer packages/opensource/vercel.json). No custom domain belongs here: the legacy hostname is a 301 on solo-legacy-redirects.",
+    "domains_note": "Only the project's own vercel.app alias. The public URL is reached through the solo-opensource index project's rewrites (github.com/0xtrou/solo.engineer packages/opensource/vercel.json). No custom domain belongs here; the old legacy hostname was dropped (no redirect).",
     "env": [],
     "git_link": "disconnected"
   },
@@ -49,7 +49,7 @@
     "d1": [
       "voids-archive-stats (8064f138-2274-4f91-a728-b08f71e5e657): the /nothing/api/hit reader beacon. Removed with its worker code, binding and migration; PostHog replaces it."
     ],
-    "legacy_host": "nothing.solo.engineer (now a 301 on solo-legacy-redirects)",
+    "legacy_host": "nothing.solo.engineer (dropped on 2026-12-07 by owner decision: no DNS record, no redirect; do not recreate)",
     "files": [
       "deploy/wrangler.json",
       "deploy/src/worker.js",
