@@ -12,7 +12,7 @@
 
 Yên Tử. Đỉnh cao một nghìn không trăm sáu mươi tám mét.
 
-Mười một giờ đêm qua, bạn còn ngồi trong xe, laptop trên đùi, đẩy nốt bản cập nhật cuối cho một dự án không ai trả tiền. Rồi bạn gập máy, tắt hẳn, nhét vào đáy ba lô. Lần đầu tiên sau rất lâu.
+Mười một giờ đêm qua, bạn còn ngồi trong xe, laptop trên đùi, gửi đi bản cuối cùng của một dự án không ai trả tiền. Rồi bạn gập máy, tắt hẳn, nhét vào đáy ba lô. Lần đầu tiên sau rất lâu.
 
 Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa. Đèn pin chỉ soi được ba bậc trước mặt. Phía sau là tiếng thở của chính mình.
 
@@ -132,7 +132,7 @@ Và mọi kết thúc, của một người, một mùa, một thời đại, kh
 
 Năm giờ mười.
 
-Vệt sáng phía đông dày lên, từ bạc sang cam, từ cam sang vàng. Rồi mặt trời nhô khỏi biển mây, tròn và đỏ, không một tiếng động.
+Vệt sáng phía đông dày lên, từ bạc sang cam. Rồi mặt trời nhô khỏi biển mây, nhỏ và đỏ, không một tiếng động.
 
 Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
 

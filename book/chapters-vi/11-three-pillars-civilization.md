@@ -40,11 +40,11 @@ Người con trai bảo bạn, giọng chậm, tiếng Kinh lơ lớ: "Bếp nà
 
 Bốn mươi năm, một ngọn lửa. Mỗi bữa cơm của căn nhà này đã được nấu trên ba hòn đá ấy.
 
-Những gì giữ cho con người tiếp tục làm người cũng giống thế. Không phải một trụ, mà là ba. Không đứng nối đuôi, mà đứng cùng lúc, nhìn vào nhau.
+Những gì giữ cho con người tiếp tục làm người cũng giống thế. Không phải một, mà là ba. Không đứng nối đuôi, mà đứng cùng lúc, nhìn vào nhau.
 
 ## Hòn thứ nhất: biết mình là ai
 
-> *Than hồng trong tro —*
+> *Chiều mưa —*
 > *bà ngồi im*
 > *nghe nồi lá thuốc sôi.*
 
@@ -52,9 +52,9 @@ Hãy nhìn bà cụ.
 
 Bà không nói gì từ lúc bạn vào. Bà chỉ ngồi, cời than, thỉnh thoảng nhấc vung nồi lên nhìn. Trong nồi là lá thuốc hái trên rừng, nấu cho cả nhà tắm tối nay. Bà biết mỗi lá mọc ở sườn nào, hái mùa nào. Bà biết mình là ai, đứng ở đâu giữa núi rừng này.
 
-Đó là hòn đá thứ nhất: mỗi người tự nhớ ra mình vốn đã đủ. Không phải trở thành ai khác. Chỉ là thôi quên.
+Hòn đá thứ nhất là biết mình là ai, như bà biết từng lá thuốc mọc ở sườn nào.
 
-Người chưa nhớ ra mình thì giống hòn đá lỏng chân. Nồi đặt lên là chao.
+Hòn đá lỏng chân thì nồi đặt lên là chao. Người chưa biết mình là ai cũng thế.
 
 ## Hòn thứ hai: trao lại
 
@@ -86,19 +86,9 @@ Bà cụ biết mình là ai, nên bà dạy mà không cần nói. Đứa cháu
 
 Mỗi hòn đá đỡ cái nồi, và đỡ cả hai hòn kia.
 
-Ba hòn đá, nói cho cùng, là ba cách thương. Thương mình đủ để biết mình đã trọn. Thương người đến sau đủ để dạy. Thương người bên cạnh đủ để chừa cho họ một chỗ ngồi. Và ngọn lửa ở giữa là một.
+Người Kinh dưới xuôi có chuyện kể về ba ông đầu rau: tương truyền là hai người đàn ông và một người đàn bà, thương nhau quá mà hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Nhà này cũng vậy: người con trai chẻ củi, bà cụ giữ lửa. Thiếu bên nào, nồi cũng chao.
 
-Người Kinh dưới xuôi có chuyện kể về ba ông đầu rau: tương truyền là hai người đàn ông và một người đàn bà, thương nhau quá mà hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Câu chuyện ấy, ở đâu cũng vậy, nói một điều: bếp lửa phải có cả Cha lẫn Mẹ. Người con trai chẻ củi, bà cụ giữ lửa. Thiếu bên nào, nồi cũng chao.
-
-Và củi trong bếp là của rừng. Của Mẫu Thượng Ngàn, người Mẹ che cho cả cánh rừng, cho cả căn nhà nhỏ này, không chọn ai.
-
-## Mỗi tuổi, một hòn đá gần lửa hơn
-
-Ai cũng ngồi cạnh cả ba hòn đá. Nhưng mỗi tuổi, người ta ngồi sát một hòn hơn.
-
-Đứa bé ôm mèo đang ở tuổi đi tìm: cái gì cũng lạ, cái gì cũng muốn sờ vào. Con bé khâu vải đang ở tuổi học. Người con trai, người con dâu đang ở tuổi gánh: nuôi con, đắp bờ ruộng, mời khách. Bà cụ đang ở tuổi giữ: giữ lửa, giữ lá thuốc, giữ những điều cả nhà đã quên.
-
-Bạn đang ngồi sát hòn nào? Không có câu trả lời sai. Bạn đang ở đúng chỗ bếp cần bạn.
+Và củi trong bếp là của rừng. Của Mẫu Thượng Ngàn, người Mẹ che cho cả cánh rừng, cho cả căn nhà nhỏ này.
 
 ## Người đàn ông bên kia bếp
 
@@ -108,7 +98,7 @@ Bạn đang ngồi sát hòn nào? Không có câu trả lời sai. Bạn đang 
 
 Ông không nói thêm. Ông chìa tay đỡ cái bát thứ hai từ tay con dâu, cảm ơn bằng hai tay, như một đứa trẻ.
 
-Người quen nắm mọi thứ, tối nay ngồi đúng chỗ khách ngồi, ăn đúng phần cơm người ta chia. Đó có lẽ là bài học khó nhất của ông. Và ông đang học nó cạnh một bếp lửa không phải của mình.
+Người quen nắm mọi thứ, tối nay ngồi đúng chỗ khách ngồi, ăn đúng phần cơm người ta chia.
 
 ·
 

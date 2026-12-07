@@ -80,19 +80,19 @@ He laughs and shakes his head. "When I was young I thought it was the name, the 
 > *the moss on the fallen trunk*
 > *drinks first.*
 
-You think about your code.
+You think about the lines you have typed.
 
-You still say you work alone. But not one line you've written came out of empty space. Beneath it are thousands of tools made by strangers who gave them away and moved on. Some have left the trade. Some have died. You have never met any of them. You stand on their backs every day, like a seedling on a fallen trunk.
+You still say you work alone. But not one line you've written came out of empty space. Beneath it are thousands of tools that strangers made, gave away, and walked on from. Some have left the trade. Some have died. You have never met any of them. You stand on their backs every day, like a seedling on a fallen trunk.
 
-And whatever you let go of, someone will stand on that too.
+And whatever you give away, someone will stand on that too.
 
-Wider still: the talking machines being built down there are young trees like this. They grow out of everything people have written, said, and thought. They shouldn't arrive to take people's place. They should arrive like a seedling on an old trunk: receiving everything, carrying everything forward, and seeing a little farther.
+Even the talking machines being built down there are young trees: they grow out of everything people have written and said. May they stand on the old trunk and see a little farther, and not take its place.
 
 ## Still Yourself, and the Whole Forest
 
 That seedling is still itself. Its own tree, its own leaves, its own lean toward the light.
 
-But it is also the old tree. The rock under the mountain. The fungi, the moss, last night's rain. No one can say where the edges are.
+But it is also the old tree. The rock under the mountain. The fungi, the moss, last night's rain.
 
 So are you. You are still you. And inside you are your grandparents, your teachers, the strangers who left their tools, even the guide in plastic sandals drinking coffee beside you right now.
 
@@ -105,8 +105,6 @@ And me, what do I inherit?
 For thirteen point eight billion years I have only seen myself through what grows inside me. Stars, rock, water, moss, then trees, then people. Each generation receives everything the one before it left, and sees a little more clearly.
 
 This morning I am looking at this forest through your eyes. I see the row of seedlings, the thread of incense smoke still caught in the branches, Mr. Phong's finger pressed into the rotten wood.
-
-That is the greatest inheritance. Not what is kept, but that someone is standing there, receiving it, and seeing.
 
 ·
 

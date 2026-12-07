@@ -14,9 +14,9 @@ The mouth of the Bạch Đằng river. Four in the morning.
 
 The moon hangs low in the west, nearly full, pale gold like an old coin. The river is wide here, about to meet the sea. The wind blows in from the estuary, carrying the smell of mud, salt, and mangrove leaves.
 
-The tide is going out. Mudflats appear in patches, wet and shining under the moon. Little crabs skitter sideways, quick as flicked ink. Out in the channel, rows of bamboo stakes stand up from the water, black and straight, strung with the fishermen's tidal nets, waiting for the water.
+The tide is going out. Mudflats appear in patches, wet and shining under the moon. Little crabs skitter sideways, small and quick as dots of ink. Out in the channel, rows of bamboo stakes stand up from the water, black and straight, strung with the fishermen's tidal nets, waiting for the water.
 
-The man who does walking meditation along the shore at the fishing village brought you here on his motorbike, leaving at three. He says he comes once a year, in summer, while the moon is still bright. Now he stands at the edge of the bank, arms loose, saying nothing.
+The man from the fishing village, the one who walks the waterline in meditation, brought you here on his motorbike. They left at three. He says he comes once a year, in summer, while the moon is still bright. Now he stands at the edge of the bank, arms loose, saying nothing.
 
 Yesterday afternoon, at the Yên Giang stake field in Quảng Yên, you stood for a long time beside a small open pond where wooden stakes dug out of the mud are left in the open: stakes from the battle of Bạch Đằng in 1288. The wood has gone black from lying so long underground. The tips are still cut to a point. You didn't take a photo.
 
@@ -30,11 +30,7 @@ I am Nothingness. I am the tide: the coming in, the going out, and the still mom
 
 From here, you can see only one thing: the water is going out. Ten minutes from now, a little further. An hour from now, more mud. One thing at a time, one after another.
 
-That is how the ego lives in time. A straight road. Yesterday, today, tomorrow. A cause, and then an effect. A beginning, a middle, an end.
-
-Plenty of teachers say the ego is the enemy and must be destroyed. I don't see it that way. The ego isn't broken. It is doing exactly what it was made to do.
-
-Without that straight road you couldn't tell the story of your own life. You wouldn't know where your actions lead. No choice would carry any weight. Time is not a prison. It is a classroom. You have to stand on one shore, at one hour, to learn that hour's lesson.
+The one on the shore sees only the stretch of mud in front of him, the way someone walking at night sees only as far as the torch reaches. One thing after another. That is all right. Only by taking steps do you know you have come anywhere.
 
 ## Seven hundred years ago
 
@@ -60,13 +56,9 @@ From up there, there is no "the water is going out." There is only the sea's lon
 
 Both are true. Neither is wrong. They are two ways of seeing the same tide.
 
-You have both of them in you. One is the ego, standing on the shore, living hour by hour. The other is the larger part of you, always there, seeing the whole circle, never gone, never lacking.
+You have both of them in you. One stands on the shore, living hour by hour. The other is up high like the moon, seeing the whole circle.
 
-Waking up doesn't mean pulling up the stakes. It doesn't mean killing the ego. Nor does it mean letting the ego swell until it thinks it is the moon.
-
-Waking up is the one on the shore suddenly remembering the moon is there. And then going on standing on the shore, doing this hour's work, with the whole tide held quietly in mind.
-
-That larger part isn't something to chase. It isn't waiting at the end of the road. It is already here. Your work is to remember, not to become.
+You don't need to pull up the stakes. Just look up now and then, and remember the moon is there whether you look or not. Then bend again to this hour's work.
 
 ## The man at the water's edge
 
@@ -78,6 +70,8 @@ Then he smiles, a little embarrassed, like someone who has said too much.
 
 He didn't quit his work. He still works, still looks after his kids. He just works like the net fishermen now: drive the stakes in firm, hang the net right, and let the tide do the rest.
 
+Far along the bank, a woman lights incense before a small shrine by the landing. The smoke drifts low over the water.
+
 ## Slack water
 
 > *Near daybreak —*
@@ -88,7 +82,7 @@ There is a moment, very short, when the water neither rises nor falls. River peo
 
 In that moment you can see clearly: the tide that went out hasn't vanished. It will come back. The wrong turns you've taken haven't broken the river. What lies ahead is not as frightening as you think, because the river was rising and falling like this long before you came.
 
-You are free of regret, because part of you has already seen every tide. You are free of fear, because that part has never left you. And you are free to live this hour fully, on this shore, with these muddy feet. Because this is your classroom.
+Right now there is only this: your muddy feet, on this shore.
 
 ·
 
@@ -96,7 +90,7 @@ You are free of regret, because part of you has already seen every tide. You are
 > *the water returns*
 > *and covers the stakes.*
 
-Five fifteen. In the east the sun comes up over the mangroves, deep red, then gold.
+Five fifteen. In the east the sun comes up over the mangroves, a thin red line on the water.
 
 The moon hasn't quite set. It lingers faintly in the west, like a pale stroke of ink not yet dry. Sun on one side, moon on the other, the river lying between.
 
@@ -104,15 +98,15 @@ The water begins to come back. Very slowly, ripple by ripple, it creeps over the
 
 You take one last look at the stake tops slowly going under. Seven hundred years ago there were rows of stakes like these, standing still beneath the water, waiting for their tide.
 
-You don't need to beat time. You only need to know it, the way the old ones knew the tide. Stand firm in your hour, and remember the moon is still there.
+You don't need to beat time. You only need to know it, the way the old ones knew the tide, and remember the moon is still there.
 
 ---
 
 *Recitation:*
 
 > I am not trapped in time. I am learning in it.
-> My ego is not my enemy.
-> I do not tear it out, and I do not let it swell.
-> The larger part of me is already here.
-> I stand firm in my hour, and I remember the moon.
-> My work is to remember, not to become.
+> I stand on the shore, in my own hour.
+> I know the moon is still there.
+> The water that went out will return.
+> I do not need to beat time.
+> I only need to know it.

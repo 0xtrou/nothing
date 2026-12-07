@@ -36,7 +36,7 @@ Sit down. I'll show you.
 
 ## Never in One Place
 
-Down in the city, you know this better than anyone. What matters is never kept in one place. One copy on your machine, one copy somewhere else, one copy with a friend you trust. Every drive fails eventually. Every room loses power one day.
+Down in the city, you know this better than anyone. What matters is never kept in one place. Every drive fails eventually.
 
 The pine knew this before there were people.
 
@@ -48,7 +48,7 @@ The tree does not lock its memory in a box. It scatters it across the ranges.
 
 ## The Forest Is a Notebook
 
-> *Wind on the ridge —*
+> *Noon, late spring —*
 > *a winged pine seed spins*
 > *once, and is gone.*
 
@@ -58,7 +58,7 @@ Every forest you can see is a notebook. Nobody wrote it in words. It was written
 
 To erase that notebook, you would have to burn every forest on every range at once. And stop the wind.
 
-This is how life stays. Not by standing firm in one spot, but by dissolving into everywhere.
+Life stays by going.
 
 People are the same. You carry your mother's voice, your father's habit of forgetting to eat, a line of poetry a teacher taught you in fifth grade, the joke of a friend you haven't seen in years. No one holds all of you. But each of them holds a piece. And those pieces are living in places you don't know about.
 
@@ -76,19 +76,19 @@ No one kept it in one place. That is why it is still here.
 
 ## The Mother Opens Her Hand
 
-> *Under the old pine —*
-> *not one seedling*
-> *in its mother's shade.*
+> *Near noon —*
+> *under the old pine*
+> *not one seedling.*
 
 Under the old pine the ground is damp and dark. No seedling grows there. The mother's shade is too thick.
 
 In the old days, people asked the Mother's leave before entering the forest: Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. We think of a mother as the one who shelters. She is. But look at this pine: a mother is also the one who opens her hand.
 
-Love that holds too tight lets the seed die in its own shadow. Real love lets the wind carry the child toward the light.
+Love that holds too tight lets the seed die in its own shadow. The Mother opens her hand, and the wind carries the child toward the light.
 
 You think of your own mother, down there. She has never quite understood what you do in front of a screen until midnight. But she has never held you back.
 
-## What Is Kept Perfectly Disappears
+## The Seed That Has Gone
 
 Here is the strangest part.
 
@@ -102,7 +102,7 @@ And the notebook is reading you.
 
 The breath you let out this morning is already part of the wind. The wisps of kapok caught on your shoulder will drop off at some bend on the way down. You are carrying seeds too, without knowing it.
 
-So is the code you write at midnight and give away to no one in particular. You don't know where it is growing now, on whose machine, in which city. You only know you let it go into the wind.
+So are the lines you write at midnight and give away. You don't know where it is growing now, on whose machine, in which city. You only know you let it go into the wind.
 
 ·
 
@@ -112,13 +112,11 @@ So is the code you write at midnight and give away to no one in particular. You 
 
 Half past nine. The mist in the valleys is gone.
 
-Now you can see the whole land below: low hills, patches of rice, silk-cotton trees standing alone in the fields, each crown still trailing white. The wind still blows from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds over to the next range, westward, where the mountains pile up one behind another until they become the color of the sky.
+Now you can see the whole land below: low hills, patches of rice, silk-cotton trees standing alone in the fields, each crown still trailing white. The wind still blows from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds over to the next range, westward, where the mountains pile up one behind another until they become the colour of the sky.
 
 You pick a wisp of kapok off your shoulder and look at it for a while. One small black seed, light as nothing.
 
 Then you raise your hand. The wind takes it.
-
-You asked me where the things that were lived are kept. Everywhere. And because they are everywhere, they look exactly like the world.
 
 ---
 
@@ -128,4 +126,4 @@ You asked me where the things that were lived are kept. Everywhere. And because 
 > I send myself out, as a tree sends its seeds on the wind.
 > Each person I love holds a piece of me.
 > I look at the forest, and the forest is reading me.
-> What is kept completely looks exactly like the world.
+> What has lived is everywhere: in the wind, in the forest, in me.

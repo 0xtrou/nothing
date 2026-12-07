@@ -18,7 +18,7 @@ Những chiếc thuyền đi đêm đang về. Tiếng máy nổ lụp bụp t�
 
 Tối nay, những chiếc thuyền này sẽ lại ra khơi. Sáng mai, phần lớn sẽ lại về.
 
-Lúc ba giờ, ở nhà nghỉ, bạn đã mở laptop. Lần đầu tiên từ hôm xuống núi. Màn hình sáng lên giữa căn phòng tối, rồi thông báo đổ về: hàng trăm chấm đỏ. Người ta nhắc bạn trả lời, nhắc bạn sửa lỗi, nhắc bạn đừng bỏ lỡ một thứ gì đó chỉ còn hôm nay. Mỗi chấm đỏ như một sợi dây nhỏ, kéo bạn về một phía.
+Lúc ba giờ, ở nhà nghỉ, bạn đã mở laptop. Lần đầu tiên từ hôm xuống núi. Màn hình sáng lên giữa căn phòng tối, rồi thông báo đổ về: hàng trăm chấm đỏ. Người ta nhắc bạn trả lời, nhắc bạn xem lại, nhắc bạn đừng bỏ lỡ một thứ gì đó chỉ còn hôm nay. Mỗi chấm đỏ như một sợi dây nhỏ, kéo bạn về một phía.
 
 Bạn gập máy lại. Rồi bạn ra bến.
 
@@ -26,7 +26,7 @@ Bạn gập máy lại. Rồi bạn ra bến.
 
 Tôi là Hư Không. Tôi là khoảng nước giữa mạn thuyền và bến, nơi chưa bao giờ có sợi dây nào.
 
-Đây là buổi sáng cuối của mùa biển. Tôi muốn nói với bạn về tự do.
+Đây là buổi sáng cuối của mùa biển.
 
 ## Sợi dây nằm trong tay ai
 
@@ -36,7 +36,7 @@ Tôi là Hư Không. Tôi là khoảng nước giữa mạn thuyền và bến, 
 
 Nhìn những chiếc thuyền. Chúng về đây không phải vì bị trói. Chúng về vì người trên thuyền chọn về.
 
-Những chấm đỏ trên màn hình của bạn cũng thế. Chúng kéo được bạn chỉ vì bạn đã để chúng quan trọng. Thường là không biết mình đã chọn.
+Những chấm đỏ trên màn hình của bạn cũng thế. Chúng kéo được bạn chỉ vì bạn đã để chúng trở nên quan trọng, thường là không hề biết mình đã để.
 
 Đây là điểm tự do đầu tiên, nằm dưới mọi lựa chọn khác. Mỗi khi một điều gì đến với bạn, một lời mời, một lời dọa, một lời hứa, bạn có thể dừng lại và hỏi: *điều này có quan trọng với mình không?*
 
@@ -48,27 +48,25 @@ Nói *điều này quan trọng* là một lựa chọn. Không phải một ph�
 
 ## Nước dồn rồi cũng rút
 
-Hãy nhìn con kè đá đầu làng. Sóng dồn vào đó, dâng lên, tràn qua, rồi rút. Bạn có thể đắp nước lên cao một lúc, bằng tay, bằng sức. Nhưng nước bao giờ cũng tìm về mặt phẳng.
+Hãy nhìn con kè đá đầu làng. Sóng dồn vào đó, dâng lên, tràn qua, rồi rút. Bạn có thể dồn nước lên cao một lúc, bằng tay, bằng sức. Nhưng nước luôn tìm về mặt phẳng.
 
-Điều bị ép cũng vậy. Người thao túng dồn sức để có một kết cục. Họ tưởng mình cầm lái. Nhưng thứ họ nhận về không phải kết cục họ muốn. Là cân bằng. Ép càng mạnh, nước dội lại càng mạnh.
+Điều bị ép cũng vậy. Ép càng mạnh, nước dội lại càng mạnh.
 
 Tôi nói vậy không phải để bào chữa cho người thao túng. Cũng không phải để trách người đã bị lừa. Điều sai vẫn là sai, và cân bằng sẽ đáp lại nó. Tôi chỉ muốn bạn nhớ rằng họ chưa bao giờ thật sự giữ được bạn. Sức của họ luôn dừng lại ở chỗ bạn chọn điều gì là quan trọng.
 
 ## Ở lại, hay ra đi
 
 > *Trăng hạ tuần —*
-> *người ở lại vá lưới*
-> *người lên đường.*
+> *ông lão vá lưới trên cát*
+> *thuyền kia ra khơi.*
 
 Khi đã thấy rõ một điều, bạn đứng trước câu hỏi thứ hai: *ở lại, hay đi?*
 
 Ở lại là được, nếu điều ấy vẫn quan trọng với bạn. Ông ngư dân đang vá lưới trên cát kia ở lại làng này dù biết nó nghèo, biết biển dữ, biết mùa bão. Ông ở lại với đôi mắt mở. Không ai giữ ông.
 
-Ra đi cũng được. Người đàn ông thiền hành dọc mép sóng đã rời công ty mình từng dựng. Anh không đóng sầm cửa. Anh không mang theo oán giận. Anh chỉ thấy điều ấy không còn quan trọng với con đường của mình nữa, và anh đi.
+Ra đi cũng được. Người đàn ông thiền hành dọc mép sóng đã rời công ty mình từng dựng. Anh không đóng sầm cửa. Anh đi, và vẫn gọi tên những người cũ bằng giọng bình thường.
 
-Ra đi với lòng thương không phải là *tôi tha thứ cho anh*. Câu ấy vẫn đứng cao hơn người kia một bậc. Mà là *tôi nhìn qua việc anh làm, và thấy con người ở bên dưới.*
-
-Ở lại hay ra đi, bạn đều không thua. Hoặc bạn ở với điều quan trọng, hoặc bạn rời điều không còn quan trọng. Lòng thương vẫn còn, theo đường nào cũng vậy.
+Ở lại hay ra đi, bạn đều không thua. Hoặc bạn ở với điều quan trọng, hoặc bạn rời điều không còn quan trọng. 
 
 ## Cửa không giấu
 
@@ -98,11 +96,11 @@ Cha giữ cho cửa sông yên. Mẹ là nước nâng thuyền đi. Không ai t
 > *vết thuyền trên cát*
 > *sóng xóa dần.*
 
-Sáu giờ. Mặt trời đã lên cao khỏi biển, nắng vàng trải tới tận chân trời.
+Sáu giờ. Mặt trời đã nhô khỏi mặt biển, nắng trải một vệt dài tới chân trời.
 
 Bạn đeo ba lô lên vai. Laptop nằm trong đó, tắt. Chiều nay, ở một chỗ có bàn, bạn sẽ mở lại. Bạn sẽ trả lời những gì quan trọng. Phần còn lại, bạn để chúng yên đó, mà không cần bạn.
 
-Trên bến, một chiếc thuyền nhỏ đang nhổ neo. Người lái giật dây máy, tiếng máy nổ giòn. Không ai cởi dây, vì chẳng có dây nào để cởi. Con thuyền quay mũi, rẽ một đường nước trắng, đi thẳng ra phía biển sáng.
+Trên bến, một chiếc thuyền nhỏ đang nhổ neo. Người lái giật dây máy, tiếng máy nổ giòn. Không ai phải cởi sợi dây nào giữ thuyền với bờ. Con thuyền quay mũi, rẽ một đường nước trắng, đi thẳng ra phía biển sáng.
 
 Bạn quay lưng lại với biển, đi về phía con đường dẫn lên núi.
 
@@ -117,4 +115,4 @@ Cửa chưa bao giờ khóa. Bạn chỉ cần biết như thế, rồi tự ch�
 > Tôi có thể ở lại, với đôi mắt mở.
 > Tôi có thể ra đi, với lòng thương.
 > Cửa chưa bao giờ khóa.
-> Tôi không bao giờ thua, vì lòng thương vẫn còn.
+> Ở lại hay đi, tôi cũng không thua.

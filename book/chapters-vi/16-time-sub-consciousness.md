@@ -14,7 +14,7 @@ Cửa sông Bạch Đằng. Bốn giờ sáng.
 
 Trăng còn treo thấp phía tây, gần tròn, vàng nhạt như một đồng xu cũ. Sông ở đây đã rộng ra, sắp gặp biển. Gió từ cửa biển thổi ngược vào, mang mùi bùn, mùi muối, mùi lá sú vẹt.
 
-Nước đang rút. Bãi bùn lộ ra từng mảng, ướt và bóng dưới trăng. Những con còng chạy ngang, nhanh như mực vẩy. Xa xa giữa dòng, những hàng cọc tre của người đánh đáy nhô lên khỏi mặt nước, đen và thẳng, căng lưới, chờ con nước.
+Nước đang rút. Bãi bùn lộ ra từng mảng, ướt và bóng dưới trăng. Những con còng chạy ngang, nhỏ và nhanh như chấm mực. Xa xa giữa dòng, những hàng cọc tre của người đánh đáy nhô lên khỏi mặt nước, đen và thẳng, căng lưới, chờ con nước.
 
 Người đàn ông thiền hành ở làng chài chở bạn tới đây bằng xe máy từ lúc ba giờ. Anh bảo năm nào cũng đi một lần, vào mùa hè, khi trăng còn sáng. Giờ anh đứng ở mép bờ, hai tay buông, không nói gì.
 
@@ -30,11 +30,7 @@ Tôi là Hư Không. Tôi là con nước: lúc lên, lúc rút, và cả khoả
 
 Đứng ở đây, bạn chỉ thấy được một điều: nước đang rút. Mười phút nữa, nước rút thêm một chút. Một giờ nữa, bãi bùn rộng hơn. Từng việc một, việc này sau việc kia.
 
-Đó là cách bản ngã sống trong thời gian. Một con đường thẳng. Có hôm qua, hôm nay, ngày mai. Có nguyên nhân rồi mới có hậu quả. Có mở đầu, có đoạn giữa, có kết thúc.
-
-Nhiều người dạy rằng bản ngã là kẻ thù, phải diệt đi. Tôi không nghĩ vậy. Bản ngã không hỏng. Nó đang làm đúng việc nó được sinh ra để làm.
-
-Không có con đường thẳng ấy, bạn không kể được câu chuyện đời mình. Không biết việc mình làm dẫn tới đâu. Không có lựa chọn nào mang sức nặng. Thời gian không phải nhà tù. Nó là lớp học. Bạn cần đứng trên một bãi, ở một giờ, mới học được bài của giờ ấy.
+Người đứng trên bãi chỉ thấy đoạn bùn trước mặt, như người đi đường đêm chỉ thấy tới chỗ đèn pin chiếu. Hết việc này tới việc kia. Vậy cũng được. Có từng bước, bạn mới biết mình đã đi.
 
 ## Bảy trăm năm trước
 
@@ -50,7 +46,7 @@ Tôi không biết Ngài đã nghĩ gì trong những giờ chờ ấy. Sử kh�
 
 Ngài cũng sống trong thời gian như mọi người. Từng giờ, từng đêm, từng con nước. Nhưng Ngài nhìn được cả nhịp lớn của con sông. Biết chờ cũng là một cách biết thời gian.
 
-Người ven sông, ven biển về sau thờ Ngài, gọi là Đức Thánh Trần, gọi là Cha. Ở làng chài, đền Cha đứng cùng miếu Mẹ. *Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ.* Cha đọc được nước. Còn nước, nước là của Mẹ.
+Người ven sông, ven biển về sau thờ Ngài, gọi là Đức Thánh Trần, gọi là Cha. Ở làng chài, đền Cha đứng cùng miếu Mẹ. *Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ.* Cha đọc được nước. Còn bản thân nước là của Mẹ.
 
 ## Hai cách nhìn một con nước
 
@@ -60,13 +56,9 @@ Từ trên ấy, không có "nước đang rút". Chỉ có một nhịp thở l
 
 Cả hai đều thật. Không ai sai. Đó là hai cách nhìn cùng một con nước.
 
-Trong bạn cũng có hai cách nhìn ấy. Một là bản ngã, đứng trên bãi, sống từng giờ. Một là phần lớn hơn của bạn, vẫn luôn ở đó, thấy cả vòng nước, chưa bao giờ rời đi, chưa bao giờ thiếu.
+Trong bạn cũng có hai cách nhìn ấy. Một đứng trên bãi, sống từng giờ. Một ở trên cao như mặt trăng, thấy cả vòng nước.
 
-Thức tỉnh không phải là nhổ cọc đi. Không phải giết bản ngã. Cũng không phải để bản ngã phình ra, tưởng mình là mặt trăng.
-
-Thức tỉnh là người đứng trên bãi chợt nhớ ra mặt trăng vẫn ở đó. Rồi tiếp tục đứng trên bãi, làm việc của giờ này, mà lòng biết cả vòng nước.
-
-Phần lớn hơn ấy không phải thứ để đuổi theo. Nó không nằm ở cuối con đường. Nó ở đây rồi. Việc của bạn là nhớ lại, không phải trở thành.
+Bạn không cần nhổ cọc đi. Chỉ cần thỉnh thoảng ngẩng đầu, nhớ ra mặt trăng vẫn ở đó, dù bạn có nhìn hay không. Rồi cúi xuống, làm việc của giờ này.
 
 ## Người đứng ở mép bờ
 
@@ -78,6 +70,8 @@ Rồi anh cười, hơi ngượng, như người vừa lỡ nói nhiều.
 
 Anh không bỏ việc. Anh vẫn làm, vẫn lo cho các con. Chỉ là giờ anh làm như người đánh đáy: cắm cọc cho chắc, giăng lưới cho đúng, rồi để con nước làm phần còn lại.
 
+Xa xa trên bờ, trước miếu nhỏ cạnh bến, một người đàn bà đang thắp hương. Khói bay ngang mặt sông, rất thấp.
+
 ## Nước đứng
 
 > *Gần sáng —*
@@ -88,7 +82,7 @@ Có một lúc, rất ngắn, nước không lên cũng không xuống. Người
 
 Trong lúc ấy, bạn có thể thấy rõ: con nước đã rút không mất đi đâu. Nó sẽ về. Những gì bạn đã chọn sai không làm vỡ cả dòng sông. Những gì sắp tới không đáng sợ như bạn tưởng, vì sông đã lên xuống như thế từ trước khi có bạn.
 
-Bạn được tự do khỏi nỗi hối tiếc, vì có một phần trong bạn đã thấy mọi con nước. Bạn được tự do khỏi nỗi sợ, vì phần ấy chưa bao giờ rời bạn. Và bạn được tự do để sống trọn giờ này, ở bãi này, với đôi chân lấm bùn này. Vì đây là lớp học của bạn.
+Còn bây giờ, chỉ có đôi chân lấm bùn này, trên bãi này.
 
 ·
 
@@ -96,7 +90,7 @@ Bạn được tự do khỏi nỗi hối tiếc, vì có một phần trong b�
 > *nước quay về*
 > *phủ lên chân cọc.*
 
-Năm giờ mười lăm. Phía đông, mặt trời lên qua rặng sú, đỏ thẫm, rồi vàng.
+Năm giờ mười lăm. Phía đông, mặt trời lên qua rặng sú, một vệt đỏ mỏng trên mặt nước.
 
 Mặt trăng chưa lặn hẳn. Nó còn mờ mờ phía tây, như một nét mực nhạt chưa kịp khô. Một bên mặt trời, một bên mặt trăng, con sông nằm giữa.
 
@@ -104,15 +98,15 @@ Nước bắt đầu quay lại. Rất chậm, từng gợn một, bò lên bãi
 
 Bạn nhìn lần cuối những đầu cọc đang chìm dần. Bảy trăm năm trước cũng có những hàng cọc như thế, đứng yên dưới nước, chờ đúng con nước của mình.
 
-Bạn không cần thắng thời gian. Bạn chỉ cần biết nó, như người xưa biết con nước. Đứng vững ở giờ của mình, và nhớ rằng mặt trăng vẫn ở đó.
+Bạn không cần thắng thời gian. Chỉ cần biết nó, như người xưa biết con nước, và nhớ rằng mặt trăng vẫn ở đó.
 
 ---
 
 *Lời nguyện:*
 
 > Tôi không bị giam trong thời gian. Tôi đang học trong nó.
-> Bản ngã không phải kẻ thù của tôi.
-> Tôi không nhổ nó đi, cũng không để nó phình ra.
-> Phần lớn hơn của tôi đã ở đây rồi.
-> Tôi đứng vững ở giờ của mình, và nhớ mặt trăng.
-> Việc của tôi là nhớ lại, không phải trở thành.
+> Tôi đứng trên bãi, ở giờ của mình.
+> Tôi biết mặt trăng vẫn ở đó.
+> Nước đã rút sẽ về.
+> Tôi không cần thắng thời gian.
+> Tôi chỉ cần biết nó.

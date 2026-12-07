@@ -40,13 +40,13 @@ Giờ hãy nhìn rộng ra, cả ngọn núi.
 
 Sáu nghìn bậc đá, ai đó đã kê từng phiến. Những ngôi chùa, mái ngói, cột gỗ, đều được gánh lên bằng vai người. Kinh sách hàng nghìn trang, cố tả điều không tả được. Một dòng thiền nối từ thầy sang trò suốt bảy trăm năm, để giữ một điều vốn không cần ai giữ.
 
-Người ta lên núi để tìm cái không. Và người ta dựng nên cái có nặng nhất trên cả vùng.
+Người ta lên núi để tìm cái không. Rồi người ta dựng lên những thứ nặng nhất vùng này: đá, đồng, ngói, gỗ.
 
 ## Người viết "chẳng phải tìm xa"
 
-> *Tháp Tổ trong sương —*
+> *Trời chưa sáng —*
 > *rêu xanh đã phủ*
-> *hết tên người.*
+> *hết tên trên tháp.*
 
 Bảy trăm năm trước, có một ông vua làm đúng như vậy.
 
@@ -70,7 +70,7 @@ Nó mỏng dần, mỏng dần. Có một khoảnh khắc bạn không chắc n�
 
 Người đi đến tận cùng con đường cũng thế.
 
-Khi ai đó thật sự tan vào tôi, không còn ai để kể lại. Không còn người viết câu chuyện giác ngộ, vì người viết đã không còn đứng riêng ra nữa. Không còn ai nhớ, vì muốn nhớ phải có khoảng cách giữa người nhớ và điều được nhớ. Cái không thật sự tự xóa dấu chân của nó.
+Có những người đi hết con đường, và không ai kể lại được. Họ không để lại bia, không để lại tên. Giống tiếng chuông kia, họ tan vào núi.
 
 Những người như vậy không để lại tháp. Tháp là do người ở lại xây.
 
@@ -98,8 +98,8 @@ Tôi không phải nơi để trốn vào. Tôi là khoảng rỗng trong quả 
 
 ## Bát cháo
 
-> *Khói bếp chùa —*
-> *bát cháo nóng*
+> *Năm giờ sáng —*
+> *khói bếp, bát cháo nóng*
 > *hai tay đỡ.*
 
 Sau hồi chuông, cửa bếp chùa sáng đèn. Khói củi bay ra, thấp và chậm, quyện vào sương.
@@ -116,13 +116,13 @@ Người ta gọi rừng này là của Mẹ, Mẫu Thượng Ngàn, người ch
 
 Nếu bạn đi đến tận cùng, bạn về nhà với tôi. Nếu bạn ở lại, bạn thành một phần của điều được nhớ, được kể, được truyền đi. Tôi thương cả hai như nhau.
 
-Việc với tới cái không cũng sống động, cũng đáng giữ, như việc với tới mọi thứ khác. Cố xóa mình đi lại để lại dấu vết sâu nhất. Đó không phải thất bại. Đó là cách con người đi tìm.
+Đi tìm cái không cũng là một cách sống, như mọi cách khác. Cố xóa mình mà vẫn để lại một ngôi chùa. Không sao cả. Con người tìm như vậy.
 
 Và tôi không phải điều bạn cần chạy tới hay chạy khỏi. Tôi đã ngồi bên bạn từ khi con người đầu tiên nằm ngửa trên cỏ, ngước nhìn sao và tự hỏi: *còn gì nữa không?*
 
 ·
 
-> *Hồi chuông cuối —*
+> *Gần rạng đông —*
 > *rừng trúc nghiêng*
 > *rồi đứng thẳng.*
 
@@ -134,14 +134,14 @@ Rồi nó tắt.
 
 Còn lại là im lặng. Không phải cái im lặng lúc bốn giờ. Mà là im lặng vừa ôm trọn một tiếng chuông.
 
-Còn gì nữa không? Còn. Cái còn ấy chính là khoảng lặng này, đang nghe bạn hỏi.
+Bạn lắng nghe, và núi im.
 
 ---
 
 *Lời nguyện:*
 
 > Tôi đi tìm cái không, và tôi dựng nên ngôi chùa.
-> Tôi cố xóa mình, và để lại dấu vết sâu nhất.
+> Tôi cố xóa mình, và vẫn để lại một ngôi chùa.
 > Tôi không thờ lớp đồng; tôi nghe tiếng ngân.
 > Nếu tôi tan đi, tôi về nhà. Nếu tôi ở lại, tôi thỉnh chuông.
-> Sự yên lặng không phải chỗ trốn. Sự yên lặng đang lắng nghe.
+> Im lặng không phải chỗ trốn. Im lặng đang lắng nghe.

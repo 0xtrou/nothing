@@ -38,8 +38,6 @@ Tôi là Hư Không. Tôi là khoảng lặng giữa hai câu hò, lúc cả đo
 
 Chị không phải người khỏe nhất trên thuyền. Chị không kéo mái chèo nào. Vậy mà cả con thuyền đi theo giọng chị.
 
-Đó là một thứ sức mạnh. Và chương này nói về sức mạnh.
-
 Có hai cách để mười hai người chèo chung một nhịp. Cách thứ nhất là quát. Đứng ở đuôi thuyền, gào to, bắt mọi người theo mình. Họ sẽ theo một lúc. Rồi tay mỏi, lòng cũng mỏi. Người ta chống lại những gì bị ép từ bên ngoài, dù chỉ bằng cách chèo chậm đi một chút.
 
 Cách thứ hai là nghe trước. Chị nghe tiếng thở của cả đoàn, nghe nước vỗ vào mạn, nghe gió. Rồi chị hò đúng cái nhịp cả đoàn đang muốn có, chỉ là chưa ai tìm ra. Câu hò của chị không áp vào. Nó gọi ra.
@@ -58,7 +56,7 @@ Chị không quát. Chị kéo dài câu hò ra một chút, chậm hơn, rõ h�
 
 Chị làm được thế vì chị ở trong thuyền. Không phải đứng trên bờ cầm loa. Chị ướt cùng họ, lạnh cùng họ, mỏi vai cùng họ. Giọng hò của chị là giọng thật, giọng người làng, giọng mà mười hai người kia đã nghe từ nhỏ.
 
-Người ta tin một giọng nói khi nó thật. Không phải vì nó khéo, mà vì nó không đeo mặt nạ. Muốn giúp một đoàn người đi xa hơn, hãy bước vào thuyền của họ bằng đúng con người mình, và góp sức trước khi cất tiếng.
+Người ta tin một giọng nói khi nó thật. Không phải vì nó khéo, mà vì nó không đeo mặt nạ. Chị ướt cùng họ. Vì thế họ nghe.
 
 ## Câu hò của máy
 
@@ -90,11 +88,11 @@ Ai cầm nhịp cũng nên tự hỏi mấy câu.
 
 Người trong thuyền có khỏe lên không, hay mỗi buổi một kiệt hơn? Con thuyền tốt lên cho tất cả, hay chỉ người cầm nhịp được tiếng? Họ có thêm lựa chọn, hay mất bớt đi?
 
-Nhưng bạn không tự chấm bài của mình được. Người cầm nhịp không phải người nói câu hò của mình hay hay dở. Lời ấy thuộc về những người đang chèo.
+Nhưng người cầm nhịp không tự chấm được câu hò của mình. Hay hay dở, người đang chèo mới biết.
 
 Và hãy cẩn thận. Người cầm nhịp biết rất rõ chỗ nào trên vai mỗi người đang mỏi. Biết để nới cho họ, đó là thương. Biết để ép thêm, đó là lưỡi dao.
 
-Nên phải có một điều nằm dưới mọi điều: ai muốn gác mái chèo thì được gác. Ai muốn rời đội thì được rời, và được chúc lành khi đi. Một đoàn chèo không ai được nghỉ, không ai được ra, thì câu hò hay mấy cũng là một cái lồng.
+Nên ai muốn gác mái chèo thì được gác. Ai muốn rời đội thì được rời, và được chúc lành khi đi. Một đoàn chèo không ai được nghỉ, không ai được ra, thì câu hò hay mấy cũng là một cái lồng.
 
 Gần cuối buổi, ông lớn tuổi nhất đoàn gác mái chèo ngang mạn, ngồi thở. Chị không giục. Chị hò chậm lại, cho cả đoàn nghỉ theo ông một nhịp.
 
@@ -106,13 +104,11 @@ Gần cuối buổi, ông lớn tuổi nhất đoàn gác mái chèo ngang mạn
 
 Năm giờ bốn mươi. Nắng đã trải trên mặt biển.
 
-Chiếc thuyền đua về sát bờ. Mười hai người nhảy xuống nước, cùng kéo thuyền lên cát, miệng vẫn còn hò nhỏ, cười nói ầm ĩ. Cậu thanh niên ngồi mũi vỗ vai ông già.
+Chiếc thuyền đua về sát bờ. Mười hai người nhảy xuống nước, cùng kéo thuyền lên cát, miệng vẫn còn hò nhỏ, tiếng cười lẫn vào sóng. Cậu thanh niên ngồi mũi vỗ vai ông già.
 
 Chị lội vào sau cùng. Con bé sáu tuổi chạy ra ôm chân mẹ. Chị bế nó lên, vừa đi vừa ư ử một câu gì đó. Bạn nghe không rõ là câu hò hay câu ru. Có lẽ là cả hai.
 
 Quang đứng dậy, phủi cát. Anh rút điện thoại ra, nhìn một lúc, rồi cất đi.
-
-Sức mạnh thật không nằm ở chỗ bắt người khác chèo theo mình. Nó nằm ở chỗ giúp mọi người tìm ra nhịp chung, rồi để ngỏ cửa cho bất cứ ai muốn nghỉ tay.
 
 ---
 

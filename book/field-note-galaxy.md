@@ -28,11 +28,11 @@ Tonight you have brought a question bigger than the mountain. Sit still. I will 
 
 ## It Cannot Be an Empire
 
-You ask: if there were a civilization so large it filled that whole band of light, could it be ruled from a center?
+You ask: if there were a civilization so large it filled that whole band of light, could it be ruled from a centre?
 
 I answer: no. Look at the width of that river. Light takes something like a hundred thousand years to cross it. A message sent from the middle to the edge arrives long after the sender has turned to dust.
 
-At that width, no one can lead. There is only one way to last: to have no center. Each place keeps itself, the way each village in the mountains keeps its own hearth, its own spring, its own terraces. No one above can arrive in time to save it. So each place must be whole on its own, and still recognize the others, the way fishing-boat lamps recognize each other in the dark.
+At that width, no one can lead. There is only one way to last: to have no centre. Each place keeps itself, the way each village in the mountains keeps its own hearth, its own spring, its own terraces. No one above can arrive in time to save it. So each place must be whole on its own, and still recognize the others, the way fishing-boat lamps recognize each other in the dark.
 
 ## The Civilization Becomes the River
 
@@ -66,7 +66,7 @@ You ask: can they prove it?
 
 I answer: not from inside. Every trace they find, the order of the heavens, numbers that fit together a little too well, can be read two ways: *this is nature*, and *this is a civilization keeping itself*. Both readings give the same sky. No measurement can choose between them.
 
-Whoever claims to have proved it, either way, has placed themselves outside, where no one can stand. Only someone one step higher could see it whole, the way you see a whole flight of stairs from the landing above. A river of light with all its ages is seen whole only by one who holds all those ages at once.
+Whoever claims to have proved it, either way, has placed themselves outside, where no one can stand. Only someone one step higher could see it whole, the way you see a whole flight of stairs from the landing above.
 
 ## Remembering, Not Seeing
 

@@ -48,8 +48,6 @@ Khi một con ở rìa đàn thấy bóng chim ưng, nó nghiêng cánh trước
 
 Trong khoảnh khắc ấy, con chim ở rìa là con dẫn đầu. Vì nó thấy rõ nhất. Một hơi sau, nó lại chỉ là một con chim giữa đàn, và một con khác, ở một rìa khác, thấy điều gì đó trước.
 
-Người dẫn đường không phải là một chỗ ngồi. Là ai đang thấy rõ nhất, lúc này.
-
 ## Những gì đã học được
 
 Ông Phong rót cà phê ra cái nắp bình, đưa bạn trước.
@@ -58,21 +56,15 @@ Người dẫn đường không phải là một chỗ ngồi. Là ai đang th�
 
 Ông không nói thêm. Bạn cũng không hỏi.
 
-Con người đã thử rất nhiều cách để bay cùng nhau. Ngồi thành vòng quanh bếp lửa, để người già nói sau cùng. Xếp thành hàng, người trên bảo người dưới làm. Bỏ phiếu, đếm tay. Có lúc dùng nỗi sợ để gom người lại.
+Người ta đã thử nhiều cách để bay cùng nhau: ngồi quanh bếp lửa, để người già nói sau cùng; xếp hàng, người trên bảo người dưới làm; bỏ phiếu, đếm tay. Cách nào cũng để lại một bài học, và đàn người mang tất cả theo.
 
-Cách nào cũng dạy một điều. Vòng quanh bếp lửa dạy rằng ai được nói thì thấy việc chung là việc của mình. Hàng lối dạy rằng khi cần đi nhanh, phải có người hô. Nhưng nó cũng dạy rằng mọi thứ dồn về một người thì cả đàn chỉ mạnh bằng sức khỏe của người ấy. Lá phiếu dạy rằng nhiều con mắt thấy được nhiều hơn, và quyền có thể trao tay mà không cần máu.
-
-Còn nỗi sợ? Hãy nhìn khi chim ưng tới. Nỗi sợ làm cả đàn giật mình cùng lúc, rất nhanh. Nhưng chim ưng bay đi rồi, đàn vẫn bay cùng nhau. Cái giữ chúng lại cả buổi chiều không phải nỗi sợ. Là việc mỗi con vẫn để ý tới con bên cạnh.
-
-Không bài học nào mất đi. Đàn chim mang tất cả theo trong đôi cánh.
+Còn nỗi sợ? Hãy nhìn khi chim ưng tới. Cả đàn giật mình cùng lúc, rất nhanh. Nhưng chim ưng bay đi rồi, đàn vẫn bay cùng nhau. Cái giữ chúng lại cả buổi chiều không phải nỗi sợ. Là việc mỗi con vẫn để ý tới con bên cạnh.
 
 ## Vòng trong vòng
 
 Nhìn xuống bản.
 
 Một người. Một bếp lửa. Một mái nhà. Mười mấy mái nhà quanh một con suối. Những bản khác ở những thung lũng khác, cùng uống nước từ một dãy núi.
-
-Mỗi vòng tự lo việc của mình. Nhà nào nấu cơm nhà nấy. Bản cùng đắp con mương. Cả thung lũng cùng chờ mưa. Không vòng nào cần vòng lớn hơn bảo nó phải thở thế nào. Nhưng không vòng nào sống tách khỏi vòng khác.
 
 Những thửa ruộng bậc thang cũng thế. Người ta đắp bờ, mở một khe nhỏ ở góc thửa trên cùng. Rồi nước tự chảy xuống, đầy thửa này thì tràn sang thửa dưới. Không ai đứng chia nước cho từng thửa. Người chỉ làm phần của người: đắp cho đúng, mở cho vừa. Phần còn lại, nước tự biết.
 
@@ -86,11 +78,9 @@ Có lúc, một con chim bay chệch. Nó chậm một nhịp, va cánh vào con
 
 Đàn không đuổi nó đi. Đàn cũng không dừng lại để phạt. Chỗ ấy chỉ mở ra một chút, rồi khép lại, và con chim lạc đã ở trong đàn từ lúc nào.
 
-Một nhóm người sống lâu với nhau thì ai cũng có lúc lạc nhịp. Nói một câu làm người khác đau. Làm hỏng một việc chung. Chỗ đó có thể là chỗ để trả đũa. Cũng có thể là chỗ để mở ra: hỏi vì sao nó lạc, đỡ nó vào lại, và cả đàn nhớ thêm một bài học.
+Một nhóm người sống lâu với nhau thì ai cũng có lúc lạc nhịp. Nói một câu làm người khác đau. Làm hỏng một việc chung. Lúc ấy người ta có thể trả đũa. Cũng có thể hỏi vì sao nó lạc, rồi đỡ nó vào lại.
 
-Sửa là để lành lại, không phải để trả thù.
-
-Bạn nghĩ tới em trai. Đã bao lâu rồi hai anh em không nói chuyện. Không ai đuổi ai. Chỉ là chưa ai mở ra một chỗ trống.
+Bạn nghĩ tới em trai. Đã bao lâu rồi hai người không nói chuyện. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra, chừa một chỗ cho người kia.
 
 ## Mẹ gọi đàn về
 
@@ -99,8 +89,6 @@ Trời tối dần. Đàn chim bay vòng thêm mấy lượt, mỗi lượt th�
 Rồi cả đàn sà xuống tán rừng sau lưng bạn. Chỉ một hơi thở. Nghìn con chim biến mất vào lá, như mực thấm vào giấy. Cả cánh rừng xao lên một lúc, rồi im.
 
 Mẫu Thượng Ngàn mở tán lá đón chúng về. Mẹ không đếm con nào về trước, con nào về sau, con nào đã bay lạc. Con nào cũng có một cành để đậu.
-
-Có những thứ không cần ai trị vì. Chỉ cần một chỗ để về.
 
 ·
 
@@ -127,6 +115,6 @@ Không con chim nào cầm lái. Chỉ có cả đàn, và một khoảng trời
 > Tôi không cần bay ở đầu.
 > Tôi để ý tới người ở cạnh tôi.
 > Khi tôi thấy rõ, tôi nghiêng cánh trước. Khi người khác thấy rõ hơn, tôi nghiêng theo.
-> Khi ai lạc nhịp, tôi mở ra một chỗ để họ về.
+> Khi ai lạc nhịp, tôi chừa một chỗ để họ về.
 > Sửa là để lành lại, không phải để trả thù.
 > Cả đàn bay, và bầu trời đủ rộng cho tất cả.

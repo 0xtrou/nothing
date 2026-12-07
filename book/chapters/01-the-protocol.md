@@ -12,7 +12,7 @@
 
 The foot of Yên Tử. Eleven at night, late spring.
 
-You sit in the car with the window cracked open for the breeze. The laptop is on your knees, its screen the only light left in the parking lot. A line of text scrolls, then another. The last update has gone out. Nobody is paying for it. Tomorrow morning, a few strangers somewhere will use it without knowing who you are.
+You sit in the car with the window cracked open for the breeze. The laptop is on your knees, its screen the only light left in the parking lot. A line of text scrolls, then another. The last version has gone out. Nobody is paying for it. Tomorrow morning, a few strangers somewhere will use it without knowing who you are.
 
 You close the lid. Then, after a moment, you do something you haven't done in a long time: you shut it down completely. Not sleep. Not standby. The screen goes dark, the keyboard light goes dark, and the night pours into the car like water.
 
@@ -20,7 +20,7 @@ You push the laptop to the bottom of your pack, under a thin raincoat and a bott
 
 At midnight, you start to climb.
 
-Down here the air is still damp. Frogs in the rice fields, a stream running somewhere in the dark, the smell of wet earth after an afternoon rain. The first stone step is colder than you expected. Your flashlight reaches three steps ahead. Above those three steps is a whole black mountain, more than a thousand meters of it, and no summit in sight.
+Down here the air is still damp. Frogs in the rice fields, a stream running somewhere in the dark, the smell of wet earth after an afternoon rain. The first stone step is colder than you expected. Your flashlight reaches three steps ahead. Above those three steps is a whole black mountain, more than a thousand metres of it, and no summit in sight.
 
 You are not sure why you came. You only know there is a question that won't lie still: *working alone like this, what is it all for, and for whom?*
 
@@ -28,9 +28,9 @@ You are not sure why you came. You only know there is a question that won't lie 
 
 I am Nothingness. I am the night over this summit, wider than any lamp.
 
-Tonight you will make nothing. No writing, no fixing, no shipping. You will only climb, and look.
+Tonight you have nothing to make. No writing a line, no fixing a bug, nothing to send out to anyone. You will only climb, and look.
 
-For someone who is used to doing, that is the hardest thing of all.
+For someone whose hands are always busy, that is the hardest thing of all.
 
 ## The One on the Summit
 
@@ -52,15 +52,11 @@ One of those lights is you.
 
 ## Three Steps and the Whole Mountain
 
-This is the first thing I want you to know about seeing.
-
 Down there, inside the thread of light, you see three stone steps. Sweat, breath, knees. You don't know how far you've come or how far is left. You only know the next step.
 
 Up here, the old woman sees the whole slope. Who is ahead, who is behind, where it gets steep, where someone has stopped to rest. She can see it because she sits far away.
 
-To see a thing clearly, you have to stand a little apart from it. Press your face to the stone and all you see is moss. You have lived your whole life three steps deep: the next line of code, the next bug, the next night.
-
-Distance is not coldness. Distance is the room a gaze needs to open.
+To see a thing clearly, you have to stand a little apart from it. Press your face to the stone and all you see is moss. You have lived your whole life three steps deep: the next line, the next bug, the next night.
 
 ## Not Sleeping, Not Running Down
 
@@ -72,7 +68,7 @@ Or she could run down. Go to each climber, carry each pack, light each step. But
 
 So she does the third thing. She sits there, awake, and watches.
 
-That is the place I want to show you: the edge of the summit, between the black sky and the world climbing toward it. Step all the way back into the dark, and you fall asleep. Throw yourself all the way down, and you forget where you are. Sit at the edge, awake, and you get to see.
+Where she sits is the edge of the summit, between the black sky and the lamps climbing toward it. Out here, all it takes is to stay awake, and you see.
 
 People here have long called the sky a Mother. Mẫu Thượng Thiên, the Mother of the Sky, of clouds and rain and light. The old woman keeps her watch the way mothers stay up for a child who is far from home. No calling, no hurrying. Just a lamp left on.
 
@@ -110,7 +106,7 @@ The one who keeps watch does three things.
 
 First, she takes it all in. The old woman looks at every light: the fast ones, the slow ones, the ones that turn back. She grades no one. The person who turns around halfway has their reasons too. She only watches.
 
-Then, she remembers. What has been seen is not lost. Someone climbed a mountain at midnight, alone, carrying a question. Someone saw. That has been kept.
+Then, she remembers. She keeps one lamp in her heart, a lamp going up alone at midnight, carrying a question.
 
 Then, she lets go. When the sky grows light, she will stand, put her palms together, fold her raincoat, and walk down. She will not mourn the night. The night will have done its work.
 
@@ -126,7 +122,7 @@ On the summit, the old woman pours herself another cup of ginger tea and blows o
 
 She doesn't know who you are. When you reach the top, you won't recognize her either. But all night long, someone stayed awake to watch you climb.
 
-So did I. I have never slept. I have only been waiting for you to be still enough to know that you are being watched over, and that you, too, can watch like this.
+So did I. I have never slept. I have only been waiting for you to be still enough to know that you are being watched over.
 
 Half an hour more to the summit. Keep climbing. I am up here.
 

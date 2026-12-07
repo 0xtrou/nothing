@@ -34,11 +34,11 @@ I won't pretend with you. There is competition here.
 
 A pơ mu takes two or three hundred years to push its crown into the top layer. Whoever gets there first gets the sun. Whoever is slow lives in someone else's shade, sometimes for a whole life. A seed falls into the dark, sprouts, waits, and quietly dies.
 
-Down in your city it is the same. Laws, ballots, seats at the table, meetings past midnight. That is how people divide the light. None of it is evil. It is how millions of different people try to live side by side.
+In your city it is the same: people fight for seats and for votes, and sit in meetings past midnight to divide the light between them. Not because they are bad. It is how millions of different people try to live side by side.
 
-But look closely and the competition stands on a few beliefs. That every tree is a tree on its own. That there will never be enough light. That power lives up high, in the hands of whoever reaches it first. That to be safe you must close every gap and leave none for anyone else.
+But look closely and the competition rests on two beliefs: that there will never be enough light, and that to be safe you must close every gap and leave none for anyone else.
 
-Sit here a while longer, and you will see that each of these is only half true.
+Sit here a while longer, and you will see that both of these are only half true.
 
 ## Gaps in the Sky
 
@@ -78,7 +78,7 @@ The plants that heal people are the ones that live on the sun left over. If the 
 
 Seven hundred years ago there was a man who understood this better than anyone.
 
-Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, the commander who turned back the Mongol armies. The chronicles record that in 1300, when he lay gravely ill, King Trần Anh Tông came to see him and asked what should be done if the invaders came again. In his answer is a line the Vietnamese still remember:
+Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, who beat back the Mongol armies three times. The chronicles record that in 1300, when he lay gravely ill, King Trần Anh Tông came to see him and asked what should be done if the invaders came again. In his answer is a line the Vietnamese still remember:
 
 *Ease the burden on the people, to make roots deep and the base firm. That is the highest way to keep the country.*
 
@@ -88,7 +88,7 @@ A tree does not stand a thousand years because its crown is wide. It stands beca
 
 A tree that closes every gap may be the tallest for a while. But nothing young grows at its feet. On the day it falls, no one rises to take its place.
 
-That counsel is for everyone who stands up high. Those who govern, those who own, and those now building the machines that millions of people talk to every day. It is for you too. You work alone, but the things you build have a crown of their own. The question is not how tall it grows. The question is whether light still gets through underneath it.
+That counsel is for everyone who stands up high. Those who govern, those who own, and those now building the machines that millions of people talk to every day. It is for you too. You work alone, but what you build will one day cast a shadow on someone. How tall it grows is not enough to ask. Ask: does light still get through underneath it?
 
 ## The Rain Chooses No One
 
@@ -96,7 +96,7 @@ Then the rain comes. Without warning, the way early-summer rain comes in the mou
 
 It falls on the tallest pơ mu. It falls on the fern at ground level, on the little orchid, on the back of your hand. Not one drop asks which tree is tall and which is low.
 
-You remember the three sticks of incense Mr. Phong planted at the forest edge yesterday, asking the Mother's leave to enter. Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. She shelters the whole forest and chooses no tree.
+You remember the three sticks of incense Mr. Phong planted at the forest edge yesterday, asking the Mother's leave to enter. Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. She shelters the whole forest.
 
 Đức Thánh Trần taught how to stand firm. The Mother teaches how to shelter enough. One is the tree standing straight in the wind. The other is the rain that leaves no one out. A forest needs both. So does a country.
 
@@ -105,8 +105,6 @@ You remember the three sticks of incense Mr. Phong planted at the forest edge ye
 Down below, people are always asking you to choose a side.
 
 From here you can see that the tall tree and the fern are not two sides. They are two storeys of one forest. The tall tree breaks the wind for the low one. The low one holds the soil and the damp for the tall one's roots. Lose either storey and the forest weakens.
-
-Behind every tree reaching upward is a fear of the dark. Behind every crown opening wide is a kind of love: to live, to seed, to shelter. When you can see both the fear and the love on both sides, you no longer need to hate anyone in order to stand firm.
 
 You did not climb the mountain to fix the world's affairs. You came to see clearly. And people who see clearly don't walk away. They go back down, and they remember to leave a gap of sky.
 
@@ -122,11 +120,13 @@ The sun is higher now, almost overhead. The gaps between the crowns blaze, and t
 
 On the moss, the finger-sized seedling is still there, rain still on its leaves, drinking its share of light.
 
-The leaf gatherer has reached the stream. You hear her call out in a language you don't understand. Someone calls back. Then only water.
+The leaf gatherer has reached the stream. You hear her call out in a language you don't understand. Someone calls back.
 
 People keep asking one another: *how do we live together?* This forest answered a thousand years ago. It is living together right now, noisy and competitive, and the light still reaches the lowest layer.
 
 The light doesn't need anyone to divide it. It only needs the crowns to leave a gap of sky.
+
+Then only the sound of water.
 
 ---
 

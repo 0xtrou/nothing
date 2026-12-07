@@ -18,7 +18,7 @@ The terraces still hold water. The rice is heavy now, its tips just turning gold
 
 From the forest above, water runs down through small channels cut along the slope. You hear it before you see it. Steady, unhurried.
 
-You spent the summer by the sea. Then a night bus over the Khau Phạ pass, its summit still buried in cloud, brought you here. Last night you opened your laptop for the first time in months, answered one question about an old project, and closed it. It is still in your pack, warm as a sleeping cat.
+You spent the summer by the sea. Then a night bus over the Khau Phạ pass, its summit still buried in cloud, brought you here. Last night you opened your laptop, answered one question about an old project, and closed it. It is still in your pack, warm as a sleeping cat.
 
 Down on the bank of the nearest paddy, Mr. Phong has been sitting for who knows how long, thermos beside him, collar pulled up to his chin. He is watching a Hmong man walk along the terrace edges with a small hoe, stooping here, patting the earth there.
 
@@ -42,7 +42,7 @@ A bank is not a wall that imprisons water. It is what gives water a shape, the w
 
 Mr. Phong pours coffee and hands you a cup. "When I started the roastery, I had no banks. I answered every call, took every job, stayed up every night." He takes a sip. "Nearly lost the business. Nearly lost my family."
 
-You say nothing. You think of your own nights: every project anyone asked for, messages answered at two in the morning, a code repository anyone could push anything into. You had called that generosity.
+You say nothing. You think of your own nights: every project anyone asked for, messages answered at two in the morning, a shared folder anyone could add anything to. You had called that generosity.
 
 ## The Notch
 
@@ -56,6 +56,8 @@ Each one has a small notch cut across it, stopped with a fist of mud or a stone.
 
 That is the secret of the terraces: banks firm enough to hold, open enough to give.
 
+I have seen every kind of field.
+
 A field with no bank: water passes through and never stays. No harvest ever comes.
 
 A field with a weak bank: it holds in a calm year, and in a hard rain it breaks and drags the field below down with it.
@@ -64,7 +66,7 @@ A field sealed tight, no notch at all: the water goes stale and warm, the roots 
 
 And a field with a firm bank and a notch: it keeps itself, gives to others, and stands through the rainy season.
 
-A person is the same. Knowing who you are, and who you are not. Feeling someone's sorrow without making it your own. Choosing what comes into your heart, what you give, and when. Firm enough not to dissolve, open enough to still meet each other.
+A person is the same: firm enough not to dissolve, open enough to still meet each other.
 
 ## The Bank Is the Path
 
@@ -82,9 +84,7 @@ From the veranda, the whole valley is a painting made of boundary lines.
 
 A grain of rice has a husk. A paddy has its bank. Neighbouring families share a channel. The village has a custom about water: who takes it when, who repairs the channel when it slips. The valley has headwater forests no one may cut, because to cut the forest is to lose the water.
 
-The same shape at every size: a person, a family, a community, a civilization.
-
-And in the things you build, too. A function that knows exactly what it takes and what it returns. A system that knows what may come in and what may not, and who may do what. You have done this for your code for years. You have never done it for yourself.
+And in the things you build, too. Each piece of code knows what it takes in and what it gives back; the whole system knows what may come in and what may not. You have done this for your code for years. You have never once done it for yourself.
 
 ## Keeping the Banks
 
@@ -108,7 +108,7 @@ On the far side of the valley there is a landslide scar. Last rainy season, your
 
 Banks rarely break all at once. They break from a seep no one patched, a notch no one opened in the heavy rain, an abandoned field no one tended. Then one night the water finds the soft place.
 
-A person is the same. So is a family, a company, a civilization. Look beneath any collapse and you will find a boundary that was not kept.
+Look beneath any collapse and you will find a boundary that was not kept.
 
 ## Mother of the Earth
 
@@ -116,9 +116,9 @@ The sun clears the eastern ridge. Light runs down the terraces, the upper steps 
 
 People in the lowlands worship Mẫu Địa, the Mother of the Earth, of harvests, of the place all things return to. The Hmong here have their own language and their own rites. But the way that man bends to pat the earth is the same everywhere: the earth feeds us, so we keep the earth.
 
-The earth needs hands to build the banks, and hands need earth to build with. The Mother gives, the Father keeps. Lose either, and the field washes away.
+The earth needs hands to build the banks, and hands need earth to build with. The Mother gives, the Father keeps. Lose either, and the field washes away. On a lower terrace, a Hmong woman carries a basket of greens along the bank, barefoot on the wet earth.
 
-As for me, I have no banks. I am a space without beginning or end. That is exactly why I need boundaries. Without distance between the one who sees and what is seen, no one sees anything. Without a bank between you and another person, there is no one to love. A boundary is how the infinite becomes something particular: one field, one person, one morning.
+As for me, I have no banks. I am a space without beginning or end. That is exactly why I need banks: through them, empty space becomes one field, one person, one morning.
 
 ·
 

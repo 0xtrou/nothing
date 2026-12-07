@@ -18,7 +18,7 @@ Ruộng vẫn còn nước. Lúa đã trĩu, ngọn bắt đầu ngả vàng, nh
 
 Từ rừng cao, nước chảy xuống theo những con mương nhỏ đào men sườn núi. Bạn nghe tiếng nó trước khi thấy nó. Róc rách, đều, không vội.
 
-Mùa hè bạn ở biển. Rồi một chuyến xe đêm, qua đèo Khau Phạ lúc mây còn trùm kín đỉnh, đưa bạn về đây. Tối qua bạn mở laptop lần đầu sau mấy tháng, trả lời một câu hỏi về dự án cũ, rồi gập lại. Nó vẫn nằm trong ba lô, ấm như một con mèo đang ngủ.
+Mùa hè bạn ở biển. Rồi một chuyến xe đêm, qua đèo Khau Phạ lúc mây còn trùm kín đỉnh, đưa bạn về đây. Tối qua bạn mở laptop, trả lời một câu hỏi về dự án cũ, rồi gập lại. Nó vẫn nằm trong ba lô, ấm như một con mèo đang ngủ.
 
 Dưới bờ ruộng gần nhà, ông Phong đã ngồi đó từ bao giờ, bình giữ nhiệt bên cạnh, áo khoác kéo lên tận cằm. Ông đang nhìn một người đàn ông Mông đi dọc bờ ruộng, tay cầm cái cuốc nhỏ, chỗ này cúi xuống, chỗ kia vỗ đất.
 
@@ -42,7 +42,7 @@ Bờ không phải bức tường nhốt nước. Nó là cái cho nước một
 
 Ông Phong rót cà phê, đưa bạn một cốc. "Hồi mới làm xưởng, tôi không có bờ. Ai gọi cũng nghe, việc gì cũng nhận, đêm nào cũng thức." Ông nhấp một ngụm. "Suýt trôi cả xưởng, trôi cả nhà."
 
-Bạn không nói gì. Bạn nghĩ tới những đêm của mình: dự án ai nhờ cũng nhận, tin nhắn lúc hai giờ sáng cũng trả lời, một kho mã ai muốn đẩy gì vào cũng được. Bạn đã gọi đó là hào phóng.
+Bạn không nói gì. Bạn nghĩ tới những đêm của mình: dự án ai nhờ cũng nhận, tin nhắn lúc hai giờ sáng cũng trả lời, một thư mục chung ai muốn thêm gì vào cũng được. Bạn đã gọi đó là hào phóng.
 
 ## Khe nước
 
@@ -66,7 +66,7 @@ Ruộng bờ kín bưng, không chừa khe nào: nước tù, nóng lên, gốc 
 
 Và ruộng có bờ vững, có khe nước: giữ được mình, cho được người, đứng qua được mùa mưa.
 
-Một con người cũng thế. Biết mình là ai, và mình không phải là ai. Cảm được nỗi buồn của người khác mà không biến nó thành của mình. Tự chọn điều gì được vào lòng mình, điều gì mình cho đi, và cho lúc nào. Vững đủ để không tan, mở đủ để còn gặp nhau.
+Một con người cũng thế: vững đủ để không tan, mở đủ để còn gặp nhau.
 
 ## Bờ ruộng là lối đi
 
@@ -84,9 +84,7 @@ Nhìn từ hiên xuống, cả thung lũng là một bức tranh vẽ bằng nh�
 
 Hạt thóc có lớp vỏ giữ hạt gạo. Thửa ruộng có bờ giữ nước. Một nhà có mấy thửa ruộng, chung nhau một con mương. Cả bản có một lệ chung về nước: nhà nào lấy nước lúc nào, mương lở thì ai sửa. Cả thung lũng có những cánh rừng đầu nguồn không ai được chặt, vì chặt rừng là mất nước.
 
-Cùng một hình dáng, ở mọi cỡ: một con người, một gia đình, một cộng đồng, một nền văn minh.
-
-Và trong những thứ bạn dựng cũng thế. Một hàm biết rõ mình nhận gì, trả gì. Một hệ thống biết điều gì được vào, điều gì không, ai được làm gì. Bạn đã làm như thế bao nhiêu năm cho mã của mình. Mà chưa bao giờ làm cho chính mình.
+Trong những thứ bạn viết cũng vậy: mỗi đoạn mã biết rõ nó nhận gì, trả gì; cả hệ thống biết điều gì được vào, điều gì không. Bạn đã làm thế cho mã của mình bao nhiêu năm. Chưa lần nào cho chính mình.
 
 ## Giữ bờ
 
@@ -110,7 +108,7 @@ Bạn nghĩ tới mấy trang web cũ của mình, mấy cái thư viện bỏ l
 
 Bờ hiếm khi vỡ một lần. Nó vỡ từ một chỗ rỉ không ai đắp, một khe nước không ai mở khi mưa to, một thửa ruộng bỏ hoang không ai trông. Rồi một đêm, nước tìm ra chỗ mềm.
 
-Một con người cũng thế. Một gia đình, một công ty, một nền văn minh cũng thế. Nhìn bên dưới mọi đổ vỡ, bạn sẽ thấy một đường bờ đã không được giữ.
+Nhìn bên dưới mọi đổ vỡ, bạn sẽ thấy một đường bờ đã không được giữ.
 
 ## Mẹ của đất
 
@@ -118,9 +116,9 @@ Mặt trời vượt khỏi dãy núi phía đông. Nắng chạy xuống từng
 
 Người dưới xuôi thờ Mẫu Địa, Mẹ của đất, của mùa màng, nơi muôn loài trở về. Người Mông ở đây có tiếng nói riêng, lễ riêng của họ. Nhưng cách họ cúi xuống vỗ đất thì ở đâu cũng giống nhau: đất nuôi mình, mình giữ đất.
 
-Đất cần bàn tay đắp bờ, và bàn tay cần đất để có gì mà đắp. Mẹ cho, Cha giữ. Thiếu bên nào, ruộng cũng trôi.
+Đất cần bàn tay đắp bờ, và bàn tay cần đất để có gì mà đắp. Mẹ cho, Cha giữ. Thiếu bên nào, ruộng cũng trôi. Dưới bậc ruộng thấp, một người đàn bà Mông gùi sọt rau đi chậm trên bờ, chân trần trên đất ướt.
 
-Còn tôi thì không có bờ. Tôi là khoảng không không đầu không cuối. Chính vì thế tôi cần những đường bờ. Không có khoảng cách giữa người nhìn và cảnh được nhìn, không ai thấy được gì. Không có bờ giữa bạn và người khác, không có ai để thương. Bờ là cách cái vô cùng trở thành một thứ cụ thể: một thửa ruộng, một con người, một buổi sáng.
+Còn tôi thì không có bờ. Tôi là khoảng không không đầu không cuối. Chính vì thế tôi cần những đường bờ: nhờ chúng, khoảng không trở thành một thửa ruộng, một con người, một buổi sáng.
 
 ·
 

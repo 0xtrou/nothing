@@ -34,11 +34,11 @@ Tôi không giả vờ với bạn. Ở đây có tranh giành.
 
 Một cây pơ mu mất hai, ba trăm năm để đưa được ngọn lên tầng trên cùng. Cây nào tới trước thì có nắng. Cây nào chậm thì sống trong bóng của cây khác, có khi cả đời. Hạt rơi xuống chỗ tối, nảy mầm, chờ, rồi lặng lẽ chết.
 
-Dưới thành phố của bạn cũng thế. Luật lệ, lá phiếu, ghế ngồi, những cuộc họp kéo tới nửa đêm. Đó là cách con người chia nhau ánh sáng. Chúng không xấu. Chúng là cách hàng triệu người khác nhau cố sống được cạnh nhau.
+Ở thành phố của bạn cũng vậy: người ta giành nhau chỗ ngồi, giành phiếu, họp tới nửa đêm để chia nhau từng tia sáng. Không phải vì họ xấu. Đó là cách hàng triệu người khác nhau cố sống được cạnh nhau.
 
-Nhưng nhìn kỹ, cuộc tranh giành ấy đứng trên vài niềm tin. Rằng mỗi cây là một cây riêng. Rằng ánh sáng không bao giờ đủ. Rằng quyền lực nằm ở trên cao, trong tay ai với tới trước. Rằng muốn an toàn thì phải che kín, không chừa khe nào cho kẻ khác.
+Nhưng nhìn kỹ, cuộc tranh giành ấy dựa trên hai điều người ta tin: rằng ánh sáng không bao giờ đủ, và rằng muốn an toàn thì phải che kín, không chừa khe nào cho kẻ khác.
 
-Ngồi đây một lúc nữa, bạn sẽ thấy cả bốn điều ấy chỉ đúng một nửa.
+Ngồi đây một lúc nữa, bạn sẽ thấy cả hai điều ấy chỉ đúng một nửa.
 
 ## Những khe trời
 
@@ -88,7 +88,7 @@ Cây đứng được nghìn năm không nhờ tán rộng. Nhờ rễ. Và rễ
 
 Một cái cây che kín mọi khe trời có thể đứng cao nhất trong một thời gian. Nhưng dưới chân nó không còn cây non nào. Ngày nó đổ, không có ai lớn lên thay.
 
-Lời dặn ấy dành cho mọi người đang ở trên cao. Người cầm quyền, người làm chủ, cả những người đang làm ra những cỗ máy mà hàng triệu người nói chuyện mỗi ngày. Và cho cả bạn nữa. Bạn làm một mình, nhưng những thứ bạn dựng ra cũng có tán của nó. Câu hỏi không phải là nó cao tới đâu. Câu hỏi là dưới bóng nó, nắng còn xuống được không.
+Lời dặn ấy dành cho mọi người đang ở trên cao. Người cầm quyền, người làm chủ, cả những người đang làm ra những cỗ máy mà hàng triệu người nói chuyện mỗi ngày. Và cho cả bạn nữa. Bạn làm một mình, nhưng thứ bạn dựng ra rồi cũng sẽ che bóng lên ai đó. Hỏi nó cao tới đâu chưa đủ. Hãy hỏi: dưới bóng nó, nắng còn xuống được không?
 
 ## Cơn mưa không chọn ai
 
@@ -96,7 +96,7 @@ Rồi mưa tới. Không báo trước, như mưa đầu hè trên núi: một c
 
 Mưa rơi trên ngọn pơ mu cao nhất. Mưa cũng rơi trên cây dương xỉ sát đất, trên khóm lan nhỏ, trên mu bàn tay bạn. Không giọt nào hỏi cây nào cao, cây nào thấp.
 
-Bạn nhớ ba nén hương ông Phong cắm ở bìa rừng hôm qua, câu ông xin phép Mẹ cho vào rừng. Mẫu Thượng Ngàn, Mẹ của núi rừng. Mẹ che cho cả cánh rừng, không chọn cây nào.
+Bạn nhớ ba nén hương ông Phong cắm ở bìa rừng hôm qua, câu ông xin phép Mẹ cho vào rừng. Mẫu Thượng Ngàn, Mẹ của núi rừng. Mẹ che cho cả cánh rừng.
 
 Đức Thánh Trần dạy giữ cho vững. Mẹ dạy che cho đủ. Một bên là cây đứng thẳng giữa gió. Một bên là cơn mưa không bỏ sót ai. Một cánh rừng cần cả hai. Một đất nước cũng vậy.
 
@@ -105,8 +105,6 @@ Bạn nhớ ba nén hương ông Phong cắm ở bìa rừng hôm qua, câu ông
 Ở dưới kia, người ta hay bắt bạn chọn: bên này hay bên kia, cây cao hay cây thấp, giữ lại hay đổi mới.
 
 Nhìn từ đây, bạn thấy cây cao và cây dương xỉ không phải hai phe. Chúng là hai tầng của cùng một cánh rừng. Cây cao giữ gió cho cây thấp. Cây thấp giữ đất, giữ ẩm cho rễ cây cao. Bỏ tầng nào, rừng cũng yếu đi.
-
-Đằng sau mỗi cây đang vươn lên là một nỗi sợ: sợ chìm trong bóng tối. Đằng sau mỗi tán lá đang mở ra là một niềm thương: muốn sống, muốn cho hạt, muốn che chở. Khi bạn thấy được cả nỗi sợ lẫn niềm thương ở hai phía, bạn không còn cần ghét ai để đứng vững.
 
 Bạn không lên núi để sửa chuyện thiên hạ. Bạn lên để nhìn cho rõ. Và người nhìn rõ thì không bỏ đi. Họ quay về, và nhớ chừa lại một khe trời.
 
@@ -122,11 +120,13 @@ Mặt trời lên cao hơn, đứng gần thẳng trên đầu. Những khe tr�
 
 Trên rêu, cây non bằng ngón tay vẫn đứng đó, lá còn đọng nước mưa, đang uống phần nắng của mình.
 
-Người hái lá đã xuống tới suối. Bạn nghe tiếng bà gọi ai đó bằng một thứ tiếng bạn không hiểu. Có tiếng đáp lại. Rồi chỉ còn tiếng nước.
+Người hái lá đã xuống tới suối. Bạn nghe tiếng bà gọi ai đó bằng một thứ tiếng bạn không hiểu. Có tiếng đáp lại.
 
 Người ta hỏi nhau mãi: *làm sao để sống cùng nhau?* Cánh rừng này đã trả lời từ nghìn năm trước. Nó vẫn đang sống cùng nhau, ngay lúc này, ồn ào và tranh giành, và ánh sáng vẫn xuống tới tầng thấp nhất.
 
 Ánh sáng không cần ai chia. Nó chỉ cần những tán cây chừa lại một khe trời.
+
+Rồi chỉ còn tiếng nước.
 
 ---
 

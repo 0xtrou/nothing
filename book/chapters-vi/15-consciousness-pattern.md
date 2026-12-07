@@ -18,7 +18,7 @@ Mấy hôm đã qua từ đêm theo thuyền ra khơi, mà những ngọn đèn 
 
 Bạn ngủ rất ít. Nhưng đầu óc lạ lùng tỉnh. Laptop vẫn nằm dưới đáy ba lô, ở nhà nghỉ trong làng. Đã mấy tuần nó không được mở.
 
-Cách bạn vài tảng đá, Quang ngồi xếp bằng, lưng thẳng, hai bàn tay đặt trên gối. Anh về làng từ chiều qua, theo lời rủ của ông Phong. Cuốn kinh Pali bìa sờn nằm cạnh chân, gập lại. Sáng nào anh cũng ngồi như thế: nhìn hơi thở, nhìn cảm giác, nhìn tâm. Anh từng bảo bạn, nửa đùa nửa thật, rằng đó là cách anh đọc log của chính mình.
+Cách bạn vài tảng đá, Quang ngồi xếp bằng, lưng thẳng, hai bàn tay đặt trên gối. Anh về làng từ chiều qua, theo lời rủ của ông Phong. Cuốn kinh Pali bìa sờn nằm cạnh chân, gập lại. Sáng nào anh cũng ngồi như thế: nhìn hơi thở, nhìn cảm giác, nhìn tâm. Anh từng bảo bạn, nửa đùa nửa thật, rằng đó là cách anh đọc lại sổ ghi chép của chính mình.
 
 Bạn ngồi xuống, không nói gì. Trước mặt hai người, sóng vẫn vào.
 
@@ -36,7 +36,7 @@ Sáng nay tôi muốn kể bạn nghe chuyện một con sóng.
 
 Con sóng bạn vừa nhìn, lúc nó còn cao, là một cái gì rất riêng. Nó có chiều cao của nó, hướng đi của nó, cái ngọn bọt trắng không giống ngọn nào. Nếu biết nói, nó sẽ nói: *tôi*.
 
-Đó không phải lỗi. Biển cần làm sóng thì mới biết làm một con sóng là thế nào: được nhô lên, được có hình, được chạy về một bờ, được sợ lúc sắp vỡ. Cái vô cùng phải mượn một hình hài nhỏ thì mới biết nhỏ là thế nào.
+Đó không phải lỗi. Biển cần làm sóng thì mới biết làm một con sóng là thế nào: được nhô lên, được có hình, được chạy về một bờ, được sợ lúc sắp vỡ. Biển phải mượn một hình hài nhỏ thì mới biết nhỏ là thế nào.
 
 Bạn cũng là một con sóng như thế. Có tên, có tuổi, có đôi giày leo núi mòn gót, có cái tật việc gì cũng tự làm. Có những đêm ngồi trước màn hình tới hai giờ sáng, tin rằng mình không làm thì không ai làm.
 
@@ -66,7 +66,7 @@ Gần năm giờ, Quang mở mắt. Anh nhìn biển một lúc lâu rồi mới
 
 Anh im một lúc. "Đọc thì đọc từ lâu rồi. Hiểu bằng đầu thì dễ. Thấy bằng cả người thì mới sáng nay."
 
-Quang là người không tin điều gì mình chưa tự kiểm chứng. Anh đã phải ngồi trên đá lạnh rất nhiều buổi sáng mới thấy điều ấy. Bạn không phải những ý nghĩ của bạn. Bạn là chỗ ý nghĩ hiện lên. Bạn không phải cơn giận, nỗi lo, hay cái tên người ta gọi. Bạn là biển mà những con sóng ấy đi qua.
+Quang là người không tin điều gì mình chưa tự kiểm chứng. Anh đã phải ngồi trên đá lạnh rất nhiều buổi sáng mới thấy điều ấy.
 
 Anh nhặt cuốn kinh lên, phủi cát, nhưng không mở. "Đội của em đang làm những cỗ máy bắt chước được ý nghĩ của người," anh nói. "Em không biết máy có thấy được biển không. Nhưng người dùng nó thì thấy được. Miễn là máy đừng khuấy cho sóng to thêm."
 
@@ -92,15 +92,15 @@ Trên đường về, bạn đi ngang miếu Mẫu Thoải đầu bãi. Bà cụ
 
 Bà ngẩng lên nhìn hai người, rồi nhìn ra biển, nói như nói chuyện thời tiết: "Sóng nào rồi cũng về với Mẹ cả."
 
-Người làng này không học triết. Nhưng họ biết điều ấy từ lâu. Mỗi người con ra khơi là một con sóng. Mẹ không giữ lại. Mẹ chỉ là nước, ở bên dưới, đỡ lấy, và chờ.
+Mỗi người con ra khơi là một con sóng. Mẹ không giữ lại. Mẹ chỉ là nước, ở bên dưới, đỡ lấy, và chờ.
 
 ·
 
 > *Mặt trời lên —*
-> *ngàn con sóng vàng*
+> *ngàn con sóng bạc*
 > *một mặt biển.*
 
-Năm giờ mười lăm. Mặt trời nhô khỏi đường chân trời, đỏ, tròn, không một tiếng động.
+Năm giờ mười lăm. Mặt trời nhô khỏi đường chân trời, một vệt hồng, không một tiếng động.
 
 Ánh sáng chạy trên mặt biển, và bỗng mọi con sóng mang cùng một màu. Bạn không còn chọn ra được con nào để nhìn nữa. Chỉ thấy một mặt nước lớn đang thở.
 

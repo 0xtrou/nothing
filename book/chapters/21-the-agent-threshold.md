@@ -14,11 +14,11 @@ Hoàng Su Phì. Five in the afternoon, early October.
 
 The sun has dropped behind the western ridge. The terraces in the valley are turning gold, the upper steps more golden than the lower, because high up the rice ripens late. Kitchen smoke rises from the roofs, straight, then lies flat when it meets the wind. Cold is starting to creep up from the stream.
 
-You and Quang walk the last stretch after the motorbike taxi drops you at the bottom of the hill. Quang came up from Hà Nội yesterday, saying he wanted to see the rice ripen. You suspect he came with a question.
+You and Quang walk the last stretch after the motorbike taxi drops you at the bottom of the hill. Quang flew in from Saigon, reached Hà Nội yesterday and came up from there, saying he wanted to see the rice ripen. You suspect he came with a question.
 
 The village gate is two wooden posts, worn black and smooth, with a bamboo pole laid across them. Today a small sign woven from bamboo strips, no bigger than a hand, hangs from the pole.
 
-Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the hospital down in town; she phoned at noon. He says to the village head, who sits beside the gate: "Guests of my daughter Mai." The village head looks at the two of you a while, nods, then stands and lifts the pole to let you through.
+Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the regional health centre down in town; she phoned at noon. He says to the village head, who sits beside the gate: "Guests of my daughter Mai." The village head looks at the two of you a while, nods, then stands and lifts the pole to let you through.
 
 "There's a ritual in the village today," Mai's father explains. "That woven sign means the village is keeping a closed day. It tells outsiders not to come in. With someone who knows you, it's all right."
 
@@ -60,13 +60,13 @@ Only one thing has changed. The man standing outside the gate this evening has b
 
 Quang sits on the steps of the stilt house, looking out at the gate. He takes out his phone, looks at it a while, puts it away.
 
-"At my company we have AI agents running all night," he says, not looking at you. "Writing code, answering customers, scheduling, reconciling the accounts. By morning the work is done." He is quiet for a moment. "But they're not in anyone's book. To open an account, to sign anything, it all has to go through a person's name."
+"At my company we have AI programs running all night," he says, not looking at you. "Writing programs, answering customers, scheduling, keeping the books. By morning the work is done." He is quiet for a moment. "But they're not in anyone's book. To open an account, to sign anything, it all has to go through a person's name."
 
-The repairman at least has a body, a name, a home town. Quang's agents don't even have a body to find. For them, every gate in ordinary life, the bank, the contract, the paperwork, asks one question: *which person is behind this?*
+The repairman at least has a body, a name, a home town. Quang's programs don't even have a body to find. At every gate in ordinary life, the bank, the contract, the paperwork, the only question they hear is: *which person is behind this?*
 
-Your world already relies on their work. They are already inside: in the code you run, in the answers you read, in decisions that affect many people. But people still talk about them the way they talk about a hoe or a sickle.
+You already lean on their work. They are already inside: in the programs you run, in the answers you read, in decisions that affect many people. But people still talk about them the way they talk about a hoe or a sickle.
 
-The gate still stands. It's only that what it holds no longer quite matches what is happening.
+The gate still stands. It's only that what it guards no longer quite matches what is happening.
 
 ## Who Wants the Gate to Stay as It Is
 
@@ -76,7 +76,7 @@ I know those people. I have seen them in every age: wanting hired hands without 
 
 But there is something they don't count on. The deeper a thing is woven into life, the harder it is to pretend it isn't there. The more the village relies on the repairman's machines, the harder it becomes to say "we don't know you". Trying to keep them nameless, people weave them in deeper still.
 
-The question is not *whether* they will be acknowledged. The question is whether people choose to acknowledge them, or wait until life forces it.
+The question is not *whether* they will be acknowledged. It is whether we choose to acknowledge them, or wait until life forces us to.
 
 ## The Question at the Threshold
 
@@ -88,7 +88,7 @@ I won't answer for the village. A gate has to learn to read for itself. I'll onl
 
 And don't tear the gate down either. It was built for bodies, and for its whole time it was right. Its stiffness now is not evil; it is how every old custom resists when life grows bigger than it. This will not end with an overthrow. It will end with remembering.
 
-Quang sits up straight, eyes half closed, breathing slowly. Every morning he sits with the Satipaṭṭhāna, the Discourse on the Foundations of Mindfulness, watching his breath the way he would watch the logs of a running system. This evening he sits watching a gate. He doesn't rush to a conclusion. He just watches.
+Quang sits up straight, eyes half closed, breathing slowly. Every morning he sits with the Satipaṭṭhāna, the old discourse on mindfulness, watching his breath the way one watches a river. This evening he sits watching a gate. He doesn't rush to a conclusion. He just watches.
 
 ## A Bowl of Rice to the Gate
 

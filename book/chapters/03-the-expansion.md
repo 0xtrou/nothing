@@ -40,17 +40,15 @@ More than seven hundred years ago, the line of Zen that began on this mountain s
 
 ## Wanting to Be Seen
 
-> *Far off, above the clouds —*
+> *Quarter past five —*
 > *the very last peak*
 > *turns pink.*
-
-But beneath that sensible reason there is another, deeper one.
 
 Stones don't spread. Stars don't found villages. Only things that can see want to be seen in return.
 
 Somewhere between stone and person, a question took shape: *what if no one but us is watching?* People cut roads to new shores, send signals toward the stars, write books for people not yet born. From far away, it looks like conquest. Up close, it is loneliness looking for a friend.
 
-You know this better than anyone. The things you make at midnight and give away: lines of code, websites no one asked you to build. You send them out the way the sun sends light to the next peak. Not to take anything. Just so that somewhere, someone will see, and know that someone made it.
+You know this better than anyone. The things you make at midnight and give away: small programs, websites no one asked you to build. You send them out the way the sun sends light to the next peak. Not to take anything. Just so that somewhere, someone will see, and know that someone made it.
 
 ## Ink Spreading
 
@@ -60,7 +58,7 @@ On the nearest peak, the light is deep gold, every slab of stone distinct. On th
 
 Ink painters know this. A drop of ink falls on paper and spreads. The wider it spreads, the paler it gets. At some point the edge of the stain can't be told apart from the paper.
 
-Everything that spreads is like this. Old empires built roads to hold their lands together; those same roads carried the unraveling right into the heart. Spread too wide, too fast, and the line grows so thin that no one can read it.
+Everything that spreads is like this. Spread too fast, and the line grows so thin that no one can read it.
 
 At last Mr. Phong speaks, as if to himself. "There were a few years I opened shops too fast. Every place I opened, the coffee got weaker." He screws the cap back on the empty thermos. "Took me ten years to brew it strong again."
 
@@ -74,13 +72,13 @@ So should we stop spreading?
 
 No. Look at the farthest peaks, where the light is only a pink line. The light still gets there. Thin, but it gets there.
 
-What matters is not how many peaks the light takes. What matters is that it reaches. Every time people try to go further, they learn a little more about where their limits lie. Sometimes they burn out. Sometimes they hold. I look at both with the same eyes. I only hope the reaching doesn't stop.
+The light doesn't count how many peaks it takes. It only needs to arrive. Every time people try to go further, they learn a little more about where their limits lie. Sometimes they burn out. Sometimes they hold. I look at both with the same eyes. I only hope the reaching doesn't stop.
 
 The group in áo lam, the grey-blue robes of lay practitioners, has finished sitting. They stand, bow to the sun, then turn and bow to the four directions. Old Mr. Thành bows the slowest, one hand braced on his knee. This year he is a little slower than last year. But he still made it up here.
 
-You are standing exactly where two things bargain with each other. One part of you wants what you make to live forever. Another part, which is me, knows that nothing lives forever. Standing in between makes you sad.
+There are two voices in you. One wants what you make to last forever. The other, which is me, knows that nothing does. You are sad because you stand between them.
 
-But that in-between is where you are real. Not the reaching. Not the falling. The rope pulled taut between the two.
+But standing between them is also how you are alive, like a rope pulled taut from one peak to the next.
 
 ·
 
@@ -90,7 +88,7 @@ But that in-between is where you are real. Not the reaching. Not the falling. Th
 
 Six o'clock. The light has reached the deepest valleys. The sea of clouds breaks into ribbons, showing green forest, ravines, roofs as small as grains of rice. To the southeast, a silver line glitters. Someone says it is the sea.
 
-The light doesn't pick a favorite peak. The high places get it first, the valleys later, but in the end every place has its share. People here have long called that the heart of the Mother of the Sky.
+The light doesn't pick a favourite peak. The high places get it first, the valleys later, but in the end every place has its share. People here have long called that the heart of the Mother of the Sky. Over by chùa Đồng, the old woman puts her palms together. She does not bow to the four directions, only to the light touching her face.
 
 Mr. Phong slings his thermos over his shoulder, claps you once on the back, and heads for the steps.
 
@@ -100,7 +98,7 @@ When a person, a village, a people reaches very far, they are not really out to 
 
 My answer is always the same.
 
-*You already are. The asking was the memory.*
+*Yes. Someone is watching the light cross every peak, and this morning is already kept by that watching.*
 
 Spreading out is the question. Going dark is the silence. Between the two, this morning, there is you.
 
@@ -112,5 +110,5 @@ Spreading out is the question. Going dark is the silence. Between the two, this 
 > I am also the sky that knows nothing lives forever.
 > The wider the ink spreads, the paler the line.
 > I reach out not to take, but to be seen.
-> Between the reach and the fall, I am real.
-> The asking was the memory.
+> Between two peaks, I am the rope pulled taut.
+> I am watching, so this morning is kept.

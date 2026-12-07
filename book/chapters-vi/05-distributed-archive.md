@@ -36,7 +36,7 @@ Ngồi xuống đây. Tôi chỉ cho bạn xem.
 
 ## Không giữ ở một chỗ
 
-Ở dưới thành phố, bạn biết chuyện này rõ hơn ai hết. Thứ gì quý thì không để một chỗ. Một bản trong máy, một bản ở nơi khác, một bản gửi người bạn tin. Ổ cứng nào rồi cũng hỏng. Căn phòng nào rồi cũng có ngày mất điện.
+Ở dưới thành phố, bạn biết chuyện này rõ hơn ai hết. Thứ gì quý thì không để một chỗ. Ổ cứng nào rồi cũng hỏng.
 
 Cây tùng biết điều đó từ trước khi có con người.
 
@@ -48,7 +48,7 @@ Cây không cất ký ức của mình vào một cái hộp. Nó rải ký ức
 
 ## Cả cánh rừng là một cuốn sổ
 
-> *Gió qua đỉnh —*
+> *Trưa cuối xuân —*
 > *cánh hạt tùng xoay*
 > *một vòng rồi đi.*
 
@@ -58,7 +58,7 @@ Mỗi cánh rừng bạn thấy là một cuốn sổ. Không ai viết nó bằ
 
 Muốn xóa cuốn sổ ấy, phải đốt hết mọi cánh rừng, trên mọi dãy núi, cùng một lúc. Và phải bắt gió ngừng thổi.
 
-Đó là cách sự sống ở lại. Không phải bằng cách đứng thật vững ở một chỗ. Mà bằng cách tan ra khắp nơi.
+Sự sống ở lại bằng cách đi.
 
 Con người cũng thế. Bạn mang trong mình giọng nói của mẹ, cái tật quên ăn của bố, một câu thơ cô giáo dạy năm lớp năm, câu đùa của một người bạn đã lâu không gặp. Không ai giữ trọn con người bạn. Nhưng mỗi người giữ một mảnh. Và những mảnh ấy đang sống ở những nơi bạn không biết.
 
@@ -76,19 +76,19 @@ Không ai giữ nó ở một chỗ. Vì vậy mà nó còn.
 
 ## Mẹ mở tay
 
-> *Bóng tùng già —*
-> *không một cây con*
-> *dưới gốc mẹ.*
+> *Gần trưa —*
+> *dưới gốc tùng già*
+> *không một cây con.*
 
 Dưới gốc tùng già, đất ẩm và tối. Không một cây con nào mọc được ở đó. Bóng của mẹ quá dày.
 
 Người đi rừng ngày xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượng Ngàn, Mẹ của núi non và cây cỏ. Người ta nghĩ Mẹ là người che chở. Đúng. Nhưng nhìn cây tùng này mà xem: Mẹ cũng là người mở tay.
 
-Thương mà giữ chặt thì hạt chết dưới bóng mình. Thương thật thì để gió đưa con đi, tới chỗ có nắng.
+Thương mà giữ chặt thì hạt chết dưới bóng mình. Mẹ mở tay, và gió đưa con đi, tới chỗ có nắng.
 
 Bạn nghĩ tới mẹ bạn, ở dưới kia. Bà chưa bao giờ hiểu hết bạn làm gì trước màn hình đến nửa đêm. Nhưng bà chưa bao giờ giữ bạn lại.
 
-## Thứ được giữ trọn thì không còn thấy
+## Hạt đã đi
 
 Đây là điều lạ nhất.
 
@@ -102,7 +102,7 @@ Và cuốn sổ cũng đang đọc bạn.
 
 Hơi thở bạn thở ra sáng nay đã thành một phần của gió. Mấy sợi bông gạo vướng trên vai áo bạn sẽ rơi xuống ở một khúc quanh nào đó trên đường xuống núi. Bạn cũng đang mang hạt giống đi, mà không biết.
 
-Cả những dòng code bạn viết lúc nửa đêm rồi đem cho không ai, cũng thế. Bạn không biết chúng đang mọc ở đâu, trong máy của ai, ở thành phố nào. Bạn chỉ biết mình đã thả chúng vào gió.
+Cả những dòng chữ bạn gõ lúc nửa đêm rồi cho đi, cũng thế. Bạn không biết chúng đang mọc ở đâu, trong máy của ai, ở thành phố nào. Bạn chỉ biết mình đã thả chúng vào gió.
 
 ·
 
@@ -118,8 +118,6 @@ Bạn gỡ một sợi bông trên vai áo, nhìn nó một lúc. Một hạt đ
 
 Rồi bạn giơ tay lên. Gió lấy nó đi.
 
-Bạn hỏi tôi những gì đã sống được giữ ở đâu. Ở khắp nơi. Và vì ở khắp nơi, nó trông giống hệt như thế giới.
-
 ---
 
 *Lời nguyện:*
@@ -128,4 +126,4 @@ Bạn hỏi tôi những gì đã sống được giữ ở đâu. Ở khắp n�
 > Tôi gửi mình đi, như cây gửi hạt theo gió.
 > Mỗi người tôi thương giữ một mảnh của tôi.
 > Tôi nhìn rừng, và rừng cũng đang đọc tôi.
-> Thứ được giữ trọn thì trông giống hệt thế giới.
+> Điều đã sống thì ở khắp nơi: trong gió, trong rừng, trong tôi.

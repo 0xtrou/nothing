@@ -64,7 +64,7 @@ Sooner or later, everyone meets all five kinds of light. Your only task is to re
 
 However bright the boat next to you, its light does not fill your hold with fish. Every boat sets its own net and hauls its own net.
 
-Connection is not there to fill the empty place in you. No one can. No beloved, no praise, can give you the wholeness you have not yet remembered.
+Having someone beside you does not fill you up. The best-loved person, the kindest praise, cannot give you a fullness you have not yet found in yourself.
 
 Connection is for recognising. You see yourself more clearly in someone else's light. And connection is for helping. Last year, he tells you, a boat lost its engine in the middle of the night with the wind rising. It flashed its light three times. Four boats nearby left their nets and came. No one told them to. They saw the light, and they knew.
 
@@ -74,7 +74,7 @@ Connection is for recognising. You see yourself more clearly in someone else's l
 > *the screen in my pocket*
 > *dark as the sea.*
 
-You think suddenly of your own phone. Hundreds of names, thousands of people following the code you put online. More points of light on that screen than on the sea tonight.
+You think suddenly of your own phone. Hundreds of names, thousands of people following the programs you write and give away. More points of light on that screen than on the sea tonight.
 
 But on a screen you cannot tell which point has a real person awake behind it. You cannot tell who has lost their engine in the wind.
 
@@ -100,7 +100,7 @@ On shore, the small flame at the shrine is still burning.
 
 Forty years ago her husband went out one night and did not come back. Since then, every night the boats are out, she lights a lamp at the shrine of Mẫu Thoải. It is small; out at sea, perhaps no one sees it. But everyone in the village knows it is there.
 
-The Mother of the Waters takes no visible form. This is how she shows herself: an old woman shielding a flame from the wind, so that her children out on the sea know someone on shore is keeping watch with them.
+The Mother of the Waters takes no visible form. This is how she shows herself: an old woman shielding a flame from the wind.
 
 ·
 
@@ -112,13 +112,13 @@ Five o'clock. The east goes silver.
 
 He hauls the net in, silver fish thrashing in the grey light. All across the sea, boats start their engines and turn for home. And one light, then another, goes out.
 
-As far as the light reaches, the lamps go out. No one needs them any more. Now you can see the real boats, green and red hulls with flaking paint, bare-chested men waving to each other across the water. Last night there were only points of light. This morning there are faces.
+Wherever the day reaches, the lamps go out. No one needs them any more. Now you can see the real boats, green and red hulls with flaking paint, bare-chested men waving to each other across the water. Last night there were only points of light. This morning there are faces.
 
 Mai has fallen asleep in the bow, phone still in her hand, sleeping for the first time in three years without fear of who might call.
 
 On shore, the old woman bends to blow out the lamp on the shrine step. The white flag appears again in the morning wind.
 
-I am the dark between the lights. But because I am there, the lights need each other, and know each other. You do not stand outside that web of light. You are one of its lamps.
+I am the dark between the lights. But because I am there, the lights know each other. You do not stand outside. You are one of the lamps.
 
 ---
 

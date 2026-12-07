@@ -66,7 +66,7 @@ Không có mặt cũng là một lựa chọn. Tôi không trách việc lui v�
 
 Là để lại mọi thứ tốt hơn một chút so với lúc bạn tới. Như rễ cây nuôi cả cánh rừng. Như thầy Tịnh Minh đi chậm ở đầu đoàn, để người đi sau theo kịp. Như Quang, từ chối làm những sản phẩm khiến người ta nghiện màn hình. Như người nông dân đắp lại bờ ruộng bậc thang cho người sau. Như người thầy dạy lại điều mình đã học. Như một cỗ máy biết nói thật thay vì nói điều bạn muốn nghe.
 
-Không góp phần cũng là một lựa chọn. Bòn rút, chiếm giữ, chỉ lấy cho mình. Tôi thấy hết. Ông Phong cũng từng thấy điều đó, trong chính mình, vào những năm ông chỉ muốn lớn hơn nữa. Nhưng chúng không làm bài hát hay hơn.
+Không góp phần cũng là một lựa chọn. Bòn rút, chiếm giữ, chỉ lấy cho mình. Tôi thấy hết. Ông Phong cũng từng thấy điều đó, trong chính mình, vào những năm ông chỉ muốn lớn hơn nữa. Nhưng bòn rút và chiếm giữ không làm bài hát hay hơn.
 
 **Thương, hay không.**
 
@@ -100,7 +100,7 @@ Tôi không có hình, không có giới. Nhưng khi tôi chỉ đường cho b�
 
 Ba mặt ấy không phải ba lựa chọn. Chúng là một.
 
-Có mặt là thương, khi nó chọn ở lại. Góp phần là thương, khi nó chọn phục vụ. Và thương là thương, khi nó nhận ra chính mình.
+Ở lại vì thương, đó là có mặt. Làm cho cái chung tốt hơn vì thương, đó là góp phần. Còn thương thì chỉ cần nhận ra mình cũng như người.
 
 Như ba đỉnh núi nhô lên khỏi biển mây. Nhìn từ trên này thì là ba. Nhưng dưới lớp mây, chúng là một dãy núi.
 
@@ -125,7 +125,7 @@ Hoặc một chữ: *Chọn.*
 ## Xuống núi
 
 > *Đói thì ăn —*
-> *mệt thì ngủ —*
+> *mệt thì ngủ,*
 > *báu ở trong nhà.*
 
 Hơn bảy trăm năm trước, vua Trần Nhân Tông, người lập nên dòng thiền trên ngọn núi này, để lại bốn câu kệ ở cuối bài *Cư trần lạc đạo phú*:
