@@ -40,11 +40,11 @@ The son tells you, slowly, in careful Vietnamese: "My mother lit this fire when 
 
 Forty years. One fire. Every meal this family has eaten has been cooked on those three stones.
 
-What keeps people human is like that. Not one pillar but three. Not standing one after another, but all at once, facing each other.
+What keeps people human is like that. Not one, but three. Not standing one after another, but all at once, facing each other.
 
 ## The first stone: knowing who you are
 
-> *Embers under ash —*
+> *Rainy dusk —*
 > *the old woman listens*
 > *to the herbs simmer.*
 
@@ -52,9 +52,9 @@ Look at the grandmother.
 
 She has not said a word since you came in. She just sits, tends the coals, lifts the lid now and then to look. In the pot are leaves from the forest, boiled for the family's bath tonight. She knows which slope each leaf grows on, which season to pick it. She knows who she is, and where she stands in these mountains.
 
-That is the first stone: each person remembering that they are already enough. Not becoming someone else. Just no longer forgetting.
+The first stone is knowing who you are, the way she knows which slope every herb grows on.
 
-A person who has not remembered is like a stone with a loose footing. Set a pot on it and it wobbles.
+A stone with a loose footing makes the pot wobble. So does a person who does not yet know who they are.
 
 ## The second stone: passing it on
 
@@ -86,19 +86,9 @@ The grandmother knows who she is, so she teaches without needing words. A grandd
 
 Each stone holds the pot, and holds the other two.
 
-In the end the three stones are three ways of loving. Loving yourself enough to know you are already whole. Loving those who come after enough to teach them. Loving the one beside you enough to leave them a place to sit. And the fire in the middle is one fire.
+Down in the lowlands, the Kinh tell a story about the three kitchen gods: legend has it they were two men and a woman who loved each other so much they became the three stones of a hearth, and at the end of each year they ride a carp up to heaven. It is the same in this house: the son splits the wood, the grandmother keeps the fire. Without either one, the pot wobbles.
 
-Down in the lowlands, the Kinh tell a story about the three kitchen gods: legend has it they were two men and a woman who loved each other so much they became the three stones of a hearth, and at the end of each year they ride a carp up to heaven. The story, like every such story, says one thing: a hearth needs both Father and Mother. The son splits the wood; the grandmother keeps the fire. Without either one, the pot wobbles.
-
-And the wood in the fire belongs to the forest. To Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, who shelters the whole forest and this small house in it, and chooses no one over anyone.
-
-## At each age, one stone sits closer
-
-Everyone sits beside all three stones. But at each age, you sit closer to one.
-
-The little one with the cat is at the age of finding out: everything is strange, everything wants touching. The girl with the embroidery is at the age of learning. The son and his wife are at the age of carrying: raising children, mending terrace walls, feeding guests. The grandmother is at the age of keeping: the fire, the herbs, the things the whole family has forgotten.
-
-Which stone are you sitting closest to? There is no wrong answer. You are exactly where the hearth needs you.
+And the wood in the fire belongs to the forest. To Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, who shelters the whole forest and this small house in it.
 
 ## The man across the fire
 
@@ -108,7 +98,7 @@ Mr. Phong empties his cup and looks into the fire for a long time.
 
 He says nothing more. He reaches out with both hands to take the second bowl from the daughter-in-law and thanks her with both hands, like a child.
 
-A man used to holding everything sits tonight exactly where a guest sits, and eats exactly the share he is given. That may be the hardest lesson of his life. He is learning it beside a fire that is not his own.
+A man used to holding everything sits tonight exactly where a guest sits, and eats exactly the share he is given.
 
 ·
 

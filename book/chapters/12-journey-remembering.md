@@ -42,7 +42,7 @@ The pool at the source is very still. Very clear. Given the choice, the water mi
 
 But more water keeps seeping in, and the pool fills. One edge of rock is lower than the rest. The water spills over it, falls, and becomes a stream.
 
-Every journey begins this way. A call, a small one, like water spilling over a lip of stone: *there is something beyond this room.* And then you have to leave. Leave the desk, the screen, the city asleep at midnight. You left. That is why you are standing here with wet shoes and numb hands, listening to a stream sing.
+You left too. The desk, the screen, the city asleep at midnight are far behind you now, and you are here with wet shoes and numb hands, listening to a stream sing.
 
 ## Stones in the stream
 
@@ -50,13 +50,13 @@ Every journey begins this way. A call, a small one, like water spilling over a l
 > *the stream bends round a rock*
 > *and starts to sing.*
 
-You go down along the bank. The trail comes and goes. In places you have to wade. You take off your shoes, knot the laces, sling them over your shoulder and go barefoot. The water is so cold it aches behind your eyes; the stones underfoot are round and slick as eggs. For the first time in years you know exactly what you are standing on. The rocks are slick; you fall once, soaked to the knees, and sit in the middle of the current laughing at yourself.
+You go down along the bank. The trail comes and goes. In places you have to wade. You take off your shoes, knot the laces, sling them over your shoulder and go barefoot. The water is so cold it aches behind your eyes; the stones underfoot are round and cold as eggs. For the first time in years you know exactly where you are standing. Then your foot slips, you sit down hard in the middle of the current, soaked to the knees, laughing at yourself.
 
 The stream meets rocks all the time. Rocks like a buffalo lying down, rocks the size of a fist. The stream does not fight them. It goes around, slips under, spills over. Where it is blocked, it pools, waits, then finds another gap.
 
 And it is the rocks that make the stream sing. A streambed with no stones runs silent.
 
-On the way back to yourself, everyone meets stones. The mind that insists you are an island. The ego that needs to be right. The world that says you must have more, go faster. The past that keeps retelling the story of every time you broke.
+On the way down you meet stones too: an old remark, a time you got it wrong, a night you worked until three and wouldn't stop.
 
 Do not hate them. They are like those rocks: not enemies, but the things that make you change course, and in changing course, you find your voice.
 
@@ -72,7 +72,7 @@ The stream you have followed since dawn leaps here. It shatters on the rocks int
 
 Then at the foot of the falls the water gathers again. A deep pool, dark green. And out of that pool the stream runs on, still itself, but wider now, and slower.
 
-Sometimes life makes you leap like that. A lost job. A stay in hospital. Someone you love dies. A love that breaks you open. You think you have vanished. But what breaks is the shell, the old shape. The water is still there. And it gathers again, somewhere deeper.
+Sometimes life pushes you over like that, and you think you have vanished. But what breaks is the shell, the old shape. The water is still there. And it gathers again, somewhere deeper.
 
 ## The woman washing her hands at the ford
 
@@ -86,8 +86,6 @@ She wipes her face on her sleeve and laughs out loud at the sight of you, wet to
 
 She tells you that for the first time in three years she has asked for a week's leave. She wants to see the sea. Then she shakes her head, as if she can't believe she dared. Her grandmother's red thread still pokes out of her pocket, the thread of a woman who served Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, in her village.
 
-A woman who has helped more than two thousand children into the world knows something many people read about all their lives and never see: no one can teach a child how to be human. It already knows. You just stand beside it, and try not to make it forget.
-
 ## Many streams, one river
 
 From high enough, if you could see the whole range, you would see thousands of streams. Streams on the east slope, streams on the west. Streams through Dao villages, through Hmong rice fields, through forest where no one lives.
@@ -98,11 +96,7 @@ People who search are the same. Some come through the bamboo forest of Yên Tử
 
 ## Not becoming, only remembering
 
-This is what I want you to carry down the mountain.
-
 The stream does not *become* water when it reaches the sea. It was water from the first drop under the moss. The sea is not the prize at the end of the road. The sea is what it has been all along.
-
-*You do not become whole. You remember that you already are.*
 
 The road adds nothing to you. It only wears away what is not you, the way water wears stone. Every step down the mountain is a step toward a home you have never left.
 

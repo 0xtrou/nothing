@@ -14,7 +14,7 @@ A pass over the Hoàng Liên range. Four-forty in the morning.
 
 It rained all night and has only just stopped. The road is wet and black, and the fog is so thick your torch makes nothing but a white circle in front of your boots. Your hands are numb in your jacket pockets. Water is running everywhere: in the rock clefts, in the ditch beside the road, off the leaves still heavy with rain.
 
-You left the village at half past three. Since that night on Yên Tử you have a new habit: no more sleeping in. You get up and go to meet the sun.
+You left the village at half past three. Since that night on Yên Tử you wake early and go looking for the sun.
 
 At the highest bend, a cliff rises sheer on the right side of the road. And from a crack high in the rock, an old pơ mu cypress grows out at an angle into the open air.
 
@@ -54,11 +54,11 @@ You have many parts like that.
 
 A child who loves building small things and giving them away. A stubborn one who works until three in the morning and won't stop. One who is more at ease talking to machines than to people. One who misses a younger brother and doesn't know how to begin.
 
-Some of these parts you like. Some you'd like to cut away, the way you might cut away the dead half of a tree. The fear. The anger. The reluctance. The times you got it wrong.
+Some of these parts you like. Some you'd like to cut away, the way you might cut away the dead half of a tree: the fear, the anger, the times you got it wrong.
 
-Don't cut. Look more closely. Fear tells you where your limits are. Anger tells you what you care about. Sorrow makes you deeper. Shame teaches you humility. Every part is holding up another part, the way the dry half holds up the green.
+Don't cut. Fear tells you where your limits are. Anger tells you what you care about. Every part is holding up another part, the way the dry half holds up the green.
 
-Being whole isn't trimming yourself down to something neat. It's gathering everything back, around one root.
+Being whole isn't trimming yourself down to something neat. It's letting every part of you stay rooted in the same ground.
 
 ## Hands Under the Spout
 
@@ -86,7 +86,7 @@ She hasn't slept. She hasn't eaten since yesterday afternoon. She is so used to 
 
 You open your pack and take out the ball of sticky rice your host wrapped for you last night, and the flask of ginger tea, still warm. She waves it away: "No, I'm used to it." Then she looks at the rice for a moment, and takes it.
 
-Someone who only ever gives and never receives will run dry. The green half stays green because it still drinks from the roots. Give from fullness and you can give for a long time. Give from empty and one day you break.
+The green half stays green because it still drinks from the roots.
 
 And two people standing side by side are not there to fill each other's gaps. Two trees in a forest don't borrow each other's roots. They stand together, each on its own root, and together they shade the ground between them.
 
@@ -98,7 +98,7 @@ Each bird first has to fly steadily on its own. A bird with a broken wing can't 
 
 But that is not a demand for perfection. This pơ mu is split in two, and it still holds a whole corner of the cliff.
 
-Each morning, before you open the laptop, sit still for a little while. Ask each part of you what it needs. Each evening, look back over the day and set down what you no longer need to carry. Like Mai washing her hands after every delivery: a way of gathering yourself before going on.
+Like Mai washing her hands after every delivery: a way of gathering yourself before going on.
 
 And when you meet someone who is cracked and breaking, don't rush to fix them. Be the cliff. The cliff doesn't heal the tree. It only gives the tree something to hold on to.
 
@@ -124,7 +124,7 @@ Her tail light is a small red dot, then it is gone around the bend.
 
 You look up at the pơ mu a while longer. Seven hundred years, half of it dead, and still it puts out new growth every summer.
 
-You don't have to be fully healed to be yourself. You are already whole, crack and all. This journey was never about becoming whole. Only about remembering.
+At the foot of the slope, an old man from the village leads his buffalo out to the field and nods to you as if you were a neighbour. The silver light of early morning touches both halves of the tree, the green and the dead, and chooses neither.
 
 ---
 

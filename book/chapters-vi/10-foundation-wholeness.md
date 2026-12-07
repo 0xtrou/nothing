@@ -14,7 +14,7 @@ Một con đèo vắt qua dãy Hoàng Liên. Bốn giờ bốn mươi sáng.
 
 Mưa cả đêm, giờ mới tạnh. Đường đèo ướt đen, sương dày tới mức đèn pin chỉ soi được một vòng tròn trắng trước mũi giày. Hai bàn tay bạn lạnh cóng trong túi áo. Tiếng nước chảy ở khắp nơi: trong khe đá, dưới rãnh đường, trên những tán lá còn đọng mưa.
 
-Bạn rời bản từ lúc ba rưỡi. Từ đêm Yên Tử, bạn có một thói quen mới: không ngủ nướng nữa, dậy đi đón mặt trời.
+Bạn rời bản từ lúc ba rưỡi. Từ đêm leo Yên Tử, bạn quen dậy sớm, đi tìm mặt trời.
 
 Ở khúc cua cao nhất, vách đá dựng đứng bên phải đường. Và từ một kẽ đá trên vách, một cây pơ mu già mọc chéo ra giữa trời.
 
@@ -54,11 +54,11 @@ Trong bạn cũng có nhiều phần như thế.
 
 Một đứa trẻ thích dựng những thứ nhỏ rồi đem cho đi. Một người bướng, ngồi làm tới ba giờ sáng không chịu dừng. Một người quen nói chuyện với máy hơn với người. Một người nhớ em trai mà không biết mở lời thế nào.
 
-Có những phần bạn thích. Có những phần bạn muốn chặt bỏ, như chặt bỏ nửa cây đã khô. Nỗi sợ. Cơn giận. Sự ngại ngần. Những lần bạn làm hỏng việc.
+Có những phần bạn thích. Có những phần bạn muốn chặt bỏ, như chặt bỏ nửa cây đã khô: nỗi sợ, cơn giận, những lần bạn làm hỏng việc.
 
-Đừng chặt. Hãy nhìn kỹ hơn. Nỗi sợ cho bạn biết giới hạn của mình ở đâu. Cơn giận cho bạn biết bạn quý điều gì. Nỗi buồn làm bạn sâu hơn. Những lần hổ thẹn dạy bạn khiêm nhường. Phần nào cũng đang đỡ một phần khác, như nửa thân khô đang đỡ nửa thân xanh.
+Đừng chặt. Nỗi sợ cho bạn biết giới hạn của mình ở đâu. Cơn giận cho bạn biết bạn quý điều gì. Phần nào cũng đang đỡ một phần khác, như nửa thân khô đang đỡ nửa thân xanh.
 
-Trọn vẹn không phải là bỏ bớt cho gọn. Là gom tất cả về, quanh cùng một gốc.
+Trọn vẹn không phải là tỉa mình cho gọn. Là để mọi phần của mình còn bám vào cùng một gốc.
 
 ## Bàn tay dưới vòi nước
 
@@ -86,7 +86,7 @@ Chị đã thức trắng. Chị chưa ăn gì từ chiều qua. Chị quen lo c
 
 Bạn mở ba lô, lấy ra nắm xôi bà chủ nhà gói cho từ tối qua, và bình trà gừng còn ấm. Chị xua tay: "Thôi, em quen rồi." Rồi chị nhìn nắm xôi một lúc, và cầm lấy.
 
-Người cho đi mãi mà không nhận lại thì sẽ cạn. Nửa thân xanh kia vẫn xanh vì nó vẫn uống nước từ rễ. Cho từ chỗ đầy thì cho được lâu. Cho từ chỗ cạn thì một ngày sẽ gãy.
+Nửa thân xanh kia vẫn xanh vì nó vẫn uống nước từ rễ.
 
 Và hai người đứng cạnh nhau không phải để lấp chỗ thiếu cho nhau. Hai cái cây trong rừng không mượn rễ của nhau. Chúng đứng cạnh nhau, mỗi cây một gốc, và cùng che cho mảnh đất ở giữa.
 
@@ -98,7 +98,7 @@ Mỗi con chim phải tự bay cho vững trước đã. Một con chim gãy cá
 
 Nhưng đó không phải đòi hỏi phải hoàn hảo. Cây pơ mu này nứt đôi, mà vẫn giữ được cả một góc vách đá.
 
-Mỗi sáng, trước khi mở máy, hãy ngồi yên một chút. Hỏi từng phần trong mình xem nó đang cần gì. Mỗi tối, nhìn lại một ngày, buông những gì không cần mang theo nữa. Như chị Mai rửa tay sau mỗi ca đỡ đẻ: một lần gom mình lại, trước khi đi tiếp.
+Như chị Mai rửa tay sau mỗi ca đỡ đẻ: một lần gom mình lại, trước khi đi tiếp.
 
 Và khi gặp ai đang nứt vỡ, đừng vội sửa họ. Hãy làm vách đá. Vách đá không chữa cho cây. Nó chỉ cho cây một chỗ để bám.
 
@@ -124,7 +124,7 @@ Bạn, người chưa bao giờ quen nhờ ai, gật đầu. "Vâng."
 
 Bạn nhìn lên cây pơ mu thêm một lúc. Bảy trăm năm, một nửa đã chết, và nó vẫn ra lộc mỗi mùa hè.
 
-Bạn không cần lành hẳn mới được là mình. Bạn vốn đã trọn vẹn, cả với vết nứt ấy. Hành trình này chưa bao giờ là để trở nên trọn vẹn. Chỉ là để nhớ ra.
+Dưới chân dốc, một ông cụ trong bản dắt trâu ra ruộng, gật đầu với bạn như với người quen. Ánh bạc đầu ngày chạm lên cả hai nửa thân cây, nửa xanh lẫn nửa khô, không chọn nửa nào.
 
 ---
 

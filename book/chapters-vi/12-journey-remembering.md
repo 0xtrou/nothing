@@ -42,7 +42,7 @@ Vũng nước đầu nguồn rất yên. Rất trong. Nếu được chọn, có
 
 Nhưng nước cứ rỉ thêm, và vũng tràn. Một mép đá thấp. Nước tràn qua, rơi xuống, thành dòng.
 
-Mọi hành trình đều bắt đầu như thế. Có một tiếng gọi, nhỏ thôi, như nước tràn qua mép đá: *còn điều gì đó ngoài căn phòng này.* Rồi phải rời. Rời cái bàn làm việc, rời màn hình, rời thành phố đang ngủ lúc nửa đêm. Bạn đã rời. Đó là lý do bạn đang đứng ở đây, giày ướt, tay tê, nghe một con suối hát.
+Bạn cũng đã rời. Bàn làm việc, màn hình, thành phố ngủ lúc nửa đêm đã ở xa sau lưng, và bạn đang ở đây, giày ướt, tay tê, nghe một con suối hát.
 
 ## Đá giữa dòng
 
@@ -50,13 +50,13 @@ Mọi hành trình đều bắt đầu như thế. Có một tiếng gọi, nh�
 > *suối vòng qua đá*
 > *thành tiếng hát.*
 
-Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Bạn cởi giày, buộc dây vắt lên vai, đi chân trần. Nước lạnh buốt tới tận óc, đá dưới lòng bàn chân tròn và trơn như trứng. Lần đầu tiên sau nhiều năm, bạn biết rõ mình đang đứng trên cái gì. Đá trơn, bạn ngã một lần, ướt tới đầu gối, ngồi bệt giữa dòng cười một mình.
+Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Bạn cởi giày, buộc dây vắt lên vai, đi chân trần. Nước lạnh buốt tới tận óc, đá dưới lòng bàn chân tròn và lạnh như trứng. Lần đầu tiên sau nhiều năm, bạn biết rõ mình đang đứng ở đâu. Rồi bạn trượt chân, ngã ngồi giữa dòng, ướt tới đầu gối, và bật cười một mình.
 
 Suối gặp đá liên tục. Đá to như con trâu nằm, đá nhỏ như nắm tay. Suối không đánh nhau với đá. Nó vòng qua, len xuống dưới, tràn lên trên. Có chỗ bị chặn, nó đọng lại thành vũng, chờ, rồi tìm một khe khác.
 
 Và chính đá làm suối hát. Một lòng suối không có đá thì chảy câm.
 
-Trên đường nhớ lại, ai cũng gặp đá. Đầu óc cứ tin mình là một hòn đảo. Bản ngã cứ đòi được đúng. Thế giới cứ nói bạn phải có thêm, phải nhanh hơn. Quá khứ cứ kể lại câu chuyện về những lần bạn đổ vỡ.
+Trên đường xuống, bạn cũng gặp đá: một câu nói cũ, một lần làm hỏng việc, một đêm ngồi làm tới ba giờ sáng không chịu dừng.
 
 Đừng ghét chúng. Chúng cũng như những hòn đá kia: không phải kẻ thù, mà là thứ làm bạn phải đổi hướng, và trong lúc đổi hướng, bạn bắt đầu có tiếng.
 
@@ -72,7 +72,7 @@ Con suối bạn theo từ sáng, ở đây, nhảy xuống. Nó vỡ tan trên 
 
 Rồi ở dưới chân thác, nước gom lại. Một vũng sâu xanh thẫm. Và từ vũng ấy, con suối chảy tiếp, vẫn là nó, nhưng rộng hơn, chậm hơn.
 
-Có những lúc đời bắt bạn nhảy như thế. Một lần mất việc. Một lần ốm nằm viện. Một người thân ra đi. Một tình yêu làm bạn vỡ ra. Bạn tưởng mình tan mất. Nhưng cái tan là cái vỏ, là hình dạng cũ. Nước thì vẫn còn. Và nó gom lại, ở một chỗ sâu hơn.
+Có những lần đời đẩy bạn xuống như thế, và bạn tưởng mình tan hết. Nhưng cái tan là cái vỏ, là hình dạng cũ. Nước thì vẫn còn. Và nó gom lại, ở một chỗ sâu hơn.
 
 ## Người rửa tay ở bến suối
 
@@ -86,8 +86,6 @@ Chị lau mặt vào tay áo, cười to khi thấy bạn ướt tới đầu g�
 
 Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Chị muốn ra biển. Rồi chị lắc đầu, như chưa tin mình dám. Sợi chỉ đỏ của bà ngoại vẫn thò ra ở túi áo, sợi chỉ của người từng hầu Mẫu Thượng Ngàn ở bản.
 
-Người đỡ hơn hai nghìn đứa trẻ chào đời biết rõ một điều mà nhiều người đọc cả đời không thấy: không ai dạy được đứa trẻ cách làm người. Nó vốn đã biết. Mình chỉ đứng bên, đừng làm nó quên.
-
 ## Nhiều suối, một con sông
 
 Từ trên cao, nếu bạn nhìn được cả dãy núi, bạn sẽ thấy hàng nghìn con suối. Suối sườn đông, suối sườn tây. Suối chảy qua bản người Dao, suối chảy qua ruộng người Mông, suối chảy qua rừng không có ai.
@@ -98,11 +96,7 @@ Người đi tìm cũng thế. Có người đi qua rừng trúc Yên Tử. Có 
 
 ## Không trở thành, chỉ nhớ ra
 
-Đây là điều tôi muốn bạn mang theo xuống núi.
-
 Con suối không *trở thành* nước khi nó ra tới biển. Nó vốn là nước, từ giọt đầu tiên dưới rêu. Biển không phải phần thưởng ở cuối đường. Biển là cái nó đã là, suốt từ đầu.
-
-*Bạn không trở nên trọn vẹn. Bạn nhớ ra mình vốn đã trọn vẹn.*
 
 Con đường không thêm gì vào bạn. Nó chỉ mài đi những gì không phải bạn, như nước mài đá. Mỗi bước xuống núi là một bước về một ngôi nhà bạn chưa bao giờ rời.
 
