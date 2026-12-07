@@ -1033,8 +1033,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     els.cover.classList.add(cls);
     runCurl(coverCurl, rev, 1150, bookDone);
   }
+  // Switching language re-renders the book in place: never open, close or turn anything for it.
+  var langSwitching = false;
   function openBook() {
-    if (els.cover.classList.contains('hide')) return;
+    if (langSwitching || els.cover.classList.contains('hide')) return;
     if (bookMotion()) { els.cover.classList.add('hide'); bookRun('opening', false); }
     else { els.cover.classList.add('fade', 'hide'); }
   }
@@ -1179,12 +1181,13 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     var reading = els.cover.classList.contains('hide');
     var keepIdx = cur ? order.findIndex(function (s) { return s.id === cur; }) : 0;
     var keep = reading ? anchorOf() : state.anchor, keepF = reading ? scrollFrac() : state.frac;
+    langSwitching = true;
     state.lang = lang;
     state.ch = keepIdx >= 0 ? order[keepIdx].id : 'front';
     save();
     buildEdition();
     cur = null;
-    open(state.ch, { anchor: keep, frac: keepF, noUrl: true });
+    try { open(state.ch, { anchor: keep, frac: keepF, noUrl: true }); } finally { langSwitching = false; }
     hadState = true;
     updateCont();
     if (!reading) els.cover.classList.remove('hide');
