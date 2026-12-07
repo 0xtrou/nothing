@@ -492,13 +492,28 @@ const PAGE = `<!DOCTYPE html>
   html, body { touch-action:pan-x pan-y; }
   @media (pointer:coarse) { input, textarea, select { font-size:16px; } }
   /* ---------- splash ---------- */
-  #splash2 { position:fixed; inset:0; z-index:99; display:flex; align-items:center; justify-content:center; cursor:pointer;
-    background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); transition:opacity .75s ease, visibility 0s linear .75s; }
+  /* The book-cover splash: the cover fills the screen and stays until the reader presses the power button. */
+  #splash2 { position:fixed; inset:0; z-index:99; overflow:hidden; background:#e9dfca; transition:opacity .8s ease, visibility 0s linear .8s; }
   #splash2.done { opacity:0; visibility:hidden; }
-  #splash2 img { height:min(74vh,74dvh,720px); width:auto; max-width:82vw; aspect-ratio:2/3; border-radius:3px; opacity:0; transform:translateY(10px) scale(.985);
-    box-shadow:0 30px 70px -22px rgba(40,28,14,.55), 0 0 0 1px rgba(60,44,24,.12); transition:opacity .7s ease .1s, transform 1.2s cubic-bezier(.2,.7,.2,1) .1s; }
+  #splash2 img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 40%; opacity:0; transform:scale(1.025);
+    transition:opacity .9s ease .05s, transform 2.4s cubic-bezier(.2,.7,.2,1) .05s; }
+  #splash2 img.bg { display:none; }
   #splash2.on img { opacity:1; transform:none; }
-  @media (prefers-reduced-motion: reduce) { #splash2, #splash2 img { transition:none !important; } }
+  #splash2::after { content:""; position:absolute; inset:auto 0 0 0; height:34%; pointer-events:none; background:linear-gradient(to top, rgba(244,236,218,.82), rgba(244,236,218,0)); }
+  #enter { position:absolute; z-index:2; left:50%; bottom:calc(env(safe-area-inset-bottom, 0px) + 34px); transform:translateX(-50%); width:64px; height:64px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; padding:0; cursor:pointer; color:#2a2622; background:rgba(250,245,232,.82); border:1px solid rgba(60,44,24,.28);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); box-shadow:0 10px 26px -8px rgba(40,28,14,.45); opacity:0; transition:opacity .6s ease .9s, background .2s, transform .2s; }
+  #splash2.on #enter { opacity:1; }
+  #enter:hover { background:#fff; } #enter:active { transform:translateX(-50%) scale(.94); }
+  #enter:focus, #enter:focus-visible { outline:none; }
+  #enter svg { width:28px; height:28px; }
+  @media (min-aspect-ratio:1/1) {
+    #splash2 img { object-fit:contain; object-position:center; }
+    #splash2 img.bg { display:block; object-fit:cover; filter:blur(34px) saturate(.9); transform:scale(1.15); }
+    #splash2.on img.bg { opacity:.55; transform:scale(1.15); }
+    #splash2::after { display:none; }
+  }
+  @media (prefers-reduced-motion: reduce) { #splash2, #splash2 img, #enter { transition:none !important; } }
   #splash { position:fixed; inset:0; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center;
     background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); color:#2a2622; text-align:center; padding:24px;
     transition:opacity .75s ease, visibility 0s linear .75s; cursor:pointer; }
@@ -616,7 +631,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </script>
 </head>
 <body>
-<div id="splash2" aria-hidden="true"><img src="__COVER__" alt="" width="800" height="1200" decoding="async"></div>
+<div id="splash2"><img class="bg" src="__COVER__" alt="" aria-hidden="true" decoding="async"><img src="__COVER__" alt="__COVER_ALT__" decoding="async"><button id="enter" type="button" aria-label="Enter the book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v8.5"/><path d="M6.6 6.6a8.2 8.2 0 1 0 10.8 0"/></svg></button></div>
 <div id="splash" role="presentation">
   __SPLASH__
   <p class="sp-title" id="spTitle">Barefoot</p>
@@ -2007,14 +2022,17 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     function showBookCover() {
       if (gone || phase) return; phase = 1;
       if (!sp2 || seen) { finish(); return; }
+      var en = document.getElementById('enter');
+      if (en) en.setAttribute('aria-label', state.lang === 'vi' ? 'V\u00e0o s\u00e1ch' : 'Enter the book');
       sp2.classList.add('on'); sp.classList.add('done');
-      setTimeout(finish, 2200);
     }
     if (seen && sp2 && sp2.parentNode) { sp2.parentNode.removeChild(sp2); sp2 = null; }
     setTimeout(showBookCover, Math.max(0, hold - t));
-    sp.addEventListener('click', finish);
-    if (sp2) sp2.addEventListener('click', finish);
-    document.addEventListener('keydown', finish, { once: true });
+    // The logo can be skipped with a tap or key; the cover stays until the power button (or Enter / Space) is pressed.
+    sp.addEventListener('click', showBookCover);
+    var enter = document.getElementById('enter');
+    if (enter) enter.addEventListener('click', finish);
+    document.addEventListener('keydown', function (e) { if (!phase) showBookCover(); else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); finish(); } });
   })();
 })();
 </script>
@@ -2026,7 +2044,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 const COVER_ALT = 'Cover of \u0110\u00f4i ch\u00e2n tr\u1ea7n (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash';
 readFileSync(join(PUB, 'cover.webp')); // fail the build if the cover is missing
 const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
-  .replaceAll('__COVER__', () => d.coverSrc).replace('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
+  .replaceAll('__COVER__', () => d.coverSrc).replaceAll('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates and washes point into deploy/public.
 writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/', washBase: 'deploy/public/book/barefoot/washes/', coverSrc: 'deploy/public/book/barefoot/cover.webp' }));
