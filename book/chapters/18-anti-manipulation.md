@@ -82,7 +82,7 @@ He shrugs. "A good thing is something people can leave, and still want to come b
 
 ## The landing does not hold the boat
 
-At the head of the beach, the old woman who keeps the shrine of Mẫu Thoaỉ, the Mother of the Waters, has lit the first incense of the day. The white flag streams sideways in the sea wind, as it has every morning you've been here.
+At the head of the beach, the old woman who keeps the shrine of Mẫu Thoải, the Mother of the Waters, has lit the first incense of the day. The white flag streams sideways in the sea wind, as it has every morning you've been here.
 
 You go to say goodbye. She asks where you're headed. You tell her up into the mountains, to see the terraced rice fields at harvest. She nods. She doesn't try to keep you, doesn't give a long list of warnings.
 

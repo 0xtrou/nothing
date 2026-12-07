@@ -76,9 +76,9 @@ The stone is worn hollow, like the inside of a bowl. For seven hundred years, mi
 
 On this summit, more than seven hundred years ago, a king took off his royal robes, put on the brown robe of a monk, and lived in the bamboo forest. Trần Nhân Tông. Before that, together with Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, he had twice defended the country. Then he gave up the throne, climbed the mountain, and founded the Trúc Lâm school of Zen, the Bamboo Forest school. He left behind a line of teaching, his verses, and a message: live in the middle of the world, and find joy in the Way.
 
-Old Mr. Thành points toward a far silver gleam to the southeast, where the clouds are starting to thin. "That way is Bạch Đằng. Đức Thánh Trần planted stakes in the river and waited for the tide to go out." One man climbed the mountain, one held the river. The same age, the same land.
+A white-haired old man in grey-blue robes, who has climbed ahead of his group, points toward a far silver gleam to the southeast, where the clouds are starting to thin. "That way is Bạch Đằng. Đức Thánh Trần planted stakes in the river and waited for the tide to go out." One man climbed the mountain, one held the river. The same age, the same land.
 
-Hà adds, quietly, "And this forest belongs to the Mother. My grandmother back home says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go into the woods." She bows her head to the dark forest below. You don't know why, but you bow too.
+The young woman who let you pass has come up too, and stands beside him. She adds, quietly, "And this forest belongs to the Mother. My grandmother back home says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go into the woods." She bows her head to the dark forest below. You don't know why, but you bow too.
 
 People always leave a mark. A stone step, a temple, a poem, a photograph. Not because anyone makes them. But because deep down, everyone wants to say something very simple: *I was here.*
 

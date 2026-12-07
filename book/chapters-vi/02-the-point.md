@@ -76,9 +76,9 @@ Mặt đá lõm xuống như lòng chén. Bảy trăm năm qua, hàng triệu b�
 
 Trên đỉnh núi này, hơn bảy trăm năm trước, một ông vua đã cởi áo bào, khoác áo nâu, sống giữa rừng trúc. Trần Nhân Tông. Trước đó, ông cùng Đức Thánh Trần hai lần giữ nước. Rồi ông nhường ngôi, lên núi, lập ra Thiền phái Trúc Lâm. Người để lại một dòng thiền, những câu kệ, và một lời nhắn: hãy sống giữa đời mà vui với đạo.
 
-Ông Thành chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
+Một ông cụ tóc bạc, áo lam, vừa lên trước đoàn của mình, chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
 
-Hà nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Bạn không biết vì sao, nhưng bạn cũng cúi đầu theo.
+Cô gái áo lam lúc nãy nhường lối cho bạn cũng đã lên tới, đứng cạnh ông cụ. Cô nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Bạn không biết vì sao, nhưng bạn cũng cúi đầu theo.
 
 Con người luôn để lại dấu. Bậc đá, ngôi chùa, câu thơ, tấm ảnh. Không phải vì ai bắt. Mà vì sâu bên trong, ai cũng muốn nói một điều giản dị: *tôi đã ở đây.*
 

@@ -42,7 +42,7 @@ Không có con đường thẳng ấy, bạn không kể được câu chuyện 
 > *cọc gỗ dưới nước*
 > *đợi triều xuống.*
 
-Năm 1288, quân Nguyên Mông sang nước ta lần thứ ba. Ở khúc sông gần cửa biển này, Hưng Đạo Vương Trần Quốc Tuấn cho đóng những hàng cọc gỗ vạt nhọn xuống lòng sông. Lúc nước lớn, cọc chìm, mặt sông trông yên. Rồi người ta chờ.
+Năm 1288, quân Nguyên Mông sang Đại Việt lần thứ ba. Ở khúc sông gần cửa biển này, Hưng Đạo Vương Trần Quốc Tuấn cho đóng những hàng cọc gỗ vạt nhọn xuống lòng sông. Lúc nước lớn, cọc chìm, mặt sông trông yên. Rồi người ta chờ.
 
 Sử chép rằng đoàn thuyền giặc rút qua sông, bị nhử vào khúc có cọc lúc nước còn lớn. Khi triều xuống, thuyền va cọc, mắc lại, vỡ. Trận Bạch Đằng năm ấy là một trong những chiến thắng lớn nhất của người Việt trên sông nước.
 
