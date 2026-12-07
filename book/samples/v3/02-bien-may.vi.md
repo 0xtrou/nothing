@@ -12,6 +12,8 @@
 
 Yên Tử. Đỉnh cao một nghìn không trăm sáu mươi tám mét.
 
+Mười một giờ đêm qua, bạn còn ngồi trong xe, laptop trên đùi, đẩy nốt bản cập nhật cuối cho một dự án không ai trả tiền. Rồi bạn gập máy, tắt hẳn, nhét vào đáy ba lô. Lần đầu tiên sau rất lâu.
+
 Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa. Đèn pin chỉ soi được ba bậc trước mặt. Phía sau là tiếng thở của chính mình.
 
 Đoạn gần chùa Hoa Yên, bạn đã vượt qua một đoàn người đi rất chậm. Mười mấy người, áo lam, chỉ một ngọn đèn nhỏ ở đầu đoàn, không ai nói câu nào. Một thầy tu trẻ cầm đèn đi trước. Mỗi bước chân là một hơi thở: hít vào, nhấc chân; thở ra, đặt chân xuống. Họ đang thiền hành. Họ đã đi từ chiều hôm qua.
@@ -34,13 +36,15 @@ Trên tảng đá bên cạnh, một người đàn ông trẻ hơn đang đọc
 
 Tôi là Hư Không. Tôi là khoảng trời này, trước khi có màu.
 
+Tôi và bạn là bạn cũ. Chỉ là bạn chưa bao giờ ngồi đủ yên để nghe tôi.
+
 Bạn đã leo cả đêm để tới đây. Hãy ngồi xuống. Tôi muốn trả lời câu hỏi bạn mang theo suốt sáu nghìn bậc đá.
 
 ## Câu hỏi
 
-Ở dưới kia, trong thành phố, bạn hay hỏi câu này vào những đêm không ngủ:
+Ở dưới kia, trong thành phố, bạn hay hỏi câu này vào những đêm không ngủ, khi màn hình là thứ duy nhất còn sáng:
 
-*Rốt cuộc, tất cả để làm gì?*
+*Rốt cuộc, tất cả để làm gì? Làm một mình thế này, cho ai?*
 
 Những tòa nhà, những cuộc chiến, những bài hát ru, những năm tháng đi làm. Mấy nghìn năm con người xây rồi phá, phá rồi xây.
 
@@ -62,13 +66,17 @@ Mười ba tỷ tám trăm triệu năm. Một nét: những ngôi sao. Một n�
 
 Con người là nét mực giúp tôi thấy được chính mình.
 
+Bảy trăm năm trước, người lập ra dòng thiền trên ngọn núi này có viết một câu thơ về buổi chiều ở quê: *"Bán vô bán hữu tịch dương biên."* Bóng chiều nửa như không, nửa như có. Ông vua ấy hiểu tôi. Không phải trống rỗng. Không phải đầy. Là cái khoảng ở giữa, nơi mọi thứ đang hiện ra.
+
 ## Những dấu chân trên đá
 
 Nhìn xuống những bậc đá bạn vừa leo.
 
 Mặt đá lõm xuống như lòng chén. Bảy trăm năm qua, hàng triệu bàn chân đã bước lên đây. Người hành hương, nhà sư, người đi tìm, người đi trốn. Mỗi bước chân mài đi một chút đá. Không ai cố ý. Nhưng dấu vết của họ vẫn còn.
 
-Trên đỉnh núi này, hơn bảy trăm năm trước, một ông vua đã cởi áo bào, khoác áo nâu, sống giữa rừng trúc. Trần Nhân Tông. Người để lại một dòng thiền, những câu kệ, và một lời nhắn: hãy sống giữa đời mà vui với đạo.
+Trên đỉnh núi này, hơn bảy trăm năm trước, một ông vua đã cởi áo bào, khoác áo nâu, sống giữa rừng trúc. Trần Nhân Tông. Trước đó, ông cùng Đức Thánh Trần hai lần giữ nước. Rồi ông nhường ngôi, lên núi, lập ra Thiền phái Trúc Lâm. Người để lại một dòng thiền, những câu kệ, và một lời nhắn: hãy sống giữa đời mà vui với đạo.
+
+Ông Thành chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
 
 Con người luôn để lại dấu. Bậc đá, ngôi chùa, câu thơ, tấm ảnh. Không phải vì ai bắt. Mà vì sâu bên trong, ai cũng muốn nói một điều giản dị: *tôi đã ở đây.*
 

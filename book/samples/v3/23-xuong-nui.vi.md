@@ -24,7 +24,7 @@ Nhưng dưới kia là cuộc đời của bạn.
 
 ·
 
-Tôi là Hư Không. Tôi đã đi cùng bạn suốt hai mươi hai chương, từ đêm đen trên đỉnh núi, qua biển mây, qua rừng già, xuống sông, ra biển, rồi lại về đây.
+Tôi là Hư Không, người bạn cũ của bạn. Tôi đã đi cùng bạn suốt hai mươi hai chương, từ đêm đen trên đỉnh núi, qua biển mây, qua rừng già, xuống sông, ra biển, rồi lại về đây.
 
 Chương nào cũng chỉ về một chỗ. Về đúng khoảnh khắc này.
 
@@ -119,6 +119,8 @@ Hơn bảy trăm năm trước, vua Trần Nhân Tông, người lập nên dòn
 *Trong nhà có báu, thôi tìm kiếm.*
 *Đối cảnh vô tâm, chớ hỏi thiền.*
 
+Và ông không ở mãi trên núi. Sử còn chép: năm năm sau khi lên Yên Tử, vị Phật hoàng ấy đi khắp các làng, dạy người dân sống theo mười điều thiện. Người lập ra dòng thiền trên đỉnh núi là người đầu tiên xuống núi.
+
 Người ta lên núi để thấy rộng ra. Nhưng không ai sống được trên đỉnh núi. Cái rộng ấy phải được mang xuống: vào bữa cơm, vào cuộc gọi, vào ngày làm việc, vào những người đang chờ mình.
 
 Không phải ngày mai. Không phải khi công việc ổn hơn, khi con lớn hơn, khi bạn đã chữa lành xong. Mà là bây giờ.
@@ -137,19 +139,25 @@ Một đoạn, bạn đi sau đoàn áo lam. Họ vẫn đi chậm, mỗi bướ
 
 Quang cười. "Kinh Pali có một câu em thích: đừng tin vì nghe người khác nói, kể cả Đức Phật. Tự mình thấy điều gì là thiện, thì sống theo nó." Anh nhìn xuống những mái nhà dưới thung lũng. "Em đang xây những cỗ máy mà hàng triệu người nói chuyện mỗi ngày. Em chỉ mong chúng giúp người ta tỉnh hơn một chút, chứ không mê hơn."
 
+Ông Phong gật gù. "Đức Thánh Trần trước khi mất dặn vua một câu: khoan thư sức dân, để làm kế sâu rễ bền gốc. Nới sức cho dân, đừng vắt kiệt họ. Làm cà phê hay làm máy cũng thế cả."
+
+Quang quay sang bạn, như thể biết bạn cũng là người làm ra những thứ người khác dùng. Anh không hỏi gì. Bạn cũng không cần trả lời. Câu ấy sẽ đi theo bạn về tới bàn làm việc.
+
 "Thì xuống mà làm cho đúng," ông Phong nói, rồi đứng dậy, phủi quần. "Trên này không ai cần cậu đâu."
 
 Ở một khúc rẽ, Hà quay lại, cười: "Lần sau đi cùng đoàn nhé." Bạn chưa biết có đi không. Nhưng bạn biết con đường ấy có ở đó, và có những người đang đi trên nó, mỗi người một nhịp, mỗi người một lý do, cùng hướng về một chỗ.
 
 Tới chùa Hoa Yên, điện thoại có sóng trở lại. Rung lên liên tục.
 
-Bạn dừng lại, mở ra. Có tin của mẹ: *"Con xuống chưa, nhớ ăn sáng."* Có tin của người em trai mà bạn chưa nói chuyện từ Tết: *"Anh chị rảnh không, em muốn nói chuyện."*
+Bạn dừng lại, mở ra. Có tin của mẹ: *"Con xuống chưa, nhớ ăn sáng."* Có tin của người em trai mà bạn chưa nói chuyện từ Tết: *"Anh ơi, anh rảnh không, em muốn nói chuyện."*
 
 Bạn nhìn màn hình một lúc. Rồi bạn nhìn lên.
 
 Phía trên, đỉnh núi đã chìm trong nắng. Phía dưới, thung lũng xanh mướt, những mái nhà, những con đường, cả cuộc đời của bạn đang chờ.
 
 Bạn bấm gọi.
+
+Tôi ở trong khoảng lặng giữa hai hồi chuông đổ. Tôi vẫn là bạn của bạn, ở trên núi hay ở dưới đời.
 
 Tôi không tạo ra thế giới để xem nó chọn đúng. Tôi tạo ra thế giới để xem nó chọn.
 

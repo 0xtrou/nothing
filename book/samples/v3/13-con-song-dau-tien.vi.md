@@ -16,7 +16,9 @@ Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng tới tận
 
 Xa xa, ở mép sóng, một người đàn ông trung niên đang thiền hành dọc bờ biển. Chân trần, bước rất chậm, để mỗi con sóng tới liếm qua mắt cá rồi rút đi. Anh không nhìn ai. Anh đang nghe biển thở, và nghe chính mình thở theo.
 
-Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, vị Mẫu cai quản sông nước. Lá cờ trắng phấp phới trong gió sớm. Một bà cụ đang thắp hương, khói bay ngang theo gió biển.
+Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, vị Mẫu cai quản sông nước. Lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đền thờ Đức Thánh Trần, mái rêu, cây đa già, nơi ngư dân thắp hương trước mỗi chuyến ra khơi. Một bà cụ đang thắp hương ở miếu Mẫu, khói bay ngang theo gió biển.
+
+Bạn ngồi trên một chiếc thuyền thúng úp ngược, ba lô dưới chân, laptop vẫn chưa mở lại từ hôm xuống núi. Bạn tới đây vì muốn nhìn biển. Bạn ở lại vì cảnh trước mặt.
 
 Dưới mép nước, một người bố đứng sóng ngang hông. Trước mặt anh là con gái sáu tuổi, hai tay bám chặt lấy cổ tay bố.
 
@@ -45,6 +47,8 @@ Chương này nói về khoảng nước ấy.
 Bà cụ thắp hương xong, ngồi xuống bậc miếu, nhìn ra chỗ hai bố con.
 
 Sáu mươi năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Giờ con trai bà dạy cháu bà. Biển vẫn thế. Câu dặn vẫn thế: *"Đừng chống lại sóng. Cứ để nó nâng con lên."*
+
+Bà kể với bạn, lúc bạn ngồi xuống cạnh bậc miếu: "Làng này thờ cả Mẫu cả Cha. Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha là Đức Thánh Trần. Ngày xưa Ngài thắng giặc trên sông Bạch Đằng vì hiểu nước: biết lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế," bà nói. "Không thắng được biển. Chỉ hiểu được biển thôi."
 
 Người lớn tuổi là người giữ bản đồ. Họ biết chỗ nào có đá ngầm, mùa nào có dòng xoáy. Nhưng họ không bơi thay bạn. Họ không bắt bạn phải bơi theo đúng con đường họ đã bơi.
 
