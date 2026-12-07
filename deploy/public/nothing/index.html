@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Void’s Archive — Kho Lưu Trữ của Hư Không</title>
-<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="canonical" href="https://opensource.solo.engineer/nothing/">
+<meta property="og:url" content="https://opensource.solo.engineer/nothing/">
+<link rel="icon" href="/nothing/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/nothing/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/nothing/icons/apple-touch-icon.png">
+<link rel="manifest" href="/nothing/manifest.webmanifest">
 <meta name="theme-color" content="#141318" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -638,12 +640,12 @@
     }
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/nothing/sw.js', { scope: '/nothing/' }).catch(function () {}); });
   }
 
   // ---------- reader counts ----------
   // Anonymous: a random reader id (localStorage) and tab id (sessionStorage), the
-  // section and language. Sent to /api/hit when the book opens, when the section
+  // section and language. Sent to /nothing/api/hit when the book opens, when the section
   // changes, and every 30 seconds while the page is visible. Off for Do Not Track,
   // Global Privacy Control, and when the page is not served over http(s).
   var trk = (function () {
@@ -660,8 +662,8 @@
       var body = { v: vid, s: sid, e: e, sec: cur, lang: state.lang };
       if (e === 'view') { try { body.ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (x) {} }
       var json = JSON.stringify(body);
-      try { if (navigator.sendBeacon && navigator.sendBeacon('/api/hit', json)) return; } catch (x) {}
-      try { fetch('/api/hit', { method: 'POST', body: json, keepalive: true }).catch(function () {}); } catch (x) {}
+      try { if (navigator.sendBeacon && navigator.sendBeacon('/nothing/api/hit', json)) return; } catch (x) {}
+      try { fetch('/nothing/api/hit', { method: 'POST', body: json, keepalive: true }).catch(function () {}); } catch (x) {}
     }
     return {
       section: function () {
