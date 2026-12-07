@@ -265,6 +265,17 @@ const PAGE = `<!DOCTYPE html>
   .topbar .title { flex:1; min-width:0; text-align:center; font-size:.78rem; color:var(--muted);
     white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:.04em;
     font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; }
+  /* The wordmark: a hairline-set serif name with a tiny vermilion seal dot; it returns to the cover. */
+  .brand { flex:none; display:inline-flex; align-items:center; gap:7px; height:38px; padding:0 8px 0 6px; margin-right:2px; border:0; border-radius:9px;
+    background:transparent; color:var(--fg); font-family:var(--serif); font-size:.95rem; font-weight:500; letter-spacing:.01em; white-space:nowrap;
+    text-decoration:none; cursor:pointer; position:relative; }
+  .brand::before { content:""; width:5px; height:5px; flex:none; border-radius:1px; background:#b8321f; opacity:.85; transform:rotate(4deg); }
+  html[data-theme=dark] .brand::before { background:#c4503e; }
+  .brand::after { content:""; position:absolute; left:19px; right:8px; bottom:6px; height:1px; background:currentColor; opacity:.28; }
+  .brand:hover { background:var(--card); }
+  .brand:focus-visible { outline:0; box-shadow:0 0 0 1px var(--line), 0 0 10px 1px rgba(184,50,31,.35); }
+  @media (max-width:600px) { .topbar .title, #bHome { display:none; } .topbar { gap:0; padding:0 4px; } .topbar .ibtn { width:34px; } .brand { flex:1; min-width:0; justify-content:flex-start; font-size:.88rem; padding:0 4px 0 6px; } .brand span { overflow:hidden; text-overflow:ellipsis; } }
+  @media (min-width:601px) { #bHome { display:none; } }
   .ibtn { width:38px; height:38px; border:0; background:transparent; color:var(--fg); border-radius:9px;
     font:inherit; font-size:1rem; cursor:pointer; display:flex; align-items:center; justify-content:center; }
   .ibtn:hover { background:var(--card); }
@@ -294,7 +305,7 @@ const PAGE = `<!DOCTYPE html>
   html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
   @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
   article { display:none; }
-  article.active { display:block; }
+  article.active, article.pgclone { display:block; }
   .plate { margin:1.2rem 0 0; }
   .plate img { display:block; width:100%; height:auto; aspect-ratio:16/9; border-radius:6px; background:#0d0c0b; }
   .plate + .ch-head { margin-top:1.8rem; }
@@ -364,18 +375,31 @@ const PAGE = `<!DOCTYPE html>
     font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; display:flex; justify-content:space-between; }
   /* ---------- front page: opening a fine art book ---------- */
   #cover { --cv-glow:rgba(255,255,255,.55); --grain:.4; --seal:#b8321f; --seal-soft:rgba(184,50,31,.4);
-    position:fixed; inset:0; z-index:60; display:flex; flex-direction:column; overflow-y:auto; -webkit-overflow-scrolling:touch;
-    background:radial-gradient(80% 70% at 28% 42%, var(--cv-glow), transparent 72%), var(--bg); transition:opacity .35s; }
+    position:fixed; inset:0; z-index:60; display:flex; flex-direction:column; overflow:hidden;
+    background:radial-gradient(80% 70% at 28% 42%, var(--cv-glow), transparent 72%), var(--bg); }
+  #cover.fade { transition:opacity .35s; }
   html[data-theme=sepia] #cover { --cv-glow:rgba(255,250,236,.7); }
   html[data-theme=dark] #cover { --cv-glow:rgba(70,66,58,.28); --grain:.12; --seal:#c4503e; --seal-soft:rgba(196,80,62,.5); }
   #cover.hide { opacity:0; pointer-events:none; }
+  /* Page turns: the page peels from the bottom-right corner. Layout wrappers for the cover; the curl itself is drawn by makeCurl() (clip-path + SVG). */
+  .cv-board, .cv-inner { position:absolute; inset:0; display:flex; flex-direction:column; }
+  #cover.opening, #cover.closing { opacity:1; pointer-events:none; will-change:clip-path; }
+  .pgturn { position:fixed; inset:0; z-index:25; pointer-events:none; overflow:hidden; background:var(--bg); will-change:clip-path; }
+  .pgturn.under { z-index:24; }
+  .pgturn main { position:absolute; left:0; right:0; margin:0 auto; z-index:1; }
+  .pgturn .wash { position:fixed; inset:0; z-index:0; }
+  svg.curl { position:fixed; inset:0; z-index:61; pointer-events:none; overflow:hidden; }
+  /* While the cover (one screen, nothing to read) is showing, the page itself must not scroll. Released the moment any other view opens. */
+  html.cv-lock, html.cv-lock body { overflow:hidden; overscroll-behavior:none; height:100%; height:100dvh; }
+  html.cv-lock body { touch-action:none; }
+  #cover { height:100vh; height:100dvh; bottom:auto; overscroll-behavior:none; touch-action:none; }
   /* A faint rice-paper grain. */
   #cover::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:var(--grain); mix-blend-mode:multiply;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .24 .9 0 0 0 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
   html[data-theme=dark] #cover::before { mix-blend-mode:screen; }
   #cover .cv-wrap { position:relative; margin:auto; display:flex; align-items:center; justify-content:center;
     gap:clamp(2.4rem,7vw,6.5rem); padding:clamp(24px,5vh,56px) clamp(24px,5vw,64px) 24px; }
-  #cover .cv-art { position:relative; margin:0; flex:none; height:min(82vh,800px); aspect-ratio:2/3; max-width:46vw; }
+  #cover .cv-art { position:relative; margin:0; flex:none; height:clamp(120px, calc(100dvh - 5vh - 128px), 800px); aspect-ratio:2/3; max-width:46vw; }
   #cover .cv-art img { display:block; width:100%; height:100%; object-fit:cover; border-radius:2px 5px 5px 2px;
     box-shadow:0 1px 2px rgba(40,28,12,.18), 0 24px 56px -18px rgba(40,28,12,.5), 0 6px 14px -6px rgba(40,28,12,.25); }
   /* The spine: a soft crease down the left edge of the cover. */
@@ -431,13 +455,17 @@ const PAGE = `<!DOCTYPE html>
   #cover .cred a:hover { color:var(--seal); }
   @media (max-width: 760px), (max-aspect-ratio: 1/1) {
     #cover .cv-wrap { flex-direction:column; gap:1.5rem; padding:28px 24px 8px; width:100%; }
-    #cover .cv-art { height:min(40vh,440px); max-width:none; }
+    #cover .cv-art { height:clamp(110px, calc(100dvh - 490px), 440px); max-width:none; }
     #cover .rule { margin:1.3rem 0 1.2rem; }
     #cover h1, #cover .alt { display:none; }
     #cover .rule { margin-top:.2rem; }
     #cover .cv-text { padding-bottom:0; }
   }
-  @media (max-width: 760px) and (max-height: 700px) { #cover .epi { display:none; } }
+  @media (max-width: 760px), (max-aspect-ratio: 1/1) { #cover.has-cont .cv-art { height:clamp(90px, calc(100dvh - 575px), 440px); } }
+  @media (max-height: 700px) { #cover .epi { display:none; } #cover .rule { margin:1.1rem 0 1rem; } #cover .lang { margin-bottom:.9rem; } }
+  @media (max-width: 760px) and (max-height: 700px), (max-aspect-ratio: 1/1) and (max-height: 700px) { #cover .cv-art { height:clamp(110px, calc(100dvh - 412px), 440px); } #cover .epi { display:none; } }
+  @media (max-width: 760px) and (max-height: 700px), (max-aspect-ratio: 1/1) and (max-height: 700px) { #cover.has-cont .cv-art { height:clamp(90px, calc(100dvh - 497px), 440px); } }
+  @media (min-aspect-ratio: 1/1) and (min-width: 761px) and (max-height: 700px) { #cover.has-cont .cv-text .sub { margin-bottom:.5rem; } }
   /* Entrance: the book is set down, then the title and actions rise through the mist, one after another. */
   #cover:not(.ready) .rise, #cover:not(.ready) .cv-art { opacity:0; }
   #cover.ready .cv-art { animation:cv-art 1.3s cubic-bezier(.2,.7,.2,1) both; }
@@ -513,6 +541,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="pbar"></div>
 <header class="topbar" id="topbar">
   <button class="ibtn" id="bMenu" title="Contents" aria-label="Contents">\u2630</button>
+  <a class="brand" id="bBrand" href="./" title="Cover" aria-label="Barefoot \u2014 cover">\u0110\u00f4i ch\u00e2n tr\u1ea7n</a>
   <div class="title" id="tTitle">Barefoot</div>
   <button class="ibtn small" id="bLang" title="English / Ti\u1ebfng Vi\u1ec7t" style="min-width:38px">VI</button>
   <button class="ibtn small" id="bFminus" title="Smaller text">A\u2212</button>
@@ -542,6 +571,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   <div class="dfoot"><span id="fLeft"></span><span id="fPct"></span></div>
 </aside>
 <div id="cover">
+  <div class="cv-board"><div class="cv-inner">
   <div class="cv-wrap">
   <figure class="cv-art"><img src="__COVER__" alt="__COVER_ALT__" width="800" height="1200" decoding="async" fetchpriority="high"><div class="cv-print" aria-hidden="true"><span class="t">\u0110\u00f4i ch\u00e2n tr\u1ea7n</span><span class="e">Barefoot</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" fill="currentColor"/><rect x="3.4" y="3.4" width="25.2" height="25.2" rx="1.6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".9"/><g fill="#fff" fill-opacity=".92"><ellipse cx="12.2" cy="17.2" rx="3.5" ry="6" transform="rotate(-9 12.2 17.2)"/><circle cx="9.4" cy="9.3" r="1.1"/><circle cx="12.2" cy="8.2" r="1.1"/><circle cx="15" cy="9" r="1"/><ellipse cx="21.4" cy="15.2" rx="3.2" ry="5.4" transform="rotate(8 21.4 15.2)"/><circle cx="18.9" cy="8.2" r="1"/><circle cx="21.5" cy="7.4" r="1"/><circle cx="24" cy="8.2" r=".9"/></g></svg></div></figure>
   <div class="cv-text">
@@ -562,6 +592,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   </div>
   </div>
   <div class="cred rise" style="--i:8"><span id="cCred"></span><a href="https://x.com/_solo_engineer" rel="noopener" target="_blank">@_solo_engineer <span id="cX">on X</span></a></div>
+  </div></div>
 </div>
 <script id="book-data" type="application/json">__PAYLOAD__</script>
 <script>
@@ -764,7 +795,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     setWash(cur);
     state.ch = cur;
     save();
-    els.cover.classList.add('hide');
+    openBook();
     document.title = (cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? sec.title : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title) + ' \u2014 ' + BOOKTITLE;
     if (!opts.noUrl) setUrl(cur, opts.replaceUrl);
   }
@@ -784,12 +815,110 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       history[replace ? 'replaceState' : 'pushState'](null, '', want);
     } catch (e) {}
   }
+  // ---------- page curl: a page peels from the bottom-right corner ----------
+  // The fold line is the perpendicular bisector between the page corner and the dragged corner, so it runs diagonally and the page curls
+  // up and to the left. The part still flat is the page clipped by the fold (clip-path); the lifted part is drawn as its mirror image.
+  var NSV = 'http://www.w3.org/2000/svg', NX = 0.88, NY = 0.475;
+  var nl = Math.sqrt(NX * NX + NY * NY); NX /= nl; NY /= nl;
+  function clipHalf(poly, c, keepLess) {
+    var out = [], n = poly.length;
+    for (var i = 0; i < n; i++) {
+      var a = poly[i], b = poly[(i + 1) % n];
+      var da = a[0] * NX + a[1] * NY - c, db = b[0] * NX + b[1] * NY - c;
+      var ina = keepLess ? da <= 0 : da >= 0, inb = keepLess ? db <= 0 : db >= 0;
+      if (ina) out.push(a);
+      if (ina !== inb) { var t = da / (da - db); out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); }
+    }
+    return out;
+  }
+  function pts(poly) { return poly.map(function (p) { return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' '); }
+  function makeCurl(top, W, H) {
+    var paper = getComputedStyle(document.body).backgroundColor || '#f6efdd';
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    var svg = document.createElementNS(NSV, 'svg');
+    svg.setAttribute('class', 'curl'); svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.innerHTML = '<defs>' +
+      '<linearGradient id="cgFlap" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" stop-opacity="' + (dark ? .55 : .34) + '"/><stop offset=".22" stop-color="#000" stop-opacity="' + (dark ? .18 : .1) + '"/><stop offset=".6" stop-color="#fff" stop-opacity="' + (dark ? .05 : .22) + '"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
+      '<linearGradient id="cgUnder" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#140c04" stop-opacity="' + (dark ? .75 : .45) + '"/><stop offset=".35" stop-color="#140c04" stop-opacity="' + (dark ? .3 : .16) + '"/><stop offset="1" stop-color="#140c04" stop-opacity="0"/></linearGradient>' +
+      '<linearGradient id="cgFront" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#140c04" stop-opacity="' + (dark ? .5 : .26) + '"/><stop offset="1" stop-color="#140c04" stop-opacity="0"/></linearGradient>' +
+      '</defs>' +
+      '<polygon id="cpUnder" fill="url(#cgUnder)"/><polygon id="cpFront" fill="url(#cgFront)"/>' +
+      '<polygon id="cpFlap" fill="' + paper + '"/><polygon id="cpFlapShade" fill="url(#cgFlap)" stroke="rgba(20,12,4,.18)" stroke-width="1"/>';
+    document.body.appendChild(svg);
+    var g = function (id) { return svg.querySelector('#' + id); };
+    var cpUnder = g('cpUnder'), cpFront = g('cpFront'), cpFlap = g('cpFlap'), cpShade = g('cpFlapShade'),
+        gF = g('cgFlap'), gU = g('cgUnder'), gR = g('cgFront');
+    var rect = [[0, 0], [W, 0], [W, H], [0, H]];
+    var sEnd = 2 * (W * NX + H * NY) + 12;
+    function grad(el, x1, y1, x2, y2) { el.setAttribute('x1', x1); el.setAttribute('y1', y1); el.setAttribute('x2', x2); el.setAttribute('y2', y2); }
+    function set(s) {
+      if (s <= 0.5) { top.style.clipPath = ''; svg.style.display = 'none'; return; }
+      svg.style.display = '';
+      var c = W * NX + H * NY - s / 2;
+      var front = clipHalf(rect, c, true), cut = clipHalf(rect, c, false);
+      top.style.clipPath = front.length > 2 ? 'polygon(' + front.map(function (p) { return p[0].toFixed(1) + 'px ' + p[1].toFixed(1) + 'px'; }).join(',') + ')' : 'inset(100%)';
+      // the lifted flap: the cut-away corner reflected across the fold line
+      var flap = cut.map(function (p) { var d = 2 * (p[0] * NX + p[1] * NY - c); return [p[0] - d * NX, p[1] - d * NY]; });
+      flap = clipHalf(flap, c, true);
+      var fx = c * NX, fy = c * NY, len = Math.min(s / 2, 700);
+      cpFlap.setAttribute('points', pts(flap)); cpShade.setAttribute('points', pts(flap));
+      grad(gF, fx, fy, fx - NX * len, fy - NY * len);
+      // cast shadow on the page beneath, beyond the fold; and a soft darkening on the flat page just before the bend
+      cpUnder.setAttribute('points', pts(cut)); grad(gU, fx, fy, fx + NX * 90, fy + NY * 90);
+      var band = clipHalf(front, c - 46, false);
+      cpFront.setAttribute('points', pts(band)); grad(gR, fx, fy, fx - NX * 46, fy - NY * 46);
+    }
+    return { set: set, sEnd: sEnd, destroy: function () { svg.remove(); top.style.clipPath = ''; } };
+  }
+  function easePeel(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+  function runCurl(curl, reverse, ms, done) {
+    var t0 = null, raf = 0, ended = false;
+    function fin() { if (ended) return; ended = true; cancelAnimationFrame(raf); done(); }
+    function step(now) {
+      if (t0 === null) t0 = now;
+      var p = Math.min(1, (now - t0) / ms), e = easePeel(p);
+      curl.set(curl.sEnd * (reverse ? 1 - e : e));
+      if (p < 1) raf = requestAnimationFrame(step); else fin();
+    }
+    curl.set(reverse ? curl.sEnd : 0);
+    raf = requestAnimationFrame(step);
+    return fin;
+  }
+
+  // ---------- the book opens and closes: the cover peels away from the bottom-right corner ----------
+  var booted = false, coverCurl = null;
+  function bookMotion() { return booted && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  function bookDone() {
+    if (coverCurl) { coverCurl.destroy(); coverCurl = null; }
+    els.cover.classList.remove('opening', 'closing');
+    els.cover.style.clipPath = '';
+    turning = false;
+  }
+  function bookRun(cls, rev) {
+    bookDone();
+    els.cover.classList.remove('fade');
+    turning = true;
+    coverCurl = makeCurl(els.cover, window.innerWidth, window.innerHeight);
+    coverCurl.set(rev ? coverCurl.sEnd : 0);
+    els.cover.classList.add(cls);
+    runCurl(coverCurl, rev, 1150, bookDone);
+  }
+  function openBook() {
+    if (els.cover.classList.contains('hide')) return;
+    if (bookMotion()) { els.cover.classList.add('hide'); bookRun('opening', false); }
+    else { els.cover.classList.add('fade', 'hide'); }
+  }
+  function closeBook() {
+    if (!els.cover.classList.contains('hide')) return;
+    if (bookMotion()) { els.cover.classList.remove('hide'); bookRun('closing', true); }
+    else { els.cover.classList.add('fade'); els.cover.classList.remove('hide'); }
+  }
   function showCover(opts) {
     opts = opts || {};
     if (cur && els.cover.classList.contains('hide')) savePos();
     hadState = true; updateCont();
     els.cover.classList.add('ready');
-    els.cover.classList.remove('hide');
+    closeBook();
     document.title = BOOKTITLE;
     closeDrawer();
     if (!opts.noUrl) setUrl(null);
@@ -902,6 +1031,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function updateCont() {
     var prog = hasProgress();
     els.bCont.style.display = prog ? '' : 'none';
+    els.cover.classList.toggle('has-cont', prog);
     els.bCont.classList.toggle('primary', prog);
     els.bStart.classList.toggle('primary', !prog);
     els.bStart.classList.toggle('quiet', prog);
@@ -931,12 +1061,126 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   document.getElementById('bMenu').addEventListener('click', openDrawer);
   els.backdrop.addEventListener('click', closeDrawer);
   document.getElementById('bHome').addEventListener('click', function () { showCover(); });
+  // The wordmark: back to the cover (bare path, no hash, top of page).
+  document.getElementById('bBrand').addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    showCover();
+  });
+  // The cover is one screen with nothing to read: lock page scrolling while it shows, release it for every other view.
+  (function () {
+    var root = document.documentElement;
+    function sync() {
+      var on = !els.cover.classList.contains('hide') && !els.cover.classList.contains('closing');
+      if (root.classList.contains('cv-lock') === on) return;
+      root.classList.toggle('cv-lock', on);
+      if (on) window.scrollTo(0, 0);
+    }
+    new MutationObserver(sync).observe(els.cover, { attributes: true, attributeFilter: ['class'] });
+    sync();
+    // iOS ignores overflow:hidden on touch drags in some cases; block the drag itself while locked.
+    document.addEventListener('touchmove', function (e) {
+      if (root.classList.contains('cv-lock')) e.preventDefault();
+    }, { passive: false });
+  })();
   els.bStart.addEventListener('click', function () { open('front', { top: true }); });
   els.bCont.addEventListener('click', function () { open(state.ch || 'front', { anchor: state.anchor, frac: state.frac }); });
-  els.bPrev.addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i > 0) open(order[i - 1].id, { top: true }); });
-  els.bNext.addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i >= 0 && i < order.length - 1) open(order[i + 1].id, { top: true }); });
-  document.getElementById('tapL').addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i > 0) open(order[i - 1].id, { top: true }); });
-  document.getElementById('tapR').addEventListener('click', function () { var i = order.findIndex(function (s) { return s.id === cur; }); if (i >= 0 && i < order.length - 1) open(order[i + 1].id, { top: true }); });
+  // ---------- turning pages: left/right between sections, like a book ----------
+  // Order: cover, front matter, chapters, appendices. Next arrives from the right, previous from the left.
+  var turning = false;
+  var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
+  function coverShown() { return !els.cover.classList.contains('hide'); }
+  function go(dir) {
+    if (turning) return;
+    if (coverShown()) { if (dir > 0) turn('front', 1); return; }
+    var i = order.findIndex(function (s) { return s.id === cur; });
+    var t = order[i + dir];
+    if (t) turn(t.id, dir);
+    else if (dir < 0 && cur === 'front') showCover();
+  }
+  // A frozen copy of the page on screen (at its scroll offset), used as the sheet that peels.
+  function snapshot(withWash, scrollY, cls) {
+    var art = document.querySelector('article.active'), el = document.createElement('div');
+    el.className = 'pgturn' + (cls ? ' ' + cls : '');
+    if (withWash) { var w = washEl.cloneNode(true); w.removeAttribute('id'); w.className = 'wash'; el.appendChild(w); }
+    var m = document.createElement('main');
+    m.style.top = (-scrollY) + 'px';
+    var a = art.cloneNode(true); a.removeAttribute('id'); a.className = 'pgclone';
+    Array.prototype.forEach.call(a.querySelectorAll('[id]'), function (n) { n.removeAttribute('id'); });
+    m.appendChild(a); el.appendChild(m);
+    document.body.appendChild(el);
+    return el;
+  }
+  function turn(id, dir) {
+    var m = els.main, reduce = reduceMotion && reduceMotion.matches;
+    if (coverShown() || !m.animate) { open(id, { top: true }); return; }
+    if (reduce) {
+      turning = true;
+      var out = m.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120, easing: 'ease-in', fill: 'forwards' });
+      out.onfinish = function () {
+        open(id, { top: true }); window.scrollTo(0, 0);
+        var inn = m.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
+        out.cancel(); inn.onfinish = inn.oncancel = function () { turning = false; };
+      };
+      return;
+    }
+    turning = true;
+    var W = window.innerWidth, H = window.innerHeight, oldEl = snapshot(true, window.scrollY, dir < 0 ? 'under' : '');
+    open(id, { top: true });
+    window.scrollTo(0, 0);
+    var topEl = oldEl, extra = null;
+    if (dir < 0) { topEl = snapshot(false, 0, ''); extra = oldEl; }
+    var curl = makeCurl(topEl, W, H);
+    curl.set(dir < 0 ? curl.sEnd : 0);
+    runCurl(curl, dir < 0, 900, function () {
+      curl.destroy(); topEl.remove(); if (extra) extra.remove(); turning = false;
+    });
+  }
+  els.bPrev.addEventListener('click', function () { go(-1); });
+  els.bNext.addEventListener('click', function () { go(1); });
+  document.getElementById('tapL').addEventListener('click', function () { go(-1); });
+  document.getElementById('tapR').addEventListener('click', function () { go(1); });
+  // Touch: a clearly horizontal drag turns the page; the page follows the finger a little, with resistance.
+  (function () {
+    var sx = 0, sy = 0, horiz = false, live = false, lastDx = 0;
+    function blocked(t) { return !!(t && t.closest && t.closest('input,textarea,select,pre,table,#drawer')); }
+    document.addEventListener('touchstart', function (e) {
+      live = e.touches.length === 1 && !turning && !blocked(e.target) && !els.drawer.classList.contains('open');
+      horiz = false; lastDx = 0;
+      if (live) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (!live) return;
+      var dx = e.touches[0].clientX - sx, dy = e.touches[0].clientY - sy;
+      if (!horiz && Math.abs(dx) > 12 && Math.abs(dx) > 1.5 * Math.abs(dy)) horiz = true;
+      if (!horiz) return;
+      lastDx = dx;
+    }, { passive: true });
+    function end(e) {
+      if (!live) return; live = false;
+      var t = (e.changedTouches && e.changedTouches[0]) || null;
+      var dx = t ? t.clientX - sx : lastDx, dy = t ? t.clientY - sy : 0;
+      var fire = e.type === 'touchend' && Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy);
+      if (fire) go(dx < 0 ? 1 : -1);
+    }
+    document.addEventListener('touchend', end, { passive: true });
+    document.addEventListener('touchcancel', end, { passive: true });
+  })();
+  // Trackpad: a horizontal scroll gesture is one page (accumulate past a threshold, then a cooldown).
+  (function () {
+    var acc = 0, last = 0, cool = 0;
+    window.addEventListener('wheel', function (e) {
+      var ax = Math.abs(e.deltaX), ay = Math.abs(e.deltaY);
+      if (ax < 1 || ax < ay * 1.5 || e.ctrlKey) return;
+      if (e.target && e.target.closest && e.target.closest('#drawer, pre, table')) return;
+      e.preventDefault();
+      var now = Date.now();
+      if (now < cool || turning) { last = now; return; }
+      if (now - last > 220) acc = 0;
+      last = now; acc += e.deltaX;
+      if (Math.abs(acc) > 80) { var d = acc > 0 ? 1 : -1; acc = 0; cool = now + 750; go(d); }
+    }, { passive: false });
+  })();
   els.bLang.addEventListener('click', function () { switchLang(state.lang === 'en' ? 'vi' : 'en'); });
   els.cLangEn.addEventListener('click', function () { switchLang('en'); });
   els.cLangVi.addEventListener('click', function () { switchLang('vi'); });
@@ -957,10 +1201,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { closeDrawer(); return; }
     if (els.q === document.activeElement) return;
-    if (!els.cover.classList.contains('hide')) return;
-    var i = order.findIndex(function (s) { return s.id === cur; });
-    if (e.key === 'ArrowRight' && i >= 0 && i < order.length - 1) open(order[i + 1].id, { top: true });
-    if (e.key === 'ArrowLeft' && i > 0) open(order[i - 1].id, { top: true });
+    var ae = document.activeElement;
+    if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName) || e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (e.key === 'ArrowRight') go(1);
+    else if (e.key === 'ArrowLeft') go(-1);
   });
 
   // ---------- search ----------
@@ -1034,6 +1278,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     els.cover.classList.remove('hide');
     document.title = BOOKTITLE;
   }
+
+  booted = true;
 
   // ---------- splash: hold for the animation on first open, briefly on later loads ----------
   (function () {
