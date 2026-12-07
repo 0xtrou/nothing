@@ -58,7 +58,7 @@ At any moment, for anyone, that choice has three faces.
 
 **To be present, or not.**
 
-Being present is truly being there. Like the pine clinging to the cliff through seven hundred seasons of wind. Like the bird that sings first while it is still dark. Like the nurse down in the city working her third night shift in a row.
+Being present is truly being there. Like the pine clinging to the cliff through seven hundred seasons of wind. Like the bird that sings first while it is still dark. Like Mai riding her old motorbike over the pass at two in the morning, because in a far village a child is about to be born.
 
 Not being present is also a choice. I don't blame anyone for stepping back. There are times when a person needs to climb a mountain. But someone who is absent forever cannot add their voice to the shared song.
 

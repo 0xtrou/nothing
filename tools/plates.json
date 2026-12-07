@@ -1,83 +1,135 @@
 {
   "_style": "Vietnamese ink-wash painting (thuy mac), sumi-e brushwork on warm off-white rice paper (giay do). Vast, airy composition with generous empty space and mist; cool fresh early-morning air; majestic nature dwarfing any people, who are tiny and seen from afar, faces not shown. Palette: black and grey ink washes, silver mist, soft blue-grey, with at most one small accent of pale vermilion or pale dawn gold. Minimal brushstrokes, calm and luminous. Wide 16:9 landscape. No text, no letters, no calligraphy, no signature, no red seal stamp, no border.",
   "plates": {
-    "front": { "prompt": "4 a.m. on the summit of Yen Tu mountain, northern Vietnam: a small bronze pagoda on a rocky peak, an ancient pine leaning over the edge, a boundless sea of clouds below, distant ridges rising like dark islands, one thin pale-gold line of dawn on the eastern horizon. A tiny lone figure with a backpack sits on a rock, watching.",
+    "front": {
+      "prompt": "4 a.m. on the summit of Yen Tu mountain, northern Vietnam: a small bronze pagoda on a rocky peak, an ancient pine leaning over the edge, a boundless sea of clouds below, distant ridges rising like dark islands, one thin pale-gold line of dawn on the eastern horizon. A tiny lone figure with a backpack sits on a rock, watching.",
       "en": "Four in the morning on the summit of Yên Tử: a small bronze pagoda and an old pine above a sea of clouds, a thin line of dawn, a lone traveller watching.",
-      "vi": "Bốn giờ sáng trên đỉnh Yên Tử: ngôi chùa đồng nhỏ và cây tùng già bên trên biển mây, một vệt rạng đông mảnh, một người lữ khách ngồi nhìn." },
-    "ch-1": { "prompt": "Deep night on a mountain summit under a sky of faint stars: an elderly watchman wrapped in a blanket sits awake beside a tiny oil lamp near a stone stupa, facing a dark valley full of mist. Far below, a thin chain of headlamp lights climbs a stone stairway through a bamboo forest.",
+      "vi": "Bốn giờ sáng trên đỉnh Yên Tử: ngôi chùa đồng nhỏ và cây tùng già bên trên biển mây, một vệt rạng đông mảnh, một người lữ khách ngồi nhìn."
+    },
+    "ch-1": {
+      "prompt": "Deep night on a mountain summit under a sky of faint stars: an elderly watchman wrapped in a blanket sits awake beside a tiny oil lamp near a stone stupa, facing a dark valley full of mist. Far below, a thin chain of headlamp lights climbs a stone stairway through a bamboo forest.",
       "en": "Night on the summit: an old watchman sits awake by a small lamp, while far below a thread of headlamps climbs through the bamboo.",
-      "vi": "Đêm trên đỉnh núi: một người ngồi canh bên ngọn đèn nhỏ, xa phía dưới một chuỗi đèn pin leo qua rừng trúc." },
-    "ch-2": { "prompt": "4 a.m. at a summit beside a small bronze pagoda: a vast flat sea of white clouds stretching to the horizon under a colourless pre-dawn sky, a few distant peaks breaking through like ink islands. A handful of tiny people stand at the edge; one man pours coffee from a thermos into paper cups.",
+      "vi": "Đêm trên đỉnh núi: một người ngồi canh bên ngọn đèn nhỏ, xa phía dưới một chuỗi đèn pin leo qua rừng trúc."
+    },
+    "ch-2": {
+      "prompt": "4 a.m. at a summit beside a small bronze pagoda: a vast flat sea of white clouds stretching to the horizon under a colourless pre-dawn sky, a few distant peaks breaking through like ink islands. A handful of tiny people stand at the edge; one man pours coffee from a thermos into paper cups.",
       "en": "The sea of clouds at four in the morning, before the sky has any colour; a few people at the edge, one pouring coffee from a flask.",
-      "vi": "Biển mây lúc bốn giờ, khi trời chưa có màu; vài người đứng ở mép núi, một người rót cà phê từ bình giữ nhiệt." },
-    "ch-3": { "prompt": "Sunrise light spreading across endless layered mountain ranges seen from a high summit: the first ridge touched by pale gold, the light running from peak to peak into the far distance, valleys still filled with blue mist.",
+      "vi": "Biển mây lúc bốn giờ, khi trời chưa có màu; vài người đứng ở mép núi, một người rót cà phê từ bình giữ nhiệt."
+    },
+    "ch-3": {
+      "prompt": "Sunrise light spreading across endless layered mountain ranges seen from a high summit: the first ridge touched by pale gold, the light running from peak to peak into the far distance, valleys still filled with blue mist.",
       "en": "Dawn light running from ridge to ridge across endless layers of mountains, the valleys still full of blue mist.",
-      "vi": "Ánh bình minh chạy từ dãy núi này sang dãy núi khác, thung lũng còn đầy sương xanh." },
-    "ch-4": { "prompt": "A narrow mountain path between two distant temples, swallowed in thick morning fog among tall bamboo. An old monk in a brown robe with a walking staff has stopped and turned toward a young traveller with a backpack; the space of mist between them glows softly.",
+      "vi": "Ánh bình minh chạy từ dãy núi này sang dãy núi khác, thung lũng còn đầy sương xanh."
+    },
+    "ch-4": {
+      "prompt": "A narrow mountain path between two distant temples, swallowed in thick morning fog among tall bamboo. An old monk in a brown robe with a walking staff has stopped and turned toward a young traveller with a backpack; the space of mist between them glows softly.",
       "en": "On a fog-bound path between two temples, an old monk stops and turns to the traveller; the mist between them softly bright.",
-      "vi": "Trên con đường sương giữa hai ngôi chùa, vị sư già dừng lại, quay về phía người lữ khách; khoảng sương giữa hai người sáng dịu." },
-    "ch-5": { "prompt": "Wind sweeping over successive mountain ridges, carrying countless tiny seeds and winged pine seeds in long flowing streams across the valleys; young pine saplings already growing on far-off cliffs.",
+      "vi": "Trên con đường sương giữa hai ngôi chùa, vị sư già dừng lại, quay về phía người lữ khách; khoảng sương giữa hai người sáng dịu."
+    },
+    "ch-5": {
+      "prompt": "Wind sweeping over successive mountain ridges, carrying countless tiny seeds and winged pine seeds in long flowing streams across the valleys; young pine saplings already growing on far-off cliffs.",
       "en": "Wind carries streams of seeds across the ridges; on distant cliffs, young pines already growing.",
-      "vi": "Gió mang những dòng hạt giống qua các dãy núi; trên vách đá xa, cây tùng non đã mọc." },
-    "ch-6": { "prompt": "An old mountain temple with curved tiled roofs half hidden in morning cloud and bamboo; a large bronze bell hanging in an open wooden bell tower, visible ripples of sound expanding outward from its hollow mouth through the mist over the valley.",
+      "vi": "Gió mang những dòng hạt giống qua các dãy núi; trên vách đá xa, cây tùng non đã mọc."
+    },
+    "ch-6": {
+      "prompt": "An old mountain temple with curved tiled roofs half hidden in morning cloud and bamboo; a large bronze bell hanging in an open wooden bell tower, visible ripples of sound expanding outward from its hollow mouth through the mist over the valley.",
       "en": "The great bell of a mountain temple in the morning cloud, its sound spreading in rings from its hollow.",
-      "vi": "Quả chuông lớn của ngôi chùa trên núi trong mây sớm, tiếng ngân lan thành vòng từ chính khoảng rỗng của nó." },
-    "ch-7": { "prompt": "Inside an ancient old-growth forest: a giant fallen tree trunk covered in moss and ferns, and from its decaying wood many young saplings rise toward shafts of light falling through the high canopy.",
+      "vi": "Quả chuông lớn của ngôi chùa trên núi trong mây sớm, tiếng ngân lan thành vòng từ chính khoảng rỗng của nó."
+    },
+    "ch-7": {
+      "prompt": "Inside an ancient old-growth forest: a giant fallen tree trunk covered in moss and ferns, and from its decaying wood many young saplings rise toward shafts of light falling through the high canopy.",
       "en": "In the old forest, a fallen giant covered in moss becomes soil, and young trees rise from it toward the light.",
-      "vi": "Trong rừng già, thân cây lớn đổ xuống phủ rêu thành đất, những cây non mọc lên từ đó hướng về ánh sáng." },
-    "ch-8": { "prompt": "Looking up from the forest floor in a tall primeval forest: layers of tree crowns reaching and competing for the sun, yet slender beams of light still slip through the gaps and reach small plants on the ground.",
+      "vi": "Trong rừng già, thân cây lớn đổ xuống phủ rêu thành đất, những cây non mọc lên từ đó hướng về ánh sáng."
+    },
+    "ch-8": {
+      "prompt": "Looking up from the forest floor in a tall primeval forest: layers of tree crowns reaching and competing for the sun, yet slender beams of light still slip through the gaps and reach small plants on the ground.",
       "en": "Tree crowns crowd one another for the sun, yet thin beams still reach the smallest plants on the forest floor.",
-      "vi": "Những tán cây chen nhau đón nắng, vậy mà vẫn có những tia sáng mảnh lọt xuống tới cây nhỏ nhất dưới đất." },
-    "ch-9": { "prompt": "A huge flock of small birds turning together in one fluid curve above a misty forested valley at dawn, no single bird leading, the flock drawn as a flowing ink ribbon against pale sky.",
+      "vi": "Những tán cây chen nhau đón nắng, vậy mà vẫn có những tia sáng mảnh lọt xuống tới cây nhỏ nhất dưới đất."
+    },
+    "ch-9": {
+      "prompt": "A huge flock of small birds turning together in one fluid curve above a misty forested valley at dawn, no single bird leading, the flock drawn as a flowing ink ribbon against pale sky.",
       "en": "A great flock turns together over the misty valley, one curve, no bird leading.",
-      "vi": "Đàn chim lớn cùng đổi hướng trên thung lũng sương, một đường cong, không con nào dẫn đầu." },
-    "ch-10": { "prompt": "An ancient pine tree, seven centuries old, growing from a cliff face: its trunk deeply split and scarred, yet its crown thick and green, clouds drifting below it.",
-      "en": "A seven-hundred-year-old pine on the cliff, its trunk split open, its crown still green.",
-      "vi": "Cây tùng bảy trăm năm trên vách đá, thân nứt toác mà tán vẫn xanh." },
-    "ch-11": { "prompt": "Interior of a wooden stilt house of the Dao people in the northern Vietnamese highlands at dusk: three hearth stones holding a blackened pot over a small fire on the floor, smoke rising to the rafters, a family seated around it seen from behind, an open doorway to misty mountains.",
+      "vi": "Đàn chim lớn cùng đổi hướng trên thung lũng sương, một đường cong, không con nào dẫn đầu."
+    },
+    "ch-10": {
+      "prompt": "An ancient pine tree, seven centuries old, growing from a cliff face: its trunk deeply split and scarred, yet its crown thick and green, clouds drifting below it.",
+      "en": "An ancient tree on the cliff, its trunk split by lightning, its crown still green.",
+      "vi": "Cây cổ thụ trên vách đá, thân bị sét đánh nứt toác mà tán vẫn xanh."
+    },
+    "ch-11": {
+      "prompt": "Interior of a wooden stilt house of the Dao people in the northern Vietnamese highlands at dusk: three hearth stones holding a blackened pot over a small fire on the floor, smoke rising to the rafters, a family seated around it seen from behind, an open doorway to misty mountains.",
       "en": "Three hearth stones hold the pot over the fire in a Dao stilt house, the family around it, mountains in the doorway.",
-      "vi": "Ba hòn đá kê bếp giữ nồi trên lửa trong nhà sàn người Dao, cả nhà ngồi quanh, núi sương ngoài khung cửa." },
-    "ch-12": { "prompt": "A clear mountain stream finding its way down through mossy boulders and a forest, splitting around rocks and rejoining, descending in small cascades toward a distant valley and river far below.",
+      "vi": "Ba hòn đá kê bếp giữ nồi trên lửa trong nhà sàn người Dao, cả nhà ngồi quanh, núi sương ngoài khung cửa."
+    },
+    "ch-12": {
+      "prompt": "A clear mountain stream finding its way down through mossy boulders and a forest, splitting around rocks and rejoining, descending in small cascades toward a distant valley and river far below.",
       "en": "A mountain stream finds its way down between mossy rocks toward the valley and the river below.",
-      "vi": "Dòng suối tìm đường xuống núi giữa những tảng đá rêu, hướng về thung lũng và con sông phía dưới." },
-    "ch-13": { "prompt": "Dawn at a northern Vietnamese fishing village beach: round basket boats lying upturned on the sand, a small shrine with a white flag; in the shallow silver sea a father stands waist-deep, his hands just lowered from beneath his small daughter who floats and kicks on her own.",
+      "vi": "Dòng suối tìm đường xuống núi giữa những tảng đá rêu, hướng về thung lũng và con sông phía dưới."
+    },
+    "ch-13": {
+      "prompt": "Dawn at a northern Vietnamese fishing village beach: round basket boats lying upturned on the sand, a small shrine with a white flag; in the shallow silver sea a father stands waist-deep, his hands just lowered from beneath his small daughter who floats and kicks on her own.",
       "en": "Dawn at the fishing village: a father lowers his hands, and the sea holds up his daughter; a white flag flies at the shrine.",
-      "vi": "Rạng đông ở làng chài: người bố hạ tay, biển đỡ lấy đứa con gái; lá cờ trắng bay ở miếu Mẫu." },
-    "ch-14": { "prompt": "Night on a wide dark sea: many small fishing boats scattered far apart, each with a single lantern; the lanterns' reflections on the water connect the boats like threads of light under a faint starry sky.",
+      "vi": "Rạng đông ở làng chài: người bố hạ tay, biển đỡ lấy đứa con gái; lá cờ trắng bay ở miếu Mẫu."
+    },
+    "ch-14": {
+      "prompt": "Night on a wide dark sea: many small fishing boats scattered far apart, each with a single lantern; the lanterns' reflections on the water connect the boats like threads of light under a faint starry sky.",
       "en": "At night, the lanterns of scattered fishing boats find one another across the dark water.",
-      "vi": "Ban đêm, ánh đèn của những thuyền chài rải rác nhận ra nhau qua mặt nước tối." },
-    "ch-15": { "prompt": "Open ocean at early morning seen from a cliff: a single wave rising, cresting and folding back into the vast sea that stretches to the horizon, spray turning to mist.",
+      "vi": "Ban đêm, ánh đèn của những thuyền chài rải rác nhận ra nhau qua mặt nước tối."
+    },
+    "ch-15": {
+      "prompt": "Open ocean at early morning seen from a cliff: a single wave rising, cresting and folding back into the vast sea that stretches to the horizon, spray turning to mist.",
       "en": "One wave rises, crests and returns to the whole sea.",
-      "vi": "Một con sóng dâng lên, bạc đầu, rồi trở về với cả biển." },
-    "ch-16": { "prompt": "A wide river mouth at low tide under a pale full moon setting at dawn: rows of ancient wooden stakes emerging from the water, the tide line drawn across mudflats, mangroves and distant limestone hills in mist.",
+      "vi": "Một con sóng dâng lên, bạc đầu, rồi trở về với cả biển."
+    },
+    "ch-16": {
+      "prompt": "A wide river mouth at low tide under a pale full moon setting at dawn: rows of ancient wooden stakes emerging from the water, the tide line drawn across mudflats, mangroves and distant limestone hills in mist.",
       "en": "Low tide at the river mouth under the setting moon; rows of old wooden stakes rise from the water.",
-      "vi": "Triều rút ở cửa sông dưới vầng trăng sắp lặn; những hàng cọc gỗ cũ nhô lên khỏi mặt nước." },
-    "ch-17": { "prompt": "A long line of rowing boats on a broad river at sunrise, every oar lifted at the same moment in one rhythm, a single figure at the front singing, ripples spreading in identical patterns behind the boats.",
+      "vi": "Triều rút ở cửa sông dưới vầng trăng sắp lặn; những hàng cọc gỗ cũ nhô lên khỏi mặt nước."
+    },
+    "ch-17": {
+      "prompt": "A long line of rowing boats on a broad river at sunrise, every oar lifted at the same moment in one rhythm, a single figure at the front singing, ripples spreading in identical patterns behind the boats.",
       "en": "A line of boats on the river at sunrise, every oar lifting together to one song.",
-      "vi": "Đoàn thuyền trên sông lúc mặt trời lên, mọi mái chèo cùng nhấc lên theo một câu hò." },
-    "ch-18": { "prompt": "A small wooden boat drifting freely away from a simple bamboo pier at dawn, its mooring rope lying loose and untied on the pier, open sea and islands of a misty bay ahead.",
+      "vi": "Đoàn thuyền trên sông lúc mặt trời lên, mọi mái chèo cùng nhấc lên theo một câu hò."
+    },
+    "ch-18": {
+      "prompt": "A small wooden boat drifting freely away from a simple bamboo pier at dawn, its mooring rope lying loose and untied on the pier, open sea and islands of a misty bay ahead.",
       "en": "A small boat drifts free from the pier at dawn, its rope lying untied behind it.",
-      "vi": "Con thuyền nhỏ rời bến lúc rạng đông, sợi dây buộc nằm lỏng trên cầu tre." },
-    "ch-19": { "prompt": "Vast rice terraces carved into steep mountainsides in the northern highlands, each terrace full of still water reflecting the sky like mirrors, mist in the valleys, a tiny farmer walking along a terrace edge.",
+      "vi": "Con thuyền nhỏ rời bến lúc rạng đông, sợi dây buộc nằm lỏng trên cầu tre."
+    },
+    "ch-19": {
+      "prompt": "Vast rice terraces carved into steep mountainsides in the northern highlands, each terrace full of still water reflecting the sky like mirrors, mist in the valleys, a tiny farmer walking along a terrace edge.",
       "en": "Rice terraces hold the water on the mountain's back, each one a mirror of the sky.",
-      "vi": "Ruộng bậc thang giữ nước trên lưng núi, mỗi thửa là một tấm gương của trời." },
-    "ch-20": { "prompt": "A tall dark sea cliff standing firm against great waves breaking into white spray; on the shore beside it, a few villagers stacking stones to reinforce a sea wall before the storm season, grey clouds gathering on the horizon.",
+      "vi": "Ruộng bậc thang giữ nước trên lưng núi, mỗi thửa là một tấm gương của trời."
+    },
+    "ch-20": {
+      "prompt": "A tall dark sea cliff standing firm against great waves breaking into white spray; on the shore beside it, a few villagers stacking stones to reinforce a sea wall before the storm season, grey clouds gathering on the horizon.",
       "en": "A sea cliff stands against the breaking waves while villagers raise the stone wall before the storms.",
-      "vi": "Vách đá đứng vững trước sóng triều, người làng đắp kè đá trước mùa bão." },
-    "ch-21": { "prompt": "Late afternoon at the bamboo gate of a highland village in the mountains: a lone stranger with a walking stick and bundle has stopped outside the gate, while villagers inside look toward him; long shadows, mist rising from the valley behind.",
+      "vi": "Vách đá đứng vững trước sóng triều, người làng đắp kè đá trước mùa bão."
+    },
+    "ch-21": {
+      "prompt": "Late afternoon at the bamboo gate of a highland village in the mountains: a lone stranger with a walking stick and bundle has stopped outside the gate, while villagers inside look toward him; long shadows, mist rising from the valley behind.",
       "en": "A stranger stops at the village gate in the late afternoon; the villagers inside look toward him.",
-      "vi": "Người lạ dừng trước cổng bản lúc chiều muộn; người trong bản nhìn ra." },
-    "ch-22": { "prompt": "Golden ripe rice terraces in autumn on a mountainside: on a narrow earthen terrace edge, a toddler takes first wobbly steps, just releasing a mother's finger, the mother crouching behind with open hands.",
+      "vi": "Người lạ dừng trước cổng bản lúc chiều muộn; người trong bản nhìn ra."
+    },
+    "ch-22": {
+      "prompt": "Golden ripe rice terraces in autumn on a mountainside: on a narrow earthen terrace edge, a toddler takes first wobbly steps, just releasing a mother's finger, the mother crouching behind with open hands.",
       "en": "On the edge of a golden rice terrace, a toddler lets go of a mother's finger and takes the first steps.",
-      "vi": "Trên bờ ruộng bậc thang vàng, đứa trẻ buông ngón tay mẹ, bước những bước đầu tiên." },
-    "ch-23": { "prompt": "Early morning descending a long ancient stone stairway down a mountain through bamboo and pine forest; sunlight slanting through, a small stream beside the steps, a line of tiny figures in grey-blue robes walking slowly ahead, a lone traveller with a backpack following, a temple roof below and a green valley with distant villages.",
+      "vi": "Trên bờ ruộng bậc thang vàng, đứa trẻ buông ngón tay mẹ, bước những bước đầu tiên."
+    },
+    "ch-23": {
+      "prompt": "Early morning descending a long ancient stone stairway down a mountain through bamboo and pine forest; sunlight slanting through, a small stream beside the steps, a line of tiny figures in grey-blue robes walking slowly ahead, a lone traveller with a backpack following, a temple roof below and a green valley with distant villages.",
       "en": "Coming down the mountain in the morning: the stone stairway through the bamboo, the slow walkers ahead, the valley waiting below.",
-      "vi": "Xuống núi buổi sáng: bậc đá qua rừng trúc, đoàn người đi chậm phía trước, thung lũng đang chờ dưới kia." },
-    "appendix": { "prompt": "Looking down from a summit at an ancient stone stairway with countless worn steps descending and rising through layers of cloud, each landing a little platform in the mist, like rungs of a ladder between earth and sky.",
+      "vi": "Xuống núi buổi sáng: bậc đá qua rừng trúc, đoàn người đi chậm phía trước, thung lũng đang chờ dưới kia."
+    },
+    "appendix": {
+      "prompt": "Looking down from a summit at an ancient stone stairway with countless worn steps descending and rising through layers of cloud, each landing a little platform in the mist, like rungs of a ladder between earth and sky.",
       "en": "An old stone stairway climbs through layers of cloud, step after step, like a ladder between earth and sky.",
-      "vi": "Bậc đá cổ leo qua từng tầng mây, bậc nối bậc, như nấc thang giữa đất và trời." },
-    "appendix-2": { "prompt": "Clear night over a mountain summit: the Milky Way arching across the whole sky like a silver river, mirrored faintly in a sea of clouds below; a tiny figure sits on a rock beside a small pagoda looking up.",
+      "vi": "Bậc đá cổ leo qua từng tầng mây, bậc nối bậc, như nấc thang giữa đất và trời."
+    },
+    "appendix-2": {
+      "prompt": "Clear night over a mountain summit: the Milky Way arching across the whole sky like a silver river, mirrored faintly in a sea of clouds below; a tiny figure sits on a rock beside a small pagoda looking up.",
       "en": "The Milky Way, the silver river of the sky, arches over the summit; a small figure looks up.",
-      "vi": "Sông Ngân vắt ngang bầu trời trên đỉnh núi; một người nhỏ bé ngồi ngước nhìn." }
+      "vi": "Sông Ngân vắt ngang bầu trời trên đỉnh núi; một người nhỏ bé ngồi ngước nhìn."
+    }
   }
 }

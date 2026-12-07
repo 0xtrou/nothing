@@ -158,7 +158,8 @@ function loadEdition(lang) {
     const tm = firstLine.match(/^# (?:Chapter|Ch\u01b0\u01a1ng) ([IVXLC]+): (.+)$/);
     const roman = tm ? tm[1] : String(n);
     const title = tm ? tm[2] : firstLine.replace(/^#\s+/, '');
-    const body = tm ? md.split('\n').slice(1).join('\n') : md;
+    // The scroll line under the heading ("*Cuộn thứ nhất · …*") is already shown as the arc label.
+    const body = (tm ? md.split('\n').slice(1).join('\n') : md).replace(/^\s*\*(?:Cu\u1ed9n|Scroll) [^*\n]+\*\s*\n/, '');
     const arcIdx = ARCS.findIndex(a => n >= a.from && n <= a.to);
     const text = plainText(md);
     return { id: 'ch-' + n, n, roman, title, arc: arcIdx, words: text.split(/\s+/).length, html: md2html(body), text };

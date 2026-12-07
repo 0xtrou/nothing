@@ -58,7 +58,7 @@ Hai mươi hai chương. Cùng một sự thật. *Chọn.*
 
 **Có mặt, hay không.**
 
-Có mặt là ở đó thật. Như cây tùng bám vào vách đá qua bảy trăm mùa gió. Như con chim cất tiếng hót đầu tiên khi trời còn tối. Như người y tá ở dưới thành phố kia đang đi ca đêm thứ ba liên tiếp.
+Có mặt là ở đó thật. Như cây tùng bám vào vách đá qua bảy trăm mùa gió. Như con chim cất tiếng hót đầu tiên khi trời còn tối. Như chị Mai chạy xe máy qua đèo lúc hai giờ sáng, vì ở một bản xa có đứa trẻ sắp chào đời.
 
 Không có mặt cũng là một lựa chọn. Tôi không trách việc lui về. Có những lúc người ta cần lên núi. Nhưng người vắng mặt mãi thì không góp được giọng mình vào bài hát chung.
 
