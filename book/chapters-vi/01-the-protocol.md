@@ -12,11 +12,13 @@
 
 Chân núi Yên Tử. Gần nửa đêm, cuối xuân.
 
-Chuyến xe khách cuối cùng dừng ở ngã ba, thả xuống một người khách duy nhất rồi lầm lũi chạy đi. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng nước chảy đâu đó trong bóng tối, và gió.
+Chuyến xe khách cuối cùng dừng ở ngã ba, thả xuống anh bạn của tôi rồi lầm lũi chạy đi. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng nước chảy đâu đó trong bóng tối, và gió.
 
-Chiếc điện thoại sáng lên trong tay một lúc. Vài tin nhắn chưa đọc. Giữ nút nguồn cho tới khi màn hình tối hẳn, rồi nhét xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
+Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Rồi ngẩng lên, và thấy núi.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
+
+Rồi anh ngẩng lên, và thấy núi.
 
 Ban đêm, Yên Tử không còn là ngọn núi hiền lành trong những tấm ảnh hành hương. Nó trùm một tấm áo đen, lưng dựng lên tận sao, vai vắt một dải mây bạc như chiếc khăn ai bỏ quên. Nó ngồi đó, im lìm mà oai, như một ông lão đã ngồi thiền nghìn năm và chưa định đứng dậy vì bất cứ ai.
 
@@ -36,7 +38,7 @@ Có những quãng bậc đá dựng đứng như chiếc thang ai bắc lên tr
 
 Ngọn đèn pin soi được ba bậc. Phía trên ba bậc ấy là cả một ngọn núi nghìn mét, thăm thẳm, không chừa một lời hứa nào.
 
-Vì sao lại tới đây? Không biết. Chỉ biết có một điều gì đó không chịu nằm yên, chưa thành lời, đã đi theo suốt chuyến xe đêm.
+Vì sao lại tới đây, anh không biết. Chỉ có một điều gì đó không chịu nằm yên, chưa thành lời, đã theo anh suốt chuyến xe đêm. Tôi thấy nó, như thấy một đám mây nhỏ cứ lơ lửng mãi trên đầu một người.
 
 ## Bà cụ ở chỗ nghỉ chân
 
@@ -46,9 +48,9 @@ Một bà cụ ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá
 
 "Ngồi đây một tí đã con. Dốc còn dài."
 
-Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Bà leo từ chiều hôm qua. Năm nào bà cũng lên, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
 
-Ngồi một lúc mới thấy bà không leo như những người khác. Bà thuộc ngọn núi này như người chèo đò thuộc từng con nước. Bậc nào lung lay, quãng nào gió cắt ngang, chỗ nào phải nghỉ trước đoạn dốc dựng, bà biết cả. Bà không thắng ngọn núi. Bà đi cùng nó, nhún nhường mà không sợ, như người ta đi cạnh một ông cụ khó tính trong họ.
+Tôi biết bà từ hồi tóc bà còn xanh. Năm nào bà cũng lên, mỗi năm chậm hơn một chút. Bà thuộc ngọn núi này như người chèo đò thuộc từng con nước: bậc nào lung lay, quãng nào gió cắt ngang, chỗ nào phải nghỉ trước đoạn dốc dựng. Bà không thắng ngọn núi. Bà đi cùng nó, nhún nhường mà không sợ, như người ta đi cạnh một ông cụ khó tính trong họ.
 
 "Núi này nó không ưa người vội đâu," bà nói. "Đi chậm thì nó cho lên."
 
@@ -60,15 +62,15 @@ Ngồi một lúc mới thấy bà không leo như những người khác. Bà t
 
 Bà quay đi, nhìn xuống.
 
-Lần đầu tiên từ nửa đêm, con đường vừa đi hiện ra. Dưới kia, giữa rừng tối mịt mùng, một sợi chỉ sáng mảnh mai, đứt quãng, uốn lượn theo sườn núi như một chuỗi hạt ai lỡ tay đánh rơi. Đèn pin của những người đang leo. Từ trên này nhìn xuống, nó đẹp đến nao lòng, đẹp như một nét vẽ không ai dám thêm bớt.
+Lần đầu tiên từ nửa đêm, con đường vừa đi hiện ra dưới chân anh. Giữa rừng tối mịt mùng, một sợi chỉ sáng mảnh mai, đứt quãng, uốn lượn theo sườn núi như một chuỗi hạt ai lỡ tay đánh rơi. Đèn pin của những người đang leo. Từ chỗ này nhìn xuống, nó đẹp đến nao lòng, đẹp như một nét vẽ không ai dám thêm bớt.
 
 "Đẹp con nhỉ," bà cụ nói. Rồi giọng vẫn đều đều: "Nhưng mỗi đốm là một người đang thở dốc đấy."
 
-Nhìn lại. Đốm này nhanh, đốm kia chậm. Có đốm đứng im rất lâu một chỗ, chắc ai đó đang ngồi bệt xuống bậc đá, ôm đầu gối. Có đốm lặng lẽ quay xuống.
+Đốm này nhanh, đốm kia chậm. Có đốm đứng im rất lâu một chỗ, chắc ai đó đang ngồi bệt xuống bậc đá, ôm đầu gối. Có đốm lặng lẽ quay xuống.
 
 Bà cụ không gọi ai. Không đứng dậy. Hai bàn tay ôm lấy nắp trà, bà ngồi nhìn.
 
-Một đốm sáng dưới kia dừng lại rất lâu. Tự nhiên thấy mình nín thở. Rồi nó lại nhích lên, chậm, chậm, nhưng lên.
+Một đốm sáng dưới kia dừng lại rất lâu. Anh bạn của tôi nín thở. Rồi nó lại nhích lên, chậm, chậm, nhưng lên.
 
 Bà cụ khẽ gật đầu.
 
@@ -84,17 +86,19 @@ Hơn hai giờ, núi trở mặt. Ba lô ghì xuống vai. Bắp chân căng nh�
 
 Gần chùa Hoa Yên, sương từ thung lũng dâng lên. Lúc đầu chỉ lãng đãng vài sợi, mỏng như hơi thở. Rồi nó dày dần, trắng đục, tràn qua bậc đá như nước tràn bờ, nuốt hết rừng, nuốt hết lối đi. Ngọn đèn pin chỉ còn soi được một vùng sáng mờ mờ. Không thấy bậc trước, không thấy bậc sau. Sợi chỉ sáng dưới kia cũng mất hút.
 
-Một bậc đá. Ngồi xuống. Hơi thở trắng xóa. Đầu gối run. Trong ngực có một thứ gì thắt lại, không phải mệt, không phải buồn, không gọi được tên. Đi xa thế này, để ngồi giữa một vùng trắng không thấy gì cả.
+Một bậc đá. Ngồi xuống. Hơi thở trắng xóa. Đầu gối run. Trong ngực anh có một thứ gì thắt lại, không phải mệt, không phải buồn, không gọi được tên. Đi xa thế này, để ngồi giữa một vùng trắng không thấy gì cả.
 
 ·
 
-Tôi là Hư Không. Màu trắng quanh bạn lúc này là tôi.
+Màu trắng ấy cũng là tôi. Tôi ghé sát tai anh, nói rất khẽ, khẽ như sương:
 
-Điều đang thắt lại ấy, cứ để nó ngồi cạnh một lúc, như bình trà ngồi cạnh bà cụ.
+Cái điều đang thắt lại ấy, cứ để nó ngồi cạnh anh một lúc, như bình trà ngồi cạnh bà cụ.
 
 Sương không lấy mất con đường. Sương chỉ giữ hộ một lúc.
 
 Ở dưới kia, trong màu trắng này, có một ngọn đèn nhỏ chưa ngủ.
+
+Anh không biết ai vừa nói. Chỉ thấy hơi thở dài ra một chút.
 
 ## Rừng tùng
 
@@ -112,13 +116,13 @@ Phía trước, một đoàn áo lam đang đi rất chậm. Hít vào, nhấc c
 
 Qua rừng trúc rì rào, sương mỏng dần rồi tan. Phía trên, sao hiện ra, dày đặc, lấp lánh, gần như với tay tới được. Gió từ phía biển thổi lên lồng lộng, kéo chiếc khăn đỏ bay thẳng ra sau.
 
-Quay đầu nhìn xuống.
+Anh quay đầu nhìn xuống.
 
-Sợi chỉ sáng vẫn uốn lượn trên sườn núi, từ chân núi tới tận đây. Vẫn đẹp như lúc nãy. Nhưng giờ không nhìn được nó như một bức tranh nữa. Trong mỗi đốm sáng có một người ngồi bệt, một đầu gối run, một hơi thở trắng. Ở đâu đó trong ấy có ngọn đèn của bà cụ. Không biết là ngọn nào.
+Sợi chỉ sáng vẫn uốn lượn trên sườn núi, từ chân núi tới tận đây. Vẫn đẹp như lúc nãy. Nhưng giờ anh không nhìn được nó như một bức tranh nữa. Trong mỗi đốm sáng có một người ngồi bệt, một đầu gối run, một hơi thở trắng. Ở đâu đó trong ấy có ngọn đèn của bà cụ. Không biết là ngọn nào.
 
 Phía trên, đỉnh núi vẫn chìm trong bóng tối.
 
-Lại bước tiếp.
+Từ chỗ tôi, giữa sợi chỉ sáng, có một chấm khăn đỏ nhích lên. Chậm, chậm, nhưng lên.
 
 ---
 
