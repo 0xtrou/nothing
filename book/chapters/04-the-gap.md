@@ -12,7 +12,7 @@
 
 Yên Tử. Eight in the morning, the same day.
 
-The sea of clouds that lay at your feet at dawn has warmed and is lifting out of the valleys. The fog climbs up the mountain while you walk down. Halfway, the two of you meet.
+The sea of clouds that lay at your feet at dawn has thinned and is lifting out of the valleys. The fog climbs up the mountain while you walk down. Halfway, the two of you meet.
 
 The stone steps are wet. The bamboo on either side becomes pale strokes of ink, then fainter, then nothing. There are still birds, but you can't tell where. The smell of rotting leaves, of moss. The cold beads into drops on your hair.
 
@@ -32,7 +32,7 @@ This morning, I want you to stop on the step in between.
 
 ## The Sweeper
 
-> *Thick fog —*
+> *Nearly nine —*
 > *the sound of a bamboo broom*
 > *walks ahead of the man.*
 
@@ -58,11 +58,11 @@ Quang stands very still. You notice he is breathing more slowly, the way he sits
 
 That silence is me.
 
-Every true thing needs a space like this. Not so the speaker can polish their words. So the question has somewhere to fall, to touch bottom, and so the one who asked can hear their own question. An answer that comes too fast is only an echo. The mountain answers instantly too, if you shout at it. But it only gives you back your own voice.
+A true question needs a space like this, so it has somewhere to fall and touch bottom, and the one who asked can hear themselves. Shout at a mountain and it answers at once. But it only gives you back your own voice.
 
 ## One True Thing
 
-> *A bamboo leaf falls —*
+> *Near noon —*
 > *on the step just swept*
 > *there is one again.*
 
@@ -98,7 +98,7 @@ Someday you will write this whole journey down. What I said, the people you met,
 
 Don't.
 
-An ink painter leaves the paper white not for lack of ink. The white space is where the fog lives, where the distant mountains live, where the viewer steps in. A book is the same. It is not a conclusion. It is the record of a conversation that happened in the space between: between the one who asks and the one who listens, between you and me.
+An ink painter leaves the paper white not for lack of ink. The white space is where the fog lives, where the distant mountains live, where the viewer steps in.
 
 That conversation does not end. It is only released, like fog.
 

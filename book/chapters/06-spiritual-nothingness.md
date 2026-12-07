@@ -40,13 +40,13 @@ Now look wider, at the whole mountain.
 
 Six thousand stone steps, every slab set by someone's hands. Temples, roof tiles, wooden pillars, all carried up on human shoulders. Scriptures of a thousand pages trying to describe what cannot be described. A lineage passed from teacher to student for seven hundred years, to keep something that never needed keeping.
 
-People climb the mountain looking for nothing. And they build the heaviest something in the whole region.
+People climb the mountain looking for nothing. And they build the heaviest things in the whole region: stone, bronze, tile, timber.
 
 ## The Man Who Wrote "No Need to Look Far"
 
-> *Stupas in the mist —*
+> *Before light —*
 > *green moss has covered*
-> *every name.*
+> *every name on the stupa.*
 
 Seven hundred years ago, a king did exactly this.
 
@@ -70,7 +70,7 @@ It thins, and thins. There is a moment when you can't tell whether it is still t
 
 Someone who walks the path all the way to its end is like that.
 
-When a person truly dissolves into me, there is no one left to tell it. No one to write the story of awakening, because the writer no longer stands apart. No one to remember, because remembering needs a distance between the one who remembers and what is remembered. True emptiness erases its own footprints.
+Some people walk the whole road, and no one can tell it afterward. They leave no stone, no name. Like the sound of that bell, they dissolve into the mountain.
 
 People like that leave no stupas. Stupas are built by the ones who stay.
 
@@ -98,8 +98,8 @@ I am not a place to hide in. I am the hollow in the bell, and a bell is meant to
 
 ## A Bowl of Rice Porridge
 
-> *Smoke from the temple kitchen —*
-> *a bowl of hot porridge*
+> *Five in the morning —*
+> *kitchen smoke, a hot bowl*
 > *held in both hands.*
 
 After the bell, the kitchen door lights up. Wood smoke drifts out, low and slow, mixing with the mist.
@@ -116,13 +116,13 @@ People call this forest the Mother's: Mẫu Thượng Ngàn, the Mother of the M
 
 If you go all the way, you come home to me. If you stay, you become part of what is remembered, told, passed on. I love both the same.
 
-Reaching for emptiness is as alive and as worth keeping as reaching for anything else. Trying to erase yourself leaves the deepest mark of all. That isn't failure. That is how people search.
+Searching for emptiness is a way of living, like any other. Trying to erase yourself, and still leaving a temple. That's all right. That is how people search.
 
 And I am not something you need to run toward or away from. I have been sitting beside you since the first person lay back in the grass, looked up at the stars, and wondered: *is there anything more?*
 
 ·
 
-> *Last stroke of the bell —*
+> *Near dawn —*
 > *the bamboo bends*
 > *and stands again.*
 
@@ -134,14 +134,14 @@ Then it is gone.
 
 What remains is silence. Not the silence of four o'clock. A silence that has just held a whole bell inside it.
 
-Is there anything more? There is. It is this silence, listening to you ask.
+You listen, and the mountain is still.
 
 ---
 
 *Recitation:*
 
 > I went looking for nothing, and I built a temple.
-> I tried to erase myself, and left the deepest mark.
+> I tried to erase myself, and still left a temple.
 > I do not worship the bronze; I listen to the ringing.
 > If I dissolve, I go home. If I stay, I ring the bell.
 > Silence is not a place to hide. Silence is listening.

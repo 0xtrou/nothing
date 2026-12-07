@@ -12,7 +12,7 @@
 
 Yên Tử. Tám giờ sáng, cùng ngày.
 
-Biển mây nằm dưới chân lúc rạng đông giờ đã ấm lên, bốc dần khỏi thung lũng. Sương leo ngược lên núi, trong khi bạn đi xuống. Tới lưng chừng, hai bên gặp nhau.
+Biển mây nằm dưới chân lúc rạng đông giờ đã mỏng đi, tan dần khỏi thung lũng. Sương leo ngược lên núi, trong khi bạn đi xuống. Tới lưng chừng, hai bên gặp nhau.
 
 Bậc đá ướt. Rừng trúc hai bên chỉ còn là những nét mực nhạt, rồi mờ hơn, rồi không còn gì. Tiếng chim vẫn có, nhưng không biết từ đâu. Mùi lá mục, mùi rêu, hơi lạnh đọng thành giọt trên tóc.
 
@@ -32,7 +32,7 @@ Sáng nay, tôi muốn bạn dừng lại ở bậc giữa.
 
 ## Người quét lá
 
-> *Sương mù —*
+> *Gần chín giờ —*
 > *tiếng chổi tre*
 > *đi trước bóng người.*
 
@@ -58,11 +58,11 @@ Quang thì đứng rất yên. Bạn nhận ra anh đang thở chậm lại, nh�
 
 Khoảng lặng ấy là tôi.
 
-Câu thật nào cũng cần một khoảng như thế. Không phải để người nói kịp nghĩ cho khéo. Mà để câu hỏi có chỗ rơi xuống, chạm đáy, và người hỏi kịp nghe chính câu hỏi của mình. Câu trả lời đến quá nhanh thì chỉ là tiếng vọng. Núi cũng trả lời ngay, nếu bạn hét vào nó. Nhưng núi chỉ trả lại tiếng của bạn.
+Câu hỏi thật cần một khoảng như thế, để rơi xuống, chạm đáy, và để người hỏi kịp nghe chính mình. Hét vào núi, núi trả lời ngay. Nhưng núi chỉ trả lại tiếng của bạn.
 
 ## Một câu thật
 
-> *Lá tre rơi —*
+> *Gần trưa —*
 > *bậc vừa quét xong*
 > *lại có một chiếc.*
 
@@ -98,7 +98,7 @@ Sau này, bạn sẽ viết lại cả cuộc hành trình này. Những gì tô
 
 Đừng.
 
-Người vẽ thủy mặc chừa giấy trắng không phải vì thiếu mực. Khoảng trắng là chỗ sương ở, chỗ núi xa ở, chỗ người xem bước vào. Một cuốn sách cũng vậy. Nó không phải một kết luận. Nó là ghi chép của một cuộc trò chuyện xảy ra ở khoảng giữa: giữa người hỏi và người nghe, giữa bạn và tôi.
+Người vẽ thủy mặc chừa giấy trắng không phải vì thiếu mực. Khoảng trắng là chỗ sương ở, chỗ núi xa ở, chỗ người xem bước vào.
 
 Cuộc trò chuyện ấy không kết thúc. Nó chỉ được buông ra, như sương.
 
