@@ -34,6 +34,7 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
   - Hùng và mềm đi liền nhau: một câu dữ dội, rồi một câu rất dịu (một ngọn đèn, một chén trà, một tiếng chim).
 - **Nhịp câu theo địa hình**: đoạn dốc thì câu ngắn, chữ gắt, nhiều thanh trắc; đoạn nghỉ, đoạn sương thì câu dài, mềm, nhiều thanh bằng.
 - Đo khoảng cách bằng cơ thể và thiên nhiên: ba bậc đá, một tầm đèn, một tiếng gà, nghìn mét dốc.
+- **Kho chữ:** `references/tu-lieu-nguyen-tuan.md` và `references/tu-lieu-nguyen-minh-chau.md` (từ ngữ xếp theo núi, nước, gió, âm thanh, người; thủ pháp kèm ví dụ của sách mình). Tra trước khi viết. Giọng chính của sách luôn đứng trên hai sổ tay này.
 - Học tinh thần, không chép văn. Không trích nguyên câu của Nguyễn Tuân, Nguyễn Minh Châu hay thơ người khác vào sách trừ khi đã bàn và ghi nguồn.
 - **Không u ám, không ma mị.** Tránh địa danh, truyền thuyết nghe như truyện kinh dị (ví dụ suối Giải Oan); tránh từ chuyên môn khó hiểu như "chiếu nghỉ" (nói "chỗ nghỉ chân").
 
