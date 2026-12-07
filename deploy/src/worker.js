@@ -46,10 +46,21 @@ async function hit(request, env) {
   return new Response(null, { status: 204 });
 }
 
+// The site lives at https://opensource.solo.engineer/nothing/. Files are served from
+// public/nothing/ before this Worker runs; it sees only /nothing/api/* and paths that
+// match no file. A page path under /nothing/ that matches no file is sent to the book
+// (the book is one page, and its relative plate URLs only resolve from /nothing/).
+const BASE = '/nothing/';
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === '/api/hit') return hit(request, env);
-    return env.ASSETS.fetch(request);
+    if (url.pathname === BASE + 'api/hit') return hit(request, env);
+    const html = (request.headers.get('accept') || '').includes('text/html');
+    if ((request.method === 'GET' || request.method === 'HEAD') && html
+        && url.pathname.startsWith(BASE) && !url.pathname.startsWith(BASE + 'api/')) {
+      return Response.redirect(new URL(BASE + url.search, url).toString(), 302);
+    }
+    return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
   },
 };

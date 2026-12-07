@@ -5,8 +5,9 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": ["/nothing/api/*"]
   },
   "d1_databases": [
     {
@@ -17,6 +18,6 @@
     }
   ],
   "routes": [
-    { "pattern": "nothing.solo.engineer", "custom_domain": true }
+    { "pattern": "opensource.solo.engineer/nothing*", "zone_name": "solo.engineer" }
   ]
 }

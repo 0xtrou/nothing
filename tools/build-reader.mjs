@@ -9,7 +9,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'index.html');
-const PUB = join(ROOT, 'deploy', 'public');
+// The site lives at https://opensource.solo.engineer/nothing/, so the Worker's assets
+// directory (deploy/public) holds everything under nothing/ and every URL starts with BASE.
+const BASE = '/nothing/';
+const ORIGIN = 'https://opensource.solo.engineer';
+const PUB = join(ROOT, 'deploy', 'public', 'nothing');
 const SPLASH = readFileSync(join(PUB, 'icons', 'splash.svg'), 'utf8').trim()
   .replace('<svg ', '<svg aria-hidden="true" ');
 const MARK = readFileSync(join(PUB, 'icons', 'mark.svg'), 'utf8').trim()
@@ -190,7 +194,7 @@ function loadEdition(lang) {
 }
 
 // Chapter plates: one ink-and-gold illustration at the head of some sections.
-// Files live in deploy/public/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
+// Files live in deploy/public/nothing/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
 const PLATES = {
   'front': { en: 'An immense golden eye opening in the black void, a single bright scratch in its pupil.',
              vi: 'Một con mắt vàng khổng lồ mở ra giữa hư không đen, trong con ngươi có một vết khắc sáng.' },
@@ -241,10 +245,12 @@ const PAGE = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Void\u2019s Archive \u2014 Kho Lưu Trữ của Hư Không</title>
-<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="canonical" href="${ORIGIN}${BASE}">
+<meta property="og:url" content="${ORIGIN}${BASE}">
+<link rel="icon" href="${BASE}icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${BASE}icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${BASE}icons/apple-touch-icon.png">
+<link rel="manifest" href="${BASE}manifest.webmanifest">
 <meta name="theme-color" content="#141318" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -848,12 +854,12 @@ const PAGE = `<!DOCTYPE html>
     }
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('${BASE}sw.js', { scope: '${BASE}' }).catch(function () {}); });
   }
 
   // ---------- reader counts ----------
   // Anonymous: a random reader id (localStorage) and tab id (sessionStorage), the
-  // section and language. Sent to /api/hit when the book opens, when the section
+  // section and language. Sent to ${BASE}api/hit when the book opens, when the section
   // changes, and every 30 seconds while the page is visible. Off for Do Not Track,
   // Global Privacy Control, and when the page is not served over http(s).
   var trk = (function () {
@@ -870,8 +876,8 @@ const PAGE = `<!DOCTYPE html>
       var body = { v: vid, s: sid, e: e, sec: cur, lang: state.lang };
       if (e === 'view') { try { body.ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (x) {} }
       var json = JSON.stringify(body);
-      try { if (navigator.sendBeacon && navigator.sendBeacon('/api/hit', json)) return; } catch (x) {}
-      try { fetch('/api/hit', { method: 'POST', body: json, keepalive: true }).catch(function () {}); } catch (x) {}
+      try { if (navigator.sendBeacon && navigator.sendBeacon('${BASE}api/hit', json)) return; } catch (x) {}
+      try { fetch('${BASE}api/hit', { method: 'POST', body: json, keepalive: true }).catch(function () {}); } catch (x) {}
     }
     return {
       section: function () {
@@ -924,7 +930,7 @@ const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replac
   .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/plates/' }));
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/nothing/plates/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
@@ -932,9 +938,9 @@ const manifest = {
   name: 'The Void’s Archive',
   short_name: 'Void Archive',
   description: 'A Protocol for Observers, Witnesses, and Those Who Stand in the Gap — the bilingual (EN/VI) scripture edition.',
-  id: '/',
-  start_url: '/',
-  scope: '/',
+  id: BASE,
+  start_url: BASE,
+  scope: BASE,
   display: 'standalone',
   orientation: 'any',
   background_color: '#141318',
@@ -942,24 +948,25 @@ const manifest = {
   categories: ['books', 'education', 'lifestyle'],
   lang: 'en',
   icons: [
-    { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-    { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-    { src: '/icons/icon-maskable-192.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
-    { src: '/icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
-    { src: '/icons/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+    { src: BASE + 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: BASE + 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+    { src: BASE + 'icons/icon-maskable-192.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
+    { src: BASE + 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+    { src: BASE + 'icons/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
   ],
 };
 writeFileSync(join(PUB, 'manifest.webmanifest'), JSON.stringify(manifest, null, 2) + '\n');
 
 const VERSION = createHash('sha256').update(page).digest('hex').slice(0, 12);
-const PRECACHE = ['/', '/manifest.webmanifest', '/icons/favicon.svg', '/icons/favicon-32.png', '/icons/apple-touch-icon.png',
-  '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-192.png', '/icons/icon-maskable-512.png'];
+const PRECACHE = ['', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-192.png', 'icons/icon-maskable-512.png'].map((p) => BASE + p);
 const sw = `// Generated by tools/build-reader.mjs; do not edit by hand.
 // The book is read offline: the page is precached, refreshed from the network when online,
 // and the Vietnamese font (Google Fonts) is cached after first use.
 const VERSION = '${VERSION}';
 const BOOK = 'book-' + VERSION;
 const FONTS = 'fonts-v1';
+const BASE = '${BASE}';
 const PRECACHE = ${JSON.stringify(PRECACHE)};
 
 self.addEventListener('install', (e) => {
@@ -991,9 +998,9 @@ self.addEventListener('fetch', (e) => {
   // The book itself: network first (so new editions arrive), cache when offline.
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then((res) => {
-      if (res.ok) caches.open(BOOK).then((c) => c.put('/', res.clone()));
+      if (res.ok) caches.open(BOOK).then((c) => c.put(BASE, res.clone()));
       return res;
-    }).catch(() => caches.match('/', { ignoreSearch: true })));
+    }).catch(() => caches.match(BASE, { ignoreSearch: true })));
     return;
   }
 
@@ -1005,6 +1012,6 @@ self.addEventListener('fetch', (e) => {
 });
 `;
 writeFileSync(join(PUB, 'sw.js'), sw);
-console.log('wrote deploy/public (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
+console.log('wrote deploy/public/nothing (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
 console.log('wrote ' + OUT + ' (' + (page.length / 1024).toFixed(1) + ' KB)');
 console.log('editions: EN ' + data.editions.en.totalWords + ' words / VI ' + data.editions.vi.totalWords + ' words, ' + data.editions.en.chapters.length + ' chapters each');

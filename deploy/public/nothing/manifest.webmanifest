@@ -2,9 +2,9 @@
   "name": "The Void’s Archive",
   "short_name": "Void Archive",
   "description": "A Protocol for Observers, Witnesses, and Those Who Stand in the Gap — the bilingual (EN/VI) scripture edition.",
-  "id": "/",
-  "start_url": "/",
-  "scope": "/",
+  "id": "/nothing/",
+  "start_url": "/nothing/",
+  "scope": "/nothing/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#141318",
@@ -17,31 +17,31 @@
   "lang": "en",
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/nothing/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/nothing/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-maskable-192.png",
+      "src": "/nothing/icons/icon-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/icon-maskable-512.png",
+      "src": "/nothing/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/icon.svg",
+      "src": "/nothing/icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
