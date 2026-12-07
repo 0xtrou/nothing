@@ -84,9 +84,9 @@ Nhưng trên màn hình, bạn không biết đốm sáng nào có người th�
 
 Một giờ sáng. Điện thoại của chị Mai rung.
 
-Chị nhìn màn hình một giây, rồi bắt máy. Ở đầu kia là cô nữ hộ sinh trẻ ở trạm y tế xã, dưới chân con đèo chị vẫn chạy xe lúc hai giờ sáng. Một ca sinh khó. Đường lên huyện đang sạt vì mưa.
+Chị nhìn màn hình một giây, rồi bắt máy. Ở đầu kia là cô nữ hộ sinh trẻ ở trạm y tế xã, dưới chân con đèo chị vẫn chạy xe lúc hai giờ sáng. Một ca sinh khó. Đường xuống trung tâm y tế khu vực đang sạt vì mưa.
 
-Sóng điện thoại chỉ có một vạch. Chị đứng dậy ở mũi thuyền, giơ máy lên cao, nói từng câu ngắn, chậm, rõ. Mất sóng. Gọi lại. Lại mất. Chị gọi cho bác sĩ trực trên huyện, rồi gọi lại cho cô hộ sinh. Người đàn ông vá lưới ngừng tay, lục trong hộc thuyền ra cái điện thoại cũ của mình, mạng khác, ngoài khơi sóng khỏe hơn, dúi vào tay chị. Không ai bảo anh.
+Sóng điện thoại chỉ có một vạch. Chị đứng dậy ở mũi thuyền, giơ máy lên cao, nói từng câu ngắn, chậm, rõ. Mất sóng. Gọi lại. Lại mất. Chị gọi cho bác sĩ trực ở trung tâm y tế khu vực, rồi gọi lại cho cô hộ sinh. Người đàn ông vá lưới ngừng tay, lục trong hộc thuyền ra cái điện thoại cũ của mình, mạng khác, ngoài khơi sóng khỏe hơn, dúi vào tay chị. Không ai bảo anh.
 
 Bạn ngồi im, nhìn một ngọn đèn bé xíu trên mũi thuyền, nối với một ngọn đèn bé xíu trong một trạm y tế giữa núi, cách mấy trăm cây số đêm tối.
 

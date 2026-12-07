@@ -66,7 +66,7 @@ Near five, a motorbike light appears at the foot of the pass, blurred by fog, cl
 
 A woman in her thirties takes off her helmet. A windbreaker over a white doctor's coat, the hem spattered with red mud. She nods to you, then bends to the water and washes her hands. For a long time. Every finger, between every finger, the way she has done it thousands of times.
 
-Her name is Mai. She is Tày, an obstetrician at the district health centre down in the valley. At one in the morning a family up in the village called down: a woman in difficult labour. She rode up in the rain. The baby gave its first cry a little before four. The mother lost a lot of blood. She is all right now.
+Her name is Mai. She is Tày, an obstetrician at the regional health centre down in the valley. At one in the morning a family up in the village called down: a woman in difficult labour. She rode up in the rain. The baby gave its first cry a little before four. The mother lost a lot of blood. She is all right now.
 
 "Two thousand and something," she says, shaking the water from her hands. "Every one feels like the first."
 
@@ -116,7 +116,7 @@ The green half lights up first, each spray of leaves glittering with rain. Then 
 
 Mai stands, puts her helmet on, starts the engine. Before she goes, she glances back at the knee you've been rubbing all this time.
 
-"When you get down to the district town, stop by the clinic. I'll take a look at that knee."
+"When you get down to the valley, stop by the health centre. I'll take a look at that knee."
 
 You, who have never been in the habit of asking anyone for anything, nod. "I will."
 

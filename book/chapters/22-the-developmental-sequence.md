@@ -16,7 +16,7 @@ The mist has just drawn back from the valley. The terraces blaze gold from the f
 
 The harvest has begun. On a few of the lower steps people are cutting rice and binding it into sheaves. From the top of the village comes the sound of a threshing machine, steady and strong. A green-painted one.
 
-This morning, while it was still half dark, you saw the repairman walk into the village. The owner of the green machine came all the way to the gate to bring him in, talking as they went. The green branch had been taken down.
+This morning, while it was still half dark, you saw the repairman walk into the village. The owner of the green machine came all the way to the gate to bring him in, talking as they went. The woven sign had been taken down.
 
 Mai came home last night, two days off to help her parents with the harvest. Now she sits on the bank of a paddy in an old jacket, holding a cup of hot tea her mother pushed into her hands with orders to sit still. She laughs loudly and says no one has ever made her sit still in her life. Then she actually sits still.
 
@@ -116,7 +116,7 @@ One step. Two. Three. She sits down hard on the earth, bewildered for a second, 
 
 Mai takes a frayed red thread from her pocket, the one her grandmother tied for her long ago. She looks at it a moment, then puts it back.
 
-Under the girl's feet is earth. Mẫu Địa, the Mother of the Earth, does not announce that one more person is about to learn to walk. The earth only holds each step, while that person grows.
+Under the girl's bare feet is earth. Mẫu Địa, the Mother of the Earth, does not announce that one more person is about to learn to walk. The earth only holds each step, while that person grows.
 
 ---
 

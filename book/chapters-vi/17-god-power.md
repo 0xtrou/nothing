@@ -24,9 +24,9 @@ Thuyền rời bờ. Lúc đầu mỗi người chèo một kiểu. Mái này xu
 
 Rồi chị cất giọng.
 
-*"Hò... khoan..."*
+*"Dô... ta..."*
 
-Cả đoàn đáp: *"Dô hò!"*
+Cả đoàn đáp: *"Dô ta!"*
 
 Mười hai mái chèo cùng cắm xuống nước. Cùng một lúc. Thuyền vọt lên như có ai đẩy từ phía sau.
 
@@ -72,7 +72,7 @@ Bạn biết anh đã từ chối những dự án kiếm tiền bằng cách kh
 
 ## Chữ khoan
 
-Câu hò của chị bắt đầu bằng chữ *khoan*. Khoan là chậm lại. Là thả cho nhẹ. Là đừng vội.
+Câu hò của chị có một chữ chị chỉ dùng khi muốn cả đoàn nới tay: *khoan*. Chị kéo dài nó ra, *khoan... khoan...*, và mười hai mái chèo chậm lại. Khoan là chậm lại. Là thả cho nhẹ. Là đừng vội.
 
 Bảy trăm năm trước, vị tướng giữ sông Bạch Đằng, người làng này thờ là Cha, trước khi mất có dặn vua một câu. Sử còn chép: *khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước.* Nới sức cho dân, đừng vắt kiệt họ.
 

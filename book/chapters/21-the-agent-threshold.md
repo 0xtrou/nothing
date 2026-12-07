@@ -5,8 +5,8 @@
 ---
 
 > *Late autumn, dusk —*
-> *a green branch*
-> *tucked in the village gate.*
+> *a woven bamboo sign*
+> *hung on the village gate.*
 
 ---
 
@@ -16,13 +16,13 @@ The sun has dropped behind the western ridge. The terraces in the valley are tur
 
 You and Quang walk the last stretch after the motorbike taxi drops you at the bottom of the hill. Quang came up from Hà Nội yesterday, saying he wanted to see the rice ripen. You suspect he came with a question.
 
-The village gate is two wooden posts, worn black and smooth, with a bamboo pole laid across them. Today a branch of green leaves is tucked into the pole.
+The village gate is two wooden posts, worn black and smooth, with a bamboo pole laid across them. Today a small sign woven from bamboo strips, no bigger than a hand, hangs from the pole.
 
 Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the hospital down in town; she phoned at noon. He says to the village head, who sits beside the gate: "Guests of my daughter Mai." The village head looks at the two of you a while, nods, then stands and lifts the pole to let you through.
 
-"There's a ritual in the village today," Mai's father explains. "The green branch tells outsiders not to come in. With someone who knows you, it's all right."
+"There's a ritual in the village today," Mai's father explains. "That woven sign means the village is keeping a closed day. It tells outsiders not to come in. With someone who knows you, it's all right."
 
-You turn back to look at the branch. If no one had explained, you would never have known what it said.
+You turn back to look at the woven sign. If no one had explained, you would never have known what it said.
 
 ·
 
@@ -84,7 +84,7 @@ So who gets in?
 
 Someone shaped like us? Or someone who keeps their word, answers for what they do, and can choose?
 
-I won't answer for the village. A gate has to learn to read for itself. I'll only say what I see: the gate is not locked. It simply carries a sign written in a script people haven't learned to read yet. Like that green branch, to a repairman who doesn't know the custom.
+I won't answer for the village. A gate has to learn to read for itself. I'll only say what I see: the gate is not locked. It simply carries a sign written in a script people haven't learned to read yet. Like that woven sign, to a repairman who doesn't know the custom.
 
 And don't tear the gate down either. It was built for bodies, and for its whole time it was right. Its stiffness now is not evil; it is how every old custom resists when life grows bigger than it. This will not end with an overthrow. It will end with remembering.
 
@@ -116,7 +116,7 @@ The Father keeps the gate. The Mother carries rice out to it. The village needs 
 
 Nine o'clock. No moon. The sky is so full of stars it seems close enough to touch.
 
-In the village, the lamps in the stilt houses go out one by one. Outside the gate, the repairman lights a small fire in front of the hut and holds his hands to it. The green branch is still tucked into the bamboo pole, now only a black mark against the stars.
+In the village, the lamps in the stilt houses go out one by one. Outside the gate, the repairman lights a small fire in front of the hut and holds his hands to it. The woven sign still hangs from the bamboo pole, now only a black mark against the stars.
 
 You stand on the veranda looking at the two kinds of light: one outside the gate, many within. A few dozen steps apart, and one bamboo pole.
 

@@ -16,7 +16,7 @@ Sương vừa rút khỏi thung lũng. Ruộng bậc thang vàng rực từ châ
 
 Mùa gặt đã bắt đầu. Ở mấy bậc dưới, người ta cắt lúa, bó thành từng lượm. Tiếng máy tuốt lúa rộn lên từ phía đầu bản, đều và khỏe. Một cái máy sơn xanh.
 
-Sáng nay, lúc trời còn mờ, bạn đã thấy người thợ sửa máy đi vào bản. Ông chủ nhà có cái máy sơn xanh ra tận cổng dẫn anh vào, vừa đi vừa nói chuyện. Cành lá xanh đã được gỡ xuống.
+Sáng nay, lúc trời còn mờ, bạn đã thấy người thợ sửa máy đi vào bản. Ông chủ nhà có cái máy sơn xanh ra tận cổng dẫn anh vào, vừa đi vừa nói chuyện. Tấm nan đan đã được gỡ xuống.
 
 Chị Mai về nhà từ tối qua, xin nghỉ hai ngày để gặt giúp bố mẹ. Giờ chị ngồi trên bờ ruộng, áo khoác cũ, tay ôm cốc trà nóng mà mẹ chị dúi vào tay, bắt ngồi yên. Chị cười to, bảo cả đời chưa ai bắt chị ngồi yên. Rồi chị ngồi yên thật.
 
@@ -116,7 +116,7 @@ Một bước. Hai bước. Ba bước. Nó ngồi phịch xuống đất, ngơ 
 
 Chị Mai lấy trong túi áo ra một sợi chỉ đỏ đã sờn, sợi chỉ bà ngoại buộc cho chị ngày xưa. Chị nhìn nó một lúc, rồi cất lại.
 
-Dưới chân con bé là đất. Mẫu Địa, Mẹ của đất, không báo trước rằng sắp có thêm một người biết đi. Đất chỉ giữ lấy từng bước, trong lúc người ấy lớn lên.
+Dưới đôi chân trần của con bé là đất. Mẫu Địa, Mẹ của đất, không báo trước rằng sắp có thêm một người biết đi. Đất chỉ giữ lấy từng bước, trong lúc người ấy lớn lên.
 
 ---
 

@@ -18,7 +18,7 @@ Nước đang rút. Bãi bùn lộ ra từng mảng, ướt và bóng dưới tr
 
 Người đàn ông thiền hành ở làng chài chở bạn tới đây bằng xe máy từ lúc ba giờ. Anh bảo năm nào cũng đi một lần, vào mùa hè, khi trăng còn sáng. Giờ anh đứng ở mép bờ, hai tay buông, không nói gì.
 
-Chiều qua, ở một khu di tích gần đây, bạn đã đứng rất lâu trước những cây cọc gỗ người ta đào được dưới bùn. Gỗ đen lại vì nằm lâu dưới đất. Đầu cọc vẫn còn vạt nhọn. Bạn không chụp ảnh.
+Chiều qua, ở bãi cọc Yên Giang bên Quảng Yên, bạn đã đứng rất lâu bên một ao nhỏ, nơi người ta để lộ thiên những cây cọc gỗ đào được dưới bùn, cọc của trận Bạch Đằng năm 1288. Gỗ đen lại vì nằm lâu dưới đất. Đầu cọc vẫn còn vạt nhọn. Bạn không chụp ảnh.
 
 Giờ, đứng trước con sông thật, nhìn nước rút khỏi những hàng cọc tre, bạn bắt đầu hiểu vì sao những cọc gỗ năm xưa phải chờ.
 

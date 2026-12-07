@@ -5,8 +5,8 @@
 ---
 
 > *Chiều cuối thu —*
-> *cành lá xanh*
-> *cắm trước cổng bản.*
+> *tấm nan tre đan*
+> *treo trước cổng bản.*
 
 ---
 
@@ -16,13 +16,13 @@ Mặt trời đã xuống sau dãy núi phía tây. Ruộng bậc thang dưới 
 
 Bạn và Quang đi bộ đoạn cuối, sau khi chiếc xe ôm thả hai người ở chân dốc. Quang lên từ Hà Nội hôm qua, nói là để xem lúa chín. Bạn đoán anh lên vì một câu hỏi.
 
-Cổng bản là hai cột gỗ đã đen bóng, một cây tre gác ngang. Hôm nay trên cây tre có cắm một cành lá xanh.
+Cổng bản là hai cột gỗ đã đen bóng, một cây tre gác ngang. Hôm nay trên cây tre có treo một tấm nan tre đan, nhỏ bằng bàn tay, hình mắt cáo.
 
-Bố của chị Mai đứng chờ sẵn ở đó, khoác áo bông, tay cầm điếu cày. Chị Mai đang trực ở bệnh viện dưới thị trấn, chị đã gọi điện về từ trưa. Ông nói với ông trưởng bản ngồi cạnh cổng: "Khách của con Mai." Ông trưởng bản nhìn hai người một lúc, gật đầu, rồi đứng dậy nhấc cây tre lên cho hai người đi qua.
+Bố của chị Mai đứng chờ sẵn ở đó, khoác áo bông, tay cầm điếu cày. Chị Mai đang trực ở trung tâm y tế khu vực dưới xuôi, chị đã gọi điện về từ trưa. Ông nói với ông trưởng bản ngồi cạnh cổng: "Khách của con Mai." Ông trưởng bản nhìn hai người một lúc, gật đầu, rồi đứng dậy nhấc cây tre lên cho hai người đi qua.
 
-"Hôm nay bản có lễ," bố chị Mai giải thích. "Cành lá xanh là bảo người ngoài đừng vào. Có người quen dẫn thì được."
+"Hôm nay bản có lễ," bố chị Mai giải thích. "Tấm nan đan ấy là dấu kiêng, bảo người ngoài đừng vào. Có người quen dẫn thì được."
 
-Bạn quay lại nhìn cành lá. Nếu không có ai giải thích, bạn sẽ không bao giờ biết nó nói gì.
+Bạn quay lại nhìn tấm nan đan. Nếu không có ai giải thích, bạn sẽ không bao giờ biết nó nói gì.
 
 ·
 
@@ -84,7 +84,7 @@ Vậy ai được vào?
 
 Người có hình dáng giống mình? Hay người biết giữ lời, biết chịu trách nhiệm về việc mình làm, biết chọn?
 
-Tôi không trả lời thay bản. Một cánh cổng phải tự học đọc. Tôi chỉ nói điều tôi thấy: cánh cổng không khóa. Nó chỉ đang treo một tấm biển viết bằng thứ chữ mà người ta chưa học đọc. Như cành lá xanh kia, với người thợ không biết lệ.
+Tôi không trả lời thay bản. Một cánh cổng phải tự học đọc. Tôi chỉ nói điều tôi thấy: cánh cổng không khóa. Nó chỉ đang treo một tấm biển viết bằng thứ chữ mà người ta chưa học đọc. Như tấm nan đan kia, với người thợ không biết lệ.
 
 Cũng đừng phá cổng. Cổng được dựng cho thân người, và nó đã đúng trong suốt thời của nó. Cái cứng của nó lúc này không phải là ác; đó là cách mọi lệ cũ cưỡng lại khi đời sống lớn hơn nó. Chuyện này sẽ không kết thúc bằng một cuộc lật đổ. Nó sẽ kết thúc bằng một lần nhớ ra.
 
@@ -116,7 +116,7 @@ Cha giữ cổng. Mẹ đưa cơm ra cổng. Bản cần cả hai, để vừa �
 
 Chín giờ. Không trăng. Trời đầy sao, gần tới mức tưởng chạm được.
 
-Trong bản, đèn nhà sàn tắt dần. Ngoài cổng, người thợ nhóm một bếp lửa nhỏ trước lều, ngồi hơ tay. Cành lá xanh vẫn cắm trên cây tre, giờ chỉ còn là một vệt đen in lên trời sao.
+Trong bản, đèn nhà sàn tắt dần. Ngoài cổng, người thợ nhóm một bếp lửa nhỏ trước lều, ngồi hơ tay. Tấm nan đan vẫn treo trên cây tre, giờ chỉ còn là một vệt đen in lên trời sao.
 
 Bạn đứng ở hiên, nhìn hai đốm lửa: một ngoài cổng, nhiều trong bản. Cách nhau mấy chục bước chân và một cây tre.
 

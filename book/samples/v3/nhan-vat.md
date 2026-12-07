@@ -137,7 +137,7 @@ Cai quản Địa phủ: đất đai, mùa màng, nơi muôn loài trở về.
 
 ## Chị Mai · bác sĩ vùng cao
 
-Ba mươi lăm tuổi, người Tày, bác sĩ sản ở một trung tâm y tế huyện vùng cao phía Bắc. Đã đỡ hơn hai nghìn đứa trẻ chào đời. Học y ở Hà Nội, rồi chọn về bản.
+Ba mươi lăm tuổi, người Tày, bác sĩ sản ở một trung tâm y tế khu vực vùng cao phía Bắc. Đã đỡ hơn hai nghìn đứa trẻ chào đời. Học y ở Hà Nội, rồi chọn về bản.
 
 **Con người.** Ít nói, tay rất vững, cười to. Không lý thuyết về lòng thương; chị thức trắng đêm vì nó. Bà ngoại chị là người hầu Mẫu Thượng Ngàn ở bản; chị không đi lễ nhiều, nhưng giữ trong túi áo blouse một sợi chỉ đỏ bà buộc cho.
 

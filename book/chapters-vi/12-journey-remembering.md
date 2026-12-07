@@ -50,7 +50,7 @@ Mọi hành trình đều bắt đầu như thế. Có một tiếng gọi, nh�
 > *suối vòng qua đá*
 > *thành tiếng hát.*
 
-Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Đá trơn, bạn ngã một lần, ướt tới đầu gối, ngồi bệt giữa dòng cười một mình.
+Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Bạn cởi giày, buộc dây vắt lên vai, đi chân trần. Nước lạnh buốt tới tận óc, đá dưới lòng bàn chân tròn và trơn như trứng. Lần đầu tiên sau nhiều năm, bạn biết rõ mình đang đứng trên cái gì. Đá trơn, bạn ngã một lần, ướt tới đầu gối, ngồi bệt giữa dòng cười một mình.
 
 Suối gặp đá liên tục. Đá to như con trâu nằm, đá nhỏ như nắm tay. Suối không đánh nhau với đá. Nó vòng qua, len xuống dưới, tràn lên trên. Có chỗ bị chặn, nó đọng lại thành vũng, chờ, rồi tìm một khe khác.
 

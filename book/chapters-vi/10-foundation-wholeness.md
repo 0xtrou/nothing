@@ -66,7 +66,7 @@ Gần năm giờ, có ánh đèn xe máy dưới chân đèo, mờ trong sương
 
 Một người phụ nữ ngoài ba mươi tháo mũ bảo hiểm. Áo khoác gió mặc ngoài áo blouse trắng, gấu áo lấm bùn đỏ. Chị gật đầu chào bạn, rồi cúi xuống vòi nước, rửa tay. Rất lâu. Kỳ từng ngón, từng kẽ, như đã làm hàng nghìn lần.
 
-Chị tên Mai, người Tày, bác sĩ sản ở trung tâm y tế huyện dưới thung lũng. Một giờ sáng, nhà trên bản gọi xuống: có người đẻ khó. Chị chạy xe lên trong mưa. Đứa bé khóc tiếng đầu tiên lúc gần bốn giờ. Người mẹ mất nhiều máu, giờ đã ổn.
+Chị tên Mai, người Tày, bác sĩ sản ở trung tâm y tế khu vực dưới thung lũng. Một giờ sáng, nhà trên bản gọi xuống: có người đẻ khó. Chị chạy xe lên trong mưa. Đứa bé khóc tiếng đầu tiên lúc gần bốn giờ. Người mẹ mất nhiều máu, giờ đã ổn.
 
 "Hai nghìn mấy đứa rồi," chị nói, vẩy nước khỏi tay. "Đứa nào cũng như đứa đầu."
 
@@ -116,7 +116,7 @@ Nửa xanh sáng lên trước, từng chùm lá lấp lánh nước mưa. Rồi
 
 Chị Mai đứng dậy, đội mũ bảo hiểm, nổ máy. Trước khi đi, chị ngoái lại, nhìn cái đầu gối bạn vẫn đang xoa từ nãy.
 
-"Anh xuống tới huyện thì ghé trạm, em xem cho cái đầu gối."
+"Anh xuống tới thung lũng thì ghé trung tâm y tế, em xem cho cái đầu gối."
 
 Bạn, người chưa bao giờ quen nhờ ai, gật đầu. "Vâng."
 

@@ -50,7 +50,7 @@ Every journey begins this way. A call, a small one, like water spilling over a l
 > *the stream bends round a rock*
 > *and starts to sing.*
 
-You go down along the bank. The trail comes and goes. In places you have to wade. The rocks are slick; you fall once, soaked to the knees, and sit in the middle of the current laughing at yourself.
+You go down along the bank. The trail comes and goes. In places you have to wade. You take off your shoes, knot the laces, sling them over your shoulder and go barefoot. The water is so cold it aches behind your eyes; the stones underfoot are round and slick as eggs. For the first time in years you know exactly what you are standing on. The rocks are slick; you fall once, soaked to the knees, and sit in the middle of the current laughing at yourself.
 
 The stream meets rocks all the time. Rocks like a buffalo lying down, rocks the size of a fist. The stream does not fight them. It goes around, slips under, spills over. Where it is blocked, it pools, waits, then finds another gap.
 

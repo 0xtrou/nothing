@@ -1,4 +1,4 @@
-# Nothingness
+# Barefoot
 ## Four in the morning, on the mountain
 
 ---
@@ -12,6 +12,8 @@
 There is a question that will not lie still: *what is all of it for?*
 
 This book looks for the answer on the road, not in a library. Someone who builds things alone, who lives in the city, switches off their laptop one late-spring night and climbs Yên Tử, a sacred mountain in northern Vietnam, starting at midnight. From the summit the journey runs through the old forests of the northwest, follows streams down to the river and out to the sea, climbs the rice terraces, and comes back to the summit at dawn, and down.
+
+Some stretches of the road ask you to take off your shoes. Wading a stream near its source, walking the wet sand at the edge of the surf, stepping along the muddy bank of a rice field. Bare feet are the truest way to know where you stand: cold stone, aching water, soft earth, nothing between you and the ground. This book is those steps.
 
 A voice walks the whole way. It has no shape and no name of its own. The old ones called it Nothingness. It says "I" and calls the traveller "you", the way two old friends talk.
 

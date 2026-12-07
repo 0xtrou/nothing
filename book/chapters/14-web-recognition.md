@@ -84,9 +84,9 @@ Out here it is different. Every light has a hand that has just hung it up. And i
 
 One in the morning. Mai's phone buzzes.
 
-She looks at the screen for a second, then answers. On the other end is a young midwife at a commune health post, at the foot of the mountain pass Mai is used to riding at two in the morning. A hard birth. The road up to the district hospital is sliding away in the rain.
+She looks at the screen for a second, then answers. On the other end is a young midwife at a commune health post, at the foot of the mountain pass Mai is used to riding at two in the morning. A hard birth. The road down to the regional health centre is sliding away in the rain.
 
-There is one bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow and clear. The call drops. She calls back. It drops again. She calls the doctor on duty at the district, then calls the midwife again. The fisherman stops mending, digs out his own old phone from a locker in the boat, on a different network with better signal out here, and presses it into her hand. No one told him to.
+There is one bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow and clear. The call drops. She calls back. It drops again. She calls the doctor on duty at the regional health centre, then calls the midwife again. The fisherman stops mending, digs out his own old phone from a locker in the boat, on a different network with better signal out here, and presses it into her hand. No one told him to.
 
 You sit still, watching one tiny light at the bow of a boat linked to one tiny light in a health post among the mountains, hundreds of kilometres of night away.
 

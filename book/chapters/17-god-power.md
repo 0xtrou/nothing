@@ -24,9 +24,9 @@ The boat pushes off. At first everyone rows their own way. One oar goes down as 
 
 Then she lifts her voice.
 
-*"Hò... khoan..."*
+*"Dô... ta..."*
 
-The whole crew answers: *"Dô hò!"*
+The whole crew answers: *"Dô ta!"*
 
 Twelve oars bite the water. All at once. The boat leaps forward as if someone shoved it from behind.
 
@@ -72,7 +72,7 @@ You know he has turned down projects that make money by keeping people glued to 
 
 ## The word khoan
 
-Her call begins with the word *khoan*. In a rowing song it means ease off. Lighten up. Don't rush.
+There is one word she uses only when she wants the crew to ease their hands: *khoan*. She draws it out, *khoan... khoan...*, and twelve oars slow. In a rowing song it means ease off. Lighten up. Don't rush.
 
 Seven hundred years ago, the general who held the Bạch Đằng river, the one this village worships as Father, left the king a piece of advice before he died. The histories still keep it: *khoan thư sức dân*, ease the burden on the people, so the roots go deep and the trunk stands long; that is the best way to keep the country. Loosen the load on the people. Don't wring them dry.
 

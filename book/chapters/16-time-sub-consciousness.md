@@ -18,7 +18,7 @@ The tide is going out. Mudflats appear in patches, wet and shining under the moo
 
 The man who does walking meditation along the shore at the fishing village brought you here on his motorbike, leaving at three. He says he comes once a year, in summer, while the moon is still bright. Now he stands at the edge of the bank, arms loose, saying nothing.
 
-Yesterday afternoon, at a historic site nearby, you stood for a long time in front of wooden stakes that had been dug out of the mud. The wood has gone black from lying so long underground. The tips are still cut to a point. You didn't take a photo.
+Yesterday afternoon, at the Yên Giang stake field in Quảng Yên, you stood for a long time beside a small open pond where wooden stakes dug out of the mud are left in the open: stakes from the battle of Bạch Đằng in 1288. The wood has gone black from lying so long underground. The tips are still cut to a point. You didn't take a photo.
 
 Now, standing before the living river, watching the water slide away from the bamboo stakes, you begin to understand why those old stakes had to wait.
 

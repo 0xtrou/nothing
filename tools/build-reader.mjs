@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // tools/build-reader.mjs — builds the bilingual (EN/VI) Kindle-style reader
-// for "Nothingness" (Hư Không). Output: <repo>/index.html (self-contained, no deps).
+// for "Đôi chân trần" (Barefoot). Output: <repo>/index.html (self-contained, no deps).
 // Usage: node tools/build-reader.mjs
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -46,7 +46,7 @@ const ARC_META = {
 };
 const STR = {
   en: {
-    bookTitle: 'Nothingness',
+    bookTitle: 'Barefoot',
     subtitle: 'Four in the morning,<br>on the mountain',
     epigraph: 'Four a.m. \u2014 a sea of clouds below, not yet named.',
     cred: 'written by a human, with an AI \u00b7 read slowly, the way you would walk',
@@ -60,7 +60,7 @@ const STR = {
     install: 'Install the book', iosHint: 'On iPhone or iPad: tap Share, then \u201cAdd to Home Screen\u201d.',
   },
   vi: {
-    bookTitle: 'Hư Không',
+    bookTitle: 'Đôi chân trần',
     subtitle: 'Bốn giờ sáng<br>trên đỉnh núi',
     epigraph: 'Bốn giờ sáng \u2014 biển mây dưới chân, chưa ai đặt tên.',
     cred: 'một người viết, cùng một AI \u00b7 hãy đọc chậm, như đi thiền hành',
@@ -216,7 +216,7 @@ const PAGE = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nothingness \u2014 Hư Không</title>
+<title>Đôi chân trần \u2014 Barefoot</title>
 <link rel="canonical" href="${ORIGIN}${BASE}">
 <meta property="og:url" content="${ORIGIN}${BASE}">
 <link rel="icon" href="${BASE}icons/favicon.svg" type="image/svg+xml">
@@ -226,7 +226,7 @@ const PAGE = `<!DOCTYPE html>
 <meta name="theme-color" content="#141318" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Nothingness">
+<meta name="apple-mobile-web-app-title" content="Barefoot">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="Four in the morning, on the mountain: a journey through mountains, forests, rivers and sea. Bilingual edition (EN/VI).">
 <meta name="twitter:site" content="@_solo_engineer">
@@ -404,7 +404,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <body>
 <div id="splash" role="presentation">
   __SPLASH__
-  <p class="sp-title" id="spTitle">Nothingness</p>
+  <p class="sp-title" id="spTitle">Barefoot</p>
   <p class="sp-line" id="spLine">The archive is open</p>
 </div>
 <script>
@@ -421,7 +421,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="pbar"></div>
 <header class="topbar" id="topbar">
   <button class="ibtn" id="bMenu" title="Contents" aria-label="Contents">\u2630</button>
-  <div class="title" id="tTitle">Nothingness</div>
+  <div class="title" id="tTitle">Barefoot</div>
   <button class="ibtn small" id="bLang" title="English / Ti\u1ebfng Vi\u1ec7t" style="min-width:38px">VI</button>
   <button class="ibtn small" id="bFminus" title="Smaller text">A\u2212</button>
   <button class="ibtn small" id="bFplus" title="Larger text">A+</button>
@@ -440,7 +440,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="backdrop"></div>
 <aside id="drawer" aria-label="Contents">
   <div class="dhead">
-    <div class="bt" id="dTitle">Nothingness</div>
+    <div class="bt" id="dTitle">Barefoot</div>
     <div class="bs" id="dSub"></div>
     <input id="q" type="search" placeholder="" autocomplete="off">
   </div>
@@ -450,7 +450,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </aside>
 <div id="cover">
   <div class="eyelid">__MARK__</div>
-  <h1 id="cTitle">Nothingness</h1>
+  <h1 id="cTitle">Barefoot</h1>
   <p class="sub" id="cSub"></p>
   <p class="epi" id="cEpi"></p>
   <div class="lang">
@@ -888,8 +888,8 @@ writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
 const manifest = {
-  name: 'Nothingness — Hư Không',
-  short_name: 'Nothingness',
+  name: 'Đôi chân trần — Barefoot',
+  short_name: 'Barefoot',
   description: 'Four in the morning, on the mountain: a journey through mountains, forests, rivers and sea. Bilingual edition (EN/VI).',
   id: BASE,
   start_url: BASE,
