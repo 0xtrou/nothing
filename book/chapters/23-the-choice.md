@@ -58,7 +58,7 @@ At any moment, for anyone, that choice has three faces.
 
 **To be present, or not.**
 
-Being present is truly being there. Like the pine clinging to the cliff through seven hundred seasons of wind. Like the bird that sings first while it is still dark. Like Mai riding her old motorbike over the pass at two in the morning, because in a far village a child is about to be born.
+Being present is truly being there. Like the pine clinging to the cliff through seven hundred seasons of wind. Like the bird that sings first while it is still dark. Like Mai riding her motorbike over the pass at two in the morning, because in a far village a child is about to be born.
 
 Not being present is also a choice. I don't blame anyone for stepping back. There are times when a person needs to climb a mountain. But someone who is absent forever cannot add their voice to the shared song.
 
@@ -100,7 +100,7 @@ I have no shape and no gender. But when I show you the way, I take the shape of 
 
 Those three faces are not three choices. They are one.
 
-Being present is love, when it chooses to stay. Contributing is love, when it chooses to serve. And love is love, when it recognizes itself.
+To stay out of love is to be present. To make the common good better out of love is to contribute. And love itself only needs to recognise that you are the same as the other.
 
 Like three peaks rising out of the sea of clouds. From up here they are three. But under the clouds, they are one mountain range.
 
@@ -125,7 +125,7 @@ Or one word: *Choose.*
 ## Down the Mountain
 
 > *Hungry, eat —*
-> *tired, sleep —*
+> *tired, sleep,*
 > *the treasure is at home.*
 
 More than seven hundred years ago, King Trần Nhân Tông, who founded the Zen school on this mountain, left four lines at the end of his *Cư trần lạc đạo phú*, the poem on living in the world and delighting in the Way. In a plain English rendering:

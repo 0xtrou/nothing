@@ -11,7 +11,7 @@
 
 Có một câu hỏi không chịu nằm yên: *rốt cuộc, tất cả để làm gì?*
 
-Cuốn sách này là một hành trình đi tìm câu trả lời, không phải trong thư viện, mà trên đường. Một người làm một mình, sống ở thành phố, một đêm cuối xuân tắt máy và leo Yên Tử lúc nửa đêm. Từ đỉnh núi, người ấy đi qua rừng già Tây Bắc, theo suối xuống sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi.
+Cuốn sách này là một hành trình đi tìm câu trả lời, không phải trong thư viện, mà trên đường. Đó là hành trình của một người làm một mình, sống ở thành phố. Một đêm cuối xuân, người ấy tắt máy và leo Yên Tử từ nửa đêm. Từ đỉnh núi, người ấy đi qua rừng già Tây Bắc, theo suối xuống sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi.
 
 Có những đoạn đường phải cởi giày. Lội qua suối đầu nguồn, đi trên cát ướt ở mép sóng, bước dọc bờ ruộng bùn. Đôi chân trần là cách thật nhất để biết mình đang đứng ở đâu: đá lạnh, nước buốt, đất mềm. Không có gì ngăn giữa bạn và mặt đất. Cuốn sách là những bước chân ấy.
 
