@@ -5,90 +5,66 @@
 ---
 
 > *Cuối hè —*
-> *thuyền rời bến*
+> *thuyền rời bến,*
 > *không ai cởi dây.*
 
 ---
 
-Bến làng chài. Bốn giờ rưỡi sáng, buổi sáng cuối cùng của bạn ở biển.
+Bến làng chài. Bốn giờ rưỡi sáng, buổi sáng cuối cùng ở biển.
 
 Phía đông, trời đã ngả màu tro. Gió mát, còn vương hơi mưa đêm qua. Mặt nước gợn nhẹ, đen như mực mài chưa kỹ, lấm tấm ánh đèn.
 
-Những chiếc thuyền đi đêm đang về. Tiếng máy nổ lụp bụp từ xa, rồi tắt. Người ta lội xuống, đẩy thuyền vào chỗ nước nông, thả neo, khiêng những thúng cá lên bờ. Không ai buộc thuyền vào cọc. Ở đây không có cọc. Chỉ có cát, nước, và những mỏ neo nhỏ cắm xuống bùn.
+Những chiếc thuyền đi đêm đang về. Tiếng máy nổ lụp bụp từ xa, rồi tắt. Người ta lội xuống, đẩy thuyền vào chỗ nước nông, thả neo, khiêng những thúng cá lên bờ, cá bạc lấp lánh như những thỏi bạc ướt. Không ai buộc thuyền vào cọc. Ở đây không có cọc. Chỉ có cát, nước, và những mỏ neo nhỏ cắm xuống bùn.
 
 Tối nay, những chiếc thuyền này sẽ lại ra khơi. Sáng mai, phần lớn sẽ lại về.
 
-Lúc ba giờ, ở nhà nghỉ, bạn đã mở laptop. Lần đầu tiên từ hôm xuống núi. Màn hình sáng lên giữa căn phòng tối, rồi thông báo đổ về: hàng trăm chấm đỏ. Người ta nhắc bạn trả lời, nhắc bạn xem lại, nhắc bạn đừng bỏ lỡ một thứ gì đó chỉ còn hôm nay. Mỗi chấm đỏ như một sợi dây nhỏ, kéo bạn về một phía.
+## Những chấm đỏ
 
-Bạn gập máy lại. Rồi bạn ra bến.
+Lúc ba giờ, ở nhà nghỉ, chiếc điện thoại được bật lên. Lần đầu tiên sau mấy tuần, bật lên mà không tắt ngay.
+
+Màn hình sáng giữa căn phòng tối, rồi những chấm đỏ đổ về. Hàng trăm. Nhắc trả lời, nhắc xem lại, nhắc đừng bỏ lỡ một thứ gì đó chỉ còn hôm nay. Máy rung liên hồi trong lòng bàn tay, như một con cá vừa mắc câu.
+
+Mỗi chấm đỏ như một sợi dây nhỏ, kéo về một phía. Ngực thắt lại. Hơi thở ngắn đi. Mấy tuần trên núi, trong rừng, ngoài biển, tưởng đã nhẹ lắm rồi, vậy mà chỉ một màn hình sáng là bao nhiêu sợi dây lại quấn lấy, chặt hơn cả trước.
 
 ·
 
-Tôi là Hư Không. Tôi là khoảng nước giữa mạn thuyền và bến, nơi chưa bao giờ có sợi dây nào.
+Tôi là khoảng tối trong căn phòng ấy, quanh cái màn hình sáng. Tôi không tắt nó. Tôi chỉ để tiếng sóng ngoài kia lọt qua khe cửa, đều đều, ì oạp, như vẫn thế từ mấy nghìn năm nay.
 
-Đây là buổi sáng cuối của mùa biển.
+Màn hình vẫn rung. Sóng vẫn vỗ.
 
-## Sợi dây nằm trong tay ai
+Anh nằm nghe sóng một lúc. Rồi úp điện thoại xuống gối, khoác áo, ra bến.
 
-> *Bến lúc rạng đông —*
-> *mỏ neo nhỏ*
-> *nhấc lên là đi.*
-
-Nhìn những chiếc thuyền. Chúng về đây không phải vì bị trói. Chúng về vì người trên thuyền chọn về.
-
-Những chấm đỏ trên màn hình của bạn cũng thế. Chúng kéo được bạn chỉ vì bạn đã để chúng trở nên quan trọng, thường là không hề biết mình đã để.
-
-Đây là điểm tự do đầu tiên, nằm dưới mọi lựa chọn khác. Mỗi khi một điều gì đến với bạn, một lời mời, một lời dọa, một lời hứa, bạn có thể dừng lại và hỏi: *điều này có quan trọng với mình không?*
-
-Nếu không, nó vẫn có thể ở đó, mà không cần bạn. Kẻ muốn thao túng bạn chẳng còn chỗ nào để bám.
-
-Nếu có, bạn bước vào với đôi mắt mở. Bạn là người chọn chèo, không phải người bị nước cuốn.
-
-Nói *điều này quan trọng* là một lựa chọn. Không phải một phản xạ.
-
-## Nước dồn rồi cũng rút
-
-Hãy nhìn con kè đá đầu làng. Sóng dồn vào đó, dâng lên, tràn qua, rồi rút. Bạn có thể dồn nước lên cao một lúc, bằng tay, bằng sức. Nhưng nước luôn tìm về mặt phẳng.
-
-Điều bị ép cũng vậy. Ép càng mạnh, nước dội lại càng mạnh.
-
-Tôi nói vậy không phải để bào chữa cho người thao túng. Cũng không phải để trách người đã bị lừa. Điều sai vẫn là sai, và cân bằng sẽ đáp lại nó. Tôi chỉ muốn bạn nhớ rằng họ chưa bao giờ thật sự giữ được bạn. Sức của họ luôn dừng lại ở chỗ bạn chọn điều gì là quan trọng.
-
-## Ở lại, hay ra đi
+## Ông lão vá lưới
 
 > *Trăng hạ tuần —*
-> *ông lão vá lưới trên cát*
+> *ông lão vá lưới trên cát,*
 > *thuyền kia ra khơi.*
 
-Khi đã thấy rõ một điều, bạn đứng trước câu hỏi thứ hai: *ở lại, hay đi?*
+Trên cát, một ông lão đang vá lưới dưới ngọn đèn bão, con thoi tre đưa thoăn thoắt, nhanh hơn cả mắt nhìn. Ông ở làng này cả đời. Biết nó nghèo, biết biển dữ, biết mùa bão. Ở lại, không ai giữ.
 
-Ở lại là được, nếu điều ấy vẫn quan trọng với bạn. Ông ngư dân đang vá lưới trên cát kia ở lại làng này dù biết nó nghèo, biết biển dữ, biết mùa bão. Ông ở lại với đôi mắt mở. Không ai giữ ông.
+Ông ngẩng lên, nhìn chiếc khăn đỏ. "Đi à?"
 
-Ra đi cũng được. Người đàn ông thiền hành dọc mép sóng đã rời công ty mình từng dựng. Anh không đóng sầm cửa. Anh đi, và vẫn gọi tên những người cũ bằng giọng bình thường.
+"Vâng. Lên núi, xem ruộng bậc thang mùa lúa."
 
-Ở lại hay ra đi, bạn đều không thua. Hoặc bạn ở với điều quan trọng, hoặc bạn rời điều không còn quan trọng. 
+Ông gật đầu, cúi xuống vá tiếp. "Ừ. Đi được thì cứ đi. Biển nó có chạy đâu."
 
 ## Cửa không giấu
 
-Quang ra bến lúc trời vừa hửng, ba lô trên vai. Trưa nay anh bay về Sài Gòn.
+Quang ra bến lúc trời vừa hửng, ba lô trên vai. Trưa nay về lại thành phố.
 
-Anh đứng cạnh bạn, nhìn những chiếc thuyền không buộc dây, rồi kể, giọng bình thường như kể chuyện công việc:
+Đứng cạnh nhau, nhìn những chiếc thuyền không buộc dây. Quang nhặt một vỏ ốc, xoay xoay trong tay.
 
-"Tuần trước bên em bỏ một tính năng. Nó làm người dùng khó rời đi, số liệu đẹp lắm. Nhưng em không muốn ai ở lại chỉ vì không tìm thấy cửa."
-
-Anh nhún vai. "Thứ tốt là thứ người ta rời đi được, mà vẫn muốn quay lại."
+"Hồi trước, cái gì mình thích, mình cũng muốn giữ chặt," Quang nói. "Bạn bè, công việc, cả cái chỗ ngồi thiền quen thuộc. Mãi rồi mới thấy, cái gì mình giữ chặt nhất thì hay tuột nhất." Quang thả vỏ ốc xuống cát. "Thứ tốt là thứ rời đi được, mà vẫn muốn quay lại."
 
 ## Bến không giữ thuyền
 
-Đầu bãi, bà cụ giữ miếu Mẫu Thoải đã thắp xong nén hương đầu ngày. Lá cờ trắng bay ngang theo gió biển, như mọi buổi sáng bạn ở đây.
+Đầu bãi, bà cụ giữ miếu Mẫu Thoải đã thắp xong nén hương đầu ngày. Lá cờ trắng bay ngang theo gió biển, như mọi buổi sáng ở đây.
 
-Bạn tới chào bà. Bà hỏi đi đâu. Bạn bảo lên núi, xem ruộng bậc thang vào mùa lúa. Bà gật đầu, không giữ, không dặn dài.
+Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không giữ, không dặn dài. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
 
 "Bến không giữ thuyền đâu," bà nói. "Thuyền về là vì có người chờ."
 
-Cuối làng, đền Đức Thánh Trần vẫn đứng dưới gốc đa già. Bảy trăm năm trước, Ngài cắm cọc giữ sông. Giữ không phải để nhốt ai. Giữ để thuyền của dân được tự do ra vào con sông của mình.
-
-Cha giữ cho cửa sông yên. Mẹ là nước nâng thuyền đi. Không ai trong hai người buộc dây.
+Con bé tập bơi hôm nọ chạy theo, dúi vào tay một cái vỏ sò trắng, mỏng như cánh hoa. Rồi chạy biến, không nói câu nào.
 
 ·
 
@@ -96,23 +72,20 @@ Cha giữ cho cửa sông yên. Mẹ là nước nâng thuyền đi. Không ai t
 > *vết thuyền trên cát*
 > *sóng xóa dần.*
 
-Sáu giờ. Mặt trời đã nhô khỏi mặt biển, nắng trải một vệt dài tới chân trời.
+Sáu giờ. Mặt trời đã nhô khỏi mặt biển, nắng trải một vệt dài tới tận chân trời.
 
-Bạn đeo ba lô lên vai. Laptop nằm trong đó, tắt. Chiều nay, ở một chỗ có bàn, bạn sẽ mở lại. Bạn sẽ trả lời những gì quan trọng. Phần còn lại, bạn để chúng yên đó, mà không cần bạn.
+Ba lô lên vai. Gói cá khô, cái vỏ sò, và chiếc điện thoại vẫn úp mặt trong ngăn ngoài. Chiều nay, ở một chỗ có bóng cây, sẽ mở lại, trả lời những gì cần trả lời. Phần còn lại cứ để đó.
 
-Trên bến, một chiếc thuyền nhỏ đang nhổ neo. Người lái giật dây máy, tiếng máy nổ giòn. Không ai phải cởi sợi dây nào giữ thuyền với bờ. Con thuyền quay mũi, rẽ một đường nước trắng, đi thẳng ra phía biển sáng.
+Trên bến, một chiếc thuyền nhỏ đang nhổ neo. Người lái giật dây máy, tiếng máy nổ giòn tan. Không ai phải cởi sợi dây nào giữ thuyền với bờ. Con thuyền quay mũi, rẽ một đường nước trắng, đi thẳng ra phía biển sáng.
 
-Bạn quay lưng lại với biển, đi về phía con đường dẫn lên núi.
-
-Cửa chưa bao giờ khóa. Bạn chỉ cần biết như thế, rồi tự chọn bước đi của mình.
+Anh bạn của tôi quay lưng lại với biển, đi về phía con đường dẫn lên núi.
 
 ---
 
 *Lời nguyện:*
 
-> Không gì quan trọng với tôi nếu tôi không chọn nó.
-> Điều bị ép rồi sẽ trở về cân bằng.
-> Tôi có thể ở lại, với đôi mắt mở.
-> Tôi có thể ra đi, với lòng thương.
-> Cửa chưa bao giờ khóa.
-> Ở lại hay đi, tôi cũng không thua.
+> Không sợi dây nào kéo được, nếu không tự buộc vào.
+> Ở lại, với đôi mắt mở.
+> Ra đi, với lòng thương.
+> Bến không giữ thuyền.
+> Thuyền về, vì có người chờ.
