@@ -289,8 +289,8 @@ const PAGE = `<!DOCTYPE html>
   #wash i.on { opacity:var(--wash); }
   #wash i.p { background-position:center; }
   html[data-theme=light] { --wash:.6; }
-  html[data-theme=sepia] { --wash:.56; }
-  html[data-theme=dark]  { --wash:.38; }
+  html[data-theme=sepia] { --wash:.74; }
+  html[data-theme=dark]  { --wash:.48; }
   html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
   @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
   article { display:none; }
