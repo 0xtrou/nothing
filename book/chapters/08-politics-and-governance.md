@@ -78,7 +78,7 @@ The plants that heal people are the ones that live on the sun left over. If the 
 
 Seven hundred years ago there was a man who understood this better than anyone.
 
-Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, the commander who turned back the Mongol armies. The chronicles record that in 1300, when he lay gravely ill, King Trần Anh Tông came to see him and asked what should be done if the invaders came again. In his answer is a line the Vietnamese still remember:
+Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, the commander who turned back the Mongol armies three times. The chronicles record that in 1300, when he lay gravely ill, King Trần Anh Tông came to see him and asked what should be done if the invaders came again. In his answer is a line the Vietnamese still remember:
 
 *Ease the burden on the people, to make roots deep and the base firm. That is the highest way to keep the country.*
 
