@@ -236,7 +236,7 @@ const PAGE = `<!DOCTYPE html>
 <html lang="en" data-theme="sepia" data-font="serif">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Đôi chân trần \u2014 Barefoot</title>
 <link rel="canonical" href="${ORIGIN}${BASE}">
 <meta property="og:url" content="${ORIGIN}${BASE}">
@@ -488,7 +488,17 @@ const PAGE = `<!DOCTYPE html>
     #cover:not(.ready) .rise, #cover:not(.ready) .cv-art { opacity:1; }
     #cover.ready .cv-art, #cover.ready .rise, #cover.ready .seal { animation:none; }
   }
+  /* No pinch or double-tap zoom (text size has its own A- / A+ buttons). Panning and text selection are untouched. */
+  html, body { touch-action:pan-x pan-y; }
+  @media (pointer:coarse) { input, textarea, select { font-size:16px; } }
   /* ---------- splash ---------- */
+  #splash2 { position:fixed; inset:0; z-index:99; display:flex; align-items:center; justify-content:center; cursor:pointer;
+    background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); transition:opacity .75s ease, visibility 0s linear .75s; }
+  #splash2.done { opacity:0; visibility:hidden; }
+  #splash2 img { height:min(74vh,74dvh,720px); width:auto; max-width:82vw; aspect-ratio:2/3; border-radius:3px; opacity:0; transform:translateY(10px) scale(.985);
+    box-shadow:0 30px 70px -22px rgba(40,28,14,.55), 0 0 0 1px rgba(60,44,24,.12); transition:opacity .7s ease .1s, transform 1.2s cubic-bezier(.2,.7,.2,1) .1s; }
+  #splash2.on img { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) { #splash2, #splash2 img { transition:none !important; } }
   #splash { position:fixed; inset:0; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center;
     background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); color:#2a2622; text-align:center; padding:24px;
     transition:opacity .75s ease, visibility 0s linear .75s; cursor:pointer; }
@@ -606,6 +616,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 </script>
 </head>
 <body>
+<div id="splash2" aria-hidden="true"><img src="__COVER__" alt="" width="800" height="1200" decoding="async"></div>
 <div id="splash" role="presentation">
   __SPLASH__
   <p class="sp-title" id="spTitle">Barefoot</p>
@@ -1197,7 +1208,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function coverShown() { return !els.cover.classList.contains('hide'); }
   function go(dir) {
     if (turning) return;
-    if (coverShown()) { if (dir > 0) turn('front', 1); return; }
+    // The cover is opened only by its two buttons (Begin / Continue): swipes, wheel, arrow keys and edge taps do nothing here.
+    if (coverShown()) return;
     var i = order.findIndex(function (s) { return s.id === cur; });
     var t = order[i + dir];
     if (t) turn(t.id, dir);
@@ -1606,8 +1618,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       document.fonts.load('400 40px ' + CARD_FONT, x.text.slice(0, 300) + 'Đôi chân trần'),
       document.fonts.load('600 40px ' + CARD_FONT, 'Đôi chân trần')
     ]).catch(function () {}).then(function () { return document.fonts.ready; }) : Promise.resolve();
-    return fonts.then(function () {
-      var W = 1080, PAD = 120, TEXT_W = W - 2 * PAD, TOP = 330, BOT = 190, ATTR = 120;
+    var coverImg = new Promise(function (res) { var im = new Image(); im.onload = function () { res(im); }; im.onerror = function () { res(null); }; im.src = D.coverSrc; });
+    return Promise.all([fonts, coverImg]).then(function (r) {
+      var cimg = r[1];
+      var W = 1080, PAD = 120, TEXT_W = W - 2 * PAD, TOP = 330, BOT = 270, ATTR = 120;
       var cv = document.createElement('canvas'), ctx = cv.getContext('2d');
       var heights = [1080, 1350, 1620, 1920, 2300], size = 58, H = 1350, lines = [], fit = false, i, s;
       function lineH(l, sz) { return l === '' ? sz * .6 : sz * 1.5; }
@@ -1661,10 +1675,18 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       // foot: hairline, seal, wordmark, site
       ctx.strokeStyle = 'rgba(75,64,51,.3)'; ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.moveTo(PAD, H - BOT + 20); ctx.lineTo(W - PAD, H - BOT + 20); ctx.stroke();
-      ctx.save(); ctx.translate(PAD + 9, H - 112); ctx.rotate(.07); ctx.fillStyle = '#b8321f'; ctx.globalAlpha = .9; ctx.fillRect(-9, -9, 18, 18); ctx.restore();
-      ctx.fillStyle = '#4b4033'; ctx.font = '500 36px ' + CARD_FONT; ctx.textAlign = 'left'; ctx.fillText('Đôi chân trần', PAD + 34, H - 99);
-      ctx.fillStyle = '#8d7d61'; ctx.font = '400 24px ' + CARD_FONT; ctx.textAlign = 'right';
-      ctx.fillText(SITE.replace(/^https?:\\/\\//, '').replace(/\\/$/, ''), W - PAD, H - 99);
+      // the book cover, small, at the foot; wordmark and site beside it
+      var ch = 150, cw = 100, cx0 = PAD, cy0 = H - 225, tx = PAD;
+      if (cimg) {
+        ctx.save(); ctx.shadowColor = 'rgba(40,28,14,.35)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6;
+        ctx.drawImage(cimg, cx0, cy0, cw, ch); ctx.restore();
+        ctx.strokeStyle = 'rgba(60,44,24,.25)'; ctx.lineWidth = 1; ctx.strokeRect(cx0 + .5, cy0 + .5, cw - 1, ch - 1);
+        tx = PAD + cw + 30;
+      }
+      ctx.save(); ctx.translate(tx + 9, cy0 + 40); ctx.rotate(.07); ctx.fillStyle = '#b8321f'; ctx.globalAlpha = .9; ctx.fillRect(-9, -9, 18, 18); ctx.restore();
+      ctx.fillStyle = '#4b4033'; ctx.font = '500 36px ' + CARD_FONT; ctx.textAlign = 'left'; ctx.fillText('Đôi chân trần', tx + 34, cy0 + 52);
+      ctx.fillStyle = '#8d7d61'; ctx.font = 'italic 400 26px ' + CARD_FONT; ctx.fillText('Barefoot', tx + 34, cy0 + 92);
+      ctx.font = '400 24px ' + CARD_FONT; ctx.fillText(SITE.replace(/^https?:\\/\\//, '').replace(/\\/$/, ''), tx + 34, cy0 + 130);
       return new Promise(function (res, rej) { cv.toBlob(function (b) { b ? res(b) : rej(new Error('toBlob')); }, 'image/png'); });
     });
   }
@@ -1961,25 +1983,38 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 
   booted = true;
 
-  // ---------- splash: hold for the animation on first open, briefly on later loads ----------
+  // Zoom off: iOS Safari ignores user-scalable=no, so cancel its pinch gestures and any two-finger move.
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (n) { document.addEventListener(n, function (e) { e.preventDefault(); }, { passive: false }); });
+  document.addEventListener('touchmove', function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+
+  // ---------- splash: the logo, then the book cover for 2s (first open of a session); later loads show the logo briefly ----------
   (function () {
-    var sp = document.getElementById('splash');
+    var sp = document.getElementById('splash'), sp2 = document.getElementById('splash2');
     if (!sp) return;
     var seen = false, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     try { seen = sessionStorage.getItem('va-splash') === '1'; } catch (e) {}
     var hold = reduce ? 700 : seen ? 1100 : 2500;
     var t = (window.performance && performance.now) ? performance.now() : 0;
-    var gone = false;
-    function hide() {
+    var gone = false, phase = 0;
+    function finish() {
       if (gone) return; gone = true;
-      sp.classList.add('done'); setThemeColor();
+      sp.classList.add('done'); if (sp2) sp2.classList.add('done');
+      setThemeColor();
       els.cover.classList.add('ready');
       try { sessionStorage.setItem('va-splash', '1'); } catch (e) {}
-      setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); }, 900);
+      setTimeout(function () { [sp, sp2].forEach(function (n) { if (n && n.parentNode) n.parentNode.removeChild(n); }); }, 900);
     }
-    setTimeout(hide, Math.max(0, hold - t));
-    sp.addEventListener('click', hide);
-    document.addEventListener('keydown', hide, { once: true });
+    function showBookCover() {
+      if (gone || phase) return; phase = 1;
+      if (!sp2 || seen) { finish(); return; }
+      sp2.classList.add('on'); sp.classList.add('done');
+      setTimeout(finish, 2200);
+    }
+    if (seen && sp2 && sp2.parentNode) { sp2.parentNode.removeChild(sp2); sp2 = null; }
+    setTimeout(showBookCover, Math.max(0, hold - t));
+    sp.addEventListener('click', finish);
+    if (sp2) sp2.addEventListener('click', finish);
+    document.addEventListener('keydown', finish, { once: true });
   })();
 })();
 </script>
@@ -1991,7 +2026,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 const COVER_ALT = 'Cover of \u0110\u00f4i ch\u00e2n tr\u1ea7n (Barefoot): bare footprints on an old stone stairway climbing into a sea of clouds, a small pagoda on the summit, in ink wash';
 readFileSync(join(PUB, 'cover.webp')); // fail the build if the cover is missing
 const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
-  .replace('__COVER__', () => d.coverSrc).replace('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
+  .replaceAll('__COVER__', () => d.coverSrc).replace('__COVER_ALT__', () => COVER_ALT).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates and washes point into deploy/public.
 writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/', washBase: 'deploy/public/book/barefoot/washes/', coverSrc: 'deploy/public/book/barefoot/cover.webp' }));
