@@ -93,7 +93,9 @@ Dòng một là thời điểm hoặc mùa, kết bằng " —". Hai dòng sau l
 
 ## 8. Tâm linh, vì con người
 
-Trúc Lâm (Trần Nhân Tông, sống giữa đời mà vui với đạo), Đức Thánh Trần, bốn vị Thánh Mẫu (trời, rừng, nước, đất), những người đi thiền chậm. Có Cha dẫn dắt thì có Mẹ nuôi dưỡng. Họ xuất hiện như con người thật trong cảnh, không thuyết giảng. Với người thật trong lịch sử: không bịa lời thoại, không bịa sự kiện; truyền thuyết thì nói "tương truyền".
+**Đạo của Cha là Thiền phái Trúc Lâm** (Trần Nhân Tông, sống giữa đời mà vui với đạo; lên núi để thấy, xuống núi để sống). **Đạo của Mẹ là Đạo Mẫu** (bốn vị Thánh Mẫu: trời, rừng, nước, đất). Cha dẫn đường, Mẹ nuôi dưỡng. Núi Yên Tử mở và khép sách là của Cha; rừng, sông, biển, ruộng ở giữa là của Mẹ. Đức Thánh Trần là vị tướng cùng nhà Trần, giữ sông Bạch Đằng; dân làng chài gọi Ngài là "Cha" như một lời dân gian, nhưng chữ "Cha" chính của sách là Trúc Lâm. Những người đi thiền chậm (áo lam) thuộc về đạo của Cha.
+
+Sợi chỉ đời thường phản chiếu hai đạo: **bố** của anh đã khuất, dẫn đường không lời (đi trước, chếch đèn pin ra sau cho con thấy bậc; buông tay khỏi yên xe; chiếc đèn pin cũ anh mang lên núi). **Mẹ** đứng đầu ngõ không vẫy, cắm nồi cơm lúc năm giờ chiều. Thêm vào thì nhẹ tay, một hai câu, không làm rối mạch truyện. Họ xuất hiện như con người thật trong cảnh, không thuyết giảng. Với người thật trong lịch sử: không bịa lời thoại, không bịa sự kiện; truyền thuyết thì nói "tương truyền".
 
 Chi tiết nhân vật, năm cuộn, bản đồ hình ảnh từng chương, quy tắc đúng sự thật: `references/giong-van-v3.md` và `references/nhan-vat.md`.
 

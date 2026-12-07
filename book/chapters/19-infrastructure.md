@@ -86,6 +86,8 @@ Eight o'clock. The mist has all burned off. The valley is gold and green now, bl
 
 Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. A few words carry: "...I won't be at the meeting this week. You decide. I trust you."
 
+His own father never once said those words. He only let go of the bicycle seat.
+
 My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after the Hmong man. The man hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
 
 ---

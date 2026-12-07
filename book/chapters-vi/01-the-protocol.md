@@ -24,6 +24,8 @@ Ban đêm, Yên Tử không còn là ngọn núi hiền lành trong những tấ
 
 Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên.
 
+Chiếc đèn pin là của bố. Vỏ nhôm tróc sơn, công tắc phải gạt hai lần mới sáng. Hồi bé, lần đầu theo bố đi đêm qua con đê ra đầu làng, bố đi trước, đèn soi xuống chân, không ngoảnh lại, chỉ hơi chếch ánh sáng ra sau cho con thấy chỗ đặt chân. Cả quãng đê, bố không nói câu nào.
+
 ## Tính nết của núi
 
 > *Lưng chừng dốc —*
@@ -102,11 +104,11 @@ Anh không biết ai vừa nói. Chỉ thấy hơi thở dài ra một chút.
 
 ## Rừng tùng
 
-Sương thưa dần. Những gốc tùng già hiện ra, thân vặn xoắn như những sợi dây thừng khổng lồ ai đó đã bện từ bảy trăm năm trước rồi dựng đứng lên giữa núi. Rễ tùng bò ngang qua bậc đá như những bàn tay.
+Sương thưa dần. Những gốc tùng già hiện ra, thân vặn xoắn như những sợi dây thừng khổng lồ ai đó đã bện từ bảy trăm năm trước rồi dựng đứng lên giữa núi. Người ta bảo rừng tùng này có từ thời ông vua đi tu, người lập dòng thiền Trúc Lâm trên đỉnh núi. Rễ tùng bò ngang qua bậc đá như những bàn tay.
 
 Một bàn tay đặt lên thân cây. Vỏ cây lạnh, ẩm, và vững như núi.
 
-Phía trước, một đoàn áo lam đang đi rất chậm. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Không ai nói câu nào. Chiếc khăn đỏ theo sau họ một quãng, rồi vượt lên.
+Phía trước, một đoàn áo lam đang đi rất chậm. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Không ai nói câu nào, không ai ngoảnh lại. Ánh đèn của người đi đầu chếch xuống, hắt ra sau cho người đi sau thấy bậc. Chiếc khăn đỏ theo sau họ một quãng, rồi vượt lên.
 
 ·
 

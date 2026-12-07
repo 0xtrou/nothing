@@ -32,7 +32,9 @@ The chronicles record that the enemy fleet, withdrawing down the river, was lure
 
 No one knows what he thought during those hours of waiting. The chronicles don't say. Only that he didn't fight the water. He understood it: when this river rises, when it falls. And then he let the tide do its part.
 
-People along the rivers and the coast later came to worship him, calling him Đức Thánh Trần, calling him Father. In the fishing village, the Father's temple stands with the Mother's shrine. The Father could read the water. The water itself belongs to the Mother.
+People along the rivers and the coast later came to worship him, calling him Đức Thánh Trần. In the fishing village, his temple stands with the Mother's shrine. He could read the water. The water itself belongs to the Mother.
+
+That battle was fought in the reign of King Trần Nhân Tông. A little over ten years later, the king went up Yên Tử as a monk and founded the Trúc Lâm school of Zen, the path my friend climbed at midnight. One house of Trần: one man holding the river, one opening the way up the mountain.
 
 ## The Man at the Water's Edge
 

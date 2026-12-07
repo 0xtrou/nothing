@@ -40,7 +40,7 @@ Một bà cụ thắp hương ở miếu Mẫu xong, ngồi xuống bậc miếu
 
 Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Ông đi biển một chuyến rồi không về. Giờ con trai bà dạy cháu bà.
 
-"Làng này thờ cả Mẫu cả Cha," bà nói. "Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha là Đức Thánh Trần, người ngày xưa thắng giặc trên sông Bạch Đằng vì hiểu con nước: lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế. Không thắng được biển. Chỉ hiểu được biển thôi."
+"Làng này thờ cả Mẫu cả Cha," bà nói. "Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha ở đây là Đức Thánh Trần, vị tướng nhà Trần, người ngày xưa thắng giặc trên sông Bạch Đằng dưới thời ông vua sau này lên Yên Tử đi tu, vì hiểu con nước: lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế. Không thắng được biển. Chỉ hiểu được biển thôi."
 
 Bà nhìn ra chỗ hai bố con. "Cha dạy mình đứng cho vững. Mẹ dạy mình nổi được. Thiếu bên nào cũng chìm."
 
@@ -60,7 +60,7 @@ Mấy chú ngư dân vừa về bến, đang kéo lưới, một chú hét toán
 
 Nhìn đôi bàn tay người bố, buông dần dưới nước, từng phân một, anh bỗng nhớ ra một buổi chiều rất xa.
 
-Con đường đất sau nhà. Chiếc xe đạp cũ của bố, cái yên cao quá đầu gối. Bàn tay bố giữ ở yên sau, chạy theo, thở hổn hển. "Bố vẫn giữ đây, cứ đạp đi." Đạp mãi, đạp mãi, tới cuối đường mới ngoái lại. Bố đứng tít đằng xa, hai tay chống gối, cười.
+Con đường đất sau nhà. Chiếc xe đạp cũ của bố, cái yên cao quá đầu gối. Bàn tay bố giữ ở yên sau, chạy theo, thở hổn hển. "Bố vẫn giữ đây, cứ đạp đi." Đạp mãi, đạp mãi, tới cuối đường mới ngoái lại. Bố đứng tít đằng xa, hai tay chống gối, cười. Bố không bảo đạp về đâu. Chỉ trỏ tay về phía cuối đường một lần, rồi buông.
 
 Bố đã đi xa lâu rồi. Cả mấy năm nay không nhớ tới buổi chiều ấy. Giờ nó trở về, nguyên vẹn, cùng với mùi cỏ khô, tiếng xích xe kêu lạch cạch, và một thứ gì nghẹn ở cổ không gọi được tên.
 

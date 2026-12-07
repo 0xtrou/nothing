@@ -86,6 +86,8 @@ Tám giờ. Sương đã tan hết. Thung lũng giờ vàng xanh, sáng rực, m
 
 Ông Phong vặn nắp bình cà phê, đứng dậy. "Tôi cũng phải đi xem bờ của tôi," ông nói, nửa đùa. Rồi ông lấy điện thoại ra, gọi cho ai đó, giọng nhỏ hẳn đi. Nghe được mấy chữ: "...tuần này bố không về họp đâu. Con quyết đi. Bố tin."
 
+Bố mình thì chưa nói câu ấy bao giờ. Bố chỉ buông tay khỏi yên xe.
+
 Anh ngồi lại một mình. Một lúc, xắn quần, lội xuống bờ ruộng dưới hiên, theo người đàn ông Mông. Ông đưa cái cuốc, chỉ vào một chỗ bờ thấp. Xúc một cuốc bùn, đắp lên, miết cho phẳng. Méo xẹo. Ông bật cười, miết lại hộ.
 
 ---

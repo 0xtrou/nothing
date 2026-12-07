@@ -70,6 +70,8 @@ Anh ngồi xuống cạnh thân cây đổ, nhìn hàng cây non rất lâu. R�
 
 Ai kê những phiến đá ấy? Không ai biết tên. Cái ba lô vải đang đeo, ai dệt? Bài hát ru mẹ hát hồi bé, ai đặt? Con đường mòn sáng nay, bao nhiêu đôi dép nhựa đã giẫm cho nó thành đường? Cả một đời đi một mình, mà chưa bước bước nào trên chỗ không có người đi trước.
 
+Kể cả cái cách cầm đèn pin đi đêm, chếch ánh sáng ra sau cho người phía sau thấy bậc. Ai dạy? Bố. Mà bố có dạy đâu. Bố chỉ đi trước.
+
 Trong ngực dâng lên một thứ gì nghèn nghẹn. Không hẳn biết ơn, không hẳn buồn. Như muốn cúi đầu chào một đám đông mà không thấy mặt ai.
 
 ·

@@ -40,7 +40,7 @@ An old woman finishes lighting incense at the Mother's shrine, sits down on its 
 
 Thirty-five years ago, she taught her own son to swim on this very beach. Her husband taught her to read the waves: long waves mean calm weather, short crowding ones mean wind is coming. He went out to sea one day and didn't come back. Now her son is teaching her granddaughter.
 
-"This village worships both the Mother and the Father," she says. "The Mother's anniversary in the third month, the Father's in the eighth." The Father is Đức Thánh Trần, who long ago defeated the invaders on the Bạch Đằng river because he understood the tides: when they come in, when they go out. "Seafarers are the same. You can't beat the sea. You can only understand it."
+"This village worships both the Mother and the Father," she says. "The Mother's anniversary in the third month, the Father's in the eighth." The Father here is Đức Thánh Trần, general of the Trần dynasty, who long ago defeated the invaders on the Bạch Đằng river, in the reign of the king who later became a monk on Yên Tử, because he understood the tides: when they come in, when they go out. "Seafarers are the same. You can't beat the sea. You can only understand it."
 
 She looks out at the father and daughter. "The Father teaches you to stand firm. The Mother teaches you to float. Without either one, you sink."
 
@@ -60,7 +60,7 @@ A few fishermen just back to shore, hauling in their net; one of them yells: "We
 
 Watching the father's hands slowly lowering under the water, a centimetre at a time, my friend suddenly remembers an afternoon very far away.
 
-The dirt road behind the house. His father's old bicycle, the seat higher than his knees. His father's hand holding the back of the seat, running alongside, panting. "I've still got you, just keep pedalling." Pedalling and pedalling, and only at the end of the road looking back. His father standing far behind, hands on his knees, laughing.
+The dirt road behind the house. His father's old bicycle, the seat higher than his knees. His father's hand holding the back of the seat, running alongside, panting. "I've still got you, just keep pedalling." Pedalling and pedalling, and only at the end of the road looking back. His father standing far behind, hands on his knees, laughing. His father never said where to ride. He only pointed once toward the end of the road, then let go.
 
 His father has been gone a long time now. For years he hasn't thought of that afternoon. Now it comes back whole, with the smell of dry grass, the rattle of the chain, and something caught in his throat he has no name for.
 

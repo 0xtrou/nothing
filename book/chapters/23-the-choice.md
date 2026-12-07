@@ -47,6 +47,8 @@ His knee gives a crack. He laughs to himself, shoulders the backpack, and steps 
 
 The way down is different from the way up. It's light now, every step clear: the stones hollowed like the inside of a bowl, the tufts of moss, the rays of sun slanting through the bamboo in threads of gold. Birds singing everywhere, bright, chattering. A stream trickles beside the path, going down the mountain with him.
 
+His father's flashlight sits in his jacket pocket, switched off. Last night it lit the way up. Now it's light, and he can see the way down for himself.
+
 For a stretch he walks behind the group in áo lam. They still walk slowly, one breath to each step. At first he's impatient. Then, without knowing when, he finds he too has slowed. Breathe in, lift the foot. Breathe out, set it down. The stream, the birds, his own feet on stone.
 
 Old Mr. Thành walks at the back of the group, one hand on Hà's shoulder. This year he is a little slower than last. He looks round, recognises the red scarf, and nods as if to an old friend.
@@ -111,7 +113,7 @@ From high above, I look down at the mountainside. In the stream of people going 
 
 I don't hold on. I have never held on to anyone.
 
-Tonight, in a cramped kitchen down in the city, there may be two pairs of chopsticks.
+Tonight, in a cramped kitchen down in the city, there may be two pairs of chopsticks, and a stick of incense on his father's altar.
 
 ---
 
