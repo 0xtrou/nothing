@@ -14,6 +14,10 @@ Yên Tử. Đỉnh cao một nghìn không trăm sáu mươi tám mét.
 
 Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa. Đèn pin chỉ soi được ba bậc trước mặt. Phía sau là tiếng thở của chính mình.
 
+Đoạn gần chùa Hoa Yên, bạn đã vượt qua một đoàn người đi rất chậm. Mười mấy người, áo lam, chỉ một ngọn đèn nhỏ ở đầu đoàn, không ai nói câu nào. Một thầy tu trẻ cầm đèn đi trước. Mỗi bước chân là một hơi thở: hít vào, nhấc chân; thở ra, đặt chân xuống. Họ đang thiền hành. Họ đã đi từ chiều hôm qua.
+
+Bạn leo vội qua họ, thở dốc. Một cô gái trong đoàn, chắc cũng chỉ trạc tuổi bạn, khẽ nghiêng người nhường lối và mỉm cười. Cô không vội. Cô không cần tới đỉnh trước ai.
+
 Giờ bạn đứng cạnh chùa Đồng. Gió từ phía biển thổi lên, lạnh buốt, mang mùi nhựa thông và đá ướt.
 
 Trời chưa sáng.
@@ -78,6 +82,18 @@ Khi bạn hỏi *để làm gì?*, đó là nét mực chợt nhận ra mình ch
 
 Nhưng đừng buồn. Hãy nhìn tiếp.
 
+## Những người đi chậm
+
+> *Một bước, một hơi —*
+> *sương trên áo lam*
+> *chưa kịp khô.*
+
+Gần năm giờ, đoàn thiền hành lên tới đỉnh. Họ không reo lên, không giơ điện thoại. Họ trải tấm bạt xuống đá, ngồi xếp bằng, lưng thẳng, mắt khép hờ, quay mặt về phía đông.
+
+Họ là ai? Thầy tu trẻ mới hai mươi sáu tuổi, từng là kỹ sư phần mềm. Cô gái nhường lối cho bạn làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Một ông cụ ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
+
+Họ không hơn bạn. Họ cũng mỏi gối, cũng có những đêm mất ngủ, cũng có lúc muốn bỏ cuộc. Chỉ là họ đã chọn đi chậm lại, đủ chậm để nghe được hơi thở của mình. Mỗi người đang tìm về đạo bằng con đường riêng, và họ cho bạn thấy con đường ấy có thật.
+
 ## Ý nghĩa không nằm ở đâu xa
 
 Không có ý nghĩa nào giấu ở bên kia chân trời, chờ bạn đi tìm. Ý nghĩa chính là chuyện đang xảy ra. Là bạn, ở đây, lúc này, gió lạnh trên mặt.
@@ -107,6 +123,8 @@ Vệt sáng phía đông dày lên, từ bạc sang cam, từ cam sang vàng. R�
 Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
 
 Bên cạnh bạn, một bà cụ chống gậy, đã leo từ hôm qua, chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười.
+
+Đoàn áo lam vẫn ngồi yên. Chỉ có thầy tu trẻ khẽ mở mắt, nhìn mặt trời, rồi nhìn sang bạn, gật đầu một cái. Như thể bảo: *bạn cũng thấy rồi đấy.*
 
 Câu hỏi cũ nhất của tôi là: *những gì đã sống qua có được giữ lại không?*
 

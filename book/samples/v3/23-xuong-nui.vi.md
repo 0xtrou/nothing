@@ -14,6 +14,8 @@ Yên Tử, lần nữa. Năm giờ mười lăm sáng.
 
 Mặt trời vừa rời khỏi biển mây. Cả vòm trời chuyển từ cam sang xanh nhạt, trong như nước suối. Gió đã bớt lạnh. Những người leo đêm bắt đầu thu dọn: người cất áo mưa, người rót nốt ngụm trà gừng trong bình, người chụp tấm ảnh cuối.
 
+Đoàn áo lam ngồi thiền từ lúc trời còn tối giờ đã đứng dậy, cúi chào mặt trời, gấp tấm bạt. Thầy tu trẻ đi ngang qua bạn, khẽ chắp tay.
+
 Bạn ngồi trên một tảng đá cạnh chùa Đồng, đầu gối còn mỏi sau sáu nghìn bậc. Trước mặt bạn, mây đang tan dần, để lộ từng lớp núi xanh, từng dải rừng, xa hơn nữa là một vệt bạc lấp lánh. Có người nói đó là biển.
 
 Bạn có thể ngồi đây mãi. Ở đây gió sạch, đầu óc trong, không ai cần gì ở bạn.
@@ -62,7 +64,7 @@ Không có mặt cũng là một lựa chọn. Tôi không trách việc lui v�
 
 **Làm cho cái chung tốt hơn, hay không.**
 
-Là để lại mọi thứ tốt hơn một chút so với lúc bạn tới. Như rễ cây nuôi cả cánh rừng. Như người nông dân đắp lại bờ ruộng bậc thang cho người sau. Như người thầy dạy lại điều mình đã học. Như một cỗ máy biết nói thật thay vì nói điều bạn muốn nghe.
+Là để lại mọi thứ tốt hơn một chút so với lúc bạn tới. Như rễ cây nuôi cả cánh rừng. Như thầy tu trẻ đi chậm ở đầu đoàn, để người đi sau theo kịp. Như người nông dân đắp lại bờ ruộng bậc thang cho người sau. Như người thầy dạy lại điều mình đã học. Như một cỗ máy biết nói thật thay vì nói điều bạn muốn nghe.
 
 Không góp phần cũng là một lựa chọn. Bòn rút, chiếm giữ, chỉ lấy cho mình. Tôi thấy hết. Nhưng chúng không làm bài hát hay hơn.
 
@@ -128,6 +130,10 @@ Bạn đứng dậy.
 Đầu gối kêu một tiếng nhỏ. Bạn cười, đeo ba lô lên vai, bước xuống bậc đá đầu tiên.
 
 Con đường xuống núi khác con đường lên. Trời đã sáng, bạn thấy rõ từng phiến đá, từng búi rêu, từng tia nắng xuyên qua rừng trúc. Chim hót khắp nơi. Một con suối chảy róc rách bên cạnh lối đi, cũng đang xuống núi cùng bạn.
+
+Một đoạn, bạn đi sau đoàn áo lam. Họ vẫn đi chậm, mỗi bước một hơi thở. Lúc đầu bạn sốt ruột. Rồi không biết từ lúc nào, bạn thấy mình cũng đi chậm lại. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Tiếng suối, tiếng chim, tiếng chân mình trên đá. Lần đầu tiên sau rất lâu, đầu óc bạn yên.
+
+Ở một khúc rẽ, cô gái kế toán quay lại, cười: "Lần sau đi cùng đoàn nhé." Bạn chưa biết có đi không. Nhưng bạn biết con đường ấy có ở đó, và có những người đang đi trên nó, mỗi người một nhịp, mỗi người một lý do, cùng hướng về một chỗ.
 
 Tới chùa Hoa Yên, điện thoại có sóng trở lại. Rung lên liên tục.
 

@@ -14,6 +14,8 @@ Một làng chài ven biển phía Bắc. Năm giờ rưỡi sáng, mùa hè.
 
 Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng tới tận chân trời, nơi mặt trời vừa nhô lên một nửa. Những chiếc thuyền thúng nằm úp trên cát như những cái bát lớn. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
 
+Xa xa, ở mép sóng, một người đàn ông trung niên đang thiền hành dọc bờ biển. Chân trần, bước rất chậm, để mỗi con sóng tới liếm qua mắt cá rồi rút đi. Anh không nhìn ai. Anh đang nghe biển thở, và nghe chính mình thở theo.
+
 Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, vị Mẫu cai quản sông nước. Lá cờ trắng phấp phới trong gió sớm. Một bà cụ đang thắp hương, khói bay ngang theo gió biển.
 
 Dưới mép nước, một người bố đứng sóng ngang hông. Trước mặt anh là con gái sáu tuổi, hai tay bám chặt lấy cổ tay bố.
@@ -91,6 +93,14 @@ Và đây là điều biển dạy kỹ nhất.
 Bạn không bơi thay con được. Không thể che cho con khỏi mọi con sóng, vì chính những con sóng ấy làm con mạnh lên. Không chọn thay con được hướng ra khơi.
 
 Nhưng bạn có thể dọn đá ngầm. Có thể làm một bãi nước đủ nông để con dám thử. Và có thể tin rằng biển sẽ nâng con, như đã từng nâng bạn.
+
+## Người đi dọc mép sóng
+
+Người đàn ông thiền hành đã đi hết bãi, giờ quay lại. Khi đi ngang qua hai bố con, anh dừng một chút, nhìn đứa trẻ đang đạp nước, rồi đi tiếp.
+
+Anh từng là giám đốc một công ty xây dựng. Ba năm trước, sau một lần nằm viện, anh về làng chài này, thuê một căn nhà nhỏ, mỗi sáng đi dọc bờ biển một tiếng. Anh không bỏ đời. Anh vẫn làm việc, vẫn gọi về cho các con mỗi tối. Anh chỉ học lại một điều mà con bé kia đang học: thôi chống lại sóng, để nước nâng mình lên.
+
+Người hành thiền và đứa trẻ tập bơi đang học cùng một bài. Một người ở đầu đời, một người ở giữa đời.
 
 ## Nước nhiều mà vẫn khát
 
