@@ -28,10 +28,14 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
 ## 2. Từ gợi tả, giọng hùng vĩ
 
 - **Dùng nhiều từ láy, từ gợi hình, gợi âm**: chênh vênh, thăm thẳm, heo hút, chập chùng, lãng đãng, mịt mùng, lặng lẽ, rì rào, lạnh buốt, sừng sững, chơi vơi, lô xô, vời vợi, hun hút, ầm ào. Mỗi đoạn tả cảnh nên có một hai từ như vậy, đặt đúng chỗ, không chất chồng.
-- **Hùng vĩ theo tinh thần "Tây Tiến"**: dốc dựng như vách, mây ngang tầm mắt, núi tiếp núi tới tận cùng trời; con người nhỏ, mỏi, nhưng không nhỏ bé. Hùng và mềm đi liền nhau: một câu dữ dội, rồi một câu rất dịu (một ngọn đèn, một chén trà, một tiếng chim).
+- **Giọng chính học từ "Người lái đò sông Đà" (Nguyễn Tuân) và "Chiếc thuyền ngoài xa" (Nguyễn Minh Châu).**
+  - *Nguyễn Tuân*: thiên nhiên là một nhân vật có tính nết, lúc hung bạo lúc trữ tình (gió "lành như con mèo cuộn ở bậc cửa", lên lưng chừng thì "hóa dữ"). Lớp từ giàu, so sánh bất ngờ mà vẫn gần gũi, đời thường (đá trơn "đen bóng như lưng trâu vừa tắm", rễ cây "như những con trăn già nằm ngủ ngang lối"). Câu dài cuồn cuộn xen câu ngắn gọn. Con người hiện ra qua tay nghề, sự thuộc lòng thiên nhiên: bà cụ thuộc ngọn núi như người chèo đò thuộc từng con nước.
+  - *Nguyễn Minh Châu*: kể chậm, lặng, ngôi thứ ba sát bên bạn. Một cảnh nhìn từ xa đẹp như tranh; lại gần mới thấy sự thật của con người bên trong ("Đẹp con nhỉ. Nhưng mỗi đốm là một người đang thở dốc đấy."). Lời thoại mộc, của người thường. Kết bằng một hình ảnh đọng lại, khiến người đọc nhìn cảnh ấy khác đi.
+  - Hùng và mềm đi liền nhau: một câu dữ dội, rồi một câu rất dịu (một ngọn đèn, một chén trà, một tiếng chim).
 - **Nhịp câu theo địa hình**: đoạn dốc thì câu ngắn, chữ gắt, nhiều thanh trắc; đoạn nghỉ, đoạn sương thì câu dài, mềm, nhiều thanh bằng.
 - Đo khoảng cách bằng cơ thể và thiên nhiên: ba bậc đá, một tầm đèn, một tiếng gà, nghìn mét dốc.
-- Học tinh thần, không chép thơ. Không trích nguyên câu "Tây Tiến" hay thơ người khác vào sách trừ khi đã bàn và ghi nguồn.
+- Học tinh thần, không chép văn. Không trích nguyên câu của Nguyễn Tuân, Nguyễn Minh Châu hay thơ người khác vào sách trừ khi đã bàn và ghi nguồn.
+- **Không u ám, không ma mị.** Tránh địa danh, truyền thuyết nghe như truyện kinh dị (ví dụ suối Giải Oan); tránh từ chuyên môn khó hiểu như "chiếu nghỉ" (nói "chỗ nghỉ chân").
 
 ## 3. Tránh sa đà vào kỹ thuật
 

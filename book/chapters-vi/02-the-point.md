@@ -134,7 +134,7 @@ Vệt sáng phía đông dày lên, từ bạc sang cam. Rồi mặt trời nhô
 
 Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
 
-Bên cạnh bạn, bà cụ ở chiếu nghỉ lúc gần một giờ đã lên tới, chống gậy, khăn len còn quấn kín cổ. Bà chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
+Bên cạnh bạn, bà cụ ở chỗ nghỉ chân lúc gần một giờ đã lên tới, chống gậy, khăn len còn quấn kín cổ. Bà chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
 
 Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Những người lên núi tìm Cha, tìm thầy, tìm đường. Nhưng thứ ôm lấy họ suốt đêm qua, thứ đang sưởi ấm họ lúc này, là Mẹ.
 
