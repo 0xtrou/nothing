@@ -18,7 +18,7 @@ The night boats are coming in. Engines putter in the distance, then cut out. Peo
 
 Tonight these boats will go out again. Tomorrow morning, most of them will come back.
 
-At three, in the guesthouse, you opened the laptop. The first time since you came down the mountain. The screen lit up the dark room, and the notifications poured in: hundreds of red dots. Reminders to reply, to fix a bug, not to miss something that ends today. Each red dot was a thin rope, pulling you in some direction.
+At three, in the guesthouse, you opened the laptop. The first time since you came down the mountain. The screen lit up the dark room, and the notifications poured in: hundreds of red dots. Reminders to reply, to check something, not to miss something that ends today. Each red dot was a thin rope, pulling you in some direction.
 
 You closed the lid. Then you came down to the landing.
 
@@ -26,7 +26,7 @@ You closed the lid. Then you came down to the landing.
 
 I am Nothingness. I am the water between the hull and the shore, where there has never been a rope.
 
-This is the last morning of your season by the sea. I want to talk to you about freedom.
+This is the last morning of your season by the sea.
 
 ## Whose hand holds the rope
 
@@ -36,7 +36,7 @@ This is the last morning of your season by the sea. I want to talk to you about 
 
 Look at the boats. They don't come back here because they are tied. They come back because the people in them choose to.
 
-The red dots on your screen are the same. They can pull you only because you have let them matter. Usually without knowing you chose.
+The red dots on your screen are the same. They can pull you only because you have let them matter, usually without knowing you did.
 
 This is the first point of freedom, underneath every other choice. Whenever something comes to you, an invitation, a threat, a promise, you can stop and ask: *does this matter to me?*
 
@@ -48,27 +48,25 @@ Saying *this matters* is a choice. Not a reflex.
 
 ## Water piled up runs back down
 
-Look at the stone breakwater at the edge of the village. Waves pile against it, rise, spill over, slide back. You can heap water up for a moment, by hand, by force. But water always finds its level.
+Look at the stone breakwater at the edge of the village. Waves pile against it, rise, spill over, slide back. You can push water up for a moment, by hand, by force. But water always finds its level.
 
-Whatever is forced works the same way. Someone who manipulates throws all their strength at one outcome. They think they are steering. But what comes back to them is not the outcome they wanted. It is balance. The harder they push, the harder the water pushes back.
+Whatever is forced works the same way. The harder they push, the harder the water pushes back.
 
 I am not saying this to excuse the one who manipulates. Nor to blame the one who was deceived. Wrong is still wrong, and balance will answer it. I only want you to remember that they never truly held you. Their power always stopped where you decided what mattered.
 
 ## Stay, or go
 
 > *Waning moon —*
-> *one stays to mend nets,*
-> *one takes the road.*
+> *an old man mends a net on the sand,*
+> *a boat goes out.*
 
 Once you see something clearly, you face the second question: *stay, or go?*
 
 Staying is fine, if it still matters to you. The old fisherman mending nets on the sand over there stays in this village knowing it is poor, knowing the sea is rough, knowing the storm season. He stays with his eyes open. No one is holding him.
 
-Going is fine too. The man who walks along the waterline in meditation left the company he once built. He didn't slam the door. He didn't carry resentment with him. He simply saw it no longer mattered to his path, and he went.
+Going is fine too. The man who walks along the waterline in meditation left the company he once built. He didn't slam the door. He went, and still says the old names in an ordinary voice.
 
-Leaving with love is not *I forgive you*. That still stands one step above the other person. It is *I look past what you did, and see the person underneath.*
-
-Stay or go, you don't lose. Either you stay with what matters, or you leave what no longer does. The love remains either way.
+Stay or go, you don't lose. Either you stay with what matters, or you leave what no longer does.
 
 ## A door not hidden
 
@@ -98,11 +96,11 @@ The Father keeps the river mouth safe. The Mother is the water that carries the 
 > *the keel marks in the sand*
 > *slowly washed away.*
 
-Six o'clock. The sun is well above the sea, gold light all the way to the horizon.
+Six o'clock. The sun is just clear of the sea, a long line of light out to the horizon.
 
 You shoulder your pack. The laptop is in there, off. This afternoon, somewhere with a table, you'll open it again. You'll answer what matters. The rest you'll leave where it is, getting on fine without you.
 
-At the landing, a small boat is pulling up its anchor. The skipper yanks the starter cord and the engine barks to life. Nobody unties a rope, because there is no rope to untie. The boat swings its bow around, cuts a white line through the water, and heads straight out toward the bright sea.
+At the landing, a small boat is pulling up its anchor. The skipper yanks the starter cord and the engine barks to life. Nobody has to untie a rope holding the boat to the shore. The boat swings its bow around, cuts a white line through the water, and heads straight out toward the bright sea.
 
 You turn your back to the sea and walk toward the road that leads up into the mountains.
 
@@ -117,4 +115,4 @@ The door was never locked. You only need to know that, and then choose your own 
 > I can stay, with my eyes open.
 > I can go, with love.
 > The door was never locked.
-> I never lose, because the love remains.
+> Stay or go, I do not lose.
