@@ -78,9 +78,9 @@ Những thửa ruộng bậc thang cũng thế. Người ta đắp bờ, mở m�
 
 ## Khi có con lạc nhịp
 
-> *Một con chệch hướng —*
-> *đàn mở ra*
-> *rồi khép lại quanh nó.*
+> *Chạng vạng —*
+> *một con chệch hướng*
+> *đàn mở ra, khép lại.*
 
 Có lúc, một con chim bay chệch. Nó chậm một nhịp, va cánh vào con bên cạnh, rơi ra khỏi đàn.
 

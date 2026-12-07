@@ -42,7 +42,7 @@ Sit here a while longer, and you will see that each of these is only half true.
 
 ## Gaps in the Sky
 
-> *Wind in the treetops —*
+> *Morning wind —*
 > *a coin of sun on the moss*
 > *moves one step over.*
 
@@ -72,7 +72,7 @@ The plants that heal people are the ones that live on the sun left over. If the 
 
 ## Deep Roots, Firm Base
 
-> *Thousand-year trunk —*
+> *Seven hundred years —*
 > *roots holding the rock*
 > *where no one sees.*
 

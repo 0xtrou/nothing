@@ -46,7 +46,7 @@ Người ta hay nghĩ trọn vẹn là không sứt mẻ gì. Không phải. Tr�
 
 ## Những phần trong bạn
 
-> *Khe đá sau mưa —*
+> *Trước rạng đông —*
 > *nước tìm từng kẽ nứt*
 > *mà chảy ra.*
 

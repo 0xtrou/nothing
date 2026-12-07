@@ -22,7 +22,7 @@ In the middle of the house is the hearth. A square bed of packed earth set into 
 
 The grandmother sits closest to the fire, a cloth wound around her head, indigo jacket stitched with red at the collar, stirring the embers with a bamboo stick. Her son is splitting firewood in the corner. His wife is setting out the tray for dinner. Two children squat beside their grandmother: the older girl sewing a half-finished piece of embroidery, the little one hugging a cat.
 
-Across the fire sits Mr. Phong. He has come up for a few days to see how people here grow cardamom under the forest without cutting it down. You ran into him yesterday on the trail, in a rain cape, mud to the knees, laughing as loudly as he did on the summit of Yên Tử. Now he sits cross-legged on the floor, holding his big hands out to the flames.
+Across the fire sits Mr. Phong. He is the one who talked you into coming up to the northwest. For the past few days he went off on his own to see how people here grow cardamom under the forest without cutting it down. You only caught up with him yesterday on the trail, in a rain cape, mud to the knees, laughing as loudly as he did on the summit of Yên Tử. Now he sits cross-legged on the floor, holding his big hands out to the flames.
 
 ·
 

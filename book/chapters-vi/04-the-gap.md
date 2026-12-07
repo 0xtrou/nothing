@@ -4,7 +4,7 @@
 
 ---
 
-> *Sáng cuối xuân —*
+> *Tám giờ sáng —*
 > *sương leo lên núi*
 > *người đi xuống sương.*
 

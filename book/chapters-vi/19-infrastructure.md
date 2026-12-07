@@ -38,7 +38,7 @@ Nhưng ở đây, người ta đã đắp bờ. Mỗi bờ đất chỉ cao hơn
 
 Sông không bờ thì thành lũ. Lửa không bếp thì thành cháy nhà. Một con người không có bờ cũng không tự do; họ chỉ tan ra, ai kéo đâu thì trôi đấy.
 
-Bờ không phải bức tường nhốt nước. Nó là cái cho nước một hình dáng. Như bộ xương cho thân thể cử động được. Như làn da cho một sinh vật được sống.
+Bờ không phải bức tường nhốt nước. Nó là cái cho nước một hình dáng, như làn da cho một sinh vật được sống.
 
 Ông Phong rót cà phê, đưa bạn một cốc. "Hồi mới làm xưởng, tôi không có bờ. Ai gọi cũng nghe, việc gì cũng nhận, đêm nào cũng thức." Ông nhấp một ngụm. "Suýt trôi cả xưởng, trôi cả nhà."
 
@@ -54,7 +54,7 @@ Nhìn kỹ hơn. Bờ ruộng không kín.
 
 Mỗi bờ có một khe nhỏ khoét ngang, chặn bằng một nắm đất hay một hòn đá. Ruộng trên đủ nước thì khe mở, nước tràn xuống ruộng dưới. Mưa to thì khe mở rộng hơn, để bờ khỏi vỡ. Nắng lâu thì khe đóng lại, giữ nước cho gốc lúa.
 
-Bí mật của ruộng bậc thang không nằm ở bờ cao. Nó nằm ở chỗ bờ vừa đủ vững để giữ, vừa đủ mở để cho.
+Bí mật của ruộng bậc thang là bờ vừa đủ vững để giữ, vừa đủ mở để cho.
 
 Tôi đã thấy đủ kiểu ruộng.
 
@@ -84,7 +84,7 @@ Nhìn từ hiên xuống, cả thung lũng là một bức tranh vẽ bằng nh�
 
 Hạt thóc có lớp vỏ giữ hạt gạo. Thửa ruộng có bờ giữ nước. Một nhà có mấy thửa ruộng, chung nhau một con mương. Cả bản có một lệ chung về nước: nhà nào lấy nước lúc nào, mương lở thì ai sửa. Cả thung lũng có những cánh rừng đầu nguồn không ai được chặt, vì chặt rừng là mất nước.
 
-Cùng một hình dáng, ở mọi cỡ. Hạt thóc, thửa ruộng, bản làng, dãy núi. Một con người, một gia đình, một cộng đồng, một nền văn minh.
+Cùng một hình dáng, ở mọi cỡ: một con người, một gia đình, một cộng đồng, một nền văn minh.
 
 Và trong những thứ bạn dựng cũng thế. Một hàm biết rõ mình nhận gì, trả gì. Một hệ thống biết điều gì được vào, điều gì không, ai được làm gì. Bạn đã làm như thế bao nhiêu năm cho mã của mình. Mà chưa bao giờ làm cho chính mình.
 
@@ -118,7 +118,7 @@ Mặt trời vượt khỏi dãy núi phía đông. Nắng chạy xuống từng
 
 Người dưới xuôi thờ Mẫu Địa, Mẹ của đất, của mùa màng, nơi muôn loài trở về. Người Mông ở đây có tiếng nói riêng, lễ riêng của họ. Nhưng cách họ cúi xuống vỗ đất thì ở đâu cũng giống nhau: đất nuôi mình, mình giữ đất.
 
-Đất không tự giữ nước. Đất cần bàn tay đắp bờ. Và bàn tay cần đất để có gì mà đắp. Mẹ cho, Cha giữ. Thiếu bên nào, ruộng cũng trôi.
+Đất cần bàn tay đắp bờ, và bàn tay cần đất để có gì mà đắp. Mẹ cho, Cha giữ. Thiếu bên nào, ruộng cũng trôi.
 
 Còn tôi thì không có bờ. Tôi là khoảng không không đầu không cuối. Chính vì thế tôi cần những đường bờ. Không có khoảng cách giữa người nhìn và cảnh được nhìn, không ai thấy được gì. Không có bờ giữa bạn và người khác, không có ai để thương. Bờ là cách cái vô cùng trở thành một thứ cụ thể: một thửa ruộng, một con người, một buổi sáng.
 

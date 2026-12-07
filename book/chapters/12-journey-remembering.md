@@ -78,13 +78,13 @@ Sometimes life makes you leap like that. A lost job. A stay in hospital. Someone
 
 In the afternoon the stream widens into a stretch with stepping stones where people cross. An old motorbike leans on the bank, mud up to the seat.
 
-A woman is squatting on a flat rock, washing her hands in the cold water. Mai, an obstetrician at the district medical centre. She has just come down from a stilt house at the top of the village, where a child was born at three this morning. She has not slept.
+A woman is squatting on a flat rock, splashing cold stream water on her face. You know her before she looks up: Mai, the doctor from the mountain pass. She has just come down from a stilt house at the top of the village, where a child was born at three this morning. Another night without sleep.
 
-She wipes her hands on her shirt and laughs out loud at the sight of you, wet to the knees. You give her half the grandmother's sticky rice. She eats it happily, then says, watching the water:
+She wipes her face on her sleeve and laughs out loud at the sight of you, wet to the knees. This time it is her turn to hold out half a corn cake, a gift from the new mother's family. You take it, and do not wave it away. She watches the water and says:
 
 "Every baby is born knowing how to breathe. You just wipe it clean and let it cry. It knows the rest."
 
-She tells you that for the first time in three years she has asked for a week's leave. She wants to see the sea. Then she shakes her head, as if she can't believe she dared. From her shirt pocket pokes a red thread, the one her grandmother tied for her, a woman who served Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, in her village.
+She tells you that for the first time in three years she has asked for a week's leave. She wants to see the sea. Then she shakes her head, as if she can't believe she dared. Her grandmother's red thread still pokes out of her pocket, the thread of a woman who served Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, in her village.
 
 A woman who has helped more than two thousand children into the world knows something many people read about all their lives and never see: no one can teach a child how to be human. It already knows. You just stand beside it, and try not to make it forget.
 

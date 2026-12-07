@@ -78,13 +78,13 @@ Có những lúc đời bắt bạn nhảy như thế. Một lần mất việc.
 
 Chiều, suối ra tới một khúc rộng, có lối đá cho người qua. Một chiếc xe máy cũ dựng bên bờ, bùn bám tới yên.
 
-Một người phụ nữ ngồi xổm trên phiến đá, rửa tay dưới dòng nước lạnh. Chị Mai, bác sĩ sản ở trung tâm y tế huyện. Chị vừa từ một căn nhà sàn trên đầu bản xuống, nơi một đứa trẻ chào đời lúc ba giờ sáng. Chị chưa ngủ.
+Một người phụ nữ ngồi xổm trên phiến đá, vốc nước suối lạnh lên mặt. Bạn nhận ra chị trước khi chị ngẩng lên: chị Mai, người bác sĩ hôm trên đèo. Chị vừa từ một căn nhà sàn trên đầu bản xuống, nơi một đứa trẻ chào đời lúc ba giờ sáng. Lại một đêm chị chưa ngủ.
 
-Chị lau tay vào vạt áo, cười to khi thấy bạn ướt tới đầu gối. Bạn chia cho chị nửa nắm xôi của bà cụ. Chị ăn ngon lành, rồi nói, mắt nhìn dòng nước:
+Chị lau mặt vào tay áo, cười to khi thấy bạn ướt tới đầu gối. Lần này đến lượt chị chìa ra nửa cái bánh ngô, nhà sản phụ gói cho. Bạn cầm lấy, không xua tay. Chị nhìn dòng nước, nói:
 
 "Đứa nào sinh ra cũng biết thở. Mình chỉ lau cho nó sạch, rồi để nó khóc. Phần còn lại nó tự biết."
 
-Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Chị muốn ra biển. Rồi chị lắc đầu, như chưa tin mình dám. Trong túi áo chị, một sợi chỉ đỏ thò ra, sợi chỉ bà ngoại buộc cho, người từng hầu Mẫu Thượng Ngàn ở bản.
+Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Chị muốn ra biển. Rồi chị lắc đầu, như chưa tin mình dám. Sợi chỉ đỏ của bà ngoại vẫn thò ra ở túi áo, sợi chỉ của người từng hầu Mẫu Thượng Ngàn ở bản.
 
 Người đỡ hơn hai nghìn đứa trẻ chào đời biết rõ một điều mà nhiều người đọc cả đời không thấy: không ai dạy được đứa trẻ cách làm người. Nó vốn đã biết. Mình chỉ đứng bên, đừng làm nó quên.
 

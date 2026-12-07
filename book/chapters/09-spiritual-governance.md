@@ -78,9 +78,9 @@ The terraces work the same way. People build the banks and open a small notch in
 
 ## When One Falls Out of Step
 
-> *One bird veers off —*
-> *the flock opens*
-> *and closes around it.*
+> *Dusk —*
+> *one bird veers off*
+> *the flock opens, closes.*
 
 Sometimes a bird veers. It falls a beat behind, clips a neighbour's wing, drops out of the flock.
 

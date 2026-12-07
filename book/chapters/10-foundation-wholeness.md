@@ -46,7 +46,7 @@ People tend to think that being whole means being unbroken. It doesn't. Being wh
 
 ## The Parts of You
 
-> *Cliff after rain —*
+> *Before dawn —*
 > *water finds each crack*
 > *and runs out through it.*
 

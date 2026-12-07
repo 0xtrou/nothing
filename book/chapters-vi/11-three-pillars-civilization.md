@@ -22,7 +22,7 @@ Giữa nhà là bếp lửa. Một khuôn đất nện vuông vức giữa sàn 
 
 Bà cụ ngồi sát bếp nhất, khăn quấn đầu, áo chàm thêu chỉ đỏ ở cổ, tay cời than bằng một que tre. Người con trai ngồi chẻ củi ở góc. Con dâu bày mâm. Hai đứa trẻ ngồi xổm cạnh bà, đứa lớn đang khâu dở một mảnh vải thêu, đứa bé ôm con mèo.
 
-Bên kia bếp là ông Phong. Ông lên đây mấy hôm để xem người ta trồng thảo quả dưới tán rừng mà không phải chặt cây. Chiều qua bạn gặp lại ông trên đường mòn, đội áo mưa, ống quần dính bùn, cười to như hôm trên đỉnh Yên Tử. Giờ ông ngồi xếp bằng trên sàn, hơ đôi tay to bè trên lửa.
+Bên kia bếp là ông Phong. Ông là người rủ bạn lên Tây Bắc. Mấy hôm nay ông tách ra, đi xem người ta trồng thảo quả dưới tán rừng mà không phải chặt cây. Chiều qua bạn mới gặp lại ông trên đường mòn, đội áo mưa, ống quần dính bùn, cười to như hôm trên đỉnh Yên Tử. Giờ ông ngồi xếp bằng trên sàn, hơ đôi tay to bè trên lửa.
 
 ·
 

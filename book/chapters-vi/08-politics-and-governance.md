@@ -42,7 +42,7 @@ Ngồi đây một lúc nữa, bạn sẽ thấy cả bốn điều ấy chỉ �
 
 ## Những khe trời
 
-> *Gió qua ngọn cây —*
+> *Gió buổi sáng —*
 > *đốm nắng trên rêu*
 > *dịch đi một bước.*
 
@@ -72,7 +72,7 @@ Bạn nhìn theo. Những cây chữa được bệnh cho người lại là nh�
 
 ## Sâu rễ bền gốc
 
-> *Gốc cây nghìn năm —*
+> *Bảy trăm năm —*
 > *rễ ôm lấy đá*
 > *không ai nhìn thấy.*
 

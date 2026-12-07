@@ -4,7 +4,7 @@
 
 ---
 
-> *Late spring morning —*
+> *Eight in the morning —*
 > *the fog climbs the mountain,*
 > *we walk down into it.*
 
