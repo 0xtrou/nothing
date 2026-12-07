@@ -6,7 +6,7 @@
 
 > *Sea at daybreak —*
 > *a child's footprints*
-> *washed out by a wave, printed again.*
+> *washed out, printed again.*
 
 ---
 

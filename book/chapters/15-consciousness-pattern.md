@@ -18,7 +18,7 @@ It has been a few days since the night you went out with the boats, and those li
 
 You barely slept. Your head is strangely clear. The laptop is still at the bottom of your pack, back at the guesthouse. It has not been opened in weeks.
 
-A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He came to the village yesterday afternoon because Mr. Phong asked him to. His worn Pali sutta book lies closed by his foot. Every morning he sits like this: watching the breath, watching sensation, watching the mind. He once told you, half joking, that it is how he reads his own logs.
+A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He came to the village yesterday afternoon because Mr. Phong asked him to. His worn Pali sutta book lies closed by his foot. Every morning he sits like this: watching the breath, watching sensation, watching the mind. He once told you, half joking, that it is how he reads his own notebook.
 
 You sit down and say nothing. In front of you both, the waves keep coming.
 
@@ -36,7 +36,7 @@ This morning I want to tell you about one wave.
 
 The wave you just watched, while it was high, was something entirely its own. Its own height, its own direction, a crest of foam unlike any other. If it could speak, it would say: *I*.
 
-That is not a mistake. The sea has to become a wave to learn what being a wave is like: to rise, to have a shape, to run toward one shore, to be afraid just before it breaks. The boundless has to borrow a small form to find out what small feels like.
+That is not a mistake. The sea has to become a wave to learn what being a wave is like: to rise, to have a shape, to run toward one shore, to be afraid just before it breaks. The sea has to borrow a small shape to find out what small feels like.
 
 You are a wave like that. A name, an age, a pair of hiking boots worn at the heel, a habit of doing everything yourself. Nights in front of a screen until two, sure that if you don't do it, nobody will.
 
@@ -66,7 +66,7 @@ Close to five, Quang opens his eyes. He looks at the sea for a long time before 
 
 He is quiet for a moment. "I read about it ages ago. Understanding it with your head is easy. Seeing it with your whole body, that was this morning."
 
-Quang believes nothing he hasn't checked for himself. It took him many mornings on cold rock to see this. You are not your thoughts. You are the place where thoughts appear. You are not the anger, the worry, or the name people call you. You are the sea those waves move through.
+Quang believes nothing he hasn't checked for himself. It took him many mornings on cold rock to see this.
 
 He picks up the book, brushes off the sand, doesn't open it. "My team builds machines that can imitate human thought," he says. "I don't know if a machine can see the sea. But the people using it can. As long as the machine doesn't stir the waves higher."
 
@@ -92,15 +92,15 @@ On the way back you pass the little shrine to Mẫu Thoải, the Mother of the W
 
 She looks up at the two of you, then out at the sea, and says it the way you'd mention the weather: "Every wave goes back to Mother in the end."
 
-Nobody in this village studied philosophy. They have known this for a long time anyway. Every child who goes out to sea is a wave. The Mother doesn't hold them back. She is only the water, underneath, holding them up, and waiting.
+Every child who goes out to sea is a wave. The Mother doesn't hold them back. She is only the water, underneath, holding them up, and waiting.
 
 ·
 
 > *Sunrise —*
-> *a thousand golden waves,*
+> *a thousand silver waves,*
 > *one sea.*
 
-Five fifteen. The sun lifts off the horizon, red and round, without a sound.
+Five fifteen. The sun lifts off the horizon, a thin pink line, without a sound.
 
 Light runs across the water, and suddenly every wave is the same colour. You can't pick one out to watch anymore. There is only one great surface, breathing.
 

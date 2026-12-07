@@ -64,7 +64,7 @@ Ai rồi cũng gặp đủ năm thứ ánh sáng ấy. Việc của bạn chỉ 
 
 Thuyền bên cạnh sáng đến mấy cũng không làm đầy khoang cá của thuyền mình. Mỗi thuyền thả lưới của mình, kéo lưới của mình.
 
-Kết nối không phải để lấp chỗ trống trong bạn. Không ai lấp được. Không một người thương nào, không một lời khen nào cho bạn được cái trọn vẹn mà bạn chưa nhớ ra.
+Có người bên cạnh không làm bạn đầy lên. Người thương nhất, lời khen hay nhất, cũng không cho bạn được cái đủ đầy mà bạn chưa tự thấy.
 
 Kết nối là để nhận ra. Bạn thấy mình rõ hơn trong ánh đèn của người khác. Và kết nối là để giúp. Năm ngoái, kể anh, có một thuyền chết máy giữa đêm, gió lên. Nó chớp đèn ba lần. Bốn thuyền quanh đó bỏ lưới, kéo về phía nó. Không ai bảo. Chỉ là thấy đèn, thì biết.
 
@@ -74,7 +74,7 @@ Kết nối là để nhận ra. Bạn thấy mình rõ hơn trong ánh đèn c�
 > *màn hình trong túi*
 > *tối như mặt biển.*
 
-Bạn chợt nghĩ tới cái điện thoại của mình. Hàng trăm cái tên, hàng nghìn người theo dõi những dòng code bạn đưa lên mạng. Những đốm sáng trên màn hình nhiều hơn đèn trên biển đêm nay.
+Bạn chợt nghĩ tới cái điện thoại của mình. Hàng trăm cái tên, hàng nghìn người theo dõi những chương trình bạn viết rồi đem cho đi. Những đốm sáng trên màn hình nhiều hơn đèn trên biển đêm nay.
 
 Nhưng trên màn hình, bạn không biết đốm sáng nào có người thật đang thức. Bạn không biết ai đang chết máy giữa gió.
 
@@ -100,7 +100,7 @@ Trên bờ, đốm lửa nhỏ ở miếu vẫn sáng.
 
 Chồng bà ra khơi một đêm, bốn mươi năm trước, và không về. Từ đó, đêm nào có thuyền ra, bà cũng thắp một ngọn đèn ở miếu Mẫu Thoải. Ngọn đèn ấy nhỏ, ngoài khơi chưa chắc ai thấy. Nhưng người làng ai cũng biết nó ở đó.
 
-Mẫu Thoải không hiện hình. Mẹ của sông nước hiện ra như thế: một bà già che tay cho ngọn lửa khỏi tắt trong gió, để những đứa con ngoài biển biết rằng có người trên bờ đang thức cùng chúng.
+Mẫu Thoải không hiện hình. Mẹ của sông nước hiện ra như thế: một bà già che tay cho ngọn lửa khỏi tắt trong gió.
 
 ·
 
@@ -118,7 +118,7 @@ Chị Mai ngủ gục ở mũi thuyền, điện thoại vẫn nắm trong tay, 
 
 Trên bờ, bà cụ cúi xuống thổi tắt ngọn đèn ở bậc miếu. Lá cờ trắng lại hiện ra trong gió sớm.
 
-Tôi là khoảng tối giữa những ngọn đèn. Nhưng chính vì có tôi, những ngọn đèn mới cần nhau, và mới nhận ra nhau. Bạn không đứng ngoài tấm lưới ánh sáng ấy. Bạn là một ngọn đèn trong đó.
+Tôi là khoảng tối giữa những ngọn đèn. Nhưng chính vì có tôi, những ngọn đèn mới nhận ra nhau. Bạn không đứng ngoài. Bạn là một ngọn đèn.
 
 ---
 
