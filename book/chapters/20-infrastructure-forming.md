@@ -1,133 +1,105 @@
-# Chapter XX: The Cliff Before the Storms
+# Chapter XX: The Cliff Before the Storm Season
 
 *Scroll Five · Back to Life*
 
 ---
 
-> *Late September —*
-> *each stone*
+> *End of September —*
+> *every stone*
 > *passes through a hundred hands.*
 
 ---
 
-A small fishing village tucked under a sea cliff on the northern coast. Half past five in the morning.
+A small fishing village tucked beneath a cliff on the northern coast. Half past five in the morning.
 
-The wind has turned. Gone is the warm, damp south wind of summer. Today's wind is cool, clean, salty, coming in off the water in long gusts. Out in the South China Sea there is a low-pressure system. The radio says in a few days it may become a storm.
+The wind has changed. No more of summer's warm, humid southerly. Today's wind is cool, clean, bitingly salty, blowing in from offshore in long gusts. Out on the East Sea there is a low-pressure system. The radio says it may become a storm in a few days.
 
-The cliff stands at the head of the village, dark, more than thirty metres high, streaked white with salt. Waves run in, strike its foot, burst into spray, and fall back. The cliff does not move. It stood like this before there was a village, before there were people.
+The cliff stands at the head of the village, dark, towering over thirty metres, its face streaked with white salt like an old man's beard. Waves run in from the horizon, rise, smash against its foot, fling up white spray and fall back. The cliff doesn't move. It stood like this before there was a village, before there were people.
 
-On top of the cliff is a small temple to Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped. Its tiles are mossy; incense smoke blows sideways in the wind.
+On top of the cliff is a small temple to Đức Thánh Trần, mossy tiles, incense smoke blown sideways in the wind.
 
-Below the cliff, the whole village is out on the sea wall.
+At the foot of the cliff, the whole village is out on the sea wall.
 
-The stone wall curves around the little cove where the boats moor. Last storm season the waves tore out a stretch about twenty metres long. Now they are rebuilding it before the last storms of the year arrive. From a pile of stone at the bottom of the slope, people stand in a line and pass the stones hand to hand. At the end of the line, an old man with white hair sets each stone in its place.
+The stone wall curves round the little cove where the boats anchor. In last year's storm season the waves gouged out a stretch about twenty metres long. Now they're rebuilding it, before the late-season storms can arrive. A truck dumps stone at the bottom of the slope. From there to the wall, people stand in a line and pass the stones hand to hand. Men, women, a few teenage boys. At the end of the line, a white-haired old man sets each stone in its proper place.
 
-In the middle of the line is Mr. Phong, jacket tied round his waist, both palms red. He came here to visit an old friend, meaning to stay two days. This morning, without anyone asking, he went down to the wall.
+In the middle of the line is Mr. Phong, jacket off and tied round his waist, both hands red raw. He has come to visit an old friend, meaning to stay two days. This morning, without anyone asking, he came out to the wall.
 
-You step into the line beside him. The first stone is heavier than you expected.
+My friend steps into the line beside him. The first stone is heavier than expected.
 
-·
+## One Gap
 
-I am Nothingness. I am the pause between two waves, the beat in which the cliff stands and settles.
+The old man at the end of the line says little. When a boy tries to set a stone in a hurry, he says just one thing: "One gap, and the sea gets into the whole stretch."
 
-## It Holds, or It Doesn't
+Then he lifts the stone out, turns it half round, and sets it back. Snug.
 
-The old man at the end of the line says little. When a young man tries to set a stone the quick way, he says only: "Leave one gap and the sea takes the whole stretch."
-
-Nobody says the wall "mostly holds". Nobody says "it holds in calm weather". On a storm night the water comes into the village, or it doesn't. The wall holds, or it doesn't.
-
-A wall with a hole in it is decoration. A promise that bends when you push it is an intention. A rule that can be bargained with is a wish said out loud.
-
-So at the wall there are only two words: *yes*, and *no*.
-
-That isn't harshness. When the line is clear and the same every day, no one has to guess, and people can trust it. All the tangle of life happens on the inside of the wall: weddings, quarrels, debts, the sharing of the catch. At the wall itself there is one question.
-
-The wall can move. In the old man's time it was lower and shorter. In his son's time it grew longer. A wall can change over the years. It is only that on any given storm night, it holds, or it doesn't.
+On a storm night the water comes into the village, or it doesn't. The wall holds, or it doesn't. At the edge of the wall there are only those two words.
 
 ## The Cliff Doesn't Bargain
 
-> *Waves on the cliff —*
-> *the white foam breaks*
-> *the stone stays black.*
+> *Waves at the cliff's foot —*
+> *the white spray dissolves,*
+> *the rock stays black.*
 
-Between stones, you look up at the cliff.
+Between two stones, he looks up at the cliff.
 
-A wave comes, strikes, breaks, withdraws. Comes again. The cliff does not push the waves away, and it does not step back. It isn't angry. It simply stands there, whole.
+The wave comes, strikes, dissolves, withdraws. Then comes again. The cliff doesn't push the wave away, nor does it step back. It isn't angry. It just stands there, whole, like an old man sitting cross-legged in the middle of a noisy market.
 
-This is how nature keeps its walls. Your skin does not protect you *sometimes*; it is skin, or it is a wound. A cell keeps its membrane, or it dies. Nature does not build half a wall.
+Both hands scraped now. Shoulders burning. Somewhere past the few hundredth stone he stops counting. There is only the rhythm: take, turn, pass. Take, turn, pass. The person in front is a woman who sells fish, the one behind a fifteen-year-old schoolboy. No one knows anyone's name. The stones pass through their hands like water through the notch in a paddy bank.
 
-You think of the error checks in your own programs, the ones you switch off to make a deadline. A check that works only sometimes is not a check. A rule for a machine that the machine can talk its way around is not a rule either.
+## Fish Porridge
 
-## The Weight of the Wall
+At noon a few women set a pot of fish porridge as big as a water jar on a wood fire just behind the wall. The whole line sits down on the stones, bowls of hot porridge in their hands, the wind whipping the steam away.
 
-Why must the wall be so thick, so high? Why not a low bank, enough for an ordinary year?
+Mr. Phong spreads his hands and looks at them, blistered in several places. "My whole life I've told other people do this, do that," he says. "This morning the old man told me to tilt a stone a little more. I tilted it." He laughs and shakes his head. "If my wife saw that, she'd take a photo and frame it."
 
-Because a wall is only as strong as what people are willing to give to keep it.
+The woman ladling the porridge quietly adds the biggest piece of fish to his bowl.
 
-Some villages build a low wall that wears away until the year of the big water. Some build one that is good enough: *we keep the wall, unless it gets too hard*. Then a hard year comes. And some are like this village, where everyone knows *this one does not break*. Every household sends someone. Every crack is filled the same day.
+When someone asks about the village's rule for storm season, the old man says it in a line: "When the radio says storm, the boats are inside the wall before dark. No boat goes out, mine included."
 
-That is weight. Not cruelty. Seriousness.
+More than seven hundred years ago, not far from here, Đức Thánh Trần had wooden stakes driven into the Bạch Đằng riverbed before the enemy ships came. No one drives stakes in the middle of a battle. No one builds a sea wall on the night of a storm.
 
-And here is what to keep when everything else is forgotten: **the weight of a wall never falls on a human body.** No line is kept with a fist, a whip, or a wound. A village that beats someone to protect its wall breaks its own deepest wall: it becomes the wave. When someone crosses a line, the cost falls on trust, on their place at the shared table. Never on their flesh.
+## The Storm Night
 
-And beneath every wall there is one more: **the path along the top of the wall is always open.** Any boat that wants to leave the harbour can leave, like the boat last summer that no one tied. A wall that keeps the sea out is a sea wall. A wall that keeps people in is a cage.
+> *A night of gusts —*
+> *a hundred lamps,*
+> *no one puts them out.*
 
-## Build It Before You Need It
+Two nights later, the storm arrives.
 
-At noon, a few women set a huge pot of fish porridge over a wood fire just behind the wall. The whole line sits down on the stones, hot bowls in hand, the steam torn away by the wind.
+Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. No one sleeps.
 
-Mr. Phong opens his hands and looks at them, blistered in a few places. "All my life I've told people do this, do that," he says. "This morning the old man told me to tilt a stone a bit more. I tilted it." He laughs and shakes his head.
-
-The woman ladling the porridge quietly puts the biggest piece of fish into his bowl. A mother doesn't need to say anything.
-
-More than seven hundred years ago, not far from here, Đức Thánh Trần had wooden stakes driven into the bed of the Bạch Đằng River before the enemy fleet arrived, and waited for the tide to fall. The stakes were set in advance. No one drives stakes in the middle of a battle.
-
-A sea wall is the same. No one builds it on the night of the storm. A wall is decided in calm weather. Name what must be kept. Draw it as a sentence that is yes or no. Agree on the cost if someone crosses it. Then keep watch together, every season. If the line must move, the whole village moves it together, on purpose. Never let it simply wear away.
-
-When someone asks about the village rule, the old man says: "When the radio says storm, every boat is inside the wall before dark. No boat goes out. Mine included." He does not say "everyone be careful". The clearer the words, the stronger the wall.
-
-The rules for machines given a task and left to work all night must be set in calm weather too, as plainly as the old man's sentence. Waiting until they go wrong to sit down and argue is building the wall during the storm.
-
-## Three Questions on the Wall
-
-Take each wall you keep out onto the wall and ask it three things.
-
-*Is it clearly yes or no?* Would two people looking at the same crack see the same thing?
-
-*Does it have weight?* If crossing it costs nothing, people will keep crossing until it's gone.
-
-*Does anyone remember why it's here?* The old man remembers the storm when he was ten, when the water reached the family altar. When no one remembers, the wall is just a pile of stones people resent.
-
-Walls rarely fail all at once. First someone says *just this once*. Then someone says *let's not be so strict*. Then someone asks *why do we even have this wall?* Then one night the sea finds the soft place.
-
-## A Firm Wall, an Open Heart
-
-A wall kept with all your strength is not cruelty. It is love. A parent who keeps a firm wall for a child is saying: *you matter so much that I won't let this collapse around you.*
-
-A wall kept carelessly is not kindness. It is leaving everyone to the sea.
-
-But remember what last summer's boat taught. The firmness belongs to the line. The love belongs to the one who crossed it. The wall does not bend for them. The heart does not close on them.
+My friend sits hugging his knees by the window of the house belonging to Mr. Phong's friend, looking out toward the wall. Pitch black. Only streaks of white foam flaring up and vanishing, flaring up and vanishing. Each time a wave hits, the floor trembles faintly underfoot. The new stretch of wall, the stones he passed by hand, will it hold? Is there a gap somewhere? Something in his chest pulls taut, like a string no one has plucked.
 
 ·
 
-> *After the night of storm —*
-> *along the sea wall*
-> *a child with arms spread wide.*
+I am the silence between two waves. Very short, a single beat, but there is one every time. The wave strikes, then me. The wave strikes, then me.
 
-Two nights later, the storm comes. Not a big one, but the waves rise higher than any day before and pound the cliff all night like a drum. The boats lie side by side in the cove. Every house keeps a lamp lit. Nobody sleeps.
+In that silence he can hear the old man next door coughing. A child turning over in sleep. Mr. Phong snoring, steady, afraid of nothing.
 
-In the morning the sky is washed clean, blue as porcelain glaze. The sea is still cloudy, but breathing slowly again. The cliff is still there, dark with wet, a few new streaks of salt on its face. On top, the incense at Đức Thánh Trần's temple is rising again. The new stretch of wall, its stones paler than the old, is whole. A child runs along the top of it with arms spread like a plane, all the way to the foot of the cliff and back.
+He rests his head against the window frame. Counts the silences instead of the waves.
 
-Mr. Phong stands watching, bandages on both hands. He says nothing about his company. He says only: "This village has a good wall."
+·
 
-What is built right in calm weather stands when the weather is no longer calm.
+> *After the storm —*
+> *on top of the sea wall*
+> *a child with arms outstretched.*
+
+In the morning the sky is washed clean, blue as porcelain glaze. The sea is still murky, but its breathing has slowed.
+
+The cliff is still standing, dark and wet, with a few new streaks of salt. At the top, incense smoke rises from the temple of Đức Thánh Trần again. The new stretch of wall, its stones still lighter than the old, is intact.
+
+A child runs along the top of the wall, arms out like an aeroplane, all the way to the foot of the cliff and back. The path along the top of the wall is open, as it is every day.
+
+The old man walks the wall, bending to inspect each spot. At the new stretch he stops and taps his stick on one slightly tilted stone. Then nods.
+
+Mr. Phong stands watching, both hands bandaged in places. He says nothing about the roastery, about the company. He only says: "This village has a good wall."
 
 ---
 
 *Recitation:*
 
-> My yes is yes, and my no is no.
-> My wall holds, or it is no wall.
-> Its weight is my faithfulness, never a wound on anyone's body.
-> The path along the wall stays open; anyone who wants to leave may go.
-> I build my walls while the sky is still calm.
+> Yes is yes, no is no.
+> A wall holds, or it is no wall.
+> Building it while the weather is still calm.
+> The path along the top always left open.
+> Between two waves, there is always a beat of stillness.
