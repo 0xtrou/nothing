@@ -9,11 +9,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'index.html');
-// The site lives at https://publication.solo.engineer/book/nothingness/, so Vercel's output
-// directory (deploy/public) holds everything under book/nothingness/ and every URL starts with BASE.
-const BASE = '/book/nothingness/';
+// The site lives at https://publication.solo.engineer/book/barefoot/, so Vercel's output
+// directory (deploy/public) holds everything under book/barefoot/ and every URL starts with BASE.
+const BASE = '/book/barefoot/';
 const ORIGIN = 'https://publication.solo.engineer';
-const PUB = join(ROOT, 'deploy', 'public', 'book', 'nothingness');
+const PUB = join(ROOT, 'deploy', 'public', 'book', 'barefoot');
 const SPLASH = readFileSync(join(PUB, 'icons', 'splash.svg'), 'utf8').trim()
   .replace('<svg ', '<svg aria-hidden="true" ');
 const MARK = readFileSync(join(PUB, 'icons', 'mark.svg'), 'utf8').trim()
@@ -196,7 +196,7 @@ function loadEdition(lang) {
 
 // Chapter plates: one ink-wash illustration at the head of each section.
 // Prompts and alt text live in tools/plates.json (generate with tools/gen-plates.py).
-// Files live in deploy/public/book/nothingness/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
+// Files live in deploy/public/book/barefoot/plates/<id>-<width>.webp (16:9, 800 and 1400 wide).
 const PLATES = Object.fromEntries(Object.entries(JSON.parse(readFileSync(join(ROOT, 'tools', 'plates.json'), 'utf8')).plates)
   .map(([id, p]) => [id, { en: p.en, vi: p.vi }]));
 for (const id of Object.keys(PLATES)) {
@@ -223,7 +223,7 @@ const PAGE = `<!DOCTYPE html>
 <link rel="icon" href="${BASE}icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${BASE}icons/apple-touch-icon.png">
 <link rel="manifest" href="${BASE}manifest.webmanifest">
-<meta name="theme-color" content="#141318" id="themeColor">
+<meta name="theme-color" content="#efe6d4" id="themeColor">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Barefoot">
@@ -359,17 +359,19 @@ const PAGE = `<!DOCTYPE html>
   #cover .lang button.on { border-color:var(--accent); color:var(--accent); font-weight:650; }
   /* ---------- splash ---------- */
   #splash { position:fixed; inset:0; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center;
-    background:radial-gradient(120% 90% at 50% 42%, #26222c 0%, #141318 55%, #0b0b0e 100%); color:#f1e3c4; text-align:center; padding:24px;
+    background:radial-gradient(120% 90% at 50% 42%, #f7f1e4 0%, #efe6d4 60%, #e4d8c1 100%); color:#2a2622; text-align:center; padding:24px;
     transition:opacity .75s ease, visibility 0s linear .75s; cursor:pointer; }
   #splash.done { opacity:0; visibility:hidden; }
-  #splash svg { width:min(46vw,200px); height:auto; overflow:visible; }
+  #splash svg { width:min(46vw,200px); height:auto; overflow:visible; color:#1f1c19; }
+  #splash .s-logo { opacity:0; transform:scale(.94) rotate(-8deg); animation:sp-logo 1.3s cubic-bezier(.2,.7,.2,1) .15s forwards; }
+  @keyframes sp-logo { to { opacity:1; transform:none; } }
   #splash .s-ring { stroke-dasharray:1 1.02; stroke-dashoffset:1.01; animation:sp-draw 1.2s cubic-bezier(.65,0,.35,1) .15s forwards; }
   #splash .s-inner { opacity:0; animation:sp-in1 1s ease .5s forwards; }
   #splash .s-inner2 { animation-name:sp-in2; animation-delay:.7s; }
   #splash .s-star { opacity:0; transform:scale(.15) rotate(-60deg); animation:sp-star .75s cubic-bezier(.2,.9,.3,1.25) 1.1s forwards; }
   #splash .s-glow { opacity:0; animation:sp-glow-in .6s ease 1.15s forwards, sp-pulse 2.8s ease-in-out 1.75s infinite; }
   #splash .sp-title { font-family:var(--serif); font-size:clamp(1.35rem,4.6vw,1.85rem); font-weight:600; letter-spacing:.005em; margin:1.7rem 0 0; opacity:0; animation:sp-rise .8s ease 1.3s forwards; }
-  #splash .sp-line { font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; font-size:.68rem; letter-spacing:.34em; text-transform:uppercase; color:#b08f5d; margin-top:.85rem; opacity:0; animation:sp-rise .8s ease 1.55s forwards; }
+  #splash .sp-line { font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; font-size:.68rem; letter-spacing:.34em; text-transform:uppercase; color:#8a6a45; margin-top:.85rem; opacity:0; animation:sp-rise .8s ease 1.55s forwards; }
   @keyframes sp-draw { to { stroke-dashoffset:0; } }
   @keyframes sp-in1 { to { opacity:.34; } }
   @keyframes sp-in2 { to { opacity:.18; } }
@@ -380,7 +382,7 @@ const PAGE = `<!DOCTYPE html>
   @media (prefers-reduced-motion: reduce) {
     #splash * { animation:none !important; }
     #splash .s-ring { stroke-dashoffset:0; } #splash .s-inner { opacity:.34; } #splash .s-inner2 { opacity:.18; }
-    #splash .s-star, #splash .s-glow, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
+    #splash .s-star, #splash .s-glow, #splash .s-logo, #splash .sp-title, #splash .sp-line { opacity:1; transform:none; }
   }
   #cover .cred { position:absolute; bottom:26px; font-size:.68rem; color:var(--muted); letter-spacing:.05em; }
   #cover .cred a { display:block; margin-top:.35rem; color:var(--muted); text-decoration:none; }
@@ -405,15 +407,15 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 <div id="splash" role="presentation">
   __SPLASH__
   <p class="sp-title" id="spTitle">Barefoot</p>
-  <p class="sp-line" id="spLine">The archive is open</p>
+  <p class="sp-line" id="spLine">Four in the morning, on the mountain</p>
 </div>
 <script>
   (function () { try {
     var st = JSON.parse(localStorage.getItem('voids-archive-v2') || '{}');
     if (st.lang === 'vi') {
       document.documentElement.setAttribute('lang', 'vi');
-      document.getElementById('spTitle').textContent = 'Kho L\u01b0u Tr\u1eef c\u1ee7a H\u01b0 Kh\u00f4ng';
-      document.getElementById('spLine').textContent = 'Kho l\u01b0u tr\u1eef \u0111\u00e3 m\u1edf';
+      document.getElementById('spTitle').textContent = '\u0110\u00f4i ch\u00e2n tr\u1ea7n';
+      document.getElementById('spLine').textContent = 'B\u1ed1n gi\u1edd s\u00e1ng tr\u00ean \u0111\u1ec9nh n\u00fai';
     }
     if (st.font === 'sans') document.documentElement.setAttribute('data-font', 'sans');
   } catch (e) {} })();
@@ -492,7 +494,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function esc2(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   // The library at publication.solo.engineer (same origin) reads this record for its progress ring and
   // "Continue" line. Keep its shape stable: { pct: 0-100, where: string, lang, at: epoch ms }.
-  var PROGRESS = 'publication:progress:nothingness';
+  var PROGRESS = 'publication:progress:barefoot';
+  // The book used to live at /book/nothingness/; carry its saved progress over once.
+  try { if (!localStorage.getItem(PROGRESS) && localStorage.getItem('publication:progress:nothingness')) {
+    localStorage.setItem(PROGRESS, localStorage.getItem('publication:progress:nothingness')); localStorage.removeItem('publication:progress:nothingness'); } } catch (e) {}
   var lastPct = null, lastWhere = null;
   function save() {
     try {
@@ -883,7 +888,7 @@ const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replac
   .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
 // The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/nothingness/plates/' }));
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
@@ -896,7 +901,7 @@ const manifest = {
   scope: BASE,
   display: 'standalone',
   orientation: 'any',
-  background_color: '#141318',
+  background_color: '#efe6d4',
   theme_color: '#f6efdd',
   categories: ['books', 'education', 'lifestyle'],
   lang: 'en',
@@ -965,6 +970,6 @@ self.addEventListener('fetch', (e) => {
 });
 `;
 writeFileSync(join(PUB, 'sw.js'), sw);
-console.log('wrote deploy/public/book/nothingness (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
+console.log('wrote deploy/public/book/barefoot (index.html, manifest.webmanifest, sw.js ' + VERSION + ')');
 console.log('wrote ' + OUT + ' (' + (page.length / 1024).toFixed(1) + ' KB)');
 console.log('editions: EN ' + data.editions.en.totalWords + ' words / VI ' + data.editions.vi.totalWords + ' words, ' + data.editions.en.chapters.length + ' chapters each');

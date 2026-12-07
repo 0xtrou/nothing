@@ -3,7 +3,7 @@
 
 Reads tools/plates.json (shared style + one prompt per plate), calls
 $SOLO_ENGINEER_API_URL/images/generations with $SOLO_ENGINEER_API_KEY,
-and writes deploy/public/book/nothingness/plates/<id>-{800,1400}.webp,
+and writes deploy/public/book/barefoot/plates/<id>-{800,1400}.webp,
 cropped to 16:9. Existing plates are kept unless --force or named ids.
 
   python3 tools/gen-plates.py                 # only missing plates
@@ -16,7 +16,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'deploy/public/book/nothingness/plates'
+OUT = ROOT / 'deploy/public/book/barefoot/plates'
 MASTERS = Path(os.environ.get('PLATE_MASTERS', ROOT / 'tools/.plate-masters'))
 MODEL = os.environ.get('PLATE_MODEL', 'codex/gpt-image-2')
 API = os.environ['SOLO_ENGINEER_API_URL'].rstrip('/') + '/images/generations'

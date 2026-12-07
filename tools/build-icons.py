@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Generates the Void's Archive logo SVGs into deploy/public/book/nothingness/icons/.
+"""Generates the Void's Archive logo SVGs into deploy/public/book/barefoot/icons/.
 The mark: a gold ring (the Void) broken at the top, a four-pointed star (the
 Witness) standing in the Gap, and the empty centre. PNGs are rendered from these
 SVGs by tools/render-icons.mjs."""
 import math, os
-OUT = os.path.join(os.path.dirname(__file__), '..', 'deploy', 'public', 'book', 'nothingness', 'icons')
+OUT = os.path.join(os.path.dirname(__file__), '..', 'deploy', 'public', 'book', 'barefoot', 'icons')
 C = 256
 
 def star(cx, cy, R, w, a):

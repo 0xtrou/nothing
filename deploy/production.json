@@ -1,9 +1,9 @@
 {
   "$comment": "Every resource this repo owns. Applied by scripts/deploy.mjs, diffed live by `check`. Ids are not secrets; no secret values live here. Deploys are manual (Vercel CLI), the Git link is disconnected.",
   "public_urls": [
-    "https://publication.solo.engineer/book/nothingness/"
+    "https://publication.solo.engineer/book/barefoot/"
   ],
-  "base_path": "/book/nothingness",
+  "base_path": "/book/barefoot",
   "vercel": {
     "team_id": "team_8uJP6ydO0XIry6lzBuHU1VDg",
     "token_env": "VERCEL_API_KEY",
@@ -33,7 +33,7 @@
         "name": "publication.solo.engineer",
         "content": "cname.vercel-dns.com",
         "proxied": true,
-        "$comment": "Host of the public URL. Owned by github.com/0xtrou/solo.engineer (project solo-publication), which rewrites /book/nothingness to this project."
+        "$comment": "Host of the public URL. Owned by github.com/0xtrou/solo.engineer (project solo-publication), which rewrites /book/barefoot to this project."
       }
     ]
   },
@@ -58,8 +58,14 @@
     "moved": {
       "date": "2026-12-07",
       "from": "https://opensource.solo.engineer/nothing/",
-      "to": "https://publication.solo.engineer/book/nothingness/",
+      "to": "https://publication.solo.engineer/book/barefoot/",
       "comment": "301 kept by solo-opensource; /nothing/sw.js stays served for installed readers."
+    },
+    "renamed": {
+      "date": "2026-12-07",
+      "from": "https://publication.solo.engineer/book/nothingness/",
+      "to": "https://publication.solo.engineer/book/barefoot/",
+      "comment": "The book was renamed Đôi chân trần / Barefoot. solo-publication 301s /book/nothingness/* to /book/barefoot/*, except /book/nothingness/sw.js, still rewritten here to the retired service worker at deploy/public/book/nothingness/sw.js."
     }
   }
 }
