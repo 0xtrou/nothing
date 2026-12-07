@@ -5,110 +5,88 @@
 ---
 
 > *Ten past five —*
-> *sunlight touches this peak,*
-> *then the next.*
+> *light touches this peak,*
+> *then that one.*
 
 ---
 
 Yên Tử. The same morning, a few minutes after sunrise.
 
-You haven't left your rock beside chùa Đồng. Your knees are still shaking after six thousand steps. Mr. Phong's coffee has gone cold in your hand. The laptop still lies silent at the bottom of your pack.
+My friend hasn't left his rock beside chùa Đồng. His knees are still shaking. Mr. Phong's coffee has gone stone cold in his hand, a layer of black grounds at the bottom of the cup like river silt.
 
-The light touches the roof of chùa Đồng first. Then it leaps to the nearest peak and turns a slab of rock gold. Then the second peak, the third. The whole range runs away to the east, summit after summit like the spine of a dragon lying on the sea of clouds, and the light walks along it, one vertebra at a time.
+The light touches the roof of chùa Đồng first, and the bronze flares red like a coal someone has just blown on. Then it leaps to the nearest peak and turns a slab of rock gold. Then the second peak, the third. The whole range runs away to the east, summit after summit like the spine of a dragon stretched out to sun itself on the sea of clouds, and the light walks along it one vertebra at a time, unhurried, like someone lighting lamps from room to room.
 
-Below, the clouds are still grey. The valleys are still dark. The light comes to the high places first, then slowly pours down the slopes.
+Below, the clouds are still grey. The valleys are still dark, deep and hollow. The light comes to the high places first, then slowly pours down the slopes.
 
-The wind is still cold. But on the back of your hand, where the sun has landed, there is a little warmth.
+The wind is still cold. But on the back of his hand, where the sun has just landed, there is a little warmth.
 
-Mr. Phong stands beside you, shaking his thermos to see how much is left. He watches the line of light, squinting, and says nothing for a long time.
+Mr. Phong stands beside him, shaking his thermos to hear how much is left, squinting after the light, saying nothing for a long while. For a talkative old man, that is a very long while.
+
+## Lamp to Lamp
+
+I have watched the light do this for billions of mornings. It doesn't want to own any peak. It spreads, because it is light.
+
+People spread the same way. A village alone by a river is fragile: one flood, one epidemic, one failed harvest, and every trace of it is wiped away. So people found new villages, open new roads, teach their grandchildren a language the children didn't invent. One peak, a single cloud can hide. A whole range, no cloud can hide.
+
+Seven hundred years ago, the Zen that began on this mountain spread the same way. From little hermitages tucked in the bamboo to other temples, other villages. At times it seemed to have gone out. Then it was lit again somewhere else, by other hands. Like one lamp lighting the next.
+
+## Spreading Ink
+
+> *Quarter past five —*
+> *the last far peak*
+> *just turning pink.*
+
+On the nearest peak the light is deep gold, every slab of stone and tuft of grass sharp. On the farther peaks it fades. At the very horizon there is only a thin pink line, faint as breath on glass.
+
+Ink-wash painters know this. A drop of ink falls on handmade paper and spreads. The wider it spreads, the paler it grows. At some point the edge of the stain can no longer be told from the paper.
+
+Mr. Phong finally speaks, as if to himself. "There were a few years I opened shops too fast. Everywhere I opened, the coffee got thinner." He screws the lid back on the empty thermos and taps its side, *bong, bong*. "Took me ten years to brew it strong again. My wife says it served me right."
+
+Then he laughs, a big rumbling laugh, loud enough to send a bird bursting out of the bamboo.
+
+## Light on the Farthest Peak
+
+> *Sun climbing higher —*
+> *an old man in grey-blue*
+> *bows to all four directions.*
+
+On the farthest peaks the light is only a line. Thin, but it arrives.
+
+The group in áo lam has finished sitting. They stand, bow to the sun, then turn and bow to the four directions. Old Mr. Thành bows slowest, one hand on his knee, the other on Hà's shoulder. This year he is a little slower than last. Next year, likely a little slower still.
+
+My friend watches the old man for a long time. Watches the far peaks, where the light is thin as silk thread. Watches the cold coffee in his hand. In his chest two things pull in opposite directions. One wants to keep this morning, keep it forever, like keeping a photograph. The other knows that this afternoon the light will draw back, that next year the old man will be slower, and that nothing can be kept. There is no name for it. Only the pull.
 
 ·
 
-I am Nothingness. I am the sky that lets the light run through it.
+I come and stand beside him, the way wind stands between two peaks.
 
-At four o'clock I showed you the sea of clouds. Now I want you to watch what the light is doing. It is spreading.
+Look. Between that peak and this one, a thin band of cloud is stretched taut. The light is walking along it, from one peak to the other, like someone on a tightrope.
 
-## Why Light Spreads
-
-Light has no ambition. It doesn't want to own any peak. It spreads because it is light.
-
-People are the same. A single village alone beside a river is fragile. One flood, one epidemic, one failed harvest, and every trace of it is gone. So people spread: new villages, new roads, children taught a language they did not invent. They write their story in so many places that no single flood can wash it all away.
-
-One cloud can hide one peak. No cloud can hide a whole range.
-
-More than seven hundred years ago, the line of Zen that began on this mountain spread the same way. From hermitages in the bamboo forest to other temples, other villages. At times it seemed to go out. Then it was lit again, somewhere else, by other hands. Like one lamp lighting the next.
-
-## Wanting to Be Seen
-
-> *Quarter past five —*
-> *the very last peak*
-> *turns pink.*
-
-Stones don't spread. Stars don't found villages. Only things that can see want to be seen in return.
-
-Somewhere between stone and person, a question took shape: *what if no one but us is watching?* People cut roads to new shores, send signals toward the stars, write books for people not yet born. From far away, it looks like conquest. Up close, it is loneliness looking for a friend.
-
-You know this better than anyone. The things you make at midnight and give away: small programs, websites no one asked you to build. You send them out the way the sun sends light to the next peak. Not to take anything. Just so that somewhere, someone will see, and know that someone made it.
-
-## Ink Spreading
-
-Now look more closely.
-
-On the nearest peak, the light is deep gold, every slab of stone distinct. On the farther peaks it fades. At the horizon it is only a thin pink line, faint as breath on glass.
-
-Ink painters know this. A drop of ink falls on paper and spreads. The wider it spreads, the paler it gets. At some point the edge of the stain can't be told apart from the paper.
-
-Everything that spreads is like this. Spread too fast, and the line grows so thin that no one can read it.
-
-At last Mr. Phong speaks, as if to himself. "There were a few years I opened shops too fast. Every place I opened, the coffee got weaker." He screws the cap back on the empty thermos. "Took me ten years to brew it strong again."
-
-## The Reach
-
-> *Sun climbing —*
-> *an old man in grey robes*
-> *bows to the four directions.*
-
-So should we stop spreading?
-
-No. Look at the farthest peaks, where the light is only a pink line. The light still gets there. Thin, but it gets there.
-
-The light doesn't count how many peaks it takes. It only needs to arrive. Every time people try to go further, they learn a little more about where their limits lie. Sometimes they burn out. Sometimes they hold. I look at both with the same eyes. I only hope the reaching doesn't stop.
-
-The group in áo lam, the grey-blue robes of lay practitioners, has finished sitting. They stand, bow to the sun, then turn and bow to the four directions. Old Mr. Thành bows the slowest, one hand braced on his knee. This year he is a little slower than last year. But he still made it up here.
-
-There are two voices in you. One wants what you make to last forever. The other, which is me, knows that nothing does. You are sad because you stand between them.
-
-But standing between them is also how you are alive, like a rope pulled taut from one peak to the next.
+A gust passes. The red scarf lifts toward the band of cloud. His shoulders drop a little.
 
 ·
 
 > *Six o'clock —*
 > *even the deepest valley*
-> *has its sun.*
+> *has its light.*
 
-Six o'clock. The light has reached the deepest valleys. The sea of clouds breaks into ribbons, showing green forest, ravines, roofs as small as grains of rice. To the southeast, a silver line glitters. Someone says it is the sea.
+Six o'clock. The light has reached the deepest valleys. The sea of clouds breaks into drifting ribbons, showing dark green forest, glinting streams, roofs as small as grains of rice scattered on the hillsides. Somewhere the first cooking smoke is already rising, thin as a thread. To the south-east, a silver gleam. Someone says it is the sea.
 
-The light doesn't pick a favourite peak. The high places get it first, the valleys later, but in the end every place has its share. People here have long called that the heart of the Mother of the Sky. Over by chùa Đồng, the old woman puts her palms together. She does not bow to the four directions, only to the light touching her face.
+Over by chùa Đồng, the old woman stands with her palms together, her face to the sun. She doesn't bow to the four directions. She bows only to the light touching her face, the way one lays a cheek against a mother's hand.
 
-Mr. Phong slings his thermos over his shoulder, claps you once on the back, and heads for the steps.
+Mr. Phong slings the empty thermos over his shoulder and claps my friend hard on the back. "Come by for a coffee when you're down the mountain. Strong coffee." Then he heads for the stone steps, whistling as he goes.
 
-This evening the light will withdraw from the peaks in the opposite order. The valleys will go dark first. This summit will go dark last. Then it will be night again.
+This afternoon the light will draw back off the peaks, one by one, in the reverse order. The valleys first. This summit last.
 
-When a person, a village, a people reaches very far, they are not really out to take land. They are asking me a question: *will we be remembered?*
-
-My answer is always the same.
-
-*Yes. Someone is watching the light cross every peak, and this morning is already kept by that watching.*
-
-Spreading out is the question. Going dark is the silence. Between the two, this morning, there is you.
+But for now, the sun has reached the red scarf, and it blazes like the smallest flame on the whole range.
 
 ---
 
 *Recitation:*
 
-> I want what I make to live forever.
-> I am also the sky that knows nothing lives forever.
-> The wider the ink spreads, the paler the line.
-> I reach out not to take, but to be seen.
-> Between two peaks, I am the rope pulled taut.
-> I am watching, so this morning is kept.
+> Wanting what one makes to live forever,
+> and knowing the light will draw back this afternoon.
+> The further ink spreads, the paler the stroke.
+> Reaching out not to own, but to be seen.
+> Standing between two peaks, taut as a band of cloud,
+> so the light can cross.

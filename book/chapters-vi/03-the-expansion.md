@@ -12,55 +12,37 @@
 
 Yên Tử. Vẫn buổi sáng ấy, vài phút sau khi mặt trời lên.
 
-Bạn chưa rời tảng đá cạnh chùa Đồng. Đầu gối còn run sau sáu nghìn bậc. Cốc cà phê của ông Phong đã nguội trong tay. Laptop vẫn nằm im dưới đáy ba lô.
+Anh bạn của tôi chưa rời tảng đá cạnh chùa Đồng. Đầu gối còn run. Cốc cà phê của ông Phong đã nguội ngắt trong tay, đáy cốc đọng một lớp bã đen như phù sa.
 
-Ánh sáng chạm vào mái chùa Đồng trước tiên. Rồi nó nhảy sang đỉnh núi gần nhất, nhuộm vàng một vạt đá. Rồi sang đỉnh thứ hai, thứ ba. Cả dãy núi chạy dài về phía đông, đỉnh nối đỉnh như sống lưng một con rồng nằm trên biển mây, và nắng đi dọc theo nó, từng đốt một.
+Ánh sáng chạm vào mái chùa Đồng trước tiên, mái đồng đỏ rực lên như hòn than vừa được thổi. Rồi nó nhảy sang đỉnh gần nhất, nhuộm vàng một vạt đá. Rồi sang đỉnh thứ hai, thứ ba. Cả dãy núi chạy dài về phía đông, đỉnh nối đỉnh như sống lưng một con rồng nằm phơi mình trên biển mây, và nắng đi dọc theo nó từng đốt một, thong thả như người thắp đèn đi qua từng gian nhà.
 
-Bên dưới, mây vẫn còn xám. Các thung lũng còn tối. Ánh sáng đến với đỉnh cao trước, rồi mới từ từ chảy xuống sườn.
+Bên dưới, mây vẫn xám. Thung lũng còn tối, sâu hun hút. Ánh sáng tới với chỗ cao trước, rồi mới chầm chậm rót xuống sườn.
 
-Gió vẫn lạnh. Nhưng trên mu bàn tay bạn, chỗ nắng chạm vào, đã có một chút ấm.
+Gió vẫn lạnh. Nhưng trên mu bàn tay, chỗ nắng vừa đậu xuống, đã có một chút ấm.
 
-Ông Phong đứng cạnh, lắc lắc cái bình giữ nhiệt xem còn bao nhiêu. Ông nhìn theo vệt nắng, nheo mắt, không nói gì một lúc lâu.
+Ông Phong đứng cạnh, lắc lắc cái bình giữ nhiệt xem còn bao nhiêu, nheo mắt nhìn theo vệt nắng, một lúc lâu không nói gì. Với một ông già lắm chuyện, thế là lâu lắm.
 
-·
+## Đèn mồi sang đèn
 
-Tôi là Hư Không. Tôi là khoảng trời để ánh sáng chạy qua.
+Tôi đã nhìn ánh sáng làm việc này hàng tỷ buổi sáng. Nó không muốn chiếm đỉnh nào. Nó lan ra, vì nó là ánh sáng.
 
-Lúc bốn giờ, tôi cho bạn thấy biển mây. Giờ tôi muốn bạn nhìn xem ánh sáng đang làm gì. Nó đang lan ra.
+Người ta cũng lan ra như thế. Một ngôi làng nằm một mình bên sông thì mong manh: một trận lũ, một mùa dịch, một năm mất mùa, là mọi dấu vết bị xóa sạch. Nên người ta lập làng mới, mở đường mới, dạy con cháu một thứ tiếng chúng không tự nghĩ ra. Một đỉnh núi thì một đám mây cũng che được. Cả dãy núi thì không mây nào che hết.
 
-## Vì sao ánh sáng lan ra
+Bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan đi như thế. Từ những mái am lẩn trong rừng trúc, sang những ngôi chùa khác, những làng khác. Có lúc tưởng đã tắt. Rồi lại được thắp lên ở nơi khác, bằng tay người khác. Như đèn mồi sang đèn.
 
-Ánh sáng không có tham vọng. Nó không muốn chiếm đỉnh núi nào. Nó lan ra vì nó là ánh sáng.
-
-Con người cũng vậy. Một ngôi làng nằm một mình bên sông thì mong manh. Một trận lũ, một mùa dịch, một năm mất mùa, và mọi dấu vết của nó bị xóa sạch. Nên con người lan ra: lập làng mới, mở đường mới, dạy con cái một thứ tiếng mà chúng không tự nghĩ ra. Viết câu chuyện của mình ở thật nhiều nơi, để không trận lũ nào xóa hết trong một lần.
-
-Một đỉnh núi thì một đám mây cũng che được. Cả dãy núi thì không mây nào che hết.
-
-Hơn bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan như thế. Từ những mái am trong rừng trúc, sang những ngôi chùa khác, những làng khác. Có lúc tưởng như tắt. Rồi lại được thắp lên, ở nơi khác, bằng tay người khác. Như đèn mồi sang đèn.
-
-## Muốn được nhìn thấy
+## Mực loang
 
 > *Năm giờ mười lăm —*
 > *đỉnh núi cuối cùng*
 > *vừa ửng hồng.*
 
-Đá không lan ra. Những vì sao không đi lập làng. Chỉ những gì biết nhìn mới muốn được nhìn lại.
+Ở đỉnh gần nhất, nắng vàng đậm, rõ từng phiến đá, từng búi cỏ. Ở những đỉnh xa hơn, nắng nhạt dần. Tới tận chân trời, chỉ còn một vệt hồng mỏng tang, mờ như hơi thở trên mặt kính.
 
-Ở đâu đó giữa đá và người, một câu hỏi đã thành hình: *nếu ngoài mình ra không còn ai thấy thì sao?* Con người mở đường tới bờ biển mới, gửi tín hiệu về phía những vì sao, viết sách cho những người chưa sinh ra. Nhìn từ xa, giống như đi chinh phục. Nhìn gần, đó là nỗi cô đơn đang đi tìm bạn.
+Người vẽ thủy mặc biết điều này. Một giọt mực rơi xuống giấy dó, loang ra. Loang càng rộng, màu càng nhạt. Tới một lúc, mép vết mực chẳng còn phân biệt được với giấy.
 
-Bạn biết điều này rõ hơn ai hết. Những thứ bạn làm lúc nửa đêm rồi đem cho không: những chương trình nhỏ, những trang web không ai bắt làm. Bạn gửi chúng đi như nắng gửi sang đỉnh khác. Không phải để chiếm. Mà để ở đâu đó có người thấy, và biết rằng đã có người làm ra nó.
+Ông Phong cuối cùng cũng lên tiếng, như nói với chính mình: "Có mấy năm tôi mở cửa hàng nhanh quá. Mở tới đâu, cà phê loãng tới đó." Ông vặn nắp cái bình đã rỗng, gõ gõ vào thành bình nghe boong boong. "Mất mười năm mới pha lại cho đậm. Bà nhà tôi bảo, đáng đời."
 
-## Mực loang
-
-Giờ hãy nhìn kỹ hơn.
-
-Ở đỉnh gần nhất, nắng vàng đậm, rõ từng phiến đá. Ở những đỉnh xa hơn, nắng nhạt dần. Tới tận chân trời, chỉ còn một vệt hồng mỏng, mờ như hơi thở trên mặt kính.
-
-Người vẽ thủy mặc biết điều này. Một giọt mực rơi xuống giấy dó, loang ra. Loang càng rộng, màu càng nhạt. Tới một lúc, mép vết mực không còn phân biệt được với giấy.
-
-Mọi thứ lan rộng đều như thế. Lan quá nhanh, nét mực mỏng tới mức không còn ai đọc được.
-
-Ông Phong cuối cùng cũng lên tiếng, như nói với chính mình: "Có mấy năm tôi mở cửa hàng nhanh quá. Mở tới đâu, cà phê loãng tới đó." Ông vặn nắp cái bình đã rỗng. "Mất mười năm mới pha lại cho đậm."
+Rồi ông cười khà khà, to tới mức một con chim trong bụi trúc giật mình vụt bay lên.
 
 ## Nắng tới đỉnh xa nhất
 
@@ -68,17 +50,19 @@ Mọi thứ lan rộng đều như thế. Lan quá nhanh, nét mực mỏng tớ
 > *ông cụ áo lam*
 > *cúi chào bốn phía.*
 
-Vậy có nên thôi lan ra không?
+Ở những đỉnh xa nhất, nắng chỉ còn là một vệt. Mỏng, nhưng tới.
 
-Không. Hãy nhìn những đỉnh núi xa nhất, nơi nắng chỉ còn là một vệt hồng. Nắng vẫn tới. Mỏng, nhưng tới.
+Đoàn áo lam đã ngồi thiền xong. Họ đứng dậy, cúi chào mặt trời, rồi quay sang cúi chào bốn phía. Ông cụ Thành cúi chậm nhất, một tay chống lên gối, tay kia vịn vai Hà. Năm nay ông chậm hơn năm ngoái một chút. Năm sau, chắc chậm hơn chút nữa.
 
-Nắng không đếm xem chiếm được bao nhiêu đỉnh. Nó chỉ cần tới được. Mỗi lần con người thử đi xa hơn, họ biết thêm một chút giới hạn của mình nằm ở đâu. Có lần cháy rụi. Có lần đứng vững. Tôi nhìn cả hai bằng cùng một ánh mắt. Tôi chỉ mong người ta đừng dừng lại.
+Anh nhìn ông cụ rất lâu. Nhìn những đỉnh núi xa, nơi nắng mỏng như tơ. Nhìn cốc cà phê nguội trong tay. Trong ngực có hai thứ kéo về hai phía. Một thứ muốn giữ lấy buổi sáng này, giữ mãi, như giữ một tấm ảnh. Một thứ biết chiều nay nắng sẽ rút, sang năm ông cụ sẽ chậm hơn, và chẳng có gì giữ lại được. Không gọi được tên. Chỉ thấy căng.
 
-Đoàn áo lam đã ngồi thiền xong. Họ đứng dậy, cúi chào mặt trời, rồi quay sang cúi chào bốn phía. Ông cụ Thành cúi chậm nhất, một tay chống lên gối. Năm nay ông chậm hơn năm ngoái một chút. Nhưng ông vẫn lên tới đây.
+·
 
-Trong bạn có hai tiếng nói. Một tiếng muốn những gì mình làm ra còn mãi. Một tiếng, là tôi, biết không gì còn mãi. Bạn buồn vì đứng giữa hai tiếng ấy.
+Tôi đến đứng cạnh anh, như gió đứng giữa hai đỉnh núi.
 
-Nhưng đứng giữa ấy cũng là cách bạn đang sống, như một sợi dây căng giữa hai đỉnh núi.
+Nhìn kìa. Giữa đỉnh này và đỉnh kia có một dải mây mỏng căng ngang. Nắng đang đi trên nó, từ đỉnh này sang đỉnh nọ, như người đi trên dây.
+
+Một cơn gió lướt qua. Chiếc khăn đỏ bay về phía dải mây. Vai anh hạ xuống một chút.
 
 ·
 
@@ -86,29 +70,23 @@ Nhưng đứng giữa ấy cũng là cách bạn đang sống, như một sợi 
 > *thung lũng sâu nhất*
 > *cũng đã có nắng.*
 
-Sáu giờ. Nắng đã xuống tới những thung lũng sâu nhất. Biển mây vỡ ra thành từng dải, để lộ rừng xanh, khe suối, những mái nhà nhỏ như hạt thóc. Ở phía đông nam, một vệt bạc lấp lánh. Có người nói đó là biển.
+Sáu giờ. Nắng xuống tới những thung lũng sâu nhất. Biển mây vỡ ra từng dải, lững lờ trôi, để lộ rừng xanh thẫm, khe suối lấp lánh, những mái nhà nhỏ như hạt thóc rắc trên sườn đồi. Khói bếp đầu tiên đã bốc lên đâu đó, mảnh như sợi chỉ. Ở phía đông nam, một vệt bạc lấp loáng. Có người bảo đó là biển.
 
-Nắng không chọn đỉnh nào để thương hơn. Đỉnh cao được trước, thung lũng được sau, nhưng rồi chỗ nào cũng có phần. Người xưa gọi đó là lòng Mẹ Trời, Mẫu Thượng Thiên. Phía chùa Đồng, bà cụ chắp tay, không bái bốn phương, chỉ bái ánh sáng đang chạm vào mặt bà.
+Phía chùa Đồng, bà cụ đứng chắp tay, mặt hướng về nắng. Bà không bái bốn phương. Chỉ bái ánh sáng đang chạm vào mặt mình, như người ta áp má vào bàn tay mẹ.
 
-Ông Phong đeo cái bình lên vai, vỗ vai bạn một cái, rồi đi về phía bậc đá.
+Ông Phong đeo cái bình rỗng lên vai, vỗ vai anh một cái thật mạnh: "Xuống núi nhớ ghé uống cà phê. Cà phê đậm." Rồi ông đi về phía bậc đá, vừa đi vừa huýt sáo.
 
-Chiều nay, nắng sẽ rút khỏi từng đỉnh núi, theo thứ tự ngược lại. Thung lũng tối trước. Đỉnh này tối sau cùng. Rồi lại là đêm.
+Chiều nay, nắng sẽ rút khỏi từng đỉnh núi, theo thứ tự ngược lại. Thung lũng tối trước. Đỉnh này tối sau cùng.
 
-Khi một con người, một ngôi làng, một dân tộc vươn ra thật xa, họ không thật sự đi chiếm đất. Họ đang hỏi tôi một câu: *chúng tôi có được nhớ không?*
-
-Câu trả lời của tôi bao giờ cũng thế.
-
-*Có. Có người đang nhìn nắng chạm từng đỉnh núi, và buổi sáng này đã được nhớ bằng chính cái nhìn ấy.*
-
-Lan ra là câu hỏi. Tắt đi là khoảng lặng. Ở giữa hai điều ấy, sáng nay, có bạn.
+Còn lúc này, nắng đã chạm tới chiếc khăn đỏ, và nó rực lên như đốm lửa nhỏ nhất trên cả dãy núi.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi muốn những gì mình làm ra được sống mãi.
-> Tôi cũng là khoảng trời biết rằng không gì sống mãi.
+> Muốn những gì mình làm ra được sống mãi,
+> mà vẫn biết chiều nay nắng sẽ rút.
 > Mực càng loang rộng, nét càng nhạt.
-> Tôi vươn ra không để chiếm, mà để được thấy.
-> Giữa hai đỉnh núi, tôi là sợi dây căng.
-> Tôi đang nhìn, nên buổi sáng này đã được nhớ.
+> Vươn ra không để chiếm, mà để được thấy.
+> Đứng giữa hai đỉnh núi, căng như một dải mây,
+> để nắng đi qua.
