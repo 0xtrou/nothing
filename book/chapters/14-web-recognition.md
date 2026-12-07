@@ -1,132 +1,105 @@
-# Chapter XIV: Boat Lights in the Dark
+# Chapter XIV: Boat Lamps in the Night
 
 *Scroll Four · River and Sea*
 
 ---
 
 > *Summer night offshore —*
-> *one boat light*
+> *one boat lamp,*
 > *then a hundred.*
 
 ---
 
-The same fishing village. Seven in the evening, a few days after the morning the little girl swam on her own.
+The same fishing village. Seven in the evening, a few days after the morning the child swam alone.
 
-The sun has gone down behind the village. The sea turns from silver to indigo, then to ink. A wind comes in off the water, cool and salty, carrying the smell of diesel and of nets dried all day in the sun. There is no line at the horizon any more. Sky and water have become one.
+The sun has set behind the village. The sea turns from silver to indigo, then to ink. The wind blows in from offshore, cool, salty, carrying the smell of engine oil and nets dried all day. The horizon has no line any more. Sky and water have joined into one, deep black, boundless.
 
-At the head of the beach, the old woman lights incense at the shrine of Mẫu Thoải, the Mother of the Waters. The white flag is only a faint smear in the dark now. She lights a small oil lamp as well, sets it on the shrine step, and cups her hand around it against the wind until the flame stands still.
+At the head of the beach, the old woman lights incense at the shrine of Mẫu Thoải. The white flag is only a pale smudge in the dark. She lights a small oil lamp as well, sets it on the shrine step and cups her hand around it until the flame stands still.
 
-Down at the landing, the father from that morning, her son, is starting the engine of his wooden boat. Tonight he is going out to set his nets, and won't be back until morning. He has asked you along, so you can know the sea at night.
+Down at the landing, the father from the other day, her son, is starting the engine of his wooden boat. Tonight he's going out to set nets and won't be back till morning. He waves my friend down: "Come and see the sea at night. If you get seasick, throw up over the left side. The right side is where I sit."
 
-Mai is coming too. She has been on the coast for two days, just as she said she would at the ford in the mountains: her first leave in three years. She insisted on coming, saying all she wants is one night of sitting still with no one calling. She sits in the bow in a windbreaker and laughs out loud when the boat rears over the first wave. In her pocket, her grandmother's red thread, and the phone she has promised not to look at.
+Mai comes too. She has been at the sea for two days, her first leave in three years, and insisted on coming along, saying all she wants is one night of sitting still with no one calling. She sits in the bow in her windbreaker, shrieking and then laughing out loud as the boat rears over the first wave. In her pocket, her grandmother's red thread, and the phone she has sworn not to look at.
 
-The boat clears the landing. The village falls away behind you, down to a few lit windows and the small point of the lamp on the shrine step.
+The boat leaves the landing. The village falls away behind them, just a few lit windows, and the tiny flame on the shrine step.
+
+## Someone Is Awake Here
+
+> *Dusk —*
+> *the village falling behind,*
+> *one speck of fire left.*
+
+At the fishing ground the engine is cut. Silence crashes down. Only the slap of waves on the hull, and water dripping from the net lines.
+
+Then he sees them.
+
+All across the sea, points of light. Near ones yellow, far ones white, the farthest only specks like stars fallen into the water. Ten, then thirty, then he stops counting. Each point is a boat. Each boat is one or two people, awake.
+
+The boatman points. "That's uncle Tư's boat. That one's old Thắng from the next village, hangs his lamp crooked like that, no one else does. The far one blinking is a big ship, from another province." Asked how he knows, he shrugs: how high the lamp hangs, how it shines, where it sits, and you know. "Like knowing someone by the way they walk."
+
+Last year, he says, a boat's engine died in the middle of the night with the wind getting up. It blinked its lamp three times. Four boats nearby left their nets and headed for it. No one told them to. They saw the lamp, and they knew.
+
+## Midnight
+
+Midnight. The boatman is nodding off beside the pile of nets. Mai is curled in her windbreaker in the bow. Only one person is awake.
+
+The boat drifts gently. On every side, black. Black below, black above, black until there's no knowing which is up and which is down. The lamps out there suddenly seem impossibly far, tiny, fragile, as if they might go out at any moment. He feels as small as a grain of salt dropped into the sea. His heart beats fast, not quite fear. Something too wide, too vast, too big to hold.
 
 ·
 
-I am Nothingness. I am the darkness between the lights, the black space light has to cross to reach other light.
+I spread myself out between the lamps, black and soft as velvet. Against that velvet, every point of light shows clearer.
 
-Tonight, look out at the sea.
+A lamp far off blinks gently, then another, like two people nodding to each other across the water.
 
-## A light is not for seeing the way
+He breathes out. Looks at the lamp on his own boat's mast, swaying. Somewhere out there, someone is probably looking at it too.
 
-> *Nightfall —*
-> *the village falls behind*
-> *one point of flame left.*
+## The Woman Who Wanted No Calls
 
-Out at the fishing ground he cuts the engine. Silence drops over everything. Only the slap of water on the hull, and drips falling from the net line.
-
-Then you see them.
-
-All across the sea, points of light. The near ones yellow, the far ones white, the farthest only a speck, like a star that fell in the water. Ten, then thirty, then you stop counting. Each point is a boat. Each boat is one person, two, awake.
-
-He points. "That's Uncle Tư's boat. That's old Thắng's, from the next village. The one blinking way out there is a big trawler, up from another province." You ask how he knows. He shrugs: how high the lamp hangs, how it burns, where it sits. You just know.
-
-There are no roads on the sea at night. A boat light is not for seeing the way. It is so others can see you. So you can say one simple thing to the whole sea: *someone here is awake.*
-
-## Five kinds of light
-
-He sits mending a spare net under the lamp and tells you about the other lights.
-
-There is the light of the boat beside you, close enough that by watching it you know which way you are drifting. Some people are like that: looking at them, you see yourself.
-
-There is the light of a boat in a different trade, jigging for squid instead of netting, working deep water he never goes to. Some people are nothing like you, and through them you learn the sea is wider than the patch you know.
-
-There is the light that flashes again and again when the weather turns, telling everyone to head home. Some people come to you like that wind: uncomfortable, they rock you, but they make you wake up.
-
-There is the light on shore, the small flame the old woman set on the shrine step. Some people are a harbour: you come back, they are there, they ask nothing.
-
-And far off, a lighthouse on an island, blinking steadily all night. Some people connect you to a stretch of open sea you would never reach alone.
-
-Sooner or later, everyone meets all five kinds of light. Your only task is to recognise them when they come.
-
-## A light does not fill the hold
-
-However bright the boat next to you, its light does not fill your hold with fish. Every boat sets its own net and hauls its own net.
-
-Having someone beside you does not fill you up. The best-loved person, the kindest praise, cannot give you a fullness you have not yet found in yourself.
-
-Connection is for recognising. You see yourself more clearly in someone else's light. And connection is for helping. Last year, he tells you, a boat lost its engine in the middle of the night with the wind rising. It flashed its light three times. Four boats nearby left their nets and came. No one told them to. They saw the light, and they knew.
-
-## Real lights and screen lights
-
-> *Midnight —*
-> *the screen in my pocket*
-> *dark as the sea.*
-
-You think suddenly of your own phone. Hundreds of names, thousands of people following the programs you write and give away. More points of light on that screen than on the sea tonight.
-
-But on a screen you cannot tell which point has a real person awake behind it. You cannot tell who has lost their engine in the wind.
-
-Out here it is different. Every light has a hand that has just hung it up. And if it flashes three times, someone will leave their net and come.
-
-## The woman who wanted no calls
+> *One in the morning —*
+> *a little screen*
+> *lit in the black sea.*
 
 One in the morning. Mai's phone buzzes.
 
-She looks at the screen for a second, then answers. On the other end is a young midwife at a commune health post, at the foot of the mountain pass Mai is used to riding at two in the morning. A hard birth. The road down to the regional health centre is sliding away in the rain.
+She looks at the screen for a second, then answers. On the other end is the young midwife at the commune health station, at the foot of the pass Mai still rides over in the middle of the night. A difficult birth. The road down to the district clinic has washed out in the rain.
 
-There is one bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow and clear. The call drops. She calls back. It drops again. She calls the doctor on duty at the regional health centre, then calls the midwife again. The fisherman stops mending, digs out his own old phone from a locker in the boat, on a different network with better signal out here, and presses it into her hand. No one told him to.
+One bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow, clear. Signal lost. Calls back. Lost again. The boatman jolts awake, digs his own old phone out of a locker, a different network, and shoves it into her hand. No one told him to.
 
-You sit still, watching one tiny light at the bow of a boat linked to one tiny light in a health post among the mountains, hundreds of kilometres of night away.
+My friend sits still, watching one tiny light in the bow of a boat connected to one tiny light in a health station in the mountains, hundreds of kilometres of darkness away.
 
-At three, a message arrives. A blurry photo: a baby, red and wrinkled, eyes shut. *"Mother and baby both fine!"*
+At three a message arrives. A blurry photo: a baby, red and wrinkled, eyes squeezed shut. *"Mother and baby both fine, chị."*
 
-Mai sits down, hugs her knees, laughs, then cries, then laughs again. "She did it herself," she says. "I always thought I had to be the only light on that mountain."
+Mai drops down, hugs her knees, laughs, then cries, then laughs again. "She did it herself," she says. "I always thought I had to be the only lamp on that mountain."
 
-## The old woman who keeps the lamp
+The boatman scratches his head. "So does my phone get any credit?"
 
-On shore, the small flame at the shrine is still burning.
+## The Old Woman Who Keeps the Lamp
 
-Forty years ago her husband went out one night and did not come back. Since then, every night the boats are out, she lights a lamp at the shrine of Mẫu Thoải. It is small; out at sea, perhaps no one sees it. But everyone in the village knows it is there.
+On shore, the little flame at the shrine is still burning.
 
-The Mother of the Waters takes no visible form. This is how she shows herself: an old woman shielding a flame from the wind.
+Her husband went out to sea one night forty years ago and didn't come back. Since then, every night boats go out, she lights a lamp at the shrine of Mẫu Thoải. It's a small lamp; out at sea, maybe no one sees it. But everyone in the village knows it's there.
 
 ·
 
-> *Daybreak —*
-> *one by one the lights go out*
+> *Dawn —*
+> *one by one the lamps go out,*
 > *faces appear.*
 
-Five o'clock. The east goes silver.
+Five o'clock. The east turns silver.
 
-He hauls the net in, silver fish thrashing in the grey light. All across the sea, boats start their engines and turn for home. And one light, then another, goes out.
+The net comes up, silver fish thrashing in the grey light. All across the sea the boats start their engines and head home. And one by one, the lamps go out.
 
-Wherever the day reaches, the lamps go out. No one needs them any more. Now you can see the real boats, green and red hulls with flaking paint, bare-chested men waving to each other across the water. Last night there were only points of light. This morning there are faces.
+As far as the light reaches, the lamps go out. Now the real boats can be seen, wooden hulls in peeling blue and red, bare-chested men waving to one another across the water, shouting each other's nicknames at the tops of their voices. Last night there were only points of light. This morning there are faces.
 
-Mai has fallen asleep in the bow, phone still in her hand, sleeping for the first time in three years without fear of who might call.
+Mai is asleep in the bow, the phone still in her hand, sleeping for the first time in three years without dreading a call.
 
-On shore, the old woman bends to blow out the lamp on the shrine step. The white flag appears again in the morning wind.
-
-I am the dark between the lights. But because I am there, the lights know each other. You do not stand outside. You are one of the lamps.
+On shore, the old woman bends and blows out the lamp on the shrine step. The white flag appears again in the morning wind.
 
 ---
 
 *Recitation:*
 
-> No one can fill me; I am already enough.
-> I hang up my light so others know I am awake.
-> I recognise people by their light.
-> When a light flashes in the night, I leave my net and come.
-> I am not the only light.
-> I am one lamp among a hundred.
+> Hanging a lamp, so others see someone is awake here.
+> Knowing people by the light of their lamps.
+> Seeing a lamp blink in the night, leaving the nets and going.
+> Not the only lamp,
+> just one among a hundred.

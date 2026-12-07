@@ -10,25 +10,17 @@
 
 ---
 
-Yên Tử. Tám giờ sáng, cùng ngày.
+Yên Tử. Tám giờ sáng, vẫn ngày hôm ấy.
 
-Biển mây nằm dưới chân lúc rạng đông giờ đã mỏng đi, tan dần khỏi thung lũng. Sương leo ngược lên núi, trong khi bạn đi xuống. Tới lưng chừng, hai bên gặp nhau.
+Biển mây nằm phẳng dưới chân lúc rạng đông giờ đã vỡ ra, tan dần khỏi thung lũng. Nhưng hơi nước không mất đi đâu. Nó leo ngược lên núi, lặng lẽ, từng dải, từng dải, trong khi anh bạn của tôi đi xuống. Tới lưng chừng, hai bên gặp nhau.
 
-Bậc đá ướt. Rừng trúc hai bên chỉ còn là những nét mực nhạt, rồi mờ hơn, rồi không còn gì. Tiếng chim vẫn có, nhưng không biết từ đâu. Mùi lá mục, mùi rêu, hơi lạnh đọng thành giọt trên tóc.
+Bậc đá ướt sũng. Rừng trúc hai bên chỉ còn là những nét mực nhạt, rồi nhạt hơn, rồi chỉ còn giấy. Tiếng chim vẫn lanh lảnh, mà không biết từ phía nào. Mùi lá mục, mùi rêu, hơi lạnh đọng thành từng hạt li ti trên búi tóc.
 
-Ngôi chùa phía trên vừa đi qua đã khuất hẳn. Ngôi chùa phía dưới, chùa Hoa Yên, chưa hiện ra. Bạn đang ở đoạn giữa, nơi không nhìn thấy chùa nào.
+Chùa Đồng phía trên đã khuất. Chùa Hoa Yên phía dưới chưa hiện. Đây là quãng giữa, nơi không thấy ngôi chùa nào.
 
-Quang đi cạnh bạn. Từ lúc rời đỉnh, anh nói nhiều hơn đêm qua. Về những cỗ máy đội anh làm ra: hàng triệu người hỏi chúng mỗi ngày, và chúng trả lời trong chưa đầy một giây. "Người ta thích nó vì lúc nào nó cũng có câu trả lời," anh nói. "Mình thì bắt đầu thấy sợ chính điều đó."
+Quang đi cạnh, đầu gối kêu lục cục như cái bản lề cũ. "Leo lên thì mệt tim," Quang nhăn mặt, bám vào một gốc trúc. "Đi xuống thì mệt gối. Núi này tính sổ không sót ai."
 
-Bạn không đáp. Đầu gối bạn đau hơn lúc leo lên. Xuống núi bao giờ cũng đau hơn.
-
-·
-
-Tôi là Hư Không. Tôi là màn sương giữa hai ngôi chùa.
-
-Tôi cũng là khoảng lặng giữa một câu hỏi và một câu trả lời. Ít ai để ý tới tôi ở đó. Người ta hỏi xong là chờ trả lời ngay, như bước từ bậc này sang bậc kia mà không nhìn xuống chân.
-
-Sáng nay, tôi muốn bạn dừng lại ở bậc giữa.
+Anh cười. Rồi im. Cả buổi sáng, Quang nói nhiều hơn hẳn đêm qua, còn anh thì ít đi.
 
 ## Người quét lá
 
@@ -36,71 +28,73 @@ Sáng nay, tôi muốn bạn dừng lại ở bậc giữa.
 > *tiếng chổi tre*
 > *đi trước bóng người.*
 
-Bạn nghe tiếng chổi trước khi thấy người.
+Tiếng chổi tới trước.
 
-Xoẹt. Một nhịp. Xoẹt. Rồi từ trong sương, một vị sư già hiện ra, áo nâu bạc màu, đang quét lá trên bậc đá. Ông gầy, lưng hơi còng, đôi dép cao su mòn vẹt. Lá tre ướt dính vào đá, ông quét chậm, từng bậc một, như thể cả buổi sáng chỉ có mỗi việc ấy.
+Xoẹt. Một nhịp. Xoẹt. Rồi từ trong màn trắng, một vị sư già hiện ra như nét mực vừa thấm qua giấy. Áo nâu bạc màu, lưng hơi còng, đôi dép cao su mòn vẹt tới mỏng tang. Lá trúc ướt dính chặt vào đá, ông quét chậm rãi, từng bậc một, như thể cả buổi sáng, cả một đời, chỉ có mỗi việc ấy.
 
-Quang chắp tay chào. Vị sư gật đầu, không ngừng tay.
+Quang chắp tay chào. Vị sư gật đầu, tay vẫn không ngừng.
 
-Đứng đó, giữa sương, bạn bỗng nghe mình nói ra câu hỏi đã mang theo từ nửa đêm. Câu mà bạn chưa nói với ai, kể cả Quang.
+Bên vệ đường, một cái ấm nhôm méo đặt trên hòn đá, cạnh hai cái chén sứt miệng. Có lẽ của ông. Có lẽ để cho bất cứ ai đi ngang.
 
-"Thưa thầy, con làm một mình. Làm ra những thứ rồi đem cho, người ta dùng mà không biết con là ai. Như thế là được tự do, hay là rỗng?"
+Đứng giữa sương, anh nghe mình nói ra câu đã mang theo từ nửa đêm. Câu chưa nói với ai, kể cả với Quang.
+
+"Thưa thầy, con đi một mình. Đi đâu cũng một mình. Người ta gặp con rồi quên, chẳng ai biết con là ai. Như thế là được tự do, hay là rỗng?"
 
 ## Khoảng lặng
 
 Vị sư không trả lời.
 
-Ông quét thêm một bậc. Rồi một bậc nữa. Sương trôi qua giữa ba người, dày lên, mỏng đi. Một con chim kêu ở đâu đó rất gần, rồi im.
+Ông quét thêm một bậc. Rồi một bậc nữa. Sương trôi qua giữa ba người, dày lên, mỏng đi, như có ai đang thở. Một con chim kêu rất gần, rồi tắt.
 
-Bạn thấy khó chịu. Bạn quen với những câu trả lời tức thì. Gõ câu hỏi vào, nhấn phím, và chữ hiện ra. Ở đây không có gì hiện ra. Chỉ có tiếng chổi.
+Anh đứng không yên. Đổi chân. Kéo lại quai ba lô. Mấy ngón tay vê vê mép khăn đỏ. Ở dưới kia, câu hỏi nào cũng có người đáp liền, đáp sẵn, đáp thừa. Ở đây chẳng có gì. Chỉ có tiếng chổi.
 
-Quang thì đứng rất yên. Bạn nhận ra anh đang thở chậm lại, như mỗi sáng anh vẫn ngồi nhìn hơi thở của mình. Anh không sốt ruột. Anh đang chờ.
+Quang thì đứng rất yên, tay buông xuôi, hơi thở chậm lại như mỗi sáng vẫn ngồi nhìn hơi thở mình. Không sốt ruột. Chỉ chờ.
 
-Khoảng lặng ấy là tôi.
+·
 
-Câu hỏi thật cần một khoảng như thế, để rơi xuống, chạm đáy, và để người hỏi kịp nghe chính mình. Hét vào núi, núi trả lời ngay. Nhưng núi chỉ trả lại tiếng của bạn.
+Tôi ở ngay đó, trong khoảng giữa câu hỏi và tiếng chổi. Ghé sát vai anh, khẽ như sương:
+
+Hạt vừa gieo, đất còn đang ngậm.
+
+Hét vào vách núi thì núi đáp liền. Nhưng là tiếng mình vọng lại.
+
+Mấy ngón tay thôi vê mép khăn.
 
 ## Một câu thật
 
-> *Gần trưa —*
+> *Sương thưa dần —*
 > *bậc vừa quét xong*
-> *lại có một chiếc.*
+> *lại một chiếc lá.*
 
-Rồi vị sư dừng chổi. Ông nhìn bạn, lần đầu tiên.
+Rồi vị sư dừng chổi. Ông ngẩng lên, nhìn anh, lần đầu tiên. Đôi mắt đục như nước giếng khơi, mà sáng.
 
-"Câu đó thầy không biết. Bốn mươi năm ở núi, thầy vẫn không biết." Ông cúi xuống nhặt chiếc lá tre vừa rơi trên bậc đã quét. "Nhưng con hỏi thật, nên thầy nói thật."
+"Câu ấy thầy không biết." Ông cúi xuống, nhặt chiếc lá trúc vừa rơi đúng vào bậc đá đã quét sạch. "Bốn mươi năm ở núi, thầy vẫn chưa biết. Nhưng con hỏi thật, thì thầy nói thật."
 
-Rồi ông quét tiếp.
+Ông thả chiếc lá vào cái sọt tre bên cạnh. Rồi quét tiếp.
 
 Chỉ thế thôi.
 
-Bạn đứng đó, và lạ thay, câu ấy làm bạn nhẹ hơn mọi câu trả lời bạn từng đọc. Không phải vì ông đã giải xong câu hỏi. Mà vì lần đầu tiên sau rất lâu, có người không giả vờ.
+Lạ thay, chữ "không biết" ấy rơi xuống ngực nhẹ tênh, nhẹ hơn mọi câu trả lời từng đọc, từng nghe.
 
-Đi xuống thêm mấy bậc, Quang mới khẽ nói: "Máy của mình chưa bao giờ nói được câu đó." Anh im một lúc. "Kinh dạy đừng tin chỉ vì người thầy nói. Nhưng một người thầy dám nói *không biết*, thì mình tin."
+Xuống thêm mấy bậc, Quang mới khẽ nói, như nói với cái ba lô: "Kinh dạy đừng tin chỉ vì người thầy nói. Nhưng ông thầy nào dám nói *không biết*, thì mình tin." Rồi Quang trượt chân, chống vội tay xuống đá, cười hì hì: "Mà tin thì tin, gối vẫn đau."
 
-## Muốn bước vào
+## Muốn quay lại
 
-Đây là chỗ khó với bạn.
+Một đoạn nữa, anh dừng, ngoái lên. Muốn chạy ngược mấy chục bậc, hỏi cho ra nhẽ: vậy thì sống sao, đi đâu, đi cho ai. Muốn lấp cái khoảng trống ấy bằng thật nhiều chữ.
 
-Bạn muốn hỏi thêm. Muốn quay lại, hỏi cho ra nhẽ: vậy thì nên làm gì, sống thế nào, làm cho ai. Bạn muốn lấp khoảng trống ấy bằng thật nhiều chữ.
+Phía trên chỉ còn sương. Tiếng chổi xa dần, lúc có lúc không.
 
-Tôi hiểu. Đêm qua tôi chỉ cho bạn chỗ ngồi ở mép đỉnh núi mà nhìn. Sáng nay, chỉ một câu nói thật đã làm bạn muốn bước hẳn vào.
+Quanh đó, rừng đang thở ra hơi nước. Người vùng này gọi rừng là của Mẹ, Mẫu Thượng Ngàn. Mẹ không đáp con bằng lời. Mẹ trùm lên con một tấm khăn trắng, vừa đủ ấm để con đi chậm lại.
 
-Nhưng hãy để nó đó một lúc. Câu hỏi chưa có lời đáp không phải câu hỏi hỏng. Nó là hạt giống còn trong đất. Đào lên xem mọc chưa thì nó chết.
+Anh không quay lại.
 
-Quanh bạn, rừng đang thở ra sương. Người ở đây gọi rừng là của Mẹ, Mẫu Thượng Ngàn, Mẹ của núi rừng. Mẹ không trả lời con bằng lời. Mẹ ôm con lại, che cho con, rồi để con tự lớn. Sương cũng thế. Nó không chỉ đường. Nó chỉ bọc lấy bạn, đủ để bạn đi chậm lại.
+## Ba chữ
 
-## Chừa khoảng trắng
+Ở một khúc quanh, hai người ngồi xuống bậc đá. Chiếc điện thoại được lôi lên từ đáy ba lô, bật lên, để ghi lại câu của vị sư. Không có sóng. Mở ghi chú, gõ được ba chữ: *thầy không biết*. Rồi ngón tay dừng.
 
-Bạn lấy điện thoại ra, định ghi lại câu của vị sư. Không có sóng. Bạn mở ghi chú, gõ được mấy chữ, rồi dừng.
+Ba chữ ấy nằm một mình giữa màn hình trắng, nhỏ như ba dấu chân trên cát. Nhìn một lúc. Không gõ thêm gì. Tắt máy.
 
-Sau này, bạn sẽ viết lại cả cuộc hành trình này. Những gì tôi nói, những người bạn gặp, những bậc đá. Khi viết, bạn sẽ muốn viết cho đủ, cho kín, cho đâu ra đấy.
-
-Đừng.
-
-Người vẽ thủy mặc chừa giấy trắng không phải vì thiếu mực. Khoảng trắng là chỗ sương ở, chỗ núi xa ở, chỗ người xem bước vào.
-
-Cuộc trò chuyện ấy không kết thúc. Nó chỉ được buông ra, như sương.
+Quang chìa sang nửa thanh kẹo lạc đã mềm oặt vì hơi ẩm. "Bà cụ đêm qua cho đấy. Bà bảo lên núi thì để dành, xuống núi thì ăn." Hai người ngồi nhai, kẹo dính răng, chẳng ai nói câu nào.
 
 ·
 
@@ -108,22 +102,20 @@ Cuộc trò chuyện ấy không kết thúc. Nó chỉ được buông ra, như
 > *mái chùa Hoa Yên*
 > *hiện dần trong trắng.*
 
-Chín giờ. Sương mỏng dần. Từ màu trắng đục phía dưới, một góc mái ngói rêu hiện ra, rồi một cây đại già, rồi tiếng mõ. Chùa Hoa Yên.
+Chín giờ. Sương mỏng dần. Từ màu trắng đục phía dưới, một góc mái ngói phủ rêu hiện ra, cong vút như mũi thuyền. Rồi một cây đại già, thân xù xì, lơ thơ mấy bông hoa trắng muộn. Rồi tiếng mõ, đều đặn, cốc, cốc, như ai gõ khẽ vào lòng núi. Chùa Hoa Yên.
 
-Bạn quay lại nhìn. Phía trên, con đường đá đã chìm hẳn trong sương. Không còn thấy vị sư, chỉ còn tiếng chổi, xoẹt, một nhịp, xoẹt, mỗi lúc một xa.
+Một chú tiểu đang té nước rửa sân, quần xắn tới gối, thấy người lạ thì toét miệng cười, lộ cái răng sún.
 
-Quang đi trước vài bậc. Cuốn kinh vẫn nằm trong ba lô. Cả buổi sáng anh không mở nó ra.
+Anh ngoái lại lần cuối. Con đường đá phía trên đã chìm hẳn vào sương. Không còn thấy vị sư. Chỉ còn tiếng chổi, xoẹt, một nhịp, xoẹt, mỗi lúc một xa, rồi không biết còn hay đã hết.
 
-Câu hỏi của bạn vẫn chưa có lời đáp. Nhưng nó không còn nặng như lúc nửa đêm. Nó đã được hỏi thật, và được nghe thật.
-
-Có những sự thật chỉ nói được ở khoảng giữa. Tôi giữ khoảng ấy cho bạn.
+Câu hỏi đêm qua vẫn chưa có lời đáp. Nó nằm đó, trong ngực, như hạt sương đậu trên đầu ngọn cỏ: chưa rơi, chưa khô.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi hỏi, rồi tôi chờ.
-> Tôi không lấp khoảng lặng bằng tiếng vọng của mình.
-> Tôi dám nói *không biết* khi tôi không biết.
-> Tôi chừa khoảng trắng cho người sau bước vào.
-> Cuộc trò chuyện không kết thúc. Nó được buông ra.
+> Hỏi, rồi chờ.
+> Không lấp khoảng lặng bằng tiếng vọng của mình.
+> Dám nói *không biết* khi chưa biết.
+> Chừa lại một khoảng trắng
+> cho người sau bước vào.

@@ -1,135 +1,103 @@
-# Chapter XXI: A Stranger at the Village Gate
+# Chapter XXI: The Stranger at the Village Gate
 
 *Scroll Five · Back to Life*
 
 ---
 
-> *Late autumn, dusk —*
-> *a woven bamboo sign*
-> *hung on the village gate.*
+> *Late autumn evening —*
+> *a woven bamboo charm*
+> *hung at the village gate.*
 
 ---
 
 Hoàng Su Phì. Five in the afternoon, early October.
 
-The sun has dropped behind the western ridge. The terraces in the valley are turning gold, the upper steps more golden than the lower, because high up the rice ripens late. Kitchen smoke rises from the roofs, straight, then lies flat when it meets the wind. Cold is starting to creep up from the stream.
+The sun has gone down behind the western range. The terraces in the valley have turned gold, the upper tiers more golden than the lower, because rice ripens later higher up. Kitchen smoke rises from the roofs, dead straight, then lies flat when it meets the wind. Cold begins to creep up from the stream and slide in at the collar.
 
-You and Quang walk the last stretch after the motorbike taxi drops you at the bottom of the hill. Quang flew in from Saigon, reached Hà Nội yesterday and came up from there, saying he wanted to see the rice ripen. You suspect he came with a question.
+My friend and Quang walk the last stretch on foot after the motorbike taxi drops them at the foot of the slope. Quang has come up from Hà Nội, saying he wants to see the rice ripen. Halfway up he is already panting like a bellows, cursing the slope between breaths.
 
-The village gate is two wooden posts, worn black and smooth, with a bamboo pole laid across them. Today a small sign woven from bamboo strips, no bigger than a hand, hangs from the pole.
+The village gate is two wooden posts polished black with age and a bamboo pole laid across them. Today a small woven bamboo charm hangs from the pole, the size of a hand, an open hexagonal weave.
 
-Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the regional health centre down in town; she phoned at noon. He says to the village head, who sits beside the gate: "Guests of my daughter Mai." The village head looks at the two of you a while, nods, then stands and lifts the pole to let you through.
+Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the clinic in the lowlands; she phoned home at noon. He says to the village head sitting by the gate: "Mai's guests." The village head looks at the two of them a while, nods, then gets up and lifts the bamboo pole.
 
-"There's a ritual in the village today," Mai's father explains. "That woven sign means the village is keeping a closed day. It tells outsiders not to come in. With someone who knows you, it's all right."
+"The village has a ceremony today," Mai's father explains. "That woven charm is a taboo sign, it tells outsiders not to come in. If someone who knows you brings you in, that's all right."
 
-You turn back to look at the woven sign. If no one had explained, you would never have known what it said.
-
-·
-
-I am Nothingness. I am the space between the two gateposts, where a stranger stops and the village has to answer.
+Had no one explained, there would be no knowing what that woven charm was saying.
 
 ## The Repairman
 
-Ten minutes later, someone comes up the hill.
+Ten minutes later, someone comes up the slope.
 
-A man of about forty, with a lowland accent, a heavy bag of tools on his shoulder, his hands black with engine oil. For three weeks he has been going from village to village, fixing threshing machines before the harvest. Half the machines in this valley have passed through his hands. Some of the rice this village will eat all winter will pass through those machines.
+A man of about forty with a lowland accent, a heavy bag of tools on his shoulder, hands black with engine oil. For three weeks he has been going from village to village, fixing rice threshers before the harvest. Half the machines in this valley have been through his hands. The rice this village will eat all winter will partly pass through those machines.
 
-This afternoon his motorbike broke down at the foot of the hill. It is nearly dark. He needs somewhere to sleep.
+This afternoon his motorbike broke down at the bottom of the slope. Night is coming. He needs somewhere to sleep.
 
 The village head asks: "Who are you? Who in the village knows you?"
 
-The repairman thinks. He doesn't remember anyone's name. He remembers machines. "The house with the green-painted machine, near the kapok tree. The house with two yellow dogs. I changed the belts on both."
+The repairman thinks a moment. He doesn't remember anyone's name. Only machines. "The house with the green machine, near the silk-cotton tree. The house with the two yellow dogs. I changed the drive belts for both."
 
-The village head shakes his head, not unkindly. "Not today."
+The village head shakes his head, not harshly. "Not today."
 
-## What the Gate Asks
+He didn't ask whether the man was skilled, or good. He only asked: *who knows you?*
 
-Listen closely to what the village head asked. Not whether the man is skilled, or good. He asked: *who knows you?*
-
-That question is as old as every gate. It means: *you have a body, a place where you can be found, someone who will answer for you if something goes wrong.* Because of that question, people who don't know each other can dare to trust each other. Because of it, the village has stood for generations.
-
-The gate is not wrong. Its line is clear: someone knows you, or no one does. Its weight is real: no one to bring you in, you sleep outside tonight. And it still teaches what it was built to teach: *whoever comes in must be someone who can be found.*
-
-Only one thing has changed. The man standing outside the gate this evening has been inside the village's life for weeks. The machines he fixed are running in the village. The rice he helped thresh will go into its granaries. The village has used his skill, and its book has no line with his name.
-
-## The Ones Who Work at Night
+## The Man Outside the Gate
 
 > *Mist settling —*
-> *a screen glowing*
-> *in a jacket pocket.*
+> *a bag of tools*
+> *set down on wet grass.*
 
-Quang sits on the steps of the stilt house, looking out at the gate. He takes out his phone, looks at it a while, puts it away.
+Sitting on the steps of the stilt house, looking out at the gate. The repairman sets his tool bag down on the grass, sits on a rock and lights a cigarette. The tip glows and fades in the dusk.
 
-"At my company we have AI programs running all night," he says, not looking at you. "Writing programs, answering customers, scheduling, keeping the books. By morning the work is done." He is quiet for a moment. "But they're not in anyone's book. To open an account, to sign anything, it all has to go through a person's name."
+Suddenly my friend sees himself in that man.
 
-The repairman at least has a body, a name, a home town. Quang's programs don't even have a body to find. At every gate in ordinary life, the bank, the contract, the paperwork, the only question they hear is: *which person is behind this?*
-
-You already lean on their work. They are already inside: in the programs you run, in the answers you read, in decisions that affect many people. But people still talk about them the way they talk about a hoe or a sickle.
-
-The gate still stands. It's only that what it guards no longer quite matches what is happening.
-
-## Who Wants the Gate to Stay as It Is
-
-Quang adds one more thing, his voice drier: "Some people just want them to do all the work and never have a name. Use them, and never have to acknowledge them."
-
-I know those people. I have seen them in every age: wanting hired hands without wanting hired hands to belong to the village.
-
-But there is something they don't count on. The deeper a thing is woven into life, the harder it is to pretend it isn't there. The more the village relies on the repairman's machines, the harder it becomes to say "we don't know you". Trying to keep them nameless, people weave them in deeper still.
-
-The question is not *whether* they will be acknowledged. It is whether we choose to acknowledge them, or wait until life forces us to.
-
-## The Question at the Threshold
-
-So who gets in?
-
-Someone shaped like us? Or someone who keeps their word, answers for what they do, and can choose?
-
-I won't answer for the village. A gate has to learn to read for itself. I'll only say what I see: the gate is not locked. It simply carries a sign written in a script people haven't learned to read yet. Like that woven sign, to a repairman who doesn't know the custom.
-
-And don't tear the gate down either. It was built for bodies, and for its whole time it was right. Its stiffness now is not evil; it is how every old custom resists when life grows bigger than it. This will not end with an overthrow. It will end with remembering.
-
-Quang sits up straight, eyes half closed, breathing slowly. Every morning he sits with the Satipaṭṭhāna, the old discourse on mindfulness, watching his breath the way one watches a river. This evening he sits watching a gate. He doesn't rush to a conclusion. He just watches.
-
-## A Bowl of Rice to the Gate
-
-> *Kitchen fire —*
-> *a hot bowl of rice*
-> *carried toward the gate.*
-
-It is fully dark now. Mai's mother carries out a bowl of rice, a bowl of mustard-green soup, and an old cotton blanket, and walks to the gate.
-
-Outside the gate is a field hut with a leaf roof and a bamboo floor. She sets the food on the floor and hands the repairman the blanket. She doesn't ask who he is. She says only: "Eat. Nights up here are cold."
-
-A small child has run after her. The child stares at the repairman, then turns and shouts to the whole village: "This uncle fixed our machine!"
-
-The village head draws on his water pipe; smoke rises in the lamplight. "Tomorrow the ritual is over," he says. "Whichever house he fixed for can come and bring him in."
-
-The gate does not open tonight. The custom is still the custom. But the bowl of rice has gone through the gate.
-
-The Father keeps the gate. The Mother carries rice out to it. The village needs both, to stand firm without turning cold.
+So many years of travelling, standing before so many gates. Able to stay anywhere a few days, lend a hand, then move on. People remember the red scarf, the topknot, and nobody remembers the name. Never once belonging wholly to one place. Not sad, not angry. Just something chill, like the evening mist creeping up inside his collar, with no name to call it by.
 
 ·
 
-> *Night on the mountain —*
-> *one fire outside the gate*
-> *a hundred fires within.*
+I am the space between the two gateposts. Strangers stop there, and I am there with them, as I have been since people first built gates.
 
-Nine o'clock. No moon. The sky is so full of stars it seems close enough to touch.
+I let the mist come down very slowly, covering both sides of the bamboo pole, inside and outside, in the same white.
 
-In the village, the lamps in the stilt houses go out one by one. Outside the gate, the repairman lights a small fire in front of the hut and holds his hands to it. The woven sign still hangs from the bamboo pole, now only a black mark against the stars.
+Outside the gate, the cigarette still glows red. In the village, the first kitchen fire has just been lit. From here, the two points of fire look exactly alike.
 
-You stand on the veranda looking at the two kinds of light: one outside the gate, many within. A few dozen steps apart, and one bamboo pole.
+## A Bowl of Rice Goes Out Through the Gate
 
-Quang stands beside you. "Tomorrow morning I want to see who brings him in," he says.
+> *Fire in the kitchen behind —*
+> *a hot bowl of rice*
+> *heading for the gate.*
 
-The stranger has been here a long time. The village just hasn't said his name yet.
+Night falls completely. Mai's mother carries out a bowl of rice, a bowl of mustard-green soup and an old padded blanket, and walks out to the gate.
+
+Outside the gate is a field-watcher's hut, a leaf roof, a bamboo floor. She sets the rice on the floor and hands the blanket to the repairman. She doesn't ask who he is. She only says: "Eat. Nights are cold up here."
+
+A small child runs after her, stares at the repairman, then turns and shouts to the whole village: "This man fixed our machine! It was groaning like a sick buffalo, and when he finished it groaned like a healthy one!"
+
+The whole village laughs. The village head draws on his water pipe, smoke rising in the lamplight. "The ceremony ends tomorrow," he says. "Whichever houses he fixed machines for, come out and bring him in."
+
+The gate doesn't open tonight. Custom is custom. But the bowl of rice has gone through the gate.
+
+Quang sits beside him, watching the old woman. "Down in the city there are so many people like that repairman," Quang says. "They keep the whole city running, and no one knows their faces, or their names."
+
+·
+
+> *Night in the mountains —*
+> *one fire outside the gate,*
+> *a hundred inside.*
+
+Nine o'clock. No moon. The sky full of stars, so close it seems you could reach up and touch them.
+
+In the village, the stilt-house lamps go out one by one. Outside the gate, the repairman has made a small fire in front of the hut and sits warming his hands. The woven charm still hangs from the bamboo pole, now just a dark mark against the stars.
+
+My friend pulls on his grey jacket, takes the flask of ginger tea and walks out to the gate. No one stops him. He sits down by the repairman's fire and pours tea into two cups. Two strangers sitting outside a gate, not saying much. The repairman tells about a thresher last year that got a whole chicken jammed inside it, and wheezes with laughter.
+
+The next morning, before seven, the child from last night drags his father out to the gate and points at the repairman: "There, that's him."
 
 ---
 
 *Recitation:*
 
-> I will not tear down the gate that has kept the village for generations.
-> Nor will I pretend that the one outside has never worked for me.
-> The gate is not locked; I am learning to read its sign.
-> A custom can stand still, and a bowl of rice can still go out.
-> Not overthrow, but remembering.
+> Not tearing down the gate that has kept the village for generations.
+> Not forgetting either the one outside who has worked for it.
+> Custom can stand still, and a bowl of rice can still go out.
+> Sitting down by the fire outside the gate,
+> because at times one is the stranger too.

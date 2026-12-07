@@ -1,122 +1,99 @@
-# Chapter XVII: The Rowing Call
+# Chapter XVII: The Chant That Keeps the Stroke
 
 *Scroll Four · River and Sea*
 
 ---
 
 > *Early summer morning —*
-> *one call,*
-> *and twelve oars rise together.*
+> *one chant,*
+> *twelve oars lift together.*
 
 ---
 
 The fishing village. Ten to five in the morning.
 
-The sea is flat, the colour of lead. A thin band of mist lies across the water, like a dry brush dragged once across paper. The wind is still cold. The sand underfoot is damp and fine.
+The sea is calm, the colour of lead. A thin band of mist lies flat across the water, like a dry brush dragged across paper. The wind is still cold. The sand underfoot is damp and fine.
 
-The village festival is a little over a month away. The rowing team practises before dawn, so they can be back before the sun turns hard. The race boat is long and narrow, painted black, a pair of eyes painted on the bow. Twelve rowers sit in two rows, each with a short oar. Most are young fishermen, broad-shouldered, sunburnt. One is past sixty.
+The village festival is a little over a month away. The rowing crew trains before light, so they're back before the sun gets fierce. The race boat is long and narrow, painted black, a pair of staring eyes painted on its bow. Twelve people sit in two rows, each with a short oar. Most are young fishermen, broad-shouldered, sunburnt. One man is past sixty.
 
-In the stern, holding the steering oar, is a woman in her thirties. You recognise her: the mother of the little girl who learned to swim the other day, daughter-in-law of the old woman who keeps the Mother's shrine. She doesn't row. She steers, and she calls.
+At the stern, holding the steering oar, is a woman in her thirties: the mother of the little girl who learned to swim, the daughter-in-law of the old woman who keeps the Mother's shrine. She doesn't row. She steers, and she chants.
 
-Quang sits beside you on an upturned basket boat. He plans to stay two more days before flying back to Saigon. He didn't meditate this morning. He said he wanted to watch this.
+My friend sits on an upturned basket boat beside Quang. This morning Quang isn't meditating. He says he wants to watch this.
 
-The boat pushes off. At first everyone rows their own way. One oar goes down as another comes up. Water splashes everywhere, the boat rocks, the bow swings left.
+The boat pushes off. At first everyone rows their own way. One oar down, another up. Water sprays everywhere, the boat rocks, the bow swings left.
 
-Then she lifts her voice.
+Then she raises her voice.
 
 *"Dô... ta..."*
 
 The whole crew answers: *"Dô ta!"*
 
-Twelve oars bite the water. All at once. The boat leaps forward as if someone shoved it from behind.
+Twelve oars bite the water. All at once. The boat surges forward as if someone had shoved it from behind.
 
-·
+## The Chant
 
-I am Nothingness. I am the silence between two calls, when the whole crew breathes in together.
+She isn't the strongest person in the boat. She isn't pulling an oar. And yet the whole boat follows her voice.
 
-## Who sets the rhythm
+Halfway out, the young man in the bow starts rowing faster than everyone else, showing off. The bow veers. She doesn't shout. She stretches the chant out a little, slower, clearer: *"Khoan... khoan..."*, easy, easy. The crew slows with it. The young man hears that he's out of time and drops his oar into rhythm by himself. Nobody has to say a word.
 
-She isn't the strongest person in the boat. She doesn't pull a single oar. And yet the whole boat moves to her voice.
+She is wet with them, cold with them, her shoulders as sore as theirs. Her chanting voice is a village voice, one the other twelve have heard since they were in the cradle.
 
-There are two ways to get twelve people rowing as one. The first is to shout. Stand in the stern, bellow, make everyone follow you. They will, for a while. Then their arms tire, and their hearts tire too. People resist what is forced on them from outside, even if only by pulling a little slower.
+## The Empty Seat
 
-The second way is to listen first. She listens to the crew's breathing, to the water slapping the hull, to the wind. Then she calls the very rhythm the crew already wants and hasn't found yet. Her call isn't pressed onto them. It draws something out.
-
-Real power doesn't chase anyone or demand obedience. It lets people hear their own rhythm.
-
-## One of the crew
-
-> *Mist thinning —*
+> *The mist thinning —*
 > *a mother's voice*
-> *across the water.*
+> *over the water.*
 
-Halfway out, the young man at the bow starts rowing faster than everyone else. He wants to show his strength. The bow swings off line.
+The boat comes back in for a short rest. One seat is empty: the lad in the third row has a cramp and hobbles up the sand, grimacing.
 
-She doesn't shout. She stretches the call a little, slower, clearer. The crew slows with it. The young man hears that he's off the beat and brings his oar back into time. Nobody has to say a word.
+She stands in the stern and points straight at the red scarf. "You there. Decent shoulders. Get in."
 
-She can do this because she is in the boat. Not standing on the shore with a megaphone. She gets wet with them, cold with them, sore-shouldered with them. Her voice is a real voice, a village voice, one those twelve have heard since they were children.
+The whole beach roars with laughter. Quang gives him a nudge: "Go on, find out."
 
-People trust a voice when it is real. Not because it is clever, but because it wears no mask. She is as wet as they are. That is why they listen.
+Into the boat. The oar is heavier than it looks, the wooden shaft slippery, the water pushing back as if someone were wrestling it away. The chant rises, and on the very first stroke he's out. The oar goes in half a beat late and soaks the back of the old man in front. Second stroke, too early. Third stroke, it clacks against the next oar.
 
-## The machine's call
-
-Quang watches the boat for a long time. Then he speaks, not quite to you.
-
-"My systems set the rhythm for millions of people every day. When they pick up their phones, what they read first, what they watch next. That's a call too."
-
-He is quiet a while. "The question is whether I'm listening to their breathing, or making them row to mine."
-
-You know he has turned down projects that make money by keeping people glued to their screens. You also know it isn't easy. Anyone who makes things other people use is holding a call like this. You too, with the small things you build at midnight and give away.
-
-## The word khoan
-
-There is one word she uses only when she wants the crew to ease their hands: *khoan*. She draws it out, *khoan... khoan...*, and twelve oars slow. In a rowing song it means ease off. Lighten up. Don't rush.
-
-Seven hundred years ago, the general who held the Bạch Đằng river, the one this village worships as Father, left the king a piece of advice before he died. The histories still keep it: *khoan thư sức dân*, ease the burden on the people, so the roots go deep and the trunk stands long; that is the best way to keep the country. Loosen the load on the people. Don't wring them dry.
-
-The *khoan* in the rowing call and the *khoan* in the general's advice don't come from quite the same root. But they sound in a single breath. A good caller knows when to push and when to ease. Knows that a crew driven to exhaustion reaches the finish with nobody left who can stand.
-
-The Father taught how to hold the river. But her calling voice, she says, she learned from lullabies. She calls the way she used to sing her daughter to sleep: steady, warm, unhurried. Half the strength of this boat is a mother's voice.
-
-## The test
-
-> *Sun climbing —*
-> *one rower rests his oar*
-> *and catches his breath.*
-
-Anyone who sets a rhythm should ask a few questions.
-
-Are the people in the boat getting stronger, or more worn out each session? Is the boat better for everyone, or only for the caller's reputation? Do they have more choices than before, or fewer?
-
-But the caller can't grade her own call. Only the rowers know.
-
-And be careful. The caller knows exactly where each person's shoulders ache. Knowing that in order to ease their load is love. Knowing that in order to push harder is a blade.
-
-So anyone who wants to rest their oar may rest it. Anyone who wants to leave the crew may leave, and be blessed on the way out. A crew where no one may rest and no one may leave is a cage, however beautiful the call.
-
-Near the end of practice, the oldest man lays his oar across the gunwale and sits breathing hard. She doesn't hurry him. She slows the call, and the whole crew rests one beat with him.
+His face burns. His hands stiffen. The harder he tries, the more he's off. A whole life used to working alone, to his own rhythm, and now sitting among twelve people he feels as clumsy as a child holding chopsticks for the first time.
 
 ·
 
-> *Boat back on the beach —*
+I am in the silence between two chants, when the whole crew breathes in together. That silence lasts only one breath. I let it widen a little, just enough for the sound of twelve people breathing at once to reach his ears.
+
+Breathe in. Not his rhythm. The boat's.
+
+The oar goes in. Right.
+
+## Inside the Boat
+
+The old man in front looks back, water still running down his back, grinning with several teeth missing: "That's it. Don't listen to your hands. Listen to the girl chanting."
+
+The boat goes round once more. No more thinking about hands. Only the chant, the water, and the old man's back in front of him dipping and rising, steady as waves.
+
+Near the end of the session, the old man rests his oar across the gunwale and sits breathing. She doesn't hurry him. She slows the chant, letting the whole crew rest one beat with him.
+
+She says she learned that chanting voice from lullabies. Chant the way you sing a child to sleep: steady, warm, unhurried.
+
+·
+
+> *The boat comes in —*
 > *laughter*
-> *mixed with the surf.*
+> *mixing with the waves.*
 
-Five forty. Sunlight lies across the water.
+Twenty to six. Sunlight has spread across the sea.
 
-The race boat noses into the shallows. Twelve rowers jump into the water and haul it up the sand together, still humming the call, their laughter running into the waves. The young man from the bow claps the old man on the shoulder.
+The race boat comes right up to the shore. Twelve people jump into the water and haul it up the sand together, still chanting softly, laughter mixing with the surf. The young man from the bow claps the old man on the shoulder. The old man claps the red scarf on the shoulder, hard enough to hurt.
 
-She wades in last. The six-year-old runs out and hugs her mother's legs. She picks her up and walks on, humming something. You can't tell if it is a rowing call or a lullaby. Probably both.
+She wades in last. The six-year-old runs out and hugs her mother's legs. She picks her up and walks on, humming something. Impossible to tell whether it's a rowing chant or a lullaby. Probably both.
 
-Quang stands and brushes off the sand. He takes out his phone, looks at it for a while, and puts it away.
+Quang is waiting on the sand, unable to stop laughing. "That first stroke, I thought you were trying to pick a fight with the sea."
+
+Both palms blistered, burning. And in his chest, nothing but lightness.
 
 ---
 
 *Recitation:*
 
-> I listen before I raise my voice.
-> I do not shout; I call out the rhythm that is already there.
-> I step in as exactly who I am.
-> I ease the load on others; I do not wring them dry.
-> Whoever wants to rest their oar, I let them rest.
-> Whoever wants to leave the boat, I bless their going.
+> Listening before raising one's voice.
+> Not shouting; calling out the rhythm already there.
+> Sitting in the boat, getting wet with everyone else.
+> Not listening to one's own hands, but to the chant.
+> When someone wants to rest their oar, letting them rest.

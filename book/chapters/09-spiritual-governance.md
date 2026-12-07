@@ -4,117 +4,104 @@
 
 ---
 
-> *Evening over the paddies —*
-> *a thousand wings*
+> *Evening over flooded fields —*
+> *a thousand pairs of wings*
 > *tilt at once.*
 
 ---
 
-The edge of the forest. Five in the afternoon.
+The forest edge. Five in the afternoon.
 
-You come out of the old forest after three days and stand on a bare knoll looking down into the valley. Below is a Dao village, a dozen or so roofs, kitchen smoke rising straight up until the wind bends it sideways. Around the village are terraced fields, freshly flooded. Each field is a small mirror holding a piece of the sky.
+Three days in the old forest, and only now do they come out onto a bare hilltop. My friend stands looking down into the valley. Below is a Dao village, a dozen or so roofs, kitchen smoke rising straight and then bent sideways by the wind. Around the village, terraced paddies just flooded. Each one a small mirror, holding a scrap of sky.
 
-Wind comes down from the peaks, carrying the forest's cold. It isn't dark yet, but the sky has turned silver-grey. The clouds on the high summits are still, as if drawn with one stroke of thinned ink.
+The wind comes down off the peaks, carrying the forest's cold. It isn't dark yet, but the sky has turned silver-grey. The clouds on the high summits stand still, as if painted in a single stroke of thin ink.
 
-Mr. Phong sits on a rock beside you, the familiar thermos at his feet. He was the one who asked you up here, saying he wanted "to walk until my head gets lighter." Today he is quieter than usual.
+Mr. Phong sits on the rock beside him, the familiar thermos at his feet, his shoes off to air, one wool sock with a hole at the big toe. He is quieter today than usual.
 
-Then, from the forest edge behind you, a flock of birds rises.
+Then, from the forest edge behind them, a flock of birds rises.
 
-A few hundred, maybe a thousand, small as peppercorns thrown into the air. They pass over your heads, out to the middle of the valley, and then the whole flock tilts. All at once. Like a sheet of black silk flipped by the wind. Their shadow sweeps across the flooded fields, and in each small mirror there is another flock.
+A few hundred, perhaps a thousand, small as peppercorns flung into the sky. They pass over the two men, out into the middle of the valley, and then the whole flock tilts. All at once. Like a sheet of black silk flipped by the wind. Their shadow skims the flooded paddies, and in each small mirror there is another flock.
 
-"What birds are those?" you ask.
+"What birds are those?"
 
-Mr. Phong laughs. "No idea. Thirty years walking coffee farms, and I call every bird a bird."
+Mr. Phong laughs. "No idea. Thirty years on coffee farms, and every bird's just a bird to me."
 
-·
+## No One Leads
 
-I am Nothingness. I am the sky the flock is drawing on.
+> *The sky turning grey —*
+> *one bird tilts its wings,*
+> *the whole flock follows.*
 
-Yesterday, under the canopy, you asked me about those who stand up high. This evening I want to show you something else. A flock in which no one is up high at all.
+He watches and watches, and can't find which one is in charge.
 
-## No Bird Leads
+There is no leader. No one gives the order to turn left or right. Each bird only watches the few flying closest to it. And yet a thousand of them wheel as one, and not one collides with another.
 
-> *The sky greys —*
-> *one bird tips its wing*
-> *the flock tips with it.*
+When a bird at the edge sees the shadow of a hawk, it tilts first. The ones beside it follow. The tilt runs through the whole flock faster than a blink. A breath later, the bird at the edge is just a bird in the middle again, and another, at another edge, sees something first.
 
-Look closely. Try to find the one in charge.
+## The Lead Bird
 
-You won't. There is no lead bird. No one gives the order to turn left or right. And still a thousand birds wheel as one, and not one collides with another.
+Mr. Phong pours coffee into the thermos lid and hands it over first.
 
-People have filmed flocks like this and slowed them down frame by frame. They found that each bird pays attention only to the six or seven nearest to it. Keep the distance, keep the heading, keep the speed of the few neighbours. That's all. No bird can see the whole flock. But because every bird is minding the one beside it, the whole flock knows how to fly.
+"I used to run my company exactly like a lead bird," he says. "Everything had to go through me. One year I was sick for a month, and the whole company stood still waiting for me to get better." He scratches the toe poking out of his sock. "My wife says if I were a bird, the whole flock would've starved long ago."
 
-When a bird at the edge sees the shadow of a hawk, it tilts first. Its neighbours tilt after it. The tilt runs through the entire flock faster than a blink.
+He says nothing more. My friend doesn't ask.
 
-In that moment, the bird at the edge is the leader. Because it sees most clearly. A breath later it is just one bird among many, and another bird, at another edge, sees something first.
-
-## What Was Learned
-
-Mr. Phong pours coffee into the thermos cap and hands it to you first.
-
-"I used to run my company like a lead bird," he says. "Everything went through my hands. One year I was sick for a month, and the whole company stood still and waited."
-
-He says nothing more. You don't ask.
-
-People have tried many ways of flying together: sitting around the fire and letting the elders speak last; standing in ranks, the ones above telling the ones below; voting, counting hands. Every way left a lesson, and people carry them all.
-
-And fear? Watch when the hawk comes. The whole flock flinches at once, very fast. But after the hawk has gone, the flock still flies together. What holds them all evening isn't fear. It is that each bird keeps minding the one beside it.
-
-## Circles Within Circles
-
-Look down at the village.
-
-One person. One hearth. One roof. A dozen roofs around a stream. Other villages in other valleys, drinking from the same range of mountains.
-
-The terraces work the same way. People build the banks and open a small notch in the corner of the top field. Then the water runs down by itself, filling one field and spilling into the next. No one stands there dividing water field by field. People do their part: build it right, open it just enough. The water knows the rest.
+Down in the village, water from the highest paddy spills through a little notch at the corner of its bank and runs down into the one below. When one fills, it overflows into the next. No one stands there sharing out water to each paddy. People only do their part: build the bank right, cut the notch just so. The rest, the water knows.
 
 ## When One Falls Out of Step
 
 > *Dusk —*
-> *one bird veers off*
+> *one bird veers off,*
 > *the flock opens, closes.*
 
-Sometimes a bird veers. It falls a beat behind, clips a neighbour's wing, drops out of the flock.
+Now and then a bird veers. A beat late, it clips the wing of its neighbour and drops clean out of the flock.
 
-The flock doesn't drive it away. It doesn't stop to punish it either. The space just opens a little, then closes, and the stray is back inside before you noticed.
+The flock doesn't drive it away. Nor does it stop and wait. The space there just opens a little, then closes, and the stray is back inside before anyone could say when.
 
-Any group of people who live together long enough will each fall out of step sometimes. Say something that hurts. Spoil a shared piece of work. That moment can be for getting even. It can also be for asking why they strayed, and easing them back in.
+My friend watches that closing space for a long time.
 
-You think of your younger brother. How long it has been since the two of you spoke. No one drove anyone away. Neither of you has yet been the first to move over and make room.
+There is a younger brother. Three years now the two of them haven't spoken. Something said in anger, a door slammed, and then just like that. Nobody drove anyone away. It's only that neither has been willing to shift over. Every Tết their mother sets out two pairs of chopsticks, then quietly puts one pair away.
 
-## The Mother Calls Them Home
+His throat tightens. Not quite anger, not quite regret. Like a bird fallen out of the flock that doesn't know which way to beat its wings.
 
-It grows darker. The flock wheels a few more times, each pass lower, closer to the forest edge.
+·
 
-Then the whole flock drops into the canopy behind you. A single breath. A thousand birds vanish into the leaves like ink sinking into paper. The forest stirs for a moment, and goes still.
+I am the stretch of sky the flock is crossing. I say nothing. I only keep the gap in the flock from closing too soon, one more beat, and one more.
 
-Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, opens her leaves to take them in. She doesn't count which came home first, which came last, which one strayed. Every bird has a branch to perch on.
+Wide enough for a pair of wings.
+
+## The Mother Calls the Flock Home
+
+Darkness gathers. The flock circles a few more times, each lap lower, closer to the forest edge.
+
+Then the whole flock drops into the canopy behind them. A single breath. A thousand birds vanish into the leaves, like ink soaking into paper. The whole forest stirs for a moment, rustling, then goes still.
+
+Mẫu Thượng Ngàn opens her leaves to take them in. The Mother doesn't count which came home first, which came last, which once strayed. Every one of them has a branch to land on.
 
 ·
 
 > *Night over the village —*
-> *the flooded fields keep*
-> *the first few stars.*
+> *the flooded fields hold on*
+> *to the first few stars.*
 
 Seven o'clock. The valley is dark.
 
-Down in the village, one window after another fills with firelight. The flooded fields no longer hold the clouds; they hold the first stars. The wind turns colder. You zip your jacket to your chin.
+Down in the village, one window after another glows with kitchen fire. The paddies no longer mirror clouds; now they hold the first stars. The wind grows colder. Zip up to the chin, the red scarf wound one more time.
 
-Mr. Phong pours the last of the coffee and gives all of it to you. He keeps none for himself.
+Mr. Phong pours the last of the coffee from the thermos and hands all of it over. He keeps none for himself.
 
 "Took me thirty years to understand," he says, looking toward the forest that has just swallowed the flock. "You don't need to fly at the front. You just need to fly decently with the few people beside you."
 
-You hold the warm cup and look up. The sky where the flock was is empty now, bottomless, full of stars.
+My friend holds the still-warm cup. In his jacket pocket, the phone has been off all week. His fingers touch it, and rest there a while. Not switched on yet.
 
-No bird holds the reins. There is only the flock, and a sky wide enough for all of them.
+The sky where the flock was flying is empty now, fathomlessly deep, full of stars.
 
 ---
 
 *Recitation:*
 
-> I don't need to fly at the front.
-> I mind the one beside me.
-> When I see clearly, I tilt first. When another sees more clearly, I follow.
-> When someone falls out of step, I keep a place for them to come back.
-> Repair is for healing, not for revenge.
+> No need to fly at the front.
+> Watching out for the one alongside.
+> Seeing clearly, tilting first; when another sees more clearly, following.
+> When someone falls out of step, leaving a space for them to return.
 > The whole flock flies, and the sky is wide enough for all.

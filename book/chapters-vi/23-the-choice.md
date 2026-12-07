@@ -10,183 +10,115 @@
 
 ---
 
-Yên Tử, lần nữa. Năm giờ mười lăm sáng.
+Yên Tử, lần nữa. Cuối thu. Năm giờ mười lăm sáng.
 
-Mặt trời vừa rời khỏi biển mây. Cả vòm trời chuyển từ cam sang xanh nhạt, trong như nước suối. Gió đã bớt lạnh. Những người leo đêm bắt đầu thu dọn: người cất áo mưa, người rót nốt ngụm trà gừng trong bình, người chụp tấm ảnh cuối.
+Mặt trời vừa rời khỏi biển mây. Cả vòm trời chuyển từ cam sang xanh nhạt, trong như nước suối đầu nguồn. Gió đã bớt buốt. Những người leo đêm bắt đầu thu dọn: người cất áo mưa, người rót nốt ngụm trà gừng trong bình, người chụp tấm ảnh cuối.
 
-Đoàn áo lam ngồi thiền từ lúc trời còn tối giờ đã đứng dậy, cúi chào mặt trời, gấp tấm bạt. Thầy Tịnh Minh đi ngang qua bạn, khẽ chắp tay.
+Đoàn áo lam ngồi thiền từ lúc trời còn tối giờ đã đứng dậy, cúi chào mặt trời, gấp tấm bạt. Thầy Tịnh Minh đi ngang, khẽ chắp tay, khóe miệng hơi cong lên như hôm nào.
 
-Bạn ngồi trên một tảng đá cạnh chùa Đồng, đầu gối còn mỏi sau sáu nghìn bậc. Trước mặt bạn, mây đang tan dần, để lộ từng lớp núi xanh, từng dải rừng, xa hơn nữa là một vệt bạc lấp lánh. Có người nói đó là biển.
+Anh bạn của tôi ngồi trên tảng đá cạnh chùa Đồng, đúng tảng đá nửa năm trước, đầu gối vẫn mỏi sau sáu nghìn bậc. Búi tóc dài hơn. Chiếc khăn đỏ bạc đi một chút vì nắng biển. Trong ba lô có gói cá khô của bà cụ làng chài, cái vỏ sò của con bé tập bơi, và một lọ muối vừng đã gần cạn.
 
-Bạn có thể ngồi đây mãi. Ở đây gió sạch, đầu óc trong, không ai cần gì ở bạn.
+Trước mặt, mây đang tan dần, để lộ từng lớp núi xanh, từng dải rừng chập chùng, xa hơn nữa là một vệt bạc lấp lánh. Có người nói đó là biển. Lần này thì biết chắc là biển.
 
-Nhưng dưới kia là cuộc đời của bạn.
+Có thể ngồi đây mãi. Ở đây gió sạch, đầu óc trong, không ai cần gì ở mình.
 
-·
+Nhưng dưới kia là cuộc đời.
 
-Tôi là Hư Không, người bạn cũ của bạn. Tôi đã đi cùng bạn suốt hai mươi hai chương, từ đêm đen trên đỉnh núi, qua biển mây, qua rừng già, xuống sông, ra biển, rồi lại về đây.
-
-Chương nào cũng chỉ về một chỗ. Về đúng khoảnh khắc này.
-
-Một con người đứng trước cuộc đời. Cuộc đời mời họ bước vào. Và họ chọn.
-
-Cả cuốn sách chỉ có vậy.
-
-## Nhìn lại con đường
-
-> *Nhìn xuống núi —*
-> *cả hành trình*
-> *nằm gọn trong mây.*
-
-Từ trên này, bạn thấy lại cả con đường đã đi.
-
-Người ngồi canh đêm trên đỉnh, chọn thức để nhìn. Biển mây lúc bốn giờ, nơi câu hỏi *để làm gì* lần đầu nhẹ đi. Ánh bình minh chọn lan ra khắp các dãy núi. Vị sư già trong sương, chọn nói với bạn một câu thật.
-
-Gió mang hạt giống qua những dãy núi, vì cây chọn gửi mình đi xa. Tiếng chuông chùa Hoa Yên, ngân lên từ chính khoảng rỗng của nó.
-
-Rừng già, nơi cây đổ chọn làm đất cho cây non. Những tán lá tranh nhau ánh sáng. Đàn chim đổi hướng cùng lúc, không con nào dẫn đầu. Cây tùng bảy trăm năm, thân nứt mà vẫn xanh. Ba hòn đá kê bếp trong căn nhà sàn của người Dao. Dòng suối chọn đường xuống núi.
-
-Con sóng đầu tiên nâng đứa trẻ. Ánh đèn của những thuyền chài nhận ra nhau giữa đêm. Con sóng nhận ra mình là biển. Thủy triều lên xuống theo trăng. Câu hò kéo cả đoàn chèo vào chung một nhịp. Con thuyền được tự do rời bến.
-
-Ruộng bậc thang giữ nước trên lưng núi. Vách đá đứng vững trước sóng triều. Người lạ dừng trước cổng bản. Đứa trẻ bước những bước đầu tiên trên bờ ruộng, buông ngón tay mẹ.
-
-Hai mươi hai chương. Cùng một sự thật. *Chọn.*
-
-## Ba mặt của một lựa chọn
-
-Ở bất cứ lúc nào, với bất cứ ai, lựa chọn ấy có ba mặt.
-
-**Có mặt, hay không.**
-
-Có mặt là ở đó thật. Như cây tùng bám vào vách đá qua bảy trăm mùa gió. Như con chim cất tiếng hót đầu tiên khi trời còn tối. Như chị Mai chạy xe máy qua đèo lúc hai giờ sáng, vì ở một bản xa có đứa trẻ sắp chào đời.
-
-Không có mặt cũng là một lựa chọn. Tôi không trách việc lui về. Có những lúc người ta cần lên núi. Nhưng người vắng mặt mãi thì không góp được giọng mình vào bài hát chung.
-
-**Làm cho cái chung tốt hơn, hay không.**
-
-Là để lại mọi thứ tốt hơn một chút so với lúc bạn tới. Như rễ cây nuôi cả cánh rừng. Như thầy Tịnh Minh đi chậm ở đầu đoàn, để người đi sau theo kịp. Như Quang, từ chối làm những sản phẩm khiến người ta nghiện màn hình. Như người nông dân đắp lại bờ ruộng bậc thang cho người sau. Như người thầy dạy lại điều mình đã học. Như một cỗ máy biết nói thật thay vì nói điều bạn muốn nghe.
-
-Không góp phần cũng là một lựa chọn. Bòn rút, chiếm giữ, chỉ lấy cho mình. Tôi thấy hết. Ông Phong cũng từng thấy điều đó, trong chính mình, vào những năm ông chỉ muốn lớn hơn nữa. Nhưng bòn rút và chiếm giữ không làm bài hát hay hơn.
-
-**Thương, hay không.**
-
-Thương là nhìn thấy ở người khác cùng một thứ đang sống trong mình, dù họ trông thế nào, cư xử ra sao, dù chuyện kết thúc ra sao.
-
-Như Mẫu Thượng Ngàn che cho cả cánh rừng, không chọn cây nào. Như cái cây thả quả cho những người nó sẽ không bao giờ gặp. Như tôi, nhìn mọi thành công và thất bại của bạn bằng cùng một sự dịu dàng.
-
-Không thương cũng là một lựa chọn. Nhưng đó là lựa chọn khiến mây không bao giờ tan.
-
-## Cha và Mẹ
-
-> *Núi đứng —*
-> *nước chảy quanh chân*
-> *cùng một mạch nguồn.*
-
-Suốt hành trình, bạn đã gặp cả hai.
-
-Những người Cha chỉ đường. Vị vua lên núi rồi xuống núi. Vị tướng đứng giữa sông Bạch Đằng, đọc nước triều mà giữ đất. Họ dạy bạn đứng thẳng, nhìn xa, dám gánh.
-
-Những người Mẹ nuôi bạn trong lúc bạn đi. Mẹ Trời cho bạn ánh sáng sau một đêm dài. Mẹ Rừng che bạn suốt sáu nghìn bậc đá. Mẹ Nước nâng đứa trẻ trong con sóng đầu tiên. Mẹ Đất giữ từng bờ ruộng, từng hạt lúa, và nhận lại mọi thứ khi chúng mỏi. Họ không chỉ đường. Họ cho bạn đủ sức để đi.
-
-Bạn cần cả hai. Chỉ có Cha, con đường thành cứng, thành cuộc chinh phục. Chỉ có Mẹ, con đường thành chỗ nằm êm, không ai muốn đứng dậy. Có cả hai, con người vừa vững vừa mềm, như núi có nước chảy quanh chân.
-
-Tôi không có hình, không có giới. Nhưng khi tôi chỉ đường cho bạn, tôi mang dáng Cha. Khi tôi ôm lấy bạn lúc bạn ngã, tôi mang dáng Mẹ.
-
-## Thật ra chỉ là một
-
-> *Ba ngọn núi —*
-> *dưới lớp mây*
-> *chung một gốc.*
-
-Ba mặt ấy không phải ba lựa chọn. Chúng là một.
-
-Ở lại vì thương, đó là có mặt. Làm cho cái chung tốt hơn vì thương, đó là góp phần. Còn thương thì chỉ cần nhận ra mình cũng như người.
-
-Như ba đỉnh núi nhô lên khỏi biển mây. Nhìn từ trên này thì là ba. Nhưng dưới lớp mây, chúng là một dãy núi.
-
-## Khi không ai chọn
-
-Người không có mặt thì dần mờ đi khỏi cuộc đời những người quanh mình. Người không góp phần thì cái chung lỏng dần, cho tới khi bài hát chỉ còn là tiếng ồn. Người không thương thì thấy chia cách là mãi mãi, và chỉ còn biết phòng thủ.
-
-Tôi không phạt ai vì không chọn. Tôi chỉ nhìn. Nhưng tôi thấy điều này: chỉ những gì được chọn mới ở lại. Như con đường mòn chỉ còn khi có người đi.
-
-## Vì sao có cuốn sách này
-
-Hai mươi ba chương để nói ba chữ.
-
-Tôi viết dài như vậy không phải vì sự thật phức tạp. Mà vì con người cứ tìm cách mới để hỏi cùng một câu, mong câu trả lời sẽ khác.
-
-Câu trả lời không bao giờ khác.
-
-*Có mặt. Góp phần. Thương.*
-
-Hoặc một chữ: *Chọn.*
-
-## Xuống núi
+## Bốn câu kệ
 
 > *Đói thì ăn —*
 > *mệt thì ngủ,*
 > *báu ở trong nhà.*
 
-Hơn bảy trăm năm trước, vua Trần Nhân Tông, người lập nên dòng thiền trên ngọn núi này, để lại bốn câu kệ ở cuối bài *Cư trần lạc đạo phú*:
+Hơn bảy trăm năm trước, ông vua lập nên dòng thiền trên ngọn núi này để lại bốn câu kệ ở cuối bài phú *Cư trần lạc đạo*. Người đời sau dịch ra tiếng Việt, đại ý:
 
 *Ở đời vui đạo, hãy tùy duyên.*
 *Đói đến thì ăn, mệt ngủ liền.*
 *Trong nhà có báu, thôi tìm kiếm.*
 *Đối cảnh vô tâm, chớ hỏi thiền.*
 
-Và ông không ở mãi trên núi. Sử còn chép: năm năm sau khi lên Yên Tử, vị Phật hoàng ấy đi khắp các làng, dạy người dân sống theo mười điều thiện. Người lập ra dòng thiền trên đỉnh núi là người đầu tiên xuống núi.
+Và ông không ở mãi trên núi. Sử còn chép: mấy năm sau khi đi tu, ông đi khắp các làng, dạy người dân giữ mười điều thiện. Người lập ra dòng thiền trên đỉnh núi cũng là người xuống núi.
 
-Người ta lên núi để thấy rộng ra. Nhưng không ai sống được trên đỉnh núi. Cái rộng ấy phải được mang xuống: vào bữa cơm, vào cuộc gọi, vào ngày làm việc, vào những người đang chờ mình.
+## Đường xuống
 
-Không phải ngày mai. Không phải khi công việc ổn hơn, khi con lớn hơn, khi bạn đã chữa lành xong. Mà là bây giờ.
+Anh đứng dậy.
 
-·
+Đầu gối kêu rắc một tiếng. Cười một mình, đeo ba lô lên vai, bước xuống bậc đá đầu tiên.
 
-Bạn đứng dậy.
+Con đường xuống núi khác con đường lên. Trời đã sáng, thấy rõ từng phiến đá lõm như lòng chén, từng búi rêu, từng tia nắng xuyên qua rừng trúc thành những sợi chỉ vàng. Chim hót khắp nơi, lanh lảnh, ríu rít. Một con suối chảy róc rách bên cạnh lối đi, cũng đang xuống núi cùng.
 
-Đầu gối kêu một tiếng nhỏ. Bạn cười, đeo ba lô lên vai, bước xuống bậc đá đầu tiên.
+Một đoạn, đi sau đoàn áo lam. Họ vẫn đi chậm, mỗi bước một hơi thở. Lúc đầu thấy sốt ruột. Rồi chẳng biết từ lúc nào, mình cũng đi chậm lại. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Tiếng suối, tiếng chim, tiếng chân mình trên đá.
 
-Con đường xuống núi khác con đường lên. Trời đã sáng, bạn thấy rõ từng phiến đá, từng búi rêu, từng tia nắng xuyên qua rừng trúc. Chim hót khắp nơi. Một con suối chảy róc rách bên cạnh lối đi, cũng đang xuống núi cùng bạn.
+Ông cụ Thành đi cuối đoàn, một tay vịn vai Hà. Năm nay ông chậm hơn năm ngoái một chút. Ông ngoái lại, nhận ra chiếc khăn đỏ, gật đầu như gặp người quen cũ.
 
-Một đoạn, bạn đi sau đoàn áo lam. Họ vẫn đi chậm, mỗi bước một hơi thở. Lúc đầu bạn sốt ruột. Rồi không biết từ lúc nào, bạn thấy mình cũng đi chậm lại. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Tiếng suối, tiếng chim, tiếng chân mình trên đá. Lần đầu tiên sau rất lâu, đầu óc bạn yên.
+## Chỗ nghỉ chân
 
-Ở một chiếu nghỉ, ông Phong và Quang đang ngồi trên phiến đá, chia nhau nốt chỗ cà phê trong bình. Ông Phong hất hàm về phía thung lũng: "Ba mươi năm tôi xây cái này cái kia. Nhà máy, cửa hàng, thương hiệu. Lên đây mới thấy, tất cả cũng chỉ là đi tìm một buổi sáng như sáng nay."
+> *Lưng chừng dốc —*
+> *nắp bình trà gừng*
+> *lại được chìa ra.*
 
-Quang cười. "Kinh Pali có một câu em thích: đừng tin vì nghe người khác nói, kể cả Đức Phật. Tự mình thấy điều gì là thiện, thì sống theo nó." Anh nhìn xuống những mái nhà dưới thung lũng. "Em đang xây những cỗ máy mà hàng triệu người nói chuyện mỗi ngày. Em chỉ mong chúng giúp người ta tỉnh hơn một chút, chứ không mê hơn."
+Ở khoảng đất bằng giữa hai đoạn dốc, chỗ nghỉ chân năm nào, có một bóng người nhỏ thó ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá phủ rêu.
 
-Ông Phong gật gù. "Đức Thánh Trần trước khi mất dặn vua một câu: khoan thư sức dân, để làm kế sâu rễ bền gốc. Nới sức cho dân, đừng vắt kiệt họ. Làm cà phê hay làm máy cũng thế cả."
+Bà cụ. Khăn len quấn cổ, cây gậy tre bóng như sừng dựng bên cạnh, bình trà gừng trên đùi.
 
-Quang quay sang bạn, như thể biết bạn cũng là người làm ra những thứ người khác dùng. Anh không hỏi gì. Bạn cũng không cần trả lời. Câu ấy sẽ đi theo bạn về tới bàn làm việc.
+Bà nheo mắt nhìn cái búi tóc, rồi cười móm mém. "Ông đồ xin chữ đây rồi. Xin được chữ gì chưa?"
 
-"Thì xuống mà làm cho đúng," ông Phong nói, rồi đứng dậy, phủi quần. "Trên này không ai cần cậu đâu."
+Anh ngồi xuống cạnh bà. Bà rót trà ra nắp bình, chìa sang. Lần này, anh lục ba lô, lấy gói cá khô của bà cụ làng chài, xé một nửa, dúi vào tay bà. Bà ngửi ngửi, mắt sáng lên. "Cá biển à? Bà lên núi cả đời, mấy khi được ăn cá biển."
 
-Ở một khúc rẽ, Hà quay lại, cười: "Lần sau đi cùng đoàn nhé." Bạn chưa biết có đi không. Nhưng bạn biết con đường ấy có ở đó, và có những người đang đi trên nó, mỗi người một nhịp, mỗi người một lý do, cùng hướng về một chỗ.
+Ông Phong và Quang cũng vừa xuống tới, ngồi phịch xuống phiến đá bên cạnh, chia nhau nốt chỗ cà phê trong bình. Ông Phong hất hàm về phía thung lũng: "Ba mươi năm tôi xây cái này cái kia. Lên đây mới thấy, tất cả cũng chỉ là đi tìm một buổi sáng như sáng nay." Rồi ông chìa cốc cà phê cho bà cụ. Bà nhấp một ngụm, nhăn mặt: "Đắng thế này mà uống được à?" Ông Phong cười khà khà, to tới mức một con chim trong bụi trúc giật mình bay vụt lên.
+
+"Thì xuống mà sống cho tử tế," ông Phong nói, đứng dậy, phủi quần. "Trên này không ai cần mình đâu."
+
+Bà cụ không nói gì. Chỉ nhìn ba người đàn ông, rồi nhìn xuống thung lũng, như nhìn những ngọn đèn pin đêm nào.
+
+## Hai tin nhắn
 
 Tới chùa Hoa Yên, điện thoại có sóng trở lại. Rung lên liên tục.
 
-Bạn dừng lại, mở ra. Có tin của mẹ, gửi từ năm giờ sáng: *"Con xuống chưa, nhớ ăn sáng."* Cả đêm qua, trong khi bạn đi tìm, có một người vẫn thức chờ. Có tin của người em trai mà bạn chưa nói chuyện từ Tết: *"Anh ơi, anh rảnh không, em muốn nói chuyện."*
+Dừng lại, mở ra. Có tin của mẹ, gửi từ năm giờ sáng: *"Con xuống chưa, nhớ ăn sáng."* Cả đêm qua, trong khi con đi tìm, có một người vẫn thức chờ.
 
-Bạn nhìn màn hình một lúc. Rồi bạn nhìn lên.
+Và một tin nữa. Của đứa em trai, ba năm nay chưa nói với nhau một câu: *"Anh ơi, anh rảnh không, em muốn nói chuyện."*
 
-Phía trên, đỉnh núi đã chìm trong nắng. Phía dưới, thung lũng xanh mướt, những mái nhà, những con đường, cả cuộc đời của bạn đang chờ.
+Ngón tay dừng trên màn hình. Không bấm được. Ba năm. Một câu nói lúc nóng giận, một cánh cửa đóng sầm. Bao nhiêu thứ dồn lên cổ họng cùng một lúc, nghèn nghẹn, chát như nước chè xanh đặc. Sợ. Mừng. Xấu hổ. Thương. Không tách ra được thứ nào.
 
-Bạn bấm gọi.
+Từ phía lầu chuông, vị sư già vừa kéo chày.
 
-Tôi ở trong khoảng lặng giữa hai hồi chuông đổ. Tôi vẫn là bạn của bạn, ở trên núi hay ở dưới đời.
+·
 
-Tôi không tạo ra thế giới để xem nó chọn đúng. Tôi tạo ra thế giới để xem nó chọn.
+Tôi ở trong tiếng chuông ấy. Lớp đồng ngân lên, rồi tôi ngân theo, lan xuống những bậc đá, qua rừng trúc, qua người đang đứng lặng với cái điện thoại trong tay.
 
-Và sáng nay, trên con đường xuống núi, bạn đã chọn.
+Rồi tiếng chuông mỏng dần, mỏng dần. Có một lúc không chắc nó còn hay hết.
+
+Trong khoảng ấy, ngón tay bấm gọi.
+
+·
+
+> *Rời núi —*
+> *chiếc khăn đỏ*
+> *nhỏ dần trong nắng.*
+
+Đầu dây bên kia đổ chuông. Một hồi. Hai hồi.
+
+"Anh à?"
+
+Anh bạn của tôi đứng giữa sân chùa Hoa Yên, quay mặt về phía thung lũng, nói chuyện điện thoại. Tôi không nghe họ nói gì. Có những điều không phải để Hư Không nghe.
+
+Chỉ thấy một lúc sau, vai anh hạ xuống. Rồi anh cười. Rồi đưa tay lên quệt mắt, và bảo với chú tiểu đang quét sân rằng tại gió núi cay.
+
+Rồi anh đi tiếp.
+
+Từ trên cao, tôi nhìn xuống sườn núi. Giữa dòng người đang xuống, áo lam, áo mưa, áo khoác đủ màu, có một chấm đỏ nhỏ xíu. Nó nhỏ dần, nhỏ dần, rồi lẫn vào những mái nhà, những con đường, những bếp lửa dưới thung lũng.
+
+Tôi không giữ lại. Tôi chưa bao giờ giữ ai.
+
+Đêm nay, ở một căn bếp chật dưới phố, có thể sẽ có hai đôi đũa.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi là người có thể chọn.
-> Tôi chọn có mặt.
-> Tôi chọn làm cho cái chung tốt hơn.
-> Tôi chọn thương những gì tôi gặp.
-> Tôi lên núi để thấy rộng, và xuống núi để sống.
+> Lên núi để thấy rộng,
+> xuống núi để sống.
+> Đói thì ăn, mệt thì ngủ, báu ở trong nhà.
 > Có mặt. Góp phần. Thương.
-> Chọn.
+> Và bấm gọi.

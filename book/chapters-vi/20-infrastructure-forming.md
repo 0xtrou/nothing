@@ -12,9 +12,9 @@
 
 Một làng chài nhỏ nép dưới chân vách đá, ở bờ biển phía Bắc. Năm giờ rưỡi sáng.
 
-Gió đã đổi. Không còn cái gió nam ấm và ẩm của mùa hè. Gió hôm nay mát, sạch, mặn, thổi từ ngoài khơi vào từng đợt dài. Ngoài Biển Đông đang có một vùng áp thấp. Đài nói vài ngày nữa nó có thể thành bão.
+Gió đã đổi. Không còn cái gió nam ấm và ẩm của mùa hè. Gió hôm nay mát, sạch, mặn chát, thổi từ ngoài khơi vào từng đợt dài. Ngoài Biển Đông đang có một vùng áp thấp. Đài nói vài ngày nữa nó có thể thành bão.
 
-Vách đá đứng ở đầu làng, đen sẫm, cao hơn ba chục mét, mặt đá loang những vệt muối trắng. Sóng chạy từ chân trời vào, dâng lên, đập vào chân vách, tung bọt trắng xóa, rồi rút xuống. Vách đá không nhúc nhích. Nó đã đứng như thế từ trước khi có làng, trước khi có người.
+Vách đá đứng ở đầu làng, đen sẫm, sừng sững hơn ba chục mét, mặt đá loang những vệt muối trắng như râu ông già. Sóng chạy từ chân trời vào, dâng lên, đập vào chân vách, tung bọt trắng xóa, rồi rút xuống. Vách đá không nhúc nhích. Nó đã đứng như thế từ trước khi có làng, trước khi có người.
 
 Trên đỉnh vách có một ngôi đền nhỏ thờ Đức Thánh Trần, mái ngói rêu, khói hương bay ngang theo gió.
 
@@ -24,89 +24,59 @@ Bờ kè đá chạy vòng quanh cái vịnh nhỏ nơi thuyền neo. Mùa bão 
 
 Giữa hàng là ông Phong, áo khoác cởi ra buộc ngang hông, hai bàn tay đỏ ửng. Ông về đây thăm một người bạn cũ, định ở hai hôm. Sáng nay, không ai bảo, ông ra kè.
 
-Bạn đứng vào hàng, cạnh ông. Hòn đá đầu tiên nặng hơn bạn tưởng.
+Anh bạn của tôi đứng vào hàng, cạnh ông. Hòn đá đầu tiên nặng hơn tưởng.
 
-·
-
-Tôi là Hư Không. Tôi là khoảng lặng giữa hai con sóng, nơi vách đá có một nhịp để đứng lại cho vững.
-
-## Giữ, hoặc không
+## Hở một chỗ
 
 Ông cụ cuối hàng ít nói. Lúc một cậu thanh niên định đặt hòn đá cho nhanh, ông chỉ bảo một câu: "Hở một chỗ là sóng vào cả đoạn."
 
-Không ai nói bờ kè "giữ được gần hết". Không ai nói "trời yên thì nó giữ". Đêm bão, nước vào làng, hoặc không vào. Kè giữ được, hoặc không.
+Rồi ông nhấc hòn đá ra, xoay nửa vòng, đặt lại. Khít.
 
-Một bức tường có lỗ hổng chỉ là đồ trang trí. Một lời hứa cứ ấn mạnh là cong thì chỉ là một dự định. Một quy tắc mặc cả được thì chỉ là một mong muốn nói thành lời.
-
-Nên ngay mép kè chỉ có hai chữ: *có*, và *không*.
-
-Đó không phải khắc nghiệt. Khi bờ kè rõ, không ai phải đoán. Khi ngày nào nó cũng như nhau, người ta tin được nó. Mọi chuyện rắc rối của đời sống diễn ra ở phía trong kè: cưới hỏi, giận hờn, nợ nần, chia cá. Còn ngay mép kè chỉ có một câu hỏi: giữ được hay không.
-
-Kè cũng có thể dời. Đời ông cụ, kè thấp hơn, ngắn hơn. Đời con ông, nó dài ra. Đường bờ đổi theo năm tháng. Chỉ là trong một đêm bão cụ thể, nó giữ, hoặc không.
+Đêm bão, nước vào làng, hoặc không vào. Kè giữ được, hoặc không. Ngay mép kè chỉ có hai chữ ấy.
 
 ## Vách đá không mặc cả
 
 > *Sóng vỗ chân vách —*
-> *bọt trắng tan*
+> *bọt trắng tan,*
 > *đá vẫn đen.*
 
-Giữa hai lần chuyền đá, bạn ngước nhìn vách.
+Giữa hai lần chuyền đá, ngước nhìn vách.
 
-Sóng tới, đập, tan, rút. Rồi lại tới. Vách đá không đẩy sóng đi, cũng không lùi lại. Nó không giận. Nó chỉ đứng đó, trọn vẹn.
+Sóng tới, đập, tan, rút. Rồi lại tới. Vách đá không đẩy sóng đi, cũng không lùi lại. Nó không giận. Nó chỉ đứng đó, trọn vẹn, như một ông lão ngồi xếp bằng giữa chợ ồn.
 
-Tự nhiên giữ bờ của nó như thế. Làn da không bảo vệ bạn *thỉnh thoảng*; nó là da, hoặc nó là vết thương. Một tế bào giữ lớp màng của nó, hoặc nó chết. Tự nhiên không đắp kè nửa vời.
+Hai bàn tay đã trầy. Vai rát. Chuyền tới hòn thứ mấy trăm thì không đếm nữa. Chỉ còn nhịp: nhận, xoay người, đưa. Nhận, xoay người, đưa. Người đứng trước là một chị bán cá, người đứng sau là một cậu học trò mười lăm tuổi. Không ai biết tên ai. Đá đi qua tay họ như nước qua khe ruộng.
 
-Bạn nghĩ tới những đoạn kiểm tra lỗi trong chương trình của mình, những đoạn bạn hay tắt đi cho kịp hạn. Kiểm tra lúc có lúc không thì không phải kiểm tra. Luật đặt cho cỗ máy mà cỗ máy nói khéo được thì cũng không phải luật.
+## Cháo cá
 
-## Sức nặng của bờ kè
+Trưa, mấy chị bắc một nồi cháo cá to như cái chum trên bếp củi ngay sau kè. Cả hàng người ngồi xuống bờ đá, bát cháo nóng trong tay, gió thổi bạt hơi cháo đi.
 
-Vì sao kè phải dày thế, cao thế? Sao không đắp một bờ thấp, đủ cho năm bình thường?
+Ông Phong xòe hai bàn tay ra nhìn, phồng mấy chỗ. "Cả đời tôi bảo người khác làm thế này, làm thế kia," ông nói. "Sáng nay ông cụ bảo tôi đặt hòn đá nghiêng thêm tí nữa. Tôi đặt." Ông cười, lắc đầu. "Bà nhà tôi mà thấy, chắc chụp ảnh đóng khung."
 
-Vì bờ kè chỉ vững bằng đúng điều người ta sẵn lòng bỏ ra để giữ nó.
+Người đàn bà múc cháo lặng lẽ gắp thêm vào bát ông miếng cá to nhất.
 
-Có làng đắp kè thấp, trẻ con trèo qua, chẳng ai để ý, nó mòn dần cho tới năm nước lớn. Có làng đắp kè tạm được: *mình giữ kè, trừ khi khó quá*. Rồi một năm khó đến. Và có làng như làng này: ai cũng biết *cái này không được vỡ*. Nhà nào cũng góp người. Chỗ nứt nào cũng được lấp ngay trong ngày.
+Có người hỏi luật của làng mùa bão, ông cụ nói gọn: "Đài báo bão là thuyền vào kè trước khi tối. Không thuyền nào ra, kể cả thuyền tôi."
 
-Đó là sức nặng. Không phải tàn nhẫn. Là nghiêm túc.
+Hơn bảy trăm năm trước, cách đây không xa, Đức Thánh Trần cho đóng cọc gỗ xuống lòng sông Bạch Đằng trước khi thuyền giặc tới. Không ai đóng cọc giữa trận đánh. Không ai đắp kè trong đêm bão.
 
-Và đây là điều phải giữ khi mọi điều khác đã quên: **sức nặng của một bờ kè không bao giờ đổ lên thân thể con người.** Không bờ kè nào được giữ bằng nắm đấm, roi vọt hay vết thương. Một làng đánh người để giữ kè thì tự phá cái kè sâu nhất của mình: nó trở thành chính cơn sóng. Khi ai đó vượt bờ, cái giá rơi vào lòng tin, vào chỗ ngồi bên mâm cơm chung. Không rơi vào da thịt.
+## Đêm bão
 
-Và dưới mọi bờ kè còn một đường nữa: **lối đi trên mặt kè luôn để ngỏ.** Thuyền nào muốn rời bến cũng rời được, như con thuyền mùa hè không ai buộc dây. Bức tường giữ sóng ở ngoài là bờ kè. Bức tường giữ người ở trong là cái lồng.
+> *Đêm gió giật —*
+> *trăm ngọn đèn*
+> *không ai tắt.*
 
-## Dựng trước khi cần
+Hai đêm sau, bão về.
 
-Trưa, mấy chị bắc một nồi cháo cá thật to trên bếp củi ngay sau kè. Cả hàng người ngồi xuống bờ đá, bát cháo nóng trong tay, gió thổi bạt hơi cháo đi.
+Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Không ai ngủ.
 
-Ông Phong xòe hai bàn tay ra nhìn, phồng mấy chỗ. "Cả đời tôi bảo người khác làm thế này, làm thế kia," ông nói. "Sáng nay ông cụ bảo tôi đặt hòn đá nghiêng thêm tí nữa. Tôi đặt." Ông cười, lắc đầu.
+Ngồi bó gối bên cửa sổ nhà người bạn của ông Phong, nhìn ra phía kè. Tối đen. Chỉ thấy những vệt bọt trắng bùng lên rồi tắt, bùng lên rồi tắt. Mỗi lần sóng đập, nền nhà rung khẽ dưới chân. Đoạn kè mới, đá mình chuyền tay, có giữ nổi không? Hở một chỗ nào không? Trong ngực có một thứ gì căng lên, như sợi dây đàn chưa ai gảy.
 
-Người đàn bà múc cháo lặng lẽ gắp thêm vào bát ông miếng cá to nhất. Mẹ thì không cần nói.
+·
 
-Hơn bảy trăm năm trước, cách đây không xa, Đức Thánh Trần cho đóng cọc gỗ xuống lòng sông Bạch Đằng trước khi thuyền giặc tới, rồi chờ con nước rút. Cọc được đóng từ trước. Không ai đóng cọc giữa trận đánh.
+Tôi là khoảng lặng giữa hai con sóng. Rất ngắn, chỉ một nhịp, nhưng nhịp nào cũng có. Sóng đập, rồi tôi. Sóng đập, rồi tôi.
 
-Kè cũng thế. Không ai đắp kè trong đêm bão. Đường bờ được quyết lúc trời yên. Gọi tên điều cần giữ. Vạch nó thành một câu có hoặc không. Thống nhất cái giá nếu có người vượt qua. Rồi cùng nhau đi canh, mùa nào cũng đi. Nếu phải dời, cả làng cùng dời, có chủ ý. Không bao giờ để nó tự mòn.
+Trong khoảng lặng ấy, nghe được tiếng ông cụ nhà bên ho khan. Tiếng một đứa trẻ trở mình. Tiếng ông Phong ngáy, đều đều, chẳng sợ gì.
 
-Có người hỏi luật của làng, ông cụ nói: "Đài báo bão là thuyền vào kè trước khi tối. Không thuyền nào ra, kể cả thuyền tôi." Ông không nói "mọi người cẩn thận nhé". Lời càng rõ, bờ càng vững.
-
-Luật cho những cỗ máy được giao việc rồi cứ thế làm suốt đêm cũng phải đặt lúc trời yên, rõ như câu của ông cụ. Đợi chúng làm sai rồi mới ngồi bàn là đắp kè giữa bão.
-
-## Ba câu hỏi trên mặt kè
-
-Đem mỗi bờ kè bạn đang giữ ra mặt kè, hỏi nó ba điều.
-
-*Nó có rõ có hoặc không không?* Hai người đứng trước cùng một chỗ nứt có thấy cùng một điều không?
-
-*Nó có sức nặng không?* Nếu vượt qua mà chẳng mất gì, người ta sẽ vượt mãi, cho tới khi nó mất hẳn.
-
-*Còn ai nhớ vì sao nó ở đây không?* Ông cụ còn nhớ trận bão năm ông mười tuổi, nước vào tới bàn thờ. Khi không ai còn nhớ, kè chỉ còn là một đống đá người ta bực bội.
-
-Kè hiếm khi vỡ một lần. Đầu tiên có người nói *chỉ lần này thôi*. Rồi có người nói *thôi đừng khắt khe quá*. Rồi có người hỏi *mà sao phải có cái kè này nhỉ*. Rồi một đêm, biển tìm ra chỗ mềm.
-
-## Bờ vững, lòng mở
-
-Một bờ kè được giữ bằng cả sức mình không phải là tàn nhẫn. Đó là thương. Người cha, người mẹ giữ một bờ kè vững cho con là đang nói: *con quan trọng tới mức bố mẹ không để thứ này sụp xuống quanh con.*
-
-Còn bờ giữ hời hợt thì không phải tử tế. Đó là bỏ mặc mọi người cho biển.
-
-Nhưng hãy nhớ điều con thuyền mùa hè đã dạy. Sự vững vàng thuộc về bờ kè. Tình thương thuộc về người đã vượt qua nó. Bờ không cong đi vì họ. Lòng không khép lại với họ.
+Anh tựa đầu vào khung cửa. Đếm khoảng lặng thay vì đếm sóng.
 
 ·
 
@@ -114,22 +84,22 @@ Nhưng hãy nhớ điều con thuyền mùa hè đã dạy. Sự vững vàng th
 > *trên mặt kè*
 > *một đứa trẻ dang tay.*
 
-Hai đêm sau, bão về. Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống. Thuyền nằm sát nhau trong vịnh. Nhà nào cũng thắp đèn. Không ai ngủ.
+Sáng ra, trời rửa sạch, xanh như men sứ. Biển còn đục ngầu, nhưng đã thở chậm lại.
 
-Sáng ra, trời rửa sạch, xanh như men sứ. Biển còn đục, nhưng đã thở chậm lại.
+Vách đá vẫn đứng đó, ướt sẫm, thêm mấy vệt muối mới. Trên đỉnh, khói hương ở đền Đức Thánh Trần lại bay. Đoạn kè mới, đá còn sáng màu hơn đoạn cũ, vẫn nguyên.
 
-Vách đá vẫn đứng đó, ướt sẫm, thêm mấy vệt muối mới. Trên đỉnh, khói hương ở đền Đức Thánh Trần lại bay. Đoạn kè mới, đá còn sáng màu hơn đoạn cũ, vẫn nguyên. Một đứa trẻ chạy dọc mặt kè, dang tay như máy bay, chạy tới chân vách đá rồi chạy về.
+Một đứa trẻ chạy dọc mặt kè, dang tay như máy bay, chạy tới chân vách đá rồi chạy về. Lối đi trên mặt kè vẫn để ngỏ, như mọi ngày.
+
+Ông cụ đi dọc kè, cúi xuống xem từng chỗ. Tới đoạn mới, ông dừng, gõ gõ cái gậy vào một hòn đá nghiêng nghiêng. Rồi gật đầu.
 
 Ông Phong đứng nhìn, hai bàn tay quấn băng mấy chỗ. Ông không nói gì về xưởng, về công ty. Ông chỉ bảo: "Kè làng này tốt."
-
-Những gì được dựng cho đúng lúc trời yên sẽ đứng được khi trời không còn yên.
 
 ---
 
 *Lời nguyện:*
 
-> Có của tôi là có, không của tôi là không.
-> Bờ của tôi giữ được, hoặc nó chẳng phải là bờ.
-> Sức nặng của nó là lòng tôi chung thủy, không bao giờ là vết thương trên thân ai.
-> Lối đi trên kè luôn để ngỏ; ai muốn đi đều đi được.
-> Tôi dựng bờ lúc trời còn yên.
+> Có là có, không là không.
+> Bờ giữ được, hoặc chẳng phải là bờ.
+> Đắp kè lúc trời còn yên.
+> Lối đi trên kè luôn để ngỏ.
+> Giữa hai con sóng, bao giờ cũng có một nhịp lặng.

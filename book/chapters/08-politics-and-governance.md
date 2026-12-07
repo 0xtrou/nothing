@@ -1,140 +1,103 @@
-# Chapter VIII: Light Under the Canopy
+# Chapter VIII: Sunlight Under the Canopy
 
 *Scroll Three · The Old Forest*
 
 ---
 
 > *Early summer, old forest —*
-> *a thread of sun through three roofs of leaves*
+> *a shaft of sun through three layers of leaves*
 > *touches a fern.*
 
 ---
 
-Hoàng Liên Sơn. Close to two thousand metres. Nine in the morning.
+Hoàng Liên Sơn. Nearly two thousand metres. Nine in the morning.
 
-The mist has lifted off the slopes but still lies in the valley, white and thick as milk in a bowl. Inside the forest it is cold: wet stone, moss, roots that have never felt the sun.
+The mist has drawn back from the slopes and lies only in the valleys, white and thick as milk in a bowl. It is still cold in the forest. The cold of wet rock, of moss, of tree roots that have never in their lives seen direct sun.
 
-You sit on a root as thick as your calf, beside the fallen pơ mu you came across yesterday. Mr. Phong and the guide have gone ahead to scout the trail; you'll meet at the stream. Your knees still remember the six thousand stone steps of Yên Tử. The laptop is still switched off at the bottom of your pack. Your phone has had no signal for two days.
+Mr. Phong and the guide have gone ahead to find the way, agreeing to meet at the stream. My friend sits alone on a root as thick as a calf, beside yesterday's fallen cypress, head tipped back, looking up.
 
-You tip your head back and look up.
+The forest here has storeys, like a house with many roofs. At the top, the cypresses, chestnuts and old oaks, their crowns towering twenty or thirty metres up, moss trailing from their branches. Below them, the middle trees stretching upward. Below those, rhododendron and dwarf bamboo. Then, right at the ground: ferns, moss, a clump of ground orchid no bigger than a hand, a few seedlings only ankle-high.
 
-The forest here is built in storeys, like a house with many roofs. At the top are the old pơ mu cypresses, the chestnuts, the oaks, twenty or thirty metres high, moss hanging from their branches like an old man's beard. Below them, younger trees still climbing. Below those, rhododendron and dwarf bamboo. Then, right at ground level: ferns, moss, a ground orchid no bigger than your hand, a few seedlings that reach only to your ankle.
+Every storey is doing the same thing. Reaching for the light.
 
-Every layer of leaves is doing the same thing. Reaching for the light.
+## A Real Struggle
+
+A cypress takes two or three hundred years to get its crown up to the top storey. Whichever tree gets there first has the sun. Whichever is slow lives in another's shade, sometimes for its whole life. Seeds fall in the dark, sprout, wait, and quietly wither.
+
+Sitting long enough at the bottom storey, the cold seeps in through the grey jacket. Far above, the high crowns have closed almost completely, deep green, heavy, like a vault with no window. Suddenly he feels as small as the fern at his feet. Who gets to be up high? Who decides where the sun falls? The question has no shape, only a chill at the back of the neck.
 
 ·
 
-I am Nothingness. I am the thin strip of sky between the crowns.
+I am right up there, in a gap of sky thin as a thread between two crowns. Nobody notices me. The wind comes, the two treetops lean a little, and I widen, just slightly.
 
-Today you want to ask me about power. Who gets to be high up, who has to stay low, and whether there is a way to live together without trampling one another. You don't say it, but you are reading the canopy like a map.
+A spot of sun drops down, the size of a coin, and lands right on the toe of his shoe.
 
-## The Competition Is Real
-
-I won't pretend with you. There is competition here.
-
-A pơ mu takes two or three hundred years to push its crown into the top layer. Whoever gets there first gets the sun. Whoever is slow lives in someone else's shade, sometimes for a whole life. A seed falls into the dark, sprouts, waits, and quietly dies.
-
-In your city it is the same: people fight for seats and for votes, and sit in meetings past midnight to divide the light between them. Not because they are bad. It is how millions of different people try to live side by side.
-
-But look closely and the competition rests on two beliefs: that there will never be enough light, and that to be safe you must close every gap and leave none for anyone else.
-
-Sit here a while longer, and you will see that both of these are only half true.
-
-## Gaps in the Sky
+## Gaps of Sky
 
 > *Morning wind —*
-> *a coin of sun on the moss*
-> *moves one step over.*
+> *a spot of sun on the moss*
+> *moves one step.*
 
-Look closely at the tallest crowns.
+Look closely and the highest crowns don't touch. Between one and the next, here and there, runs a very thin border of sky, like a stroke left white in an ink-wash painting. The wind sways the treetops, and through those borders the light falls in spots.
 
-They do not touch. Between one crown and the next, in places, there is a very thin outline of sky, like the strip of bare paper an ink painter leaves untouched. The wind sways the treetops, and through those outlines the light falls in spots.
+The spots don't stay still. They drift over the moss, slide across the fern fronds, rest a while on a finger-thin seedling, then move on. All morning each small plant gets a few minutes of sun. And it's enough. They live, they grow, they wait.
 
-The spots don't stay still. They drift over the moss, slide across the ferns, rest on a seedling the size of a finger, then move on. All morning, each plant on the floor gets a few minutes of sun. And it is enough. They live, they grow, they wait.
-
-That is the first thing the old forest shows you: the competition is real, but it has never gone so far as to close the sky.
-
-And when a great tree falls, like the pơ mu you are sitting beside, a whole room of sky opens. The young trees that have waited ten, twenty years in the dark begin to rise. The forest does not collapse for losing a king. It fills the gap in its own way.
-
-The forest has no king. No one sits up high dividing out the sun. And still the whole forest lives, as it has for a thousand years.
+The forest has no king. No one sits up high handing out the sun. And still the whole forest lives, as it has for a thousand years.
 
 ## The Leaf Gatherer
 
-Toward ten, a Dao woman comes up from the direction of the stream. A red headscarf, an indigo jacket, a small basket on her back. She walks very slowly, eyes on the ground.
+Toward ten, a Dao woman comes up from the direction of the stream. A red headscarf, an indigo jacket, a small basket on her back. She walks very slowly, eyes on the ground, like someone hunting for a dropped needle.
 
-She doesn't pick from up high. She bends to the lowest layer, where the spots of sun have just passed, and takes a few leaves from this plant, a few from that one. She strips no plant bare. She pulls nothing up by the root.
+She doesn't pick from up high. She bends to the lowest storey, where the spots of sun have just passed, and plucks a few leaves from this plant, a few from that. She strips none of them bare. She pulls none of them up by the roots.
 
-You ask what she's gathering. She laughs and holds out a handful: "Bath leaves. Medicine leaves. The good ones all grow down here, where there's not much sun."
+Seeing a stranger, she stops, looks at his red scarf, then at the red scarf on her own head, and giggles. "Same red scarf. You Dao?" He shakes his head, laughing. She holds out a handful of leaves for him to smell: sharp, fresh, like the forest after rain. "Bathing leaves. Medicine leaves. The good plants all grow down here, where there's not much sun."
 
-Then she moves on, lost in the colour of the leaves.
+Then she goes on, fading into the colour of the leaves.
 
-The plants that heal people are the ones that live on the sun left over. If the crowns above closed every gap, she would have nothing to gather.
-
-## Deep Roots, Firm Base
+## Deep Roots, Firm Trunk
 
 > *Seven hundred years —*
-> *roots holding the rock*
-> *where no one sees.*
+> *roots embracing stone*
+> *that no one sees.*
 
-Seven hundred years ago there was a man who understood this better than anyone.
+Seven hundred years ago, the general the Vietnamese call Đức Thánh Trần, the Holy Father Trần, lay gravely ill. The chronicles record that the king came to visit and asked what to do if the invaders came again. His answer contains a line people still remember today: *"Ease the burden on the people, to make roots deep and the trunk firm; that is the highest way to keep the country."*
 
-Đức Thánh Trần, the Holy Father Trần, as the general Trần Hưng Đạo is worshipped, who beat back the Mongol armies three times. The chronicles record that in 1300, when he lay gravely ill, King Trần Anh Tông came to see him and asked what should be done if the invaders came again. In his answer is a line the Vietnamese still remember:
+A man who had won the greatest battles of his age, at the end of his life, spoke not of strategy, not of high walls and deep moats. He spoke of roots.
 
-*Ease the burden on the people, to make roots deep and the base firm. That is the highest way to keep the country.*
+At my friend's feet, the roots of the fallen cypress still grip a boulder, holding it tight the way an old person holds a grandchild. The tree lay down long ago. The roots haven't let go.
 
-Do not wring the people dry. A man who had won the greatest battles of his age, at the end of his life, did not speak of generalship or high walls. He spoke of roots.
+## Rain That Chooses No One
 
-A tree does not stand a thousand years because its crown is wide. It stands because of its roots. And roots stay strong only when the forest around them is alive: the soil still moist, the small plants still holding the earth, the light still reaching the lowest layer.
+Then the rain comes. Without warning, like early-summer rain in the mountains: a short shower, fine drops, cool, drumming on the high leaves before it ever reaches the ground.
 
-A tree that closes every gap may be the tallest for a while. But nothing young grows at its feet. On the day it falls, no one rises to take its place.
+Rain falls on the tallest cypress crown. It falls too on the fern at ground level, on the little orchid, on the topknot, on the back of his hand. Not a single drop asks which tree is tall and which is short.
 
-That counsel is for everyone who stands up high. Those who govern, those who own, and those now building the machines that millions of people talk to every day. It is for you too. You work alone, but what you build will one day cast a shadow on someone. How tall it grows is not enough to ask. Ask: does light still get through underneath it?
+He remembers the three incense sticks Mr. Phong set at the forest edge yesterday, the words asking the Mother's leave. Mẫu Thượng Ngàn shelters the whole forest, leaving no one out.
 
-## The Rain Chooses No One
-
-Then the rain comes. Without warning, the way early-summer rain comes in the mountains: a short shower, fine drops, cool.
-
-It falls on the tallest pơ mu. It falls on the fern at ground level, on the little orchid, on the back of your hand. Not one drop asks which tree is tall and which is low.
-
-You remember the three sticks of incense Mr. Phong planted at the forest edge yesterday, asking the Mother's leave to enter. Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. She shelters the whole forest.
-
-Đức Thánh Trần taught how to stand firm. The Mother teaches how to shelter enough. One is the tree standing straight in the wind. The other is the rain that leaves no one out. A forest needs both. So does a country.
-
-## No Need to Pick a Side
-
-Down below, people are always asking you to choose a side.
-
-From here you can see that the tall tree and the fern are not two sides. They are two storeys of one forest. The tall tree breaks the wind for the low one. The low one holds the soil and the damp for the tall one's roots. Lose either storey and the forest weakens.
-
-You did not climb the mountain to fix the world's affairs. You came to see clearly. And people who see clearly don't walk away. They go back down, and they remember to leave a gap of sky.
+The tall trees keep the wind off the low ones. The low ones hold the soil, hold the damp for the tall trees' roots. Two storeys, one forest.
 
 ·
 
-> *Near noon —*
-> *sun reaches the ground*
-> *a seedling straightens.*
+> *Nearly noon —*
+> *sun reaching the ground,*
+> *the seedling straightens.*
 
-The rain stops. It is nearly noon.
+The rain stops. Nearly noon.
 
-The sun is higher now, almost overhead. The gaps between the crowns blaze, and the light reaches deeper than it did this morning. A spot of sun drifts across the fallen trunk and stops on the back of your hand. Warm. Then it moves on.
+The sun is high now, almost straight overhead. The gaps between the crowns blaze, and the light reaches far deeper than in the morning. A spot of sun drifts over the fallen trunk and stops on the back of his hand. Warm. Then it drifts on.
 
-On the moss, the finger-sized seedling is still there, rain still on its leaves, drinking its share of light.
+On the moss, the finger-thin seedling is still standing, rain still on its leaves, drinking its share of light.
 
-The leaf gatherer has reached the stream. You hear her call out in a language you don't understand. Someone calls back.
+From the stream comes the leaf gatherer's voice, calling to someone in a language he doesn't understand. Someone calls back. Then Mr. Phong's voice, booming, unmistakable: "The coffee's gone stone cold down here!"
 
-People keep asking one another: *how do we live together?* This forest answered a thousand years ago. It is living together right now, noisy and competitive, and the light still reaches the lowest layer.
-
-The light doesn't need anyone to divide it. It only needs the crowns to leave a gap of sky.
-
-Then only the sound of water.
+My friend gets up, brushes off his trousers, and heads toward the sound of water.
 
 ---
 
 *Recitation:*
 
-> I won't pretend there is no competition.
-> But I will not close the sky.
-> At whatever height I stand, I leave a gap of light for those below.
-> I ease the burden on others, so the roots stay deep and the base stays firm.
-> Behind the fear, I see love. Behind two sides, I see one forest.
-> We already live together.
+> Not pretending there is no struggle.
+> But not closing off the sky.
+> At whatever height, leaving a gap of light for those below.
+> Easing the burden on others, so roots stay deep and trunks stay firm.
+> The rain chooses no one. Nor does the sun.

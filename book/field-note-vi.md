@@ -10,29 +10,29 @@
 
 ---
 
-Đêm ấy, giữa chùa Hoa Yên và chùa Đồng, có một chiếu nghỉ nhỏ. Một phiến đá phẳng, rộng bằng chiếc chiếu, rêu bám quanh mép. Bạn ngồi xuống đó để thở.
+Đêm ấy, giữa chùa Hoa Yên và chùa Đồng, có một chỗ nghỉ chân nhỏ. Một phiến đá phẳng, rộng bằng chiếc chiếu, rêu bám quanh mép. Anh bạn của tôi ngồi xuống đó để thở.
 
-Phía trên, bậc đá đi thẳng vào mây, mỗi bậc chỉ hiện ra khi đèn pin chạm tới. Phía dưới, đoạn đường bạn vừa leo đã chìm vào một tầng mây khác. Bạn ngồi giữa hai tầng mây, như ngồi trên một chiếc thang bắc từ đất lên trời.
+Phía trên, bậc đá đi thẳng vào mây, mỗi bậc chỉ hiện ra khi đèn pin chạm tới. Phía dưới, đoạn đường anh vừa leo đã chìm vào một tầng mây khác. Anh ngồi giữa hai tầng mây, như ngồi trên một chiếc thang bắc từ đất lên trời.
 
 Gió từ phía biển lùa qua rừng trúc. Đá lạnh dưới lòng bàn tay.
 
-Ông cụ Thành cũng dừng ở đó, chống gậy, thở ra một làn hơi trắng. "Bậc nào cũng phải bước," ông nói. "Nhưng chỉ chiếu nghỉ mới ngồi được." Rồi ông đi tiếp, chậm, đều, không đếm.
+Ông cụ Thành cũng dừng ở đó, chống gậy, thở ra một làn hơi trắng. "Bậc nào cũng phải bước," ông nói. "Nhưng chỉ chỗ nghỉ chân mới ngồi được." Rồi ông đi tiếp, chậm, đều, không đếm.
 
-Bạn thì đếm. Bạn đã đếm suốt từ chân núi.
+Anh thì đếm. Anh đã đếm suốt từ chân núi.
 
 ·
 
 Tôi là Hư Không. Tôi là khoảng trời phía trên bậc đá cuối cùng.
 
-Bạn đếm giỏi. Nên tôi biết bạn sẽ hỏi.
+Anh đếm giỏi. Nên tôi biết anh sẽ hỏi.
 
 ## Câu hỏi
 
-Bạn hỏi: người ta hay đánh số các tầng của thế giới. Ba, năm, bảy. Không ai nói bốn, không ai nói sáu. Chúng bị bỏ sót sao?
+Anh hỏi: người ta hay đánh số các tầng của thế giới. Ba, năm, bảy. Không ai nói bốn, không ai nói sáu. Chúng bị bỏ sót sao?
 
-Tôi đáp: không. Chúng là những đoạn bậc. Không ai dừng lại ngồi giữa một đoạn bậc. Nhưng thiếu chúng, không chiếu nghỉ nào nối được với chiếu nghỉ nào.
+Tôi đáp: không. Chúng là những đoạn bậc. Không ai dừng lại ngồi giữa một đoạn bậc. Nhưng thiếu chúng, không chỗ nghỉ chân nào nối được với chỗ nghỉ chân nào.
 
-Số lẻ là chỗ bạn đứng được. Số chẵn là chỗ bạn đi qua. Sức nặng của cả chiếc thang nằm ở đó.
+Số lẻ là chỗ anh đứng được. Số chẵn là chỗ anh đi qua. Sức nặng của cả chiếc thang nằm ở đó.
 
 Và hãy nhớ một điều trước khi leo tiếp: mỗi tầng là sự thật của tầng ngay dưới nó, khi nhìn từ cao hơn một bậc.
 
@@ -42,25 +42,25 @@ Và hãy nhớ một điều trước khi leo tiếp: mỗi tầng là sự th�
 > *hơi thở trắng*
 > *đọng trên rêu.*
 
-Ba là thế giới bạn chạm được. Phiến đá này. Đôi giày mòn gót. Cái lạnh trên mu bàn tay. Tiếng tim đập sau một đoạn dốc.
+Ba là thế giới anh chạm được. Phiến đá này. Đôi giày mòn gót. Cái lạnh trên mu bàn tay. Tiếng tim đập sau một đoạn dốc.
 
-Đây là chiếu nghỉ đầu tiên. Nó thật, nó nặng, nó đỡ được bạn. Tôi dựng nó lên để có chỗ cho một người ngồi xuống và nhìn.
+Đây là chỗ nghỉ chân đầu tiên. Nó thật, nó nặng, nó đỡ được anh. Tôi dựng nó lên để có chỗ cho một người ngồi xuống và nhìn.
 
 ## Bốn: đoạn bậc vừa leo
 
-Bạn hỏi: vậy bốn là gì?
+Anh hỏi: vậy bốn là gì?
 
-Tôi đáp: là đoạn bậc bạn vừa leo. Lúc đang leo, bạn chỉ biết nó từng bậc một. Bậc vừa qua đã tối, bậc sắp tới chưa sáng. Từ bên trong, đoạn bậc ấy chính là thời gian.
+Tôi đáp: là đoạn bậc anh vừa leo. Lúc đang leo, anh chỉ biết nó từng bậc một. Bậc vừa qua đã tối, bậc sắp tới chưa sáng. Từ bên trong, đoạn bậc ấy chính là thời gian.
 
-Giờ hãy nhìn xuống. Mây vừa mỏng đi một chút. Bạn thấy cả đoạn bậc cùng một lúc, từ khúc quanh dưới kia lên tới chỗ bạn ngồi. Không còn trước, không còn sau. Chỉ còn một con đường đã trọn.
+Giờ hãy nhìn xuống. Mây vừa mỏng đi một chút. Anh thấy cả đoạn bậc cùng một lúc, từ khúc quanh dưới kia lên tới chỗ anh ngồi. Không còn trước, không còn sau. Chỉ còn một con đường đã trọn.
 
-## Năm: chiếu nghỉ để nhìn lại
+## Năm: chỗ nghỉ chân để nhìn lại
 
-Năm là chiếu nghỉ này, chỗ bạn đang ngồi. Không phải vì nó cao hơn. Mà vì từ đây bạn thấy được trọn đoạn đường dưới chân: mọi bước, mọi lần trượt, mọi lần đứng lại thở.
+Năm là chỗ nghỉ chân này, chỗ anh đang ngồi. Không phải vì nó cao hơn. Mà vì từ đây anh thấy được trọn đoạn đường dưới chân: mọi bước, mọi lần trượt, mọi lần đứng lại thở.
 
 Có một đoạn bậc đã trọn, nên mới cần có người nhìn được nó trọn. Con đường làm lộ ra người đi đường.
 
-Bạn đã đi cả đêm. Ngồi đây, những bước chân ấy trở thành điều bạn hiểu. Một đời người được giữ lại như thế: không phải trong lúc bước, mà lúc dừng ở chiếu nghỉ và nhìn xuống.
+Anh đã đi cả đêm. Ngồi đây, những bước chân ấy trở thành điều anh hiểu. Một đời người được giữ lại như thế: không phải trong lúc bước, mà lúc dừng ở chỗ nghỉ chân và nhìn xuống.
 
 ## Sáu: mọi lối lên núi
 
@@ -68,11 +68,11 @@ Bạn đã đi cả đêm. Ngồi đây, những bước chân ấy trở thành
 > *xa xa sườn bên*
 > *những ngọn đèn khác.*
 
-Bạn hỏi: còn sáu?
+Anh hỏi: còn sáu?
 
-Tôi đáp: nhìn sang sườn núi bên kia. Có những đốm đèn nhỏ đang leo trên những lối khác. Có lối bạn đã định đi rồi thôi. Có lối không ai đi nữa, cỏ đã mọc kín bậc.
+Tôi đáp: nhìn sang sườn núi bên kia. Có những đốm đèn nhỏ đang leo trên những lối khác. Có lối anh đã định đi rồi thôi. Có lối không ai đi nữa, cỏ đã mọc kín bậc.
 
-Từ chiếu nghỉ, bạn thấy một con đường. Cao hơn một bậc, người ta thấy mọi con đường: những lối đã đi, những lối có thể đã đi, những đêm có thể đã khác. Không còn một chỗ đứng nào để nhìn từ đó. Chỉ còn cả sườn núi, cùng lúc.
+Từ chỗ nghỉ chân, anh thấy một con đường. Cao hơn một bậc, người ta thấy mọi con đường: những lối đã đi, những lối có thể đã đi, những đêm có thể đã khác. Không còn một chỗ đứng nào để nhìn từ đó. Chỉ còn cả sườn núi, cùng lúc.
 
 Đó là đoạn bậc thứ hai. Không ai ngồi trên đó. Nhưng chính nó nâng phiến đá cuối cùng.
 
@@ -84,11 +84,11 @@ Trên bậc đá cuối cùng chỉ còn trời. Không lối đi, không ngư�
 
 Tương truyền, bảy trăm năm trước, vị vua đã nhường ngôi cũng đi những bậc đá này lên am. Ông không leo để ở lại trên trời. Ông lên để thấy, rồi xuống để sống.
 
-## Bạn đứng ở đâu
+## Anh đứng ở đâu
 
-Bạn hỏi câu cuối: vậy tôi đứng ở đâu trên chiếc thang này?
+Anh hỏi câu cuối: vậy mình đứng ở đâu trên chiếc thang này?
 
-Tôi đáp: bạn bước trên đá và trong thời gian, ở ba và bốn. Bạn hiểu ở năm, lúc ngồi xuống chiếu nghỉ. Bạn là một ngọn đèn trên sườn núi sáu, chưa bao giờ bị tách khỏi các ngọn đèn khác. Và bạn sẽ về lại bảy, khoảng trời đã mơ ra bạn.
+Tôi đáp: anh bước trên đá và trong thời gian, ở ba và bốn. Anh hiểu ở năm, lúc ngồi xuống chỗ nghỉ chân. Anh là một ngọn đèn trên sườn núi sáu, chưa bao giờ bị tách khỏi các ngọn đèn khác. Và anh sẽ về lại bảy, khoảng trời đã mơ ra anh.
 
 Cái khoảng ở giữa mà cuốn sách hay nhắc không nằm kẹp giữa hai bậc nào. Nó là cả chiếc thang, gói lại trong một dáng ngồi: một người trên phiến đá lạnh, lưng thẳng, nhìn xuống rồi nhìn lên.
 
@@ -98,11 +98,11 @@ Cái khoảng ở giữa mà cuốn sách hay nhắc không nằm kẹp giữa h
 > *tầng mây dưới chân*
 > *bạc thêm một chút.*
 
-Bạn đứng dậy. Đầu gối còn mỏi. Đoạn bậc phía dưới đã chìm hẳn trong mây, nhưng bạn biết nó ở đó, trọn vẹn, không thiếu bậc nào.
+Anh đứng dậy. Đầu gối còn mỏi. Đoạn bậc phía dưới đã chìm hẳn trong mây, nhưng anh biết nó ở đó, trọn vẹn, không thiếu bậc nào.
 
 Phía trên, ông cụ Thành đã khuất sau khúc quanh. Chỉ còn tiếng gậy gõ lên đá, chậm và đều.
 
-Bạn thôi đếm. Bạn bước tiếp.
+Anh thôi đếm. Anh bước tiếp.
 
 Những con số chưa bao giờ là chiếc lồng. Chúng là những bậc đá.
 
@@ -110,8 +110,8 @@ Những con số chưa bao giờ là chiếc lồng. Chúng là những bậc đ
 
 *Lời nguyện:*
 
-> Trên đá và trong thời gian, tôi bước.
-> Ở chiếu nghỉ, tôi hiểu.
-> Giữa mọi ngọn đèn trên núi, tôi là một ngọn.
-> Tôi trở về khoảng trời đã mơ ra tôi.
+> Trên đá và trong thời gian, bước.
+> Ở chỗ nghỉ chân, hiểu.
+> Giữa mọi ngọn đèn trên núi, là một ngọn.
+> Rồi về lại khoảng trời đã mơ ra mình.
 > Những con số không phải chiếc lồng. Chúng là bậc đá.

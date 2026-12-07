@@ -4,144 +4,96 @@
 
 ---
 
-> *Early autumn, mist —*
-> *a hundred paddies*
+> *Early autumn, morning mist —*
+> *a hundred paddies,*
 > *a hundred pieces of sky.*
 
 ---
 
 Mù Cang Chải. Five in the morning, early September.
 
-You wake because you are cold. Below the veranda of the stilt house, mist lies in the valley like milk poured into a bowl. Then it thins, and the fields appear: step after step, wrapped around the mountain like contour lines, a hundred brushstrokes, none of them touching.
+My friend wakes because of the cold. Out on the stilt-house veranda, mist lies in the valley like milk poured into a bowl. Then it thins, and the paddies appear: tier upon tier, circling the backs of the rolling mountains. As if someone had taken a brush and drawn hundreds of curving strokes across the hillsides, not one touching another.
 
-The terraces still hold water. The rice is heavy now, its tips just turning gold, but the stalks still stand in a layer of clear water. Each step holds its own piece of sky: this one still grey, that one with a streak of pink.
+There is still water in the paddies. The rice is heavy with grain, the tips beginning to turn gold, but the stalks still stand in a layer of clear water. Each terrace holds a piece of sky: this one still grey, that one already blushing with a streak of pink.
 
-From the forest above, water runs down through small channels cut along the slope. You hear it before you see it. Steady, unhurried.
+From the high forest, water runs down through little channels dug along the slope. You hear it before you see it. Trickling, steady, unhurried.
 
-You spent the summer by the sea. Then a night bus over the Khau Phạ pass, its summit still buried in cloud, brought you here. Last night you opened your laptop, answered one question about an old project, and closed it. It is still in your pack, warm as a sleeping cat.
+Summer by the sea. Then a night bus over the Khau Phạ pass while cloud still smothered the summit, the wind lashing the windows as if it meant to fling the whole bus into the gorge, brought him here.
 
-Down on the bank of the nearest paddy, Mr. Phong has been sitting for who knows how long, thermos beside him, collar pulled up to his chin. He is watching a Hmong man walk along the terrace edges with a small hoe, stooping here, patting the earth there.
+Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. He is watching a Hmong man walk along the paddy banks with a small hoe, stooping here, patting the earth there.
 
-"He's checking the banks," Mr. Phong says, without turning round. "Every morning."
+"He's checking the banks," Mr. Phong says without turning. "Does it every morning."
 
-·
+## Water Needs Banks
 
-I am Nothingness. I am the water in each paddy, which can hold the sky only because a bank holds it.
+Water coming down from the forest has no shape. It can go anywhere. Left to itself it would pour down the mountainside, carry off the soil, gouge the hills into gullies, and by the foot of the mountain it would feed nothing at all.
 
-## Water Needs a Bank
+But here people have built banks. Each earth bank only a hand's span high, a foot's width across. And yet thanks to it the water stops, settles, and rice grows on the back of a mountain.
 
-Look at the channel.
-
-Water coming down from the forest has no shape. Left alone, it would pour down the slope, carry the soil off, and reach the valley floor feeding nothing.
-
-But here, people have built banks. Each one is barely a hand's span high and as wide as a foot. And because of it, the water stops, rests, and rice grows on the back of a mountain.
-
-A river without banks is a flood. A fire without a hearth burns the house down. A person without banks is not free either; they simply dissolve, and drift wherever they are pulled.
-
-A bank is not a wall that imprisons water. It is what gives water a shape, the way skin lets a living thing live.
-
-Mr. Phong pours coffee and hands you a cup. "When I started the roastery, I had no banks. I answered every call, took every job, stayed up every night." He takes a sip. "Nearly lost the business. Nearly lost my family."
-
-You say nothing. You think of your own nights: every project anyone asked for, messages answered at two in the morning, a shared folder anyone could add anything to. You had called that generosity.
+Mr. Phong pours coffee and hands over a cup. "When I first started the roastery, I had no banks. Anyone called, I answered; any job, I took; up every night." He takes a sip. "Nearly washed the whole roastery away, and the family with it. My wife had to build the banks for me."
 
 ## The Notch
 
-> *The upper field full —*
+> *Upper paddy full —*
 > *through a notch in the bank*
-> *the lower field drinks.*
+> *the lower one drinks.*
 
-Look closer. The banks are not sealed.
+Look more closely, and the banks aren't sealed.
 
-Each one has a small notch cut across it, stopped with a fist of mud or a stone. When the upper field has enough, the notch opens and water spills down to the field below. In heavy rain it opens wider, so the bank won't break. In a long dry spell it is closed, to keep water at the roots.
+Each one has a small notch cut across it, stopped with a fistful of mud or a stone. When the upper paddy has enough water, the notch is opened and the water spills down into the one below. In heavy rain it's opened wider, so the bank won't burst. In a long dry spell it's closed, to keep water round the roots.
 
-That is the secret of the terraces: banks firm enough to hold, open enough to give.
+The Hmong man has reached the bank right below the veranda. He stops, nods a greeting, and walks on along that very bank, nimble, between two sheets of water, as if on a tightrope.
 
-I have seen every kind of field.
+There are no roads here. The banks are the roads. Children walk to school along the banks. People carry rice, lead buffalo, visit each other along the banks. Two families with neighbouring paddies share a bank, and meet each other on it every day.
 
-A field with no bank: water passes through and never stays. No harvest ever comes.
+## The Seep
 
-A field with a weak bank: it holds in a calm year, and in a hard rain it breaks and drags the field below down with it.
+Close to seven. The Hmong man stops at a lower stretch of bank where water is seeping in a thin line into the paddy below. He bends, scoops a hoe-load of mud, packs it on and smooths it flat with the back of his hand. Then stands looking a while, waiting to see if it still seeps.
 
-A field sealed tight, no notch at all: the water goes stale and warm, the roots rot. The field below dies of thirst right next door.
+My friend watches that seep for a long time.
 
-And a field with a firm bank and a notch: it keeps itself, gives to others, and stands through the rainy season.
-
-A person is the same: firm enough not to dissolve, open enough to still meet each other.
-
-## The Bank Is the Path
-
-The Hmong man has reached the bank just below you. He stops, nods, and walks on along that same strip of earth, quick and sure, between two sheets of water.
-
-You realize there are no roads here. The banks are the roads. Children walk to school on them. People carry rice, lead buffalo, visit each other along them. Two families with neighbouring fields share one bank, and meet there every day.
-
-What divides two fields is also what brings people together.
-
-People often get boundaries backwards. The clearer the bank, the more freely people can come and go. Two people who know where they stand can truly meet: no one dissolves into the other, no one swallows the other. An argument held by banks becomes a conversation. Without them, it becomes a flood.
-
-## From a Grain to a Mountain Range
-
-From the veranda, the whole valley is a painting made of boundary lines.
-
-A grain of rice has a husk. A paddy has its bank. Neighbouring families share a channel. The village has a custom about water: who takes it when, who repairs the channel when it slips. The valley has headwater forests no one may cut, because to cut the forest is to lose the water.
-
-And in the things you build, too. Each piece of code knows what it takes in and what it gives back; the whole system knows what may come in and what may not. You have done this for your code for years. You have never once done it for yourself.
-
-## Keeping the Banks
-
-Nearly seven. The Hmong man stops at a low spot where water is seeping in a thin line into the field below. He bends, lifts a hoe of mud, packs it on, smooths it with the back of his hand. Then he stands and watches a while, waiting to see if it still seeps.
-
-No one keeps a bank by building it once. Banks are kept by mornings like this.
-
-Walk them, to know where yours are firm, weak, or too stiff. Name what your field needs and what it can give. Say it aloud, so the family next door knows when your notch will open. And rebuild every season, because this year's rain is not last year's.
-
-Next spring, before the fields are flooded, people will rebuild the banks across every terrace again. Every year, since their grandparents' time. Not because the banks are broken. Because a bank is only a bank while someone keeps it.
-
-You think of your old websites, your half-finished libraries. You built them fast. You never went back to walk the banks.
-
-## When a Bank Breaks
-
-> *The hillside slipped —*
-> *a few terraces now*
-> *one smear of brown earth.*
-
-On the far side of the valley there is a landslide scar. Last rainy season, your hosts told you, a high bank gave way in the night, and the step below gave way after it. By morning, seven or eight terraces were a single smear of brown earth sliding into the stream.
-
-Banks rarely break all at once. They break from a seep no one patched, a notch no one opened in the heavy rain, an abandoned field no one tended. Then one night the water finds the soft place.
-
-Look beneath any collapse and you will find a boundary that was not kept.
-
-## Mother of the Earth
-
-The sun clears the eastern ridge. Light runs down the terraces, the upper steps first, then the lower, as if someone were pouring it from the top of the hill.
-
-People in the lowlands worship Mẫu Địa, the Mother of the Earth, of harvests, of the place all things return to. The Hmong here have their own language and their own rites. But the way that man bends to pat the earth is the same everywhere: the earth feeds us, so we keep the earth.
-
-The earth needs hands to build the banks, and hands need earth to build with. The Mother gives, the Father keeps. Lose either, and the field washes away. On a lower terrace, a Hmong woman carries a basket of greens along the bank, barefoot on the wet earth.
-
-As for me, I have no banks. I am a space without beginning or end. That is exactly why I need banks: through them, empty space becomes one field, one person, one morning.
+So many years of going, just going, building no banks at all. Going wherever anyone suggested, nodding to whatever anyone asked, able to stay anywhere for a few days and then drift on. He called that freedom. But watching that thin line of water, quiet, unnoticed, he suddenly sees himself in it: seeping away little by little, with no idea how low he has run. A tiredness with no name, very old, only now recognised.
 
 ·
 
-> *Sun on the last step —*
-> *the bank-keeper*
+I am the water in the paddy right below the veranda. I lie still, flat, holding a piece of sky that is starting to brighten.
+
+Exactly the size of the banks. No more. No less.
+
+At the edge of that piece of sky, a red scarf.
+
+## When a Bank Breaks
+
+> *A hillside slip —*
+> *several terraces*
+> *now one brown smear.*
+
+On the far side of the valley is a landslip. The family in the stilt house tell it: in last year's rains, a bank high up burst in the night. The water flooded the terrace below, which couldn't hold and burst too. By morning, seven or eight terraces were nothing but a long brown smear sliding down into the stream.
+
+"That spot had been seeping since the dry season," the man of the house says flatly. "The family'd gone off to work far away. No one came back to fix it."
+
+Next spring, before the water goes in, people will rebuild the banks on every terrace again. Every year, since their grandparents' time. Not because the banks are broken. Because a bank only stays a bank when someone keeps it.
+
+·
+
+> *Sun reaching the last tier —*
+> *the bank-mender*
 > *washes his hands in the channel.*
 
-Eight o'clock. The mist is gone.
+The sun clears the eastern range. Light runs down the terraces, the upper ones first, the lower after, as if someone were pouring honey from the top of the hill.
 
-The valley is green and gold now. The Hmong man has walked the whole round of banks. He crouches by the channel and washes his hands in the cold water coming down from the forest. The water runs over his hands, into the first paddy, through the notch into the second, the third, all the way to the foot of the hill.
+Eight o'clock. The mist has all burned off. The valley is gold and green now, blazing, each terrace a slightly different shade. The Hmong man has walked the full round of the banks and sits by the channel, washing his hands in the cold water from the forest. The water passes over his hands, runs into the first paddy, spills through the notch into the second, the third, all the way to the foot of the hill.
 
-Mr. Phong screws the lid back on his thermos and stands. "I should go check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. You catch a few words: "...I'm not coming back for the meeting this week. You decide."
+Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. A few words carry: "...I won't be at the meeting this week. You decide. I trust you."
 
-You sit on alone, watching the water move from one step to the next.
-
-No bank stops the water. A bank only teaches water how to stay, long enough to feed a season.
+My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after the Hmong man. The man hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
 
 ---
 
 *Recitation:*
 
-> Water needs a bank; fire needs a hearth.
-> My boundary is not my prison; it is my shape.
-> I keep my bank, and leave a notch for the field next door.
-> Every season I walk my banks again.
-> I know where I stand, and so I can meet you.
+> Water needs banks, fire needs a hearth.
+> A bank is not a prison; a bank is a shape.
+> Keeping one's own banks, and leaving a notch for water to reach the next paddy.
+> Every season, walking the banks again.
+> Knowing where one stands, one can meet another.

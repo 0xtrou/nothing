@@ -12,97 +12,75 @@
 
 Yên Tử, ngày thứ hai. Sáu giờ sáng.
 
-Đêm qua bạn ngủ nhờ ở nhà khách lưng chừng núi, không xa chùa Hoa Yên. Chăn mỏng, gối có mùi gỗ, ngoài vách là tiếng suối. Bạn ngủ một mạch, không mơ. Sáng ra, đầu gối vẫn còn mỏi sau sáu nghìn bậc đá. Cái laptop vẫn nằm ở đáy ba lô, chưa mở lại. Điện thoại vẫn không có sóng.
+Đêm qua anh bạn của tôi ngủ nhờ nhà khách lưng chừng núi, gần chùa Hoa Yên. Chăn mỏng, gối thơm mùi gỗ, ngoài vách suối reo suốt đêm như có ai rót nước mãi không đầy. Ngủ một mạch, không mơ. Sáng ra, đôi đầu gối vẫn ê ẩm, nhắc lại từng bậc đá một.
 
-Bạn chưa muốn xuống. Bạn quyết định ở lại thêm vài ngày.
+Bà chủ nhà khách bưng ra một nắm xôi gói lá chuối, còn bốc khói. "Ăn đi rồi đi đâu thì đi. Bụng đói lên đồi, gió nó quật cho ngã đấy."
 
-Bạn đi lên một sườn đồi trống phía trên chùa, nơi mấy cây tùng già đứng nghiêng về một phía, như cả đời bị gió đẩy. Sương đã rời đỉnh nhưng còn nằm dưới thung lũng, từng dải trắng vắt ngang giữa các dãy núi. Núi xếp lớp: lớp gần màu mực đậm, lớp xa nhạt dần thành xám bạc, rồi lẫn vào trời.
+Chưa muốn xuống núi. Anh ở lại thêm vài ngày.
 
-Gió từ phía biển thổi lên. Gió nồm cuối xuân, ẩm và mát, mang mùi muối rất xa và mùi nhựa thông rất gần.
+Trên sườn đồi trống phía trên chùa, mấy cây tùng già nghiêng cả về một phía, như cả đời bị gió đẩy mà vẫn không chịu đổ. Sương đã rời đỉnh, chỉ còn vắt ngang các thung lũng, từng dải trắng lững lờ. Núi chập chùng xếp lớp: lớp gần đen thẫm như mực, lớp xa nhạt dần thành xám bạc, rồi tan vào trời.
+
+Gió nồm từ phía biển thổi lên. Ẩm, mát, mang mùi muối rất xa và mùi nhựa thông rất gần.
 
 Trong gió có những thứ đang bay.
 
-Một sợi bông trắng lướt qua trước mặt bạn, rồi một sợi nữa. Bông gạo, từ những cây gạo dưới chân núi, nơi mùa này quả đã nứt. Mỗi sợi bông ôm một hạt nhỏ màu đen. Chúng không rơi. Gió đỡ chúng lên, đưa ngược sườn núi, qua đầu bạn, qua đỉnh đồi, rồi sang dãy bên kia.
+## Bông gạo
 
-Dưới chân bạn, những hạt tùng có cánh mỏng như vảy cá nằm rải trên lớp lá kim khô. Một cơn gió mạnh hơn. Vài hạt nhấc lên, xoay tròn, rồi đi mất.
+Một sợi bông trắng lướt qua trước mặt, rồi một sợi nữa, rồi cả một đàn, lấp lánh trong nắng sớm như tuyết bay ngược. Bông gạo, từ những cây gạo dưới chân núi, mùa này quả đã nứt. Mỗi sợi ôm một hạt nhỏ đen nhánh. Chúng không rơi. Gió đỡ lấy, đưa ngược sườn núi, qua đầu người, qua đỉnh đồi, sang dãy bên kia.
+
+Dưới chân, những hạt tùng có cánh mỏng như vảy cá nằm rải trên thảm lá kim khô. Một cơn gió mạnh hơn. Vài hạt nhấc mình lên, xoay tít, rồi đi mất.
+
+Anh ngồi xuống một mỏm đá, ôm gối, nhìn theo. Câu hỏi sáng qua trên đỉnh núi chưa ai trả lời, giờ lại quay về, nhỏ hơn, tò mò hơn: những gì đã sống qua, nếu được giữ, thì giữ ở đâu?
 
 ·
 
-Tôi là Hư Không. Tôi là khoảng trời mà hạt giống bay qua.
+Tôi là khoảng trời mà hạt giống bay qua. Tôi không trả lời. Chỉ nghiêng gió đi một chút, cho một sợi bông gạo đậu xuống đầu gối anh.
 
-Hôm qua, trên đỉnh núi, tôi nói với bạn rằng những gì đã sống qua thì được giữ lại. Sáng nay bạn đứng giữa gió và hỏi lại tôi, không thành tiếng: *giữ ở đâu?*
+Nó nằm đó, run run. Một hạt đen, nhẹ như không có gì.
 
-Ngồi xuống đây. Tôi chỉ cho bạn xem.
+Rồi gió lại lấy đi.
 
-## Không giữ ở một chỗ
+## Cây tùng gửi mình đi
 
-Ở dưới thành phố, bạn biết chuyện này rõ hơn ai hết. Thứ gì quý thì không để một chỗ. Ổ cứng nào rồi cũng hỏng.
-
-Cây tùng biết điều đó từ trước khi có con người.
-
-Cây tùng trước mặt bạn đã đứng ở đây mấy trăm năm. Một ngày nào đó nó sẽ đổ. Sét, bão, hay chỉ là tuổi già. Nhưng nó không giữ mình bằng cách đứng thật lâu. Nó giữ mình bằng cách gửi mình đi.
-
-Mỗi mùa, hàng nghìn hạt rời cành. Hạt nào cũng mang cả cái cây ở bên trong: dáng lá kim, độ dày của vỏ, cách bám rễ vào khe đá. Phần lớn sẽ rơi vào chỗ không mọc được. Vài hạt sẽ nảy mầm ở một sườn núi mà cây mẹ không bao giờ nhìn thấy.
-
-Cây không cất ký ức của mình vào một cái hộp. Nó rải ký ức ra khắp các dãy núi.
-
-## Cả cánh rừng là một cuốn sổ
-
-> *Trưa cuối xuân —*
+> *Gió sớm —*
 > *cánh hạt tùng xoay*
 > *một vòng rồi đi.*
 
-Nhìn xuống những lớp núi kia.
+Cây tùng trước mặt đã đứng đây mấy trăm năm. Vỏ nứt thành từng mảng như mai rùa, rễ cắm sâu vào khe đá, cành vươn chênh vênh ra phía vực. Một ngày nào đó nó sẽ đổ. Sét, bão, hay chỉ là tuổi già.
 
-Mỗi cánh rừng bạn thấy là một cuốn sổ. Không ai viết nó bằng chữ. Nó được viết bằng hạt giống, bằng gió, bằng con chim ngậm quả bay sang đồi khác, bằng dòng suối cuốn hạt xuống thung. Cây trên dãy núi phía tây kia có thể mang trong mình một chút của cây tùng trước mặt bạn. Sợi bông gạo vừa bay qua có thể sẽ thành một cây gạo đứng đầu một bờ ruộng cách đây ba quả đồi.
+Mỗi mùa, hàng nghìn hạt rời cành. Phần lớn rơi vào chỗ không mọc được: đá trơ, khe tối, bụng chim. Vài hạt sẽ nảy mầm ở một sườn núi mà cây mẹ không bao giờ nhìn thấy.
 
-Muốn xóa cuốn sổ ấy, phải đốt hết mọi cánh rừng, trên mọi dãy núi, cùng một lúc. Và phải bắt gió ngừng thổi.
+Những lớp núi phía dưới kia, không ai viết chúng bằng chữ. Chúng được viết bằng hạt, bằng gió, bằng con chim ngậm quả bay sang đồi khác, bằng dòng suối cuốn hạt xuống thung. Cây trên dãy phía tây có khi mang một chút của cây tùng này. Sợi bông gạo vừa bay qua có khi sẽ thành một cây gạo đứng đầu bờ ruộng cách đây ba quả đồi, mùa sau đỏ rực như ngọn đuốc.
 
-Sự sống ở lại bằng cách đi.
+## Thầy Tịnh Minh thổi một hạt
 
-Con người cũng thế. Bạn mang trong mình giọng nói của mẹ, cái tật quên ăn của bố, một câu thơ cô giáo dạy năm lớp năm, câu đùa của một người bạn đã lâu không gặp. Không ai giữ trọn con người bạn. Nhưng mỗi người giữ một mảnh. Và những mảnh ấy đang sống ở những nơi bạn không biết.
+Thầy Tịnh Minh đi lên sườn đồi, vạt áo nâu ướt sương, tay xách cái giỏ rau vừa hái ở vườn chùa. Thầy dừng lại cạnh anh, cúi nhặt một hạt tùng, đặt lên lòng bàn tay, rồi thổi nhẹ. Hạt bay đi.
 
-## Dòng thiền cũng bay như hạt
+"Hồi ở dưới phố, cái gì quý mình cũng khóa tủ cho chắc," thầy cười. "Lên đây mới thấy núi chẳng khóa gì. Thế mà nó giữ giỏi hơn mình."
 
-Thầy Tịnh Minh đi lên sườn đồi, vạt áo nâu ướt sương. Thầy dừng lại cạnh bạn, cúi nhặt một hạt tùng, đặt lên lòng bàn tay, rồi thổi nhẹ. Hạt bay đi.
+Rồi thầy rút trong giỏ ra một nắm rau dớn còn ướt, dúi vào tay anh: "Trưa xuống chùa ăn cơm. Rau rừng hơi đắng, nhưng ăn xong thấy núi ngọt."
 
-"Hồi còn làm kỹ sư, mình giữ mỗi tập tin ở ba nơi cho chắc," thầy cười. "Lên đây mới thấy, núi giữ ở ba nghìn nơi."
-
-Rồi thầy đi tiếp, theo lối mòn dẫn về vườn tháp Tổ.
-
-Bảy trăm năm trước, dòng thiền lập ra trên ngọn núi này cũng đi như thế. Trần Nhân Tông không khắc lời dạy lên một tấm bia rồi đặt người canh giữ. Ông dạy người, và người đi. Sau ông có Pháp Loa, rồi Huyền Quang, những người nối tiếp. Có những thời dòng thiền ấy lặng đi, tưởng như đã tắt. Rồi nó lại mọc lên, ở nhiều ngôi chùa, nhiều vùng đất, cả những nơi rất xa ngọn núi này.
-
-Không ai giữ nó ở một chỗ. Vì vậy mà nó còn.
+Thầy đi tiếp, theo lối mòn về vườn tháp Tổ. Ở đó, mấy chục ngọn tháp đá phủ rêu đứng lặng giữa rừng thông, cao thấp lô xô như một đoàn người đã dừng chân từ bảy trăm năm trước. Tháp giữ tro. Còn lời dạy thì đã theo người xuống núi từ lâu, chẳng ai đếm được bao nhiêu bước.
 
 ## Mẹ mở tay
 
-> *Gần trưa —*
+> *Nắng xiên —*
 > *dưới gốc tùng già*
 > *không một cây con.*
 
-Dưới gốc tùng già, đất ẩm và tối. Không một cây con nào mọc được ở đó. Bóng của mẹ quá dày.
+Dưới gốc tùng già, đất ẩm và tối. Không một cây con nào mọc nổi ở đó. Bóng mẹ dày quá.
 
-Người đi rừng ngày xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượng Ngàn, Mẹ của núi non và cây cỏ. Người ta nghĩ Mẹ là người che chở. Đúng. Nhưng nhìn cây tùng này mà xem: Mẹ cũng là người mở tay.
+Người đi rừng xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượng Ngàn, Mẹ của núi non cây cỏ. Mẹ che chở. Nhưng nhìn cây tùng kia mà xem: Mẹ cũng mở tay.
 
-Thương mà giữ chặt thì hạt chết dưới bóng mình. Mẹ mở tay, và gió đưa con đi, tới chỗ có nắng.
+Anh nhớ tới mẹ mình, ở dưới kia. Bà chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Nhưng bà chưa bao giờ giữ lại. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
 
-Bạn nghĩ tới mẹ bạn, ở dưới kia. Bà chưa bao giờ hiểu hết bạn làm gì trước màn hình đến nửa đêm. Nhưng bà chưa bao giờ giữ bạn lại.
+## Đứa bé đuổi bông
 
-## Hạt đã đi
+Đứa con gái bà chủ nhà khách chạy lên đồi đuổi bông gạo. Hai tay chụp lấy chụp để, mỗi lần mở ra lại trống trơn. Nó không buồn. Nó cười như nắc nẻ, chạy tiếp, vạt áo phồng lên như cánh buồm.
 
-Đây là điều lạ nhất.
+Anh nhìn đứa bé, rồi nhìn những dãy núi. Cây tùng trên dãy kia không mang tấm biển nào ghi nó là con của cây nào. Rừng chỉ là rừng. Gió chỉ là gió.
 
-Khi hạt giống đã mọc khắp nơi, không ai còn phân biệt được đâu là cánh rừng đầu tiên, đâu là cánh rừng đến sau. Cây tùng trên dãy núi kia không mang tấm biển "con của cây tùng Yên Tử". Nó chỉ là một cây tùng. Rừng chỉ là rừng.
-
-Ký ức được giữ trọn vẹn nhất là ký ức đã hòa vào cảnh vật, đến mức không ai thấy nó là ký ức nữa. Nó thành núi. Thành gió. Thành chính cái mà bạn gọi là thiên nhiên.
-
-Bạn đứng đây và nghĩ mình đang ngắm một cảnh đẹp. Thật ra bạn đang đọc một cuốn sổ đã được viết suốt hàng triệu năm.
-
-Và cuốn sổ cũng đang đọc bạn.
-
-Hơi thở bạn thở ra sáng nay đã thành một phần của gió. Mấy sợi bông gạo vướng trên vai áo bạn sẽ rơi xuống ở một khúc quanh nào đó trên đường xuống núi. Bạn cũng đang mang hạt giống đi, mà không biết.
-
-Cả những dòng chữ bạn gõ lúc nửa đêm rồi cho đi, cũng thế. Bạn không biết chúng đang mọc ở đâu, trong máy của ai, ở thành phố nào. Bạn chỉ biết mình đã thả chúng vào gió.
+Hơi thở sáng nay đã lẫn vào gió ấy. Mấy sợi bông vướng trên vai áo xám sẽ rơi xuống ở một khúc quanh nào đó trên đường xuống núi. Chính anh cũng đang mang hạt đi, mà không biết.
 
 ·
 
@@ -110,20 +88,20 @@ Cả những dòng chữ bạn gõ lúc nửa đêm rồi cho đi, cũng thế. 
 > *hạt nào đã đi*
 > *không ai đếm.*
 
-Chín giờ rưỡi. Sương dưới thung lũng đã tan hết.
+Chín giờ rưỡi. Sương dưới thung đã tan hết.
 
-Giờ bạn thấy rõ cả vùng đất phía dưới: những quả đồi thấp, những mảng ruộng, những cây gạo đứng riêng lẻ giữa đồng, ngọn nào cũng còn lơ thơ trắng. Gió vẫn thổi từ phía biển, đều và kiên nhẫn, đưa bông gạo lên núi, đưa hạt tùng sang dãy khác, về phía tây, nơi những dãy núi chồng lên nhau mãi cho tới khi thành màu trời.
+Giờ thấy rõ cả vùng đất phía dưới: những quả đồi thấp lô xô, những mảnh ruộng vuông vức, những cây gạo đứng riêng lẻ giữa đồng, ngọn nào cũng còn lơ thơ trắng. Gió vẫn thổi từ phía biển, đều và nhẫn nại, đưa bông gạo lên núi, đưa hạt tùng sang dãy khác, về phía tây, nơi núi chồng lên núi mãi cho tới khi thành màu trời.
 
-Bạn gỡ một sợi bông trên vai áo, nhìn nó một lúc. Một hạt đen nhỏ, nhẹ như không có gì.
+Anh gỡ một sợi bông trên vai áo, nhìn nó một lúc. Rồi giơ tay lên.
 
-Rồi bạn giơ tay lên. Gió lấy nó đi.
+Gió lấy nó đi. Đứa bé dưới kia ngẩng lên, chạy theo, không kịp.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi không giữ điều quý ở một chỗ.
-> Tôi gửi mình đi, như cây gửi hạt theo gió.
-> Mỗi người tôi thương giữ một mảnh của tôi.
-> Tôi nhìn rừng, và rừng cũng đang đọc tôi.
-> Điều đã sống thì ở khắp nơi: trong gió, trong rừng, trong tôi.
+> Không giữ điều quý ở một chỗ.
+> Gửi mình đi, như cây gửi hạt theo gió.
+> Mỗi người thương giữ một mảnh,
+> ở những nơi mình không bao giờ thấy.
+> Mở tay, như Mẹ mở tay.

@@ -1,4 +1,4 @@
-# Chapter XVIII: The Boat With No Rope
+# Chapter XVIII: The Boat With No Mooring Line
 
 *Scroll Four · River and Sea*
 
@@ -6,113 +6,86 @@
 
 > *End of summer —*
 > *a boat leaves the landing,*
-> *no rope to untie.*
+> *no one unties a rope.*
 
 ---
 
-The village landing. Half past four in the morning, your last morning by the sea.
+The fishing village landing. Half past four in the morning, the last morning by the sea.
 
-The eastern sky has turned the colour of ash. The wind is cool, still carrying a little of last night's rain. The water ripples gently, black as ink not quite ground, flecked with lamplight.
+In the east the sky has turned ash-coloured. The wind is cool, still carrying last night's rain. The water ripples softly, black as ink not yet fully ground, speckled with lights.
 
-The night boats are coming in. Engines putter in the distance, then cut out. People wade into the shallows, push the boats in, drop anchor, and carry baskets of fish up the sand. Nobody ties a boat to a post. There are no posts here. Only sand, water, and small anchors sunk in the mud.
+The night boats are coming home. Engines putter in the distance, then cut out. People wade in, push the boats into the shallows, drop anchor, carry baskets of fish up the beach, silver fish glittering like wet bars of silver. No one ties a boat to a post. There are no posts here. Only sand, water, and little anchors dug into the mud.
 
-Tonight these boats will go out again. Tomorrow morning, most of them will come back.
+Tonight these boats will go out again. Tomorrow morning, most will come back.
 
-At three, in the guesthouse, you opened the laptop. The first time since you came down the mountain. The screen lit up the dark room, and the notifications poured in: hundreds of red dots. Reminders to reply, to check something, not to miss something that ends today. Each red dot was a thin rope, pulling you in some direction.
+## The Red Dots
 
-You closed the lid. Then you came down to the landing.
+At three o'clock, in the guesthouse, the phone was switched on. The first time in weeks it was switched on and not immediately switched off.
+
+The screen lit up in the dark room, and the red dots poured in. Hundreds. Reminders to reply, reminders to check, reminders not to miss something that was only on today. The phone buzzed and buzzed in his palm, like a fish just hooked.
+
+Each red dot like a little rope, pulling in some direction. His chest tightened. His breath went short. Weeks on the mountain, in the forest, by the sea, and he'd thought he had grown so light, and yet one lit screen and all those ropes wrapped round him again, tighter than before.
 
 ·
 
-I am Nothingness. I am the water between the hull and the shore, where there has never been a rope.
+I am the darkness in that room, around the lit screen. I don't switch it off. I only let the sound of the waves outside slip in through the crack of the door, steady, lapping, as it has for thousands of years.
 
-This is the last morning of your season by the sea.
+The screen keeps buzzing. The waves keep lapping.
 
-## Whose hand holds the rope
+He lies listening to the waves a while. Then turns the phone face down on the pillow, pulls on his jacket, and goes out to the landing.
 
-> *Landing at dawn —*
-> *a small anchor,*
-> *lift it and go.*
-
-Look at the boats. They don't come back here because they are tied. They come back because the people in them choose to.
-
-The red dots on your screen are the same. They can pull you only because you have let them matter, usually without knowing you did.
-
-This is the first point of freedom, underneath every other choice. Whenever something comes to you, an invitation, a threat, a promise, you can stop and ask: *does this matter to me?*
-
-If not, it can go on existing without you. Whoever wants to manipulate you has nothing to hold on to.
-
-If it does, you step in with your eyes open. You are someone who chose to row, not someone swept along by the current.
-
-Saying *this matters* is a choice. Not a reflex.
-
-## Water piled up runs back down
-
-Look at the stone breakwater at the edge of the village. Waves pile against it, rise, spill over, slide back. You can push water up for a moment, by hand, by force. But water always finds its level.
-
-Whatever is forced works the same way. The harder they push, the harder the water pushes back.
-
-I am not saying this to excuse the one who manipulates. Nor to blame the one who was deceived. Wrong is still wrong, and balance will answer it. I only want you to remember that they never truly held you. Their power always stopped where you decided what mattered.
-
-## Stay, or go
+## The Old Man Mending Nets
 
 > *Waning moon —*
-> *an old man mends a net on the sand,*
-> *a boat goes out.*
+> *an old man mending nets on the sand,*
+> *another boat heading out.*
 
-Once you see something clearly, you face the second question: *stay, or go?*
+On the sand an old man is mending a net under a hurricane lamp, his bamboo shuttle darting faster than the eye can follow. He has lived in this village all his life. Knows it's poor, knows the sea is rough, knows the storm season. He stays, and no one holds him.
 
-Staying is fine, if it still matters to you. The old fisherman mending nets on the sand over there stays in this village knowing it is poor, knowing the sea is rough, knowing the storm season. He stays with his eyes open. No one is holding him.
+He looks up at the red scarf. "Off, are you?"
 
-Going is fine too. The man who walks along the waterline in meditation left the company he once built. He didn't slam the door. He went, and still says the old names in an ordinary voice.
+"Yes. Up into the mountains, to see the rice terraces at harvest."
 
-Stay or go, you don't lose. Either you stay with what matters, or you leave what no longer does.
+He nods and goes back to his mending. "Mm. If you can go, go. The sea's not running off anywhere."
 
-## A door not hidden
+## A Door Not Hidden
 
-Quang comes down to the landing just as the sky lightens, pack on his shoulder. He flies back to Saigon at noon.
+Quang comes down to the landing just as the sky is lightening, backpack on his shoulder. At noon he goes back to the city.
 
-He stands beside you, looking at the boats with no ropes, and tells you something in the plain voice of someone talking about work.
+They stand side by side, watching the boats with no mooring lines. Quang picks up a snail shell and turns it over in his fingers.
 
-"Last week we removed a feature. It made it hard for users to leave, and the numbers looked great. But I don't want anyone staying just because they can't find the door."
+"I used to want to hold on tight to everything I liked," Quang says. "Friends, work, even my usual spot for sitting. Took me a long time to see that what you grip tightest is what slips away soonest." He drops the shell back on the sand. "The good things are the ones you can leave, and still want to come back to."
 
-He shrugs. "A good thing is something people can leave, and still want to come back to."
+## The Landing Doesn't Hold the Boat
 
-## The landing does not hold the boat
+At the head of the beach, the old woman who keeps the shrine of Mẫu Thoải has lit the day's first incense. The white flag streams sideways in the sea wind, as it has every morning here.
 
-At the head of the beach, the old woman who keeps the shrine of Mẫu Thoải, the Mother of the Waters, has lit the first incense of the day. The white flag streams sideways in the sea wind, as it has every morning you've been here.
+He goes to say goodbye. She asks where he's going. Up into the mountains. She nods, doesn't try to keep him, gives no long advice. Just goes into the house without a word and comes back with a packet of dried fish wrapped in newspaper, tied with banana fibre. "For your mother. Grill it, tear it up, dip it in chilli sauce."
 
-You go to say goodbye. She asks where you're headed. You tell her up into the mountains, to see the terraced rice fields at harvest. She nods. She doesn't try to keep you, doesn't give a long list of warnings.
+"The landing doesn't hold the boat," she says. "The boat comes back because someone's waiting."
 
-"The landing doesn't hold the boat," she says. "Boats come back because someone is waiting."
-
-At the far end of the village, the temple of Đức Thánh Trần, the Holy Father Trần, stands under the old banyan. Seven hundred years ago he drove stakes into the river to hold it. Not to shut anyone in. To keep the river safe, so the people's boats could come and go freely on their own water.
-
-The Father keeps the river mouth safe. The Mother is the water that carries the boat out. Neither of them ties a rope.
+The little girl who learned to swim runs after him and presses a white scallop shell into his hand, thin as a flower petal. Then runs off without a word.
 
 ·
 
-> *Morning sun —*
-> *the keel marks in the sand*
-> *slowly washed away.*
+> *Early sun —*
+> *the track of a boat on the sand,*
+> *waves slowly erasing it.*
 
-Six o'clock. The sun is just clear of the sea, a long line of light out to the horizon.
+Six o'clock. The sun has cleared the sea, laying a long streak of light out to the horizon.
 
-You shoulder your pack. The laptop is in there, off. This afternoon, somewhere with a table, you'll open it again. You'll answer what matters. The rest you'll leave where it is, getting on fine without you.
+Backpack on. The packet of dried fish, the shell, and the phone still face down in the outer pocket. This afternoon, somewhere in the shade of a tree, he'll open it again and answer what needs answering. The rest can wait.
 
-At the landing, a small boat is pulling up its anchor. The skipper yanks the starter cord and the engine barks to life. Nobody has to untie a rope holding the boat to the shore. The boat swings its bow around, cuts a white line through the water, and heads straight out toward the bright sea.
+At the landing a small boat is pulling up its anchor. The helmsman yanks the starter cord and the engine catches with a crisp bang. No one has to untie any rope holding boat to shore. The boat turns its bow, cuts a white line through the water, and heads straight out toward the bright sea.
 
-You turn your back to the sea and walk toward the road that leads up into the mountains.
-
-The door was never locked. You only need to know that, and then choose your own steps.
+My friend turns his back on the sea and walks toward the road that leads up into the mountains.
 
 ---
 
 *Recitation:*
 
-> Nothing matters to me unless I choose it.
-> What is forced will return to balance.
-> I can stay, with my eyes open.
-> I can go, with love.
-> The door was never locked.
-> Stay or go, I do not lose.
+> No rope can pull, unless one ties oneself to it.
+> Staying, with eyes open.
+> Leaving, with love.
+> The landing doesn't hold the boat.
+> The boat comes back because someone is waiting.

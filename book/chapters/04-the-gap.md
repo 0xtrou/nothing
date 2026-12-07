@@ -5,30 +5,22 @@
 ---
 
 > *Eight in the morning —*
-> *the fog climbs the mountain,*
-> *we walk down into it.*
+> *fog climbing the mountain,*
+> *a man walking down into it.*
 
 ---
 
 Yên Tử. Eight in the morning, the same day.
 
-The sea of clouds that lay at your feet at dawn has thinned and is lifting out of the valleys. The fog climbs up the mountain while you walk down. Halfway, the two of you meet.
+The sea of clouds that lay flat underfoot at dawn has broken up and is lifting out of the valleys. But the water doesn't go anywhere. It climbs back up the mountain, quietly, ribbon after ribbon, while my friend walks down. Halfway, the two of them meet.
 
-The stone steps are wet. The bamboo on either side becomes pale strokes of ink, then fainter, then nothing. There are still birds, but you can't tell where. The smell of rotting leaves, of moss. The cold beads into drops on your hair.
+The stone steps are soaked. The bamboo on either side becomes pale strokes of ink, then paler, then only paper. Birds are still calling, bright and sharp, from no direction at all. The smell of rotting leaves, of moss. The cold settles in tiny beads on his topknot.
 
-The temple you just passed above has disappeared. The temple below, chùa Hoa Yên, hasn't appeared yet. You are on the stretch in between, where no temple can be seen.
+Chùa Đồng above has vanished. Chùa Hoa Yên below hasn't appeared. This is the stretch in between, where no temple can be seen.
 
-Quang walks beside you. Since leaving the summit he has talked more than he did all night. About the machines his team builds: millions of people ask them questions every day, and they answer in less than a second. "People love it because it always has an answer," he says. "I'm starting to be afraid of exactly that."
+Quang walks beside him, his knees clicking like an old hinge. "Going up, it's your heart," Quang grimaces, grabbing a bamboo stem. "Coming down, it's your knees. This mountain keeps accounts on everyone."
 
-You don't reply. Your knees hurt more than they did on the way up. Going down always hurts more.
-
-·
-
-I am Nothingness. I am the fog between two temples.
-
-I am also the silence between a question and an answer. Few people notice me there. They ask, and they expect the answer at once, like stepping from one stair to the next without looking down.
-
-This morning, I want you to stop on the step in between.
+My friend laughs. Then goes quiet. All morning Quang has talked far more than he did last night, and my friend far less.
 
 ## The Sweeper
 
@@ -36,94 +28,94 @@ This morning, I want you to stop on the step in between.
 > *the sound of a bamboo broom*
 > *walks ahead of the man.*
 
-You hear the broom before you see the man.
+The broom arrives first.
 
-Swish. A beat. Swish. Then out of the fog comes an old monk in a faded brown robe, sweeping leaves off the stone steps. He is thin, a little stooped, in rubber sandals worn almost through. The wet bamboo leaves stick to the stone, and he sweeps slowly, one step at a time, as if the whole morning held nothing else to do.
+Swish. A beat. Swish. Then out of the white an old monk appears, like a stroke of ink just soaking through paper. Faded brown robe, back a little bent, rubber sandals worn thin as leaves. The wet bamboo leaves cling to the stone, and he sweeps them slowly, one step at a time, as if the whole morning, the whole of a life, held only this one task.
 
-Quang puts his palms together in greeting. The monk nods, and keeps sweeping.
+Quang puts his palms together. The monk nods without pausing.
 
-Standing there in the fog, you suddenly hear yourself saying the question you have carried since midnight. The one you haven't said to anyone, not even Quang.
+By the path, a dented aluminium kettle sits on a rock beside two chipped cups. His, perhaps. Or there for anyone passing.
 
-"Master, I work alone. I make things and give them away, and people use them without knowing who I am. Is that freedom, or is it emptiness?"
+Standing in the fog, my friend hears himself say the question he has carried since midnight. One he hasn't said to anyone, not even Quang.
 
-## The Silence
+"Thầy, I travel alone. Wherever I go, alone. People meet me and forget me; nobody knows who I am. Is that freedom, or is it emptiness?"
 
-The monk does not answer.
+## The Pause
 
-He sweeps one more step. Then another. The fog drifts between the three of you, thickening, thinning. A bird calls somewhere very close, then stops.
+The monk doesn't answer.
 
-You feel uneasy. You are used to instant answers. Type the question, press a key, and the words appear. Here nothing appears. Only the broom.
+He sweeps another step. Then another. The fog drifts between the three of them, thickening, thinning, as if someone were breathing. A bird calls very close, then stops.
 
-Quang stands very still. You notice he is breathing more slowly, the way he sits each morning and watches his breath. He isn't impatient. He is waiting.
+My friend can't stand still. Shifts his weight. Tugs a backpack strap. His fingers worry the edge of the red scarf. Down below, every question gets answered at once, answered in advance, answered too much. Here there is nothing. Only the broom.
 
-That silence is me.
+Quang stands very still, hands loose, his breath slowing the way it does when he sits each morning watching it. Not impatient. Only waiting.
 
-A true question needs a space like this, so it has somewhere to fall and touch bottom, and the one who asked can hear themselves. Shout at a mountain and it answers at once. But it only gives you back your own voice.
+·
 
-## One True Thing
+I am right there, in the gap between the question and the broom. I lean close to his shoulder, soft as fog:
 
-> *Near noon —*
-> *on the step just swept*
-> *there is one again.*
+A seed just sown. The earth is still holding it.
 
-Then the monk stops sweeping. He looks at you for the first time.
+Shout at a cliff and the cliff answers at once. But the voice is your own, coming back.
 
-"That one I don't know. Forty years on this mountain, and I still don't know." He bends to pick up a bamboo leaf that has just fallen on a swept step. "But you asked truly, so I answer truly."
+The fingers let go of the scarf.
 
-Then he goes back to sweeping.
+## One True Sentence
+
+> *The fog thinning —*
+> *on the step just swept,*
+> *another leaf.*
+
+Then the monk stops sweeping. He looks up, at my friend, for the first time. Eyes cloudy as well water, and bright.
+
+"That one, I don't know." He bends and picks up a bamboo leaf that has just fallen on the step he swept clean. "Forty years on this mountain and I still don't know. But you asked truly, so I'm telling you truly."
+
+He drops the leaf into the bamboo basket beside him. Then goes on sweeping.
 
 That's all.
 
-You stand there, and strangely, those words leave you lighter than every answer you have ever read. Not because he solved your question. Because for the first time in a long while, someone didn't pretend.
+Strangely, that *I don't know* lands in the chest as light as a leaf, lighter than any answer he has ever read or heard.
 
-A few steps further down, Quang says quietly, "My machines have never been able to say that." He is silent for a while. "The sutta says don't believe something just because a teacher says it. But a teacher who dares to say *I don't know*, that one I believe."
+A few steps further down, Quang says softly, as if to his backpack: "The sutras say don't believe something just because a teacher said it. But a teacher who dares to say *I don't know*, that one I believe." Then his foot slips, he catches himself on the stone and laughs. "Believe all I like, my knees still hurt."
 
-## Wanting to Step In
+## Wanting to Go Back
 
-This is the hard part for you.
+Further on, my friend stops and looks up. He wants to run back up those dozens of steps and get it settled: then how to live, where to go, who to go for. Wants to fill that empty space with as many words as possible.
 
-You want to ask more. You want to turn back and get it settled: then what should I do, how should I live, who is it for. You want to fill the gap with as many words as you can.
+Above, there is only fog. The broom grows distant, there and not there.
 
-I understand. Last night I showed you a place at the edge of the summit, to sit and watch. This morning, a single true sentence has made you want to step all the way in.
+All around, the forest is breathing out mist. People here say the forest belongs to the Mother, Mẫu Thượng Ngàn. The Mother doesn't answer her children in words. She drapes a white shawl over them, just warm enough to make them walk slower.
 
-But leave it alone for a while. A question without an answer isn't a broken question. It is a seed still in the ground. Dig it up to see whether it has sprouted, and it dies.
+He doesn't go back.
 
-All around you, the forest is breathing out fog. People here say the forest belongs to the Mother: Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. A mother doesn't answer her child with words. She holds the child, shelters it, and lets it grow by itself. The fog is like that. It doesn't show you the way. It only wraps around you, enough to make you walk more slowly.
+## Three Words
 
-## Leaving White Space
+At a bend, the two of them sit down on a step. The phone comes up from the bottom of the backpack, switched on, to write down what the monk said. No signal. A note opens; three words go in: *I don't know*. Then the finger stops.
 
-You take out your phone to write down what the monk said. No signal. You open a note, type a few words, and stop.
+The three words sit alone in the middle of the white screen, small as three footprints in sand. He looks at them a while. Types nothing more. Switches it off.
 
-Someday you will write this whole journey down. What I said, the people you met, the stone steps. When you do, you'll want to write it all, fill every gap, get everything just right.
-
-Don't.
-
-An ink painter leaves the paper white not for lack of ink. The white space is where the fog lives, where the distant mountains live, where the viewer steps in.
-
-That conversation does not end. It is only released, like fog.
+Quang holds out half a peanut brittle bar, gone soft and bendy in the damp. "From the old woman last night. She said save it going up, eat it coming down." The two of them sit and chew, the brittle sticking to their teeth, neither saying a word.
 
 ·
 
 > *Nine o'clock —*
 > *the roof of chùa Hoa Yên*
-> *surfaces out of white.*
+> *appears out of the white.*
 
-Nine o'clock. The fog is thinning. Out of the milky white below, a corner of mossy tile roof appears, then an old frangipani tree, then the knock of a wooden fish drum. Chùa Hoa Yên.
+Nine o'clock. The fog thins. From the milky white below, a corner of mossy tile roof emerges, curving up like the prow of a boat. Then an old frangipani, its trunk knotted and rough, a few late white flowers. Then the wooden fish drum, steady, tok, tok, as if someone were knocking gently on the heart of the mountain. Chùa Hoa Yên.
 
-You turn and look back. Above, the stone path has sunk entirely into the fog. The monk is gone; there is only the broom, swish, a beat, swish, farther and farther away.
+A novice is splashing water to wash the courtyard, trousers rolled to the knee. Seeing a stranger, he breaks into a grin with a gap in his teeth.
 
-Quang walks a few steps ahead. His book of sutras is still in his pack. He hasn't opened it all morning.
+My friend looks back one last time. The stone path above has sunk completely into the fog. No sign of the monk. Only the broom, swish, a beat, swish, further and further, until it's impossible to say whether it is still there or gone.
 
-Your question still has no answer. But it isn't as heavy as it was at midnight. It has been asked truly, and heard truly.
-
-Some truths can only be spoken in the space between. I keep that space for you.
+Last night's question still has no answer. It lies there in his chest like a bead of dew on the tip of a blade of grass: not yet fallen, not yet dry.
 
 ---
 
 *Recitation:*
 
-> I ask, and then I wait.
-> I do not fill the silence with my own echo.
-> I dare to say *I don't know* when I don't know.
-> I leave white space for those who come after.
-> The conversation does not end. It is released.
+> Asking, then waiting.
+> Not filling the silence with one's own echo.
+> Daring to say *I don't know* when not knowing.
+> Leaving a stretch of white
+> for whoever comes after to step into.

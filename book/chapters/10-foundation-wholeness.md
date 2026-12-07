@@ -4,135 +4,110 @@
 
 ---
 
-> *After the night rain —*
-> *half the trunk long dead*
-> *half putting out buds.*
+> *After a night of rain —*
+> *half the trunk dead,*
+> *the other half in bud.*
 
 ---
 
-A pass over the Hoàng Liên range. Four-forty in the morning.
+A mountain pass across the Hoàng Liên range. Four-forty in the morning.
 
-It rained all night and has only just stopped. The road is wet and black, and the fog is so thick your torch makes nothing but a white circle in front of your boots. Your hands are numb in your jacket pockets. Water is running everywhere: in the rock clefts, in the ditch beside the road, off the leaves still heavy with rain.
+It rained all night and has only just stopped. The road over the pass is wet and black, the fog so thick the torch lights only a milky circle in front of his boots. Hands numb in his jacket pockets. Water running everywhere: trickling in the rock cracks, rushing in the roadside ditch, dripping from leaves still heavy with rain.
 
-You left the village at half past three. Since that night on Yên Tử you wake early and go looking for the sun.
+My friend left the village at half past three. Since the night on Yên Tử, he has got used to rising early and going to look for the sun.
 
-At the highest bend, a cliff rises sheer on the right side of the road. And from a crack high in the rock, an old pơ mu cypress grows out at an angle into the open air.
+At the highest bend, a cliff rises sheer on the right of the road, towering like a city wall someone left behind. From a crack in the cliff, an old cypress grows out at a slant into open sky.
 
-The trunk is as wide as three people can reach around. At some point a bolt of lightning split it in two, from the crown almost to the base. The left half is dead, the wood bare and silver-grey, smooth as bone, covered in moss and lichen. The right half is still green. A dense, dark green, its flat sprays of scale-like leaves still beaded with rain.
+Its trunk is as thick as three people could reach around. Lightning, at some point, has split it down the middle, from the crown almost to the root. The left half is dead, bare wood the colour of silver-grey, smooth as bone, covered in moss and lichen. The right half is still green. Dense green, deep green, flat scale-like sprays still glistening with rain.
 
-The people in the village say the tree is seven hundred years old. No one can count the rings of a living tree. But their grandfathers' grandfathers saw it standing there, already split like this.
+The villagers say the tree is seven hundred years old. No one can count the rings of a living tree. But their grandfathers' grandfathers saw it standing there, already split like this.
 
-Seven hundred years. The same age as the old pines you passed in the dark on the way up Yên Tử, the ones said to have grown there since the Trần dynasty, when the king who became a monk was still living on the mountain.
-
-Below the tree, someone has led water out of the rock through a length of bamboo pipe, so it runs in a little spout at the edge of the road. You sit on a stone beside it and wait for the light.
-
-·
-
-I am Nothingness. I am the space between the two halves of the trunk.
-
-These last few days you have looked at a whole forest, a whole flock. This morning I want to show you just one tree. Because no forest can stand unless each tree can stand.
+Below it, water from the rock has been led out by someone through a length of bamboo pipe, running in a little spout at the edge of the road. He sits on the rock beside the spout to wait for light.
 
 ## Two Halves of One Tree
 
-Look at the pơ mu again.
+He looks at the cypress for a long time.
 
-You'll want to say: half alive, half dead. But those are not two trees. It is one tree. The same roots gripping the same cliff. The same seven hundred years of wind.
+Half alive, half dead. And yet not two trees. One set of roots gripping the cliff. One seven hundred years of wind.
 
-The dead half is not useless. It still bears the weight of the green half. It keeps the trunk from tipping into the gorge. Birds nest in the hollows of the dry wood. Moss lives on it. When the wind is strong, it stands in front.
+The dead half still bears the weight of the green, keeping the whole trunk from toppling into the gorge. Birds nest in hollows in the dry wood. Moss lives on it. When the wind lashes, it stands in front.
 
-The crack is part of the tree. It has not cost the tree its root.
+In the torchlight the crack is deep and black, running down the trunk like a dry riverbed.
 
-People tend to think that being whole means being unbroken. It doesn't. Being whole means not losing your root. You can be split in two, you can be half dried out, and still be a whole tree, green, standing.
+For the first time in a long while, he thinks of the parts of himself he doesn't like. The stubbornness, arguing to the end even knowing he's wrong. The times he walked off halfway, without a word. What he said to his younger brother in anger. For years he has wanted to hack those parts away, the way people want to saw off a dead half so the tree looks tidy.
 
-## The Parts of You
-
-> *Before dawn —*
-> *water finds each crack*
-> *and runs out through it.*
-
-You have many parts like that.
-
-A child who loves building small things and giving them away. A stubborn one who works until three in the morning and won't stop. One who is more at ease talking to machines than to people. One who misses a younger brother and doesn't know how to begin.
-
-Some of these parts you like. Some you'd like to cut away, the way you might cut away the dead half of a tree: the fear, the anger, the times you got it wrong.
-
-Don't cut. Fear tells you where your limits are. Anger tells you what you care about. Every part is holding up another part, the way the dry half holds up the green.
-
-Being whole isn't trimming yourself down to something neat. It's letting every part of you stay rooted in the same ground.
-
-## Hands Under the Spout
-
-Near five, a motorbike light appears at the foot of the pass, blurred by fog, climbing slowly bend by bend. Then an old motorbike stops beside the spout.
-
-A woman in her thirties takes off her helmet. A windbreaker over a white doctor's coat, the hem spattered with red mud. She nods to you, then bends to the water and washes her hands. For a long time. Every finger, between every finger, the way she has done it thousands of times.
-
-Her name is Mai. She is Tày, an obstetrician at the regional health centre down in the valley. At one in the morning a family up in the village called down: a woman in difficult labour. She rode up in the rain. The baby gave its first cry a little before four. The mother lost a lot of blood. She is all right now.
-
-"Two thousand and something," she says, shaking the water from her hands. "Every one feels like the first."
-
-She doesn't mention the ones she couldn't keep. But you guess there were some. With two thousand births, not every one can be saved. She carries those with her, the way the pơ mu carries its dead half, and still rides up the pass whenever someone calls.
-
-The end of a red thread sticks out of her coat pocket. Her grandmother tied it on her, she says. Her grandmother serves Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, in their village. Mai looks up at the pơ mu. "My grandmother says the old trees in the forest belong to the Mother. No one may cut them."
-
-## Giving From Fullness
-
-> *Five in the morning —*
-> *cold spring water*
-> *washing off a long night.*
-
-Mai sits down on the stone next to you. Only now do you see that her hands are shaking. Not from the cold.
-
-She hasn't slept. She hasn't eaten since yesterday afternoon. She is so used to caring for others that she forgets she, too, is a tree that needs water.
-
-You open your pack and take out the ball of sticky rice your host wrapped for you last night, and the flask of ginger tea, still warm. She waves it away: "No, I'm used to it." Then she looks at the rice for a moment, and takes it.
-
-The green half stays green because it still drinks from the roots.
-
-And two people standing side by side are not there to fill each other's gaps. Two trees in a forest don't borrow each other's roots. They stand together, each on its own root, and together they shade the ground between them.
-
-## The Foundation
-
-The evening before, you watched a thousand birds wheel as one. Now you understand how they do it.
-
-Each bird first has to fly steadily on its own. A bird with a broken wing can't keep time with the one beside it. A forest stands only when each tree has its roots. A group of people can live together only when each one isn't at war with themselves.
-
-But that is not a demand for perfection. This pơ mu is split in two, and it still holds a whole corner of the cliff.
-
-Like Mai washing her hands after every delivery: a way of gathering yourself before going on.
-
-And when you meet someone who is cracked and breaking, don't rush to fix them. Be the cliff. The cliff doesn't heal the tree. It only gives the tree something to hold on to.
+His chest is heavy. Not sadness. Something else, like shame with no one watching.
 
 ·
 
-> *Sunrise —*
-> *the dead half of the trunk*
-> *lights up silver too.*
+I slip through the crack, from crown to root, the way wind has slipped through it for seven hundred years. The wind passes, and both halves tremble lightly, in one rhythm.
+
+The water from the bamboo pipe keeps running, unhurried.
+
+He sits still, listening to the tree tremble.
+
+## Hands Under the Spout
+
+> *Before dawn —*
+> *water finds every crack*
+> *to run out through.*
+
+Close to five, a motorbike headlight appears at the foot of the pass, blurred in the fog, climbing slowly bend by bend. Then an old motorbike pulls up by the spout.
+
+A woman in her thirties takes off her helmet. A windbreaker over a white coat, the hem splashed with red mud. She nods a greeting, then bends to the spout and washes her hands. For a long time. Scrubbing each finger, between each finger, the way she has done it thousands of times.
+
+Her name is Mai, she is Tày, an obstetrician at the district clinic down in the valley. At one in the morning a family up in the village called: a difficult birth. She rode up in the rain. The baby gave its first cry near four. The mother lost a lot of blood but is all right now.
+
+"Two thousand and something babies," she says, flicking water from her hands. "Every one like the first. This one cried the loudest. Voice like the commune party secretary."
+
+She doesn't mention the ones she couldn't save. Two thousand babies, they can't all be saved.
+
+A tail of red thread pokes out of her coat pocket. Her grandmother tied it, she says. Her grandmother serves Mẫu Thượng Ngàn in the village. She looks up at the cypress: "My grandmother says the old trees in the forest belong to the Mother. Nobody's allowed to cut them. Not even the dead half."
+
+## A Ball of Sticky Rice
+
+> *Five in the morning —*
+> *cold stream water*
+> *washing a long night.*
+
+Mai sits down on the rock beside him. Only then does he see her hands are shaking. Not from cold.
+
+Up all night. Nothing to eat since yesterday afternoon.
+
+Out of the backpack comes the ball of sticky rice the guesthouse woman wrapped last night, and the flask of ginger tea still warm. She waves it away: "No, I'm used to it." Then she looks at the sticky rice for a moment, and takes it. Eats it ravenously, every bit, picking the last grains off the banana leaf, then laughs at herself.
+
+The two of them sit side by side on the rock, a cup of tea each, neither saying anything. Like two trees in a forest, each with its own root, sheltering the patch of ground between them.
+
+·
+
+> *The sun comes up —*
+> *even the dead half*
+> *shines silver.*
 
 Five-twenty.
 
-The fog begins to thin from the valley floor up. Then the sun clears a ridge to the east, and the first ray touches the top of the pơ mu.
+The fog begins to lift from the bottom of the valley. Then the sun clears a ridge to the east, and the first ray touches the crown of the cypress.
 
-The green half lights up first, each spray of leaves glittering with rain. Then the light slides over to the dead half. The grey wood suddenly gleams like metal, like a stroke of silver ink on rice paper. The light chooses neither half.
+The green half lights up first, every spray glittering with rain. Then the sun slides onto the dead half. The silver-grey wood suddenly gleams like metal, like a stroke of silver ink on handmade paper.
 
-Mai stands, puts her helmet on, starts the engine. Before she goes, she glances back at the knee you've been rubbing all this time.
+Mai stands, puts on her helmet, starts the engine. Before she goes she looks back, at the knee that has been getting rubbed all this time.
 
-"When you get down to the valley, stop by the health centre. I'll take a look at that knee."
+"When you get down to the valley, come by the clinic. I'll take a look at that knee."
 
-You, who have never been in the habit of asking anyone for anything, nod. "I will."
+A man who has never in his life been used to asking anyone for help nods. "I will."
 
-Her tail light is a small red dot, then it is gone around the bend.
+Her tail light is a small red dot, then gone around the bend.
 
-You look up at the pơ mu a while longer. Seven hundred years, half of it dead, and still it puts out new growth every summer.
+At the foot of the slope, an old man from the village leads a buffalo out to the fields and nods as if to someone he knows. The buffalo turns its head toward the red scarf and snorts a puff of white.
 
-At the foot of the slope, an old man from the village leads his buffalo out to the field and nods to you as if you were a neighbour. The silver light of early morning touches both halves of the tree, the green and the dead, and chooses neither.
+On the cliff, the cypress stands in the sun, both halves, one root.
 
 ---
 
 *Recitation:*
 
-> I don't cut away any part of myself.
-> I gather everything back, around one root.
-> I give from fullness, and I let others care for me.
-> When I meet someone who is breaking, I am the cliff. I don't rush to fix.
-> The crack has not cost me my root.
-> I am not becoming whole. I am remembering.
+> Not cutting away any part of oneself.
+> Gathering everything back around one root.
+> Hungry, accepting a ball of sticky rice.
+> Meeting someone who is cracking, being the cliff, not rushing to fix.
+> A crack does not mean losing the root.

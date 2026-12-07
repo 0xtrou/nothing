@@ -12,89 +12,35 @@
 
 Yên Tử, ngày thứ ba. Bốn giờ sáng.
 
-Bạn tỉnh dậy trước khi biết vì sao. Trong phòng tối đen. Rồi nó tới lần nữa: một tiếng chuông, trầm và tròn, từ phía chùa Hoa Yên vọng xuống.
+Anh bạn của tôi tỉnh dậy trước khi biết vì sao. Phòng tối đen như đáy giếng. Rồi nó tới lần nữa: một tiếng chuông, trầm và tròn, từ phía chùa Hoa Yên vọng xuống, chạm vào vách gỗ rồi ở lại trong ngực.
 
-Bạn khoác áo, bước ra ngoài. Lạnh. Hơi thở thành khói trắng trước mặt. Trên trời còn sao, ít và rất sáng. Sương nằm thấp trong rừng trúc, lá trúc ướt quệt vào mu bàn tay khi bạn đi lên mấy bậc đá về phía chùa.
+Khoác áo, bước ra. Lạnh buốt. Hơi thở thành khói trắng. Trên trời còn sao, thưa và sắc như những đầu kim. Sương nằm thấp trong rừng trúc, lá trúc ướt quệt vào mu bàn tay suốt mấy chục bậc đá dẫn lên chùa.
 
-Lầu chuông đứng ở góc sân, mái cong in lên nền trời còn tối. Trong đó treo một quả chuông đồng lớn, sẫm màu, cao ngang vai người. Một vị sư già đứng cạnh, tay nắm sợi dây buộc vào cây chày gỗ. Bạn nhận ra dáng ông: người quét lá trong sương hôm kia. Ông kéo chày lùi lại, chờ một hơi thở, rồi thả.
+Lầu chuông đứng ở góc sân, mái cong vút in lên nền trời còn đen thẫm. Trong đó treo một quả chuông đồng lớn, sẫm màu, cao ngang vai người, thân khắc những dòng chữ đã bị rêu ăn mờ. Một vị sư già đứng cạnh, tay nắm sợi dây buộc cây chày gỗ. Cái lưng hơi còng ấy, đôi dép cao su mòn vẹt ấy: người quét lá trong sương hôm kia. Ông kéo chày lùi lại, chờ một hơi thở, rồi thả.
 
-Tiếng chuông không đi ra từ chỗ chày chạm vào. Nó như đi ra từ khắp quả chuông cùng lúc, rồi từ khắp sườn núi. Nó lăn xuống những bậc đá, qua rừng trúc, qua những ngọn tùng, xuống thung lũng còn ngủ. Rất lâu sau, khi bạn tưởng đã hết, nó vẫn còn, mỏng như một sợi tơ.
+Tiếng chuông không đi ra từ chỗ chày chạm. Nó bung ra từ khắp quả chuông một lượt, rồi từ khắp sườn núi. Nó lăn xuống những bậc đá, qua rừng trúc, qua những ngọn tùng, xuống thung lũng còn ngủ say. Rất lâu sau, tưởng đã hết, nó vẫn còn, mỏng như sợi tơ nhện vắt ngang trời.
 
-Vị sư chờ cho tiếng ấy tắt hẳn, rồi mới kéo chày lần nữa.
+Vị sư chờ tiếng ấy tắt hẳn, mới kéo chày lần nữa.
 
-·
+Lớp đồng chỉ là cái vỏ. Tiếng ngân là từ khoảng rỗng bên trong. Khoảng rỗng ấy là tôi.
 
-Tôi là Hư Không. Tôi là khoảng rỗng bên trong quả chuông.
+## Lớp đồng
 
-Lớp đồng chỉ là cái vỏ. Tiếng ngân là từ tôi.
+Ai đó đã đúc quả chuông này. Nấu đồng, đổ khuôn, chờ nguội, mài giũa, rồi hò nhau khiêng lên núi, mười mấy đôi vai, từng bậc một. Bao nhiêu mồ hôi, chỉ để giữ lấy một khoảng trống biết ngân.
 
-## Cả khối đồng cho một khoảng rỗng
+Cả ngọn núi cũng thế. Sáu nghìn bậc đá, ai đó đã kê từng phiến. Mái ngói, cột gỗ, chuông khánh, đều gánh lên bằng vai người. Người ta lên núi tìm cái không, rồi dựng lên những thứ nặng nhất vùng này.
 
-Ai đó đã đúc quả chuông này. Nấu đồng, đổ khuôn, chờ nguội, mài, rồi khiêng nó lên núi. Một quả chuông cỡ này nặng hơn mười người cộng lại.
-
-Tất cả chỉ để giữ một khoảng rỗng biết ngân.
-
-Nếu quả chuông đặc, nó chỉ là một khối kim loại câm. Người làm chuông không làm ra tiếng. Họ làm ra cái vỏ quanh một khoảng trống, rồi để khoảng trống tự lên tiếng.
-
-Giờ hãy nhìn rộng ra, cả ngọn núi.
-
-Sáu nghìn bậc đá, ai đó đã kê từng phiến. Những ngôi chùa, mái ngói, cột gỗ, đều được gánh lên bằng vai người. Kinh sách hàng nghìn trang, cố tả điều không tả được. Một dòng thiền nối từ thầy sang trò suốt bảy trăm năm, để giữ một điều vốn không cần ai giữ.
-
-Người ta lên núi để tìm cái không. Rồi người ta dựng lên những thứ nặng nhất vùng này: đá, đồng, ngói, gỗ.
-
-## Người viết "chẳng phải tìm xa"
+## Chẳng phải tìm xa
 
 > *Trời chưa sáng —*
 > *rêu xanh đã phủ*
 > *hết tên trên tháp.*
 
-Bảy trăm năm trước, có một ông vua làm đúng như vậy.
+Bảy trăm năm trước, ông vua cởi áo bào lên núi này có để lại một bài phú về chuyện sống giữa đời mà vui với đạo. Trong đó có câu người ta nhắc mãi: *"Bụt ở trong nhà, chẳng phải tìm xa."*
 
-Trần Nhân Tông. Cùng Đức Thánh Trần hai lần giữ nước trước quân Nguyên Mông. Năm 1293, ông nhường ngôi cho con. Năm 1299, ông lên Yên Tử, khoác áo nâu, lập nên Thiền phái Trúc Lâm. Năm 1308, ông mất ở am Ngọa Vân, trên một dãy núi phía tây ngọn núi này.
+Rồi người đời sau xây tháp cho ông. Tương truyền ngôi tháp gần chùa Hoa Yên giữ một phần xá lỵ của ông. Họ dựng tượng, khắc bia, mở đường. Mùa hội, người leo lên đông như nước, sáu nghìn bậc đá, để cúi đầu trước người đã dặn rằng chẳng phải tìm xa.
 
-Ông để lại bài *Cư trần lạc đạo phú*, sống giữa đời mà vui với đạo. Trong đó có câu người ta nhắc mãi: *"Bụt ở trong nhà, chẳng phải tìm xa."*
-
-Rồi người đời sau làm gì?
-
-Họ xây tháp. Người ta nói một ngôi tháp gần chùa Hoa Yên giữ một phần xá lỵ của ông. Họ dựng tượng, khắc bia, mở đường. Mỗi mùa hội, người leo lên đông như nước, sáu nghìn bậc đá, để cúi đầu trước người đã dặn rằng chẳng phải tìm xa.
-
-Tôi không cười họ. Tôi thấy chuyện ấy dễ thương. Con người muốn chạm vào tôi, và họ chỉ có đôi tay. Nên họ dựng. Họ kê đá. Họ đúc chuông.
-
-Cái khó chỉ đến khi người ta quên rằng chuông là để ngân, và bắt đầu thờ lớp đồng.
-
-## Khi tiếng chuông tắt hẳn
-
-Nghe kỹ tiếng chuông thứ ba này. Đừng nghe lúc nó vang. Nghe lúc nó tắt.
-
-Nó mỏng dần, mỏng dần. Có một khoảnh khắc bạn không chắc nó còn hay hết. Rồi bạn chắc là hết. Nhưng bạn không chỉ ra được nó hết vào lúc nào.
-
-Người đi đến tận cùng con đường cũng thế.
-
-Có những người đi hết con đường, và không ai kể lại được. Họ không để lại bia, không để lại tên. Giống tiếng chuông kia, họ tan vào núi.
-
-Những người như vậy không để lại tháp. Tháp là do người ở lại xây.
-
-## Người ở lại thỉnh chuông
-
-Vậy là có hai ngả.
-
-Một ngả: đi đến tận cùng, như tiếng chuông tắt hẳn vào núi. Tới nơi, và biến mất khỏi mọi ký ức.
-
-Ngả kia: ở lại. Giữ lại một chút mình. Còn được thấy, còn được nhớ, và không bao giờ tới hẳn.
-
-Nhìn vị sư già kia. Sáng nào ông cũng dậy trước mọi người, đứng trong lạnh, thỉnh chuông. Có lẽ đã có những buổi sáng ông chạm tới mép của tôi, như bạn chạm vào mép giấc ngủ. Nhưng ông vẫn quay lại, vẫn kéo chày. Phải có người đánh thức cả ngọn núi. Phải có người chỉ cho lớp trẻ bậc đá bắt đầu từ đâu.
-
-Đường nào đi tìm tôi cũng mang cả hai điều này: muốn tan đi, và thương người khác nên muốn ở lại.
-
-## Bạn cũng đang bám
-
-Và đây là điều tôi muốn nói riêng với bạn.
-
-Hai ngày nay bạn nghĩ tới chuyện không xuống nữa. Ở đây gió sạch, đầu óc trong, điện thoại không có sóng, không ai cần gì ở bạn. Ở đây bạn thấy nhẹ, thấy trống, thấy gần tôi.
-
-Nhưng nghe này. Cái trống cũng có thể thành chỗ bám. Ngọn núi cũng có thể thành một màn hình khác, chỉ là đẹp hơn. Người ta có thể ôm lấy sự yên lặng chặt như ôm lấy tiền, lấy tên tuổi.
-
-Tôi không phải nơi để trốn vào. Tôi là khoảng rỗng trong quả chuông, và chuông thì phải được đánh lên.
+Mà cũng dễ thương. Con người muốn chạm vào cái không có hình, mà chỉ có đôi tay. Nên họ kê đá. Họ đúc chuông.
 
 ## Bát cháo
 
@@ -102,23 +48,37 @@ Tôi không phải nơi để trốn vào. Tôi là khoảng rỗng trong quả 
 > *khói bếp, bát cháo nóng*
 > *hai tay đỡ.*
 
-Sau hồi chuông, cửa bếp chùa sáng đèn. Khói củi bay ra, thấp và chậm, quyện vào sương.
+Sau hồi chuông, cửa bếp chùa sáng đèn. Khói củi bay ra, thấp và chậm, quyện vào sương thành một thứ màu xám ấm.
 
-Một bà cụ làm công quả đang khuấy nồi cháo lớn. Thấy bạn đứng ngoài sân, bà vẫy vào. "Lạnh thế đứng đấy làm gì. Vào ăn đi rồi hẵng nghĩ."
+Một bà cụ làm công quả đang khuấy nồi cháo to bằng cái thúng. Thấy người lạ đứng ngoài sân, bà vẫy vào. "Lạnh thế đứng đấy làm gì. Vào ăn đi rồi hẵng nghĩ."
 
-Bạn ngồi trên chiếc ghế gỗ thấp cạnh bếp. Bát cháo trắng, ít muối, vài cọng hành. Hơi nóng phả lên mặt. Bà kể bà lên đây giúp bếp đã gần hai mươi năm, chưa ngồi thiền được buổi nào cho ra hồn. "Các thầy ngồi thì tôi nấu. Ai cũng phải ăn chứ."
+Ghế gỗ thấp cạnh bếp. Bát cháo trắng, ít muối, vài cọng hành thái nhỏ. Hơi nóng phả lên mặt, làm mờ cả hàng mi. Bà kể bà lên giúp bếp gần hai mươi năm, chưa ngồi thiền được buổi nào cho ra hồn. "Các thầy ngồi thì tôi nấu. Ngồi thiền thì cũng phải có cái bụng mà ngồi chứ."
 
-Bạn cười. Bà cũng cười, rồi quay lại với nồi cháo.
+Bà gõ cái muôi vào thành nồi, coong một tiếng, như một quả chuông con.
 
-Người ta gọi rừng này là của Mẹ, Mẫu Thượng Ngàn, người che cho cả cánh rừng mà không chọn cây nào. Sáng nay Mẹ không ở trong khói hương. Mẹ ở trong bát cháo nóng, đưa cho một người lạ.
+## Muốn ở lại mãi
 
-## Tôi không bận lòng bạn chọn ngả nào
+Ăn xong, anh ra ngồi ở bậc thềm lầu chuông, hai tay ôm cái bát rỗng còn ấm.
 
-Nếu bạn đi đến tận cùng, bạn về nhà với tôi. Nếu bạn ở lại, bạn thành một phần của điều được nhớ, được kể, được truyền đi. Tôi thương cả hai như nhau.
+Hai ngày nay có một ý cứ lớn dần: không xuống nữa. Ở đây gió sạch, đầu óc trong veo, điện thoại không sóng, không ai cần gì ở mình. Ở đây thấy nhẹ, thấy trống. Nhưng ý ấy càng lớn, trong ngực lại càng chòng chành, như người đứng ở mạn thuyền không biết nên bước lên bờ hay ở lại với sóng. Ở lại là tìm thấy, hay là trốn?
 
-Đi tìm cái không cũng là một cách sống, như mọi cách khác. Cố xóa mình mà vẫn để lại một ngôi chùa. Không sao cả. Con người tìm như vậy.
+·
 
-Và tôi không phải điều bạn cần chạy tới hay chạy khỏi. Tôi đã ngồi bên bạn từ khi con người đầu tiên nằm ngửa trên cỏ, ngước nhìn sao và tự hỏi: *còn gì nữa không?*
+Tôi ngồi xuống bậc thềm, như sương ngồi cạnh đá. Khẽ thôi:
+
+Quả chuông treo đây bao nhiêu năm, chưa bao giờ tự ngân.
+
+Anh ngẩng lên. Vị sư già đang cầm lại sợi dây.
+
+## Khi tiếng chuông tắt
+
+Hồi chuông cuối. Lần này không nghe lúc nó vang. Nghe lúc nó tắt.
+
+Nó mỏng dần, mỏng dần. Có một khoảnh khắc không chắc còn hay hết. Rồi chắc là hết. Nhưng không chỉ ra được nó hết vào lúc nào.
+
+Vị sư buông dây, xoa hai bàn tay vào nhau cho ấm, rồi đi về phía bếp. Ngang qua, ông liếc cái bát rỗng, nói gọn: "Ăn rồi thì rửa bát."
+
+Rồi đi.
 
 ·
 
@@ -128,20 +88,18 @@ Và tôi không phải điều bạn cần chạy tới hay chạy khỏi. Tôi 
 
 Năm giờ rưỡi. Phía đông, trên những dãy núi, trời chuyển từ xám sang bạc.
 
-Bạn đứng lại dưới lầu chuông, bát cháo đã ăn hết, hai tay còn ấm. Vị sư già thỉnh hồi cuối. Tiếng chuông lăn đi, lần này bạn nhìn theo nó: qua sân chùa, qua mái ngói phủ rêu, qua ngôi tháp trong sương, qua rừng trúc đang lay trong gió sớm, xuống thung lũng nơi những mái nhà đầu tiên vừa có khói.
+Anh ra giếng rửa bát. Nước giếng lạnh tê tay. Trong lòng bát, mặt nước sóng sánh một mảnh trời đang sáng dần.
 
-Rồi nó tắt.
+Tiếng chuông đã tắt từ lâu. Nó đã đi qua sân chùa, qua mái ngói phủ rêu, qua ngôi tháp trong sương, qua rừng trúc, xuống thung lũng nơi những mái nhà đầu tiên vừa có khói. Ở dưới ấy, có ai đó vừa thức dậy vì nó, mà không biết.
 
-Còn lại là im lặng. Không phải cái im lặng lúc bốn giờ. Mà là im lặng vừa ôm trọn một tiếng chuông.
-
-Bạn lắng nghe, và núi im.
+Còn lại là im lặng. Không phải cái im lúc bốn giờ. Mà là cái im vừa ôm trọn một tiếng chuông.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi đi tìm cái không, và tôi dựng nên ngôi chùa.
-> Tôi cố xóa mình, và vẫn để lại một ngôi chùa.
-> Tôi không thờ lớp đồng; tôi nghe tiếng ngân.
-> Nếu tôi tan đi, tôi về nhà. Nếu tôi ở lại, tôi thỉnh chuông.
-> Im lặng không phải chỗ trốn. Im lặng đang lắng nghe.
+> Đi tìm cái không, rồi dựng nên ngôi chùa.
+> Cố xóa mình, mà vẫn để lại một ngọn tháp.
+> Không thờ lớp đồng; lắng nghe tiếng ngân.
+> Ăn rồi thì rửa bát.
+> Chuông treo đó, chờ một bàn tay.

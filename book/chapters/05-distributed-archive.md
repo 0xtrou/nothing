@@ -12,118 +12,96 @@
 
 Yên Tử, the second day. Six in the morning.
 
-Last night you slept in a guesthouse halfway up the mountain, not far from chùa Hoa Yên. A thin blanket, a pillow that smelled of wood, a stream outside the wall. You slept straight through, without dreams. This morning your knees still ache from six thousand stone steps. The laptop is still at the bottom of your pack, still off. Your phone still has no signal.
+Last night my friend slept in a guesthouse halfway up the mountain, near chùa Hoa Yên. A thin blanket, a pillow that smelled of wood, and outside the wall a stream chattering all night, like someone pouring water into a jar that never fills. He slept straight through, without dreams. This morning his knees still ache, reminding him of every stone step, one by one.
 
-You are not ready to go down. You decide to stay a few more days.
+The woman who runs the guesthouse brings out a fistful of sticky rice wrapped in banana leaf, still steaming. "Eat first, then go wherever you like. Climb a hill on an empty stomach and the wind'll knock you flat."
 
-You climb an open slope above the temple, where a few old pines lean all one way, as if the wind has been pushing them their whole lives. The mist has left the summit but still lies in the valleys, white bands laid between the ridges. The mountains stand in layers: the near ones dark as fresh ink, the far ones fading to silver-grey, until they dissolve into sky.
+He isn't ready to go down. He stays a few more days.
 
-The wind comes up from the sea. A late-spring wind, damp and cool, smelling of salt from very far and pine resin from very near.
+On the open slope above the temple, a few old pines all lean one way, as if the wind has pushed them their whole lives and they have still refused to fall. The mist has left the summit and lies only across the valleys, white bands drifting. The mountains stand in rolling layers: the near ones black as ink, the far ones fading to silver-grey, then dissolving into sky.
+
+The late-spring wind comes up from the sea. Damp, cool, smelling of salt from very far and pine resin from very near.
 
 There are things flying in it.
 
-A white wisp floats past your face, then another. Kapok, from the silk-cotton trees at the foot of the mountain, whose pods split open this time of year. Each wisp holds a tiny black seed. They do not fall. The wind lifts them, carries them up the slope, over your head, over the ridge, and on toward the next range.
+## Kapok
 
-At your feet, pine seeds with wings as thin as fish scales lie scattered on the dry needles. A stronger gust. A few of them rise, spin, and are gone.
+A white wisp glides past his face, then another, then a whole drift of them, glittering in the early sun like snow falling upward. Kapok, from the silk-cotton trees at the foot of the mountain, whose pods split open this time of year. Each wisp holds a tiny jet-black seed. They do not fall. The wind catches them and carries them up the slope, over his head, over the ridge, on toward the next range.
+
+At his feet, pine seeds with wings as thin as fish scales lie scattered over the carpet of dry needles. A stronger gust. A few lift themselves, spin, and are gone.
+
+He sits down on a jut of rock, arms round his knees, watching them go. The question from yesterday morning on the summit still has no answer, and now it comes back, smaller, more curious: what has been lived, if it is kept, where is it kept?
 
 ·
 
-I am Nothingness. I am the sky the seeds fly through.
+I am the stretch of sky the seeds fly through. I don't answer. I only tilt the wind a little, so one wisp of kapok settles on his knee.
 
-Yesterday, on the summit, I told you that whatever has been lived is kept. This morning you stand in the wind and ask me, without saying it aloud: *kept where?*
+It lies there, trembling. One black seed, light as nothing.
 
-Sit down. I'll show you.
+Then the wind takes it again.
 
-## Never in One Place
+## The Pine Sends Itself Away
 
-Down in the city, you know this better than anyone. What matters is never kept in one place. Every drive fails eventually.
-
-The pine knew this before there were people.
-
-The pine in front of you has stood here for centuries. One day it will fall. Lightning, a storm, or simply age. But it does not keep itself by standing a long time. It keeps itself by sending itself away.
-
-Every season, thousands of seeds leave the branches. Each one carries the whole tree inside it: the shape of the needles, the thickness of the bark, the way to grip a crack in the rock. Most will land where nothing can grow. A few will sprout on a slope the mother tree will never see.
-
-The tree does not lock its memory in a box. It scatters it across the ranges.
-
-## The Forest Is a Notebook
-
-> *Noon, late spring —*
+> *Early wind —*
 > *a winged pine seed spins*
 > *once, and is gone.*
 
-Look down at those layers of mountains.
+The pine in front of him has stood here for centuries. Its bark has cracked into plates like a tortoise shell, its roots driven deep into the cracks in the rock, its branches reaching precariously out over the drop. One day it will fall. Lightning, a storm, or only age.
 
-Every forest you can see is a notebook. Nobody wrote it in words. It was written in seeds, in wind, in a bird carrying fruit to another hill, in a stream washing seeds down into the valley. A tree on that western range may carry a little of the pine in front of you. The wisp of kapok that just floated past may become a silk-cotton tree at the edge of a rice field three hills away.
+Every season, thousands of seeds leave its branches. Most land where nothing can grow: bare rock, dark crevices, the bellies of birds. A few will sprout on some slope the mother tree will never see.
 
-To erase that notebook, you would have to burn every forest on every range at once. And stop the wind.
+Those layers of mountains below: no one wrote them in words. They were written in seeds, in wind, in birds carrying fruit to the next hill, in streams washing seeds down into the valleys. A tree on the western range may carry a little of this pine. The wisp of kapok that just flew by may become a silk-cotton tree standing at the head of a paddy three hills from here, blazing red next season like a torch.
 
-Life stays by going.
+## Tịnh Minh Blows a Seed
 
-People are the same. You carry your mother's voice, your father's habit of forgetting to eat, a line of poetry a teacher taught you in fifth grade, the joke of a friend you haven't seen in years. No one holds all of you. But each of them holds a piece. And those pieces are living in places you don't know about.
+Tịnh Minh comes up the slope, the hem of his brown robe wet with dew, a basket of greens just picked from the temple garden on his arm. He stops beside my friend, picks up a pine seed, sets it on his palm, and blows gently. The seed flies off.
 
-## A Lineage Travels Like Seed
+"Back in the city I locked away everything precious, to be safe," he laughs. "Up here I see the mountain locks nothing away. And it keeps things better than I ever did."
 
-The young monk Tịnh Minh comes up the slope, the hem of his brown robe wet with dew. He stops beside you, picks up a pine seed, sets it on his palm, and blows. It flies.
+Then he pulls a handful of wet fern shoots from the basket and presses them into my friend's hand. "Come down to the temple for lunch. Forest greens are a bit bitter, but afterwards the mountain tastes sweet."
 
-"When I was an engineer, I kept every file in three places, just to be safe," he says, smiling. "Up here I see the mountain keeps things in three thousand."
+He goes on along the path to the garden of the Patriarchs' stupas. There, dozens of moss-covered stone stupas stand silent among the pines, tall and short in a jumble, like a crowd of travellers who stopped to rest seven hundred years ago. The stupas keep ashes. The teaching left the mountain with people long ago, in more steps than anyone could count.
 
-Then he goes on, down the trail toward the garden of stupas where the patriarchs rest.
+## The Mother Opens Her Hands
 
-Seven hundred years ago, the school of meditation founded on this mountain travelled the same way. Trần Nhân Tông did not carve his teaching onto a stone and post a guard. He taught people, and people left. After him came Pháp Loa, then Huyền Quang, carrying it on. There were times when the lineage went quiet, when it seemed to have gone out. Then it sprouted again, in many temples, in many places, some of them very far from this mountain.
-
-No one kept it in one place. That is why it is still here.
-
-## The Mother Opens Her Hand
-
-> *Near noon —*
+> *Slanting sun —*
 > *under the old pine*
 > *not one seedling.*
 
-Under the old pine the ground is damp and dark. No seedling grows there. The mother's shade is too thick.
+Under the old pine, the earth is damp and dark. Not one seedling can grow there. The mother's shade is too thick.
 
-In the old days, people asked the Mother's leave before entering the forest: Mẫu Thượng Ngàn, the Mother of the Mountains and Forests. We think of a mother as the one who shelters. She is. But look at this pine: a mother is also the one who opens her hand.
+Forest people of old asked the Mother's leave before entering the woods. Mẫu Thượng Ngàn, Mother of the mountains and every growing thing. The Mother shelters. But look at that pine: the Mother also opens her hands.
 
-Love that holds too tight lets the seed die in its own shadow. The Mother opens her hand, and the wind carries the child toward the light.
+He thinks of his own mother, down there. She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. But she has never once held him back. Each time she only tucks a jar of sesame salt into his backpack, then stands at the end of the lane, not waving, until he is out of sight.
 
-You think of your own mother, down there. She has never quite understood what you do in front of a screen until midnight. But she has never held you back.
+## The Girl Chasing Kapok
 
-## The Seed That Has Gone
+The guesthouse owner's little daughter runs up the hill chasing kapok. She snatches with both hands, again and again, and every time she opens them they are empty. She isn't upset. She laughs her head off and keeps running, her shirt billowing like a sail.
 
-Here is the strangest part.
+He watches the girl, then the ranges. The pine on that far ridge wears no sign saying whose child it is. A forest is only a forest. Wind is only wind.
 
-Once the seeds have grown everywhere, no one can tell the first forest from the ones that came after. The pine on that far range does not wear a sign saying *child of the Yên Tử pine*. It is just a pine. The forest is just a forest.
-
-The memory that is kept most completely is the one that has blended so fully into the land that no one sees it as memory anymore. It becomes mountain. It becomes wind. It becomes what you call nature.
-
-You stand here thinking you are looking at a beautiful view. In fact you are reading a notebook that has been written for millions of years.
-
-And the notebook is reading you.
-
-The breath you let out this morning is already part of the wind. The wisps of kapok caught on your shoulder will drop off at some bend on the way down. You are carrying seeds too, without knowing it.
-
-So are the lines you write at midnight and give away. You don't know where it is growing now, on whose machine, in which city. You only know you let it go into the wind.
+This morning's breath has already mixed into that wind. The few wisps caught on his grey jacket will drop off at some bend on the way down the mountain. He too is carrying seeds, without knowing.
 
 ·
 
-> *Sun climbing higher —*
-> *the seeds that have left*
+> *Sun climbing high —*
+> *which seeds have gone,*
 > *no one counts.*
 
-Half past nine. The mist in the valleys is gone.
+Half past nine. The mist in the valleys has burned off.
 
-Now you can see the whole land below: low hills, patches of rice, silk-cotton trees standing alone in the fields, each crown still trailing white. The wind still blows from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds over to the next range, westward, where the mountains pile up one behind another until they become the colour of the sky.
+Now the whole land below is clear: low hills tumbling one over another, square patches of paddy, silk-cotton trees standing alone in the fields, every crown still trailing white. The wind keeps blowing from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds to other ranges, westward, where mountain piles on mountain until it becomes the colour of sky.
 
-You pick a wisp of kapok off your shoulder and look at it for a while. One small black seed, light as nothing.
+He picks a wisp of kapok off his shoulder and looks at it a while. Then raises his hand.
 
-Then you raise your hand. The wind takes it.
+The wind takes it. The girl below looks up and runs after it, too late.
 
 ---
 
 *Recitation:*
 
-> I do not keep what matters in one place.
-> I send myself out, as a tree sends its seeds on the wind.
-> Each person I love holds a piece of me.
-> I look at the forest, and the forest is reading me.
-> What has lived is everywhere: in the wind, in the forest, in me.
+> Not keeping what is precious in one place.
+> Sending oneself out, as a tree sends seeds on the wind.
+> Each person loved keeps one piece,
+> in places one will never see.
+> Opening the hands, as the Mother opens hers.

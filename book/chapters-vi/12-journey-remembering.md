@@ -12,53 +12,35 @@
 
 Rừng già trên sườn Hoàng Liên Sơn. Năm giờ sáng, đầu hè.
 
-Bạn rời căn nhà sàn khi bà cụ vừa thổi than lên thành lửa. Bà dúi vào tay bạn một nắm xôi gói lá chuối, còn ấm. Người con trai chỉ lên phía rừng: "Muốn xuống thì cứ theo suối. Suối biết đường."
+Anh bạn của tôi rời căn nhà sàn khi bà cụ vừa thổi than lên thành lửa. Bà dúi vào tay một nắm xôi gói lá chuối, còn ấm. Người con trai chỉ lên phía rừng: "Muốn xuống thì cứ theo suối. Suối biết đường."
 
-Giờ bạn đứng ở chỗ con suối bắt đầu.
+Giờ anh đứng ở chỗ con suối bắt đầu.
 
-Không có gì to tát. Một tảng đá phủ rêu dày như nệm, dưới đó một sợi nước trong vắt rỉ ra, chảy qua mấy cái rễ cây, đọng thành một vũng nhỏ bằng cái mâm. Nước lạnh tới mức bạn nhúng tay vào thì mấy đầu ngón tê dại. Sương còn treo trên những cây đỗ quyên già, ướt cả vai áo.
+Chẳng có gì to tát. Một tảng đá phủ rêu dày như nệm, dưới đó một sợi nước trong vắt rỉ ra, luồn qua mấy cái rễ cây, đọng thành một vũng nhỏ bằng cái mâm. Nước lạnh tới mức nhúng tay vào thì mấy đầu ngón tê dại. Sương còn treo lơ lửng trên những cây đỗ quyên già, ướt đẫm vai áo.
 
-Trên đầu, qua kẽ lá, trời chuyển từ xám sang bạc. Phía dưới, cả cánh rừng chìm trong mây. Bạn không thấy suối đi về đâu. Bạn chỉ nghe thấy nó, đâu đó phía dưới, đã bắt đầu hát.
-
-·
-
-Tôi là Hư Không. Tôi là biển, cái biển mà giọt nước đầu nguồn này chưa biết mình vốn là.
-
-Hôm nay, tôi chỉ xin bạn một việc: đi theo nó.
-
-## Giọt nước đã quên
-
-Giọt nước trong vũng kia từ đâu tới?
-
-Từ biển. Nắng bốc nó lên thành hơi, gió đẩy nó vào đất liền, núi chặn nó lại thành mây, mây rơi xuống thành mưa trên tảng đá này. Nó đã là biển. Rồi nó quên.
-
-Bạn cũng thế. Mỗi đứa trẻ chào đời đều vốn đã đủ. Rồi lớn lên, đi học, đi làm, nó quên dần. Nó bắt đầu nghĩ mình là một giọt riêng lẻ, phải tự chứng minh, phải tự lo, phải tự làm hết một mình.
-
-Quên không phải lỗi. Nếu không quên, giọt nước không bao giờ chạm được vào rêu, vào rễ cây, vào bàn tay lạnh của bạn sáng nay. Phải quên mình là biển, mới đi được qua núi.
+Trên đầu, qua kẽ lá, trời chuyển từ xám sang bạc. Phía dưới, cả cánh rừng chìm trong mây. Không thấy suối đi về đâu. Chỉ nghe thấy nó, đâu đó phía dưới, đã bắt đầu hát.
 
 ## Rời vũng nước
 
-Vũng nước đầu nguồn rất yên. Rất trong. Nếu được chọn, có lẽ nước muốn nằm lại đó mãi.
+Vũng nước đầu nguồn rất yên. Rất trong. Soi vào, thấy cả búi tóc, cả chiếc khăn đỏ, cả một mảnh trời bạc. Nếu được chọn, có lẽ nước muốn nằm lại đó mãi.
 
 Nhưng nước cứ rỉ thêm, và vũng tràn. Một mép đá thấp. Nước tràn qua, rơi xuống, thành dòng.
 
-Bạn cũng đã rời. Bàn làm việc, màn hình, thành phố ngủ lúc nửa đêm đã ở xa sau lưng, và bạn đang ở đây, giày ướt, tay tê, nghe một con suối hát.
-
-## Đá giữa dòng
+## Chân trần
 
 > *Nắng lên —*
 > *suối vòng qua đá*
 > *thành tiếng hát.*
 
-Bạn đi xuống, men theo bờ suối. Đường mòn lúc có lúc mất. Có chỗ phải lội. Bạn cởi giày, buộc dây vắt lên vai, đi chân trần. Nước lạnh buốt tới tận óc, đá dưới lòng bàn chân tròn và lạnh như trứng. Lần đầu tiên sau nhiều năm, bạn biết rõ mình đang đứng ở đâu. Rồi bạn trượt chân, ngã ngồi giữa dòng, ướt tới đầu gối, và bật cười một mình.
+Men theo bờ suối mà xuống. Đường mòn lúc có lúc mất. Có chỗ phải lội. Giày cởi ra, buộc dây vắt lên vai. Đi chân trần.
+
+Nước lạnh buốt tới tận óc. Đá dưới lòng bàn chân tròn và lạnh như trứng ngỗng, có hòn phủ rêu trơn như mỡ. Mỗi bước phải dò, phải đặt cả bàn chân xuống, phải cảm từng gờ đá. Lần đầu tiên sau nhiều năm, biết rõ mình đang đứng ở đâu, từng phân một.
+
+Rồi trượt chân. Ngã ngồi giữa dòng, ướt tới thắt lưng, nắm xôi trong túi áo bẹp dí. Ngồi đó, nước reo ào ào quanh hông, anh bật cười một mình, cười to tới mức một con chim chích vụt bay khỏi bụi lau.
 
 Suối gặp đá liên tục. Đá to như con trâu nằm, đá nhỏ như nắm tay. Suối không đánh nhau với đá. Nó vòng qua, len xuống dưới, tràn lên trên. Có chỗ bị chặn, nó đọng lại thành vũng, chờ, rồi tìm một khe khác.
 
-Và chính đá làm suối hát. Một lòng suối không có đá thì chảy câm.
-
-Trên đường xuống, bạn cũng gặp đá: một câu nói cũ, một lần làm hỏng việc, một đêm ngồi làm tới ba giờ sáng không chịu dừng.
-
-Đừng ghét chúng. Chúng cũng như những hòn đá kia: không phải kẻ thù, mà là thứ làm bạn phải đổi hướng, và trong lúc đổi hướng, bạn bắt đầu có tiếng.
+Mà chính đá làm suối hát. Một lòng suối không có đá thì chảy câm.
 
 ## Thác
 
@@ -66,39 +48,33 @@ Trên đường xuống, bạn cũng gặp đá: một câu nói cũ, một lầ
 > *thác vỡ thành sương*
 > *rồi lại là suối.*
 
-Gần trưa, bạn nghe một tiếng ầm, lớn dần. Rồi rừng mở ra, và bạn đứng trên mép một ngọn thác.
+Gần trưa, có một tiếng ầm ầm, lớn dần. Rồi rừng mở ra, và anh đứng trên mép một ngọn thác.
 
-Con suối bạn theo từ sáng, ở đây, nhảy xuống. Nó vỡ tan trên đá, thành bụi nước trắng xóa, bay ngược lên mặt bạn, lạnh buốt. Một khoảnh khắc, không còn suối nữa. Chỉ có sương và tiếng động.
+Con suối theo từ sáng, ở đây, nhảy xuống. Nó vỡ tan trên đá, thành bụi nước trắng xóa, bay ngược lên mặt, lạnh buốt. Một khoảnh khắc, không còn suối nữa. Chỉ có sương và tiếng động, ầm ào như cả ngọn núi đang gầm.
 
-Rồi ở dưới chân thác, nước gom lại. Một vũng sâu xanh thẫm. Và từ vũng ấy, con suối chảy tiếp, vẫn là nó, nhưng rộng hơn, chậm hơn.
+Đứng trên mép đá ướt, nhìn xuống. Chóng mặt. Không phải sợ ngã. Một thứ khác, lạ hơn: như chính mình cũng đang vỡ ra cùng với nước, không biết rồi sẽ gom lại được thành gì.
 
-Có những lần đời đẩy bạn xuống như thế, và bạn tưởng mình tan hết. Nhưng cái tan là cái vỏ, là hình dạng cũ. Nước thì vẫn còn. Và nó gom lại, ở một chỗ sâu hơn.
+·
 
-## Người rửa tay ở bến suối
+Tôi ở dưới chân thác, trong cái vũng sâu xanh thẫm ấy. Tôi để một vệt nắng rơi xuống bụi nước, vừa đủ cho một dải cầu vồng mỏng hiện ra, vắt từ mép đá này sang mép đá kia.
+
+Dưới cầu vồng, nước đang lặng lẽ gom lại.
+
+Anh lùi một bước khỏi mép đá. Thở ra.
+
+Ở dưới chân thác, từ cái vũng sâu ấy, con suối chảy tiếp. Vẫn là nó, nhưng rộng hơn, chậm hơn.
+
+## Người rửa mặt ở bến suối
 
 Chiều, suối ra tới một khúc rộng, có lối đá cho người qua. Một chiếc xe máy cũ dựng bên bờ, bùn bám tới yên.
 
-Một người phụ nữ ngồi xổm trên phiến đá, vốc nước suối lạnh lên mặt. Bạn nhận ra chị trước khi chị ngẩng lên: chị Mai, người bác sĩ hôm trên đèo. Chị vừa từ một căn nhà sàn trên đầu bản xuống, nơi một đứa trẻ chào đời lúc ba giờ sáng. Lại một đêm chị chưa ngủ.
+Một người phụ nữ ngồi xổm trên phiến đá, vốc nước suối lên mặt. Nhận ra chị trước khi chị ngẩng lên: chị Mai, người bác sĩ hôm trên đèo. Chị vừa từ một căn nhà sàn trên đầu bản xuống, nơi một đứa trẻ chào đời lúc ba giờ sáng. Lại một đêm chưa ngủ.
 
-Chị lau mặt vào tay áo, cười to khi thấy bạn ướt tới đầu gối. Lần này đến lượt chị chìa ra nửa cái bánh ngô, nhà sản phụ gói cho. Bạn cầm lấy, không xua tay. Chị nhìn dòng nước, nói:
+Chị lau mặt vào tay áo, nhìn cái quần ướt tới thắt lưng, cười chảy cả nước mắt. "Anh tắm suối hay suối tắm anh thế?" Rồi lần này đến lượt chị chìa ra nửa cái bánh ngô, nhà sản phụ gói cho. Cầm lấy, không xua tay.
 
-"Đứa nào sinh ra cũng biết thở. Mình chỉ lau cho nó sạch, rồi để nó khóc. Phần còn lại nó tự biết."
+Chị nhìn dòng nước, nói: "Đứa nào sinh ra cũng biết thở. Mình chỉ lau cho nó sạch, rồi để nó khóc. Phần còn lại nó tự biết."
 
-Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Chị muốn ra biển. Rồi chị lắc đầu, như chưa tin mình dám. Sợi chỉ đỏ của bà ngoại vẫn thò ra ở túi áo, sợi chỉ của người từng hầu Mẫu Thượng Ngàn ở bản.
-
-## Nhiều suối, một con sông
-
-Từ trên cao, nếu bạn nhìn được cả dãy núi, bạn sẽ thấy hàng nghìn con suối. Suối sườn đông, suối sườn tây. Suối chảy qua bản người Dao, suối chảy qua ruộng người Mông, suối chảy qua rừng không có ai.
-
-Mỗi con suối một con đường. Có con thẳng, có con quanh co. Có con qua thác, có con chỉ len lỏi qua rêu. Nhưng tất cả đều xuống. Tất cả gặp nhau ở sông. Và mọi con sông đều ra biển.
-
-Người đi tìm cũng thế. Có người đi qua rừng trúc Yên Tử. Có người đi qua cuốn kinh Pali bìa sờn như Quang. Có người đi qua miếu Mẫu, qua nén hương bà ngoại thắp. Có người đi qua một bếp lửa, một bàn mổ, một đêm không ngủ bên giường người ốm. Nhiều suối. Một biển.
-
-## Không trở thành, chỉ nhớ ra
-
-Con suối không *trở thành* nước khi nó ra tới biển. Nó vốn là nước, từ giọt đầu tiên dưới rêu. Biển không phải phần thưởng ở cuối đường. Biển là cái nó đã là, suốt từ đầu.
-
-Con đường không thêm gì vào bạn. Nó chỉ mài đi những gì không phải bạn, như nước mài đá. Mỗi bước xuống núi là một bước về một ngôi nhà bạn chưa bao giờ rời.
+Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Muốn ra biển. Nói xong lại lắc đầu, như chưa tin mình dám.
 
 ·
 
@@ -106,24 +82,22 @@ Con đường không thêm gì vào bạn. Nó chỉ mài đi những gì không
 > *suối trong gặp sông đỏ*
 > *một vệt, rồi hòa.*
 
-Chiều ngày thứ ba. Bạn đã ngủ nhờ hai đêm ở những bản dưới thấp, và con suối của bạn, sau khi nhận thêm bao nhiêu con suối khác, giờ đã thành một con ngòi rộng, đổ vào sông Hồng.
+Chiều ngày thứ ba. Hai đêm ngủ nhờ ở những bản dưới thấp, và con suối, sau khi nhận thêm bao nhiêu con suối khác, giờ đã thành một con ngòi rộng, đổ vào sông Hồng.
 
-Bạn đứng trên bãi sỏi chỗ hai dòng gặp nhau. Nước ngòi trong, xanh như ngọc. Nước sông đỏ nâu, đặc phù sa của cả mùa mưa. Một đoạn ngắn, hai dòng chảy song song, rõ một đường ranh. Rồi đường ranh mờ đi. Rồi chỉ còn một con sông.
+Anh đứng trên bãi sỏi chỗ hai dòng gặp nhau. Nước ngòi trong, xanh như ngọc bích. Nước sông đỏ nâu, đặc quánh phù sa của cả mùa mưa. Một đoạn ngắn, hai dòng chảy song song, rõ một đường ranh. Rồi đường ranh mờ đi. Rồi chỉ còn một con sông.
 
-Bên bến có một cái miếu nhỏ, mái rêu, cắm một lá cờ trắng. Một người lái đò vừa thắp hương xong, khói bay xuôi theo gió sông. Lá cờ trắng là của Mẫu Thoải, người Mẹ của sông nước. Rừng của Mẫu Thượng Ngàn đã ở sau lưng bạn. Từ đây, nước sẽ bế bạn đi.
+Bên bến có một cái miếu nhỏ, mái rêu, cắm một lá cờ trắng. Một người lái đò vừa thắp hương xong, khói bay xuôi theo gió sông. Lá cờ trắng là của Mẫu Thoải, Mẹ của sông nước. Rừng của Mẫu Thượng Ngàn đã ở sau lưng. Từ đây, nước sẽ bế người đi.
 
-Điện thoại rung. Có sóng. Tin của mẹ: *"Con đi tới đâu rồi, nhớ ăn tối."*
+Túi áo rung lên. Có sóng. Tin của mẹ: *"Con đi tới đâu rồi, nhớ ăn tối."*
 
-Bạn nhìn con sông chảy về phía đông, về phía một vùng đất thấp, những bãi phù sa, và xa hơn nữa, ở chỗ bạn chưa thấy, là biển.
-
-Dòng suối không cần biết trước đường. Nó chỉ cần cứ xuống, cứ vòng qua đá, cứ để mình vỡ khi phải vỡ. Biển sẽ nhận ra nó, vì nó chưa bao giờ là gì khác.
+Ngón tay chạm vào màn hình, gõ ba chữ: *Con ở sông.* Rồi nhìn con sông chảy về phía đông, về phía những bãi phù sa, và xa hơn nữa, ở chỗ chưa ai nhìn thấy, là biển.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi đã quên, để được đi qua núi.
-> Tôi vòng qua đá, và đá dạy tôi hát.
-> Tôi vỡ ra, rồi gom lại ở chỗ sâu hơn.
-> Tôi không trở nên trọn vẹn.
-> Tôi nhớ ra mình vốn là nước.
+> Rời vũng nước yên, để thành dòng.
+> Vòng qua đá, và đá dạy mình hát.
+> Vỡ ra, rồi gom lại ở chỗ sâu hơn.
+> Không cần biết trước đường,
+> chỉ cần cứ xuống, như nước.
