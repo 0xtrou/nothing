@@ -5,7 +5,7 @@ description: Giọng văn của cuốn "Đôi chân trần" (Barefoot). Dùng kh
 
 # Giọng văn · Đôi chân trần
 
-Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, tắt điện thoại, leo Yên Tử lúc nửa đêm, đi qua rừng già Tây Bắc, theo suối ra sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi. **Tôi** là Hư Không, kể với **bạn**, người bạn cũ.
+Cuốn sách là một hành trình, do Hư Không kể về "anh bạn của tôi": một lữ khách khăn đỏ, tóc búi, tắt điện thoại, leo Yên Tử lúc nửa đêm, đi qua rừng già Tây Bắc, theo suối ra sông, ra biển, lên ruộng bậc thang, rồi trở lại đỉnh núi lúc rạng đông và xuống núi. **Tôi** là Hư Không, người kể; **anh** là anh bạn cũ của tôi.
 
 **Thước đo là chương II, "Biển mây lúc bốn giờ", về nhịp, hình ảnh và từ gợi tả** (`references/mau-chuong-II.md`; bản Anh `references/model-chapter-II.en.md`). Khi quy tắc dưới đây và chương II có vẻ khác nhau, theo chương II.
 
@@ -30,7 +30,7 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
 - **Dùng nhiều từ láy, từ gợi hình, gợi âm**: chênh vênh, thăm thẳm, heo hút, chập chùng, lãng đãng, mịt mùng, lặng lẽ, rì rào, lạnh buốt, sừng sững, chơi vơi, lô xô, vời vợi, hun hút, ầm ào. Mỗi đoạn tả cảnh nên có một hai từ như vậy, đặt đúng chỗ, không chất chồng.
 - **Giọng chính học từ "Người lái đò sông Đà" (Nguyễn Tuân) và "Chiếc thuyền ngoài xa" (Nguyễn Minh Châu).**
   - *Nguyễn Tuân*: thiên nhiên là một nhân vật có tính nết, lúc hung bạo lúc trữ tình (gió "lành như con mèo cuộn ở bậc cửa", lên lưng chừng thì "hóa dữ"). Lớp từ giàu, so sánh bất ngờ mà vẫn gần gũi, đời thường (đá trơn "đen bóng như lưng trâu vừa tắm", rễ cây "như những con trăn già nằm ngủ ngang lối"). Câu dài cuồn cuộn xen câu ngắn gọn. Con người hiện ra qua tay nghề, sự thuộc lòng thiên nhiên: bà cụ thuộc ngọn núi như người chèo đò thuộc từng con nước.
-  - *Nguyễn Minh Châu*: kể chậm, lặng, ngôi thứ ba sát bên bạn. Một cảnh nhìn từ xa đẹp như tranh; lại gần mới thấy sự thật của con người bên trong ("Đẹp con nhỉ. Nhưng mỗi đốm là một người đang thở dốc đấy."). Lời thoại mộc, của người thường. Kết bằng một hình ảnh đọng lại, khiến người đọc nhìn cảnh ấy khác đi.
+  - *Nguyễn Minh Châu*: kể chậm, lặng, sát bên nhân vật. Một cảnh nhìn từ xa đẹp như tranh; lại gần mới thấy sự thật của con người bên trong ("Đẹp con nhỉ. Nhưng mỗi đốm là một người đang thở dốc đấy."). Lời thoại mộc, của người thường. Kết bằng một hình ảnh đọng lại, khiến người đọc nhìn cảnh ấy khác đi.
   - Hùng và mềm đi liền nhau: một câu dữ dội, rồi một câu rất dịu (một ngọn đèn, một chén trà, một tiếng chim).
 - **Nhịp câu theo địa hình**: đoạn dốc thì câu ngắn, chữ gắt, nhiều thanh trắc; đoạn nghỉ, đoạn sương thì câu dài, mềm, nhiều thanh bằng.
 - Đo khoảng cách bằng cơ thể và thiên nhiên: ba bậc đá, một tầm đèn, một tiếng gà, nghìn mét dốc.
@@ -40,20 +40,19 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
 
 ## 3. Tránh sa đà vào kỹ thuật
 
-- Thành phố, điện thoại, công việc chỉ là **nơi bạn vừa rời đi** hoặc **sẽ quay về**: một hai câu, lời thường ("chiếc điện thoại đã tắt", "chuyến xe đêm"). Bạn không có nghề trong sách. Không thuật ngữ, không tên công cụ.
+- Thành phố, điện thoại, công việc chỉ là **nơi anh vừa rời đi** hoặc **sẽ quay về**: một hai câu, lời thường ("chiếc điện thoại đã tắt", "chuyến xe đêm"). Anh không có nghề trong sách. Không thuật ngữ, không tên công cụ.
 - Nhân vật làm nghề kỹ thuật (Quang, thầy Tịnh Minh) hiện ra qua cử chỉ, không qua chuyện nghề.
 - Không dùng thuật ngữ cũ của sách: Mỏ Neo, tần số, 5D, nghiệp, giao hưởng, tác tử, giao thức, hạ tầng... Đổi thành hình ảnh.
 
-## 4. Người nói, và khi nào Hư Không lên tiếng
+## 4. Người kể và góc nhìn
 
-- **Bạn**: lữ khách, người bạn cũ của Hư Không, không bao giờ có tên, không nói nghề. Tóc dài búi trên đỉnh đầu, áo khoác xám tro, ba lô vải bạc màu, khăn đỏ son bay ngang trong gió: nét màu duy nhất giữa tranh mực. Hay ngồi một mình ở mép vách, ôm gối nhìn biển mây (ảnh mẫu `references/nhan-vat-ban.webp`). Không laptop, không code. Hư Không gọi là "bạn"; không "ta", "ngươi", "con", "các bạn". Dùng "bản ngã", không dùng "cái tôi".
-- **Tôi** là Hư Không: không hình, không giới; ấm, chậm, đôi khi hóm. Không ra lệnh, không giảng đạo, không chấm than.
-- **Tiết kiệm đại từ.** Cả chương chỉ vài chữ "bạn" (mục tiêu dưới 5) và "tôi" chỉ ở chỗ Hư Không lên tiếng. Tiếng Việt cho phép lược chủ ngữ: "Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên." Để hình ảnh thay người: "chiếc khăn đỏ vượt lên", "một bàn tay đặt lên thân cây". Lời nguyện cũng lược "Tôi": "Mang theo một điều chưa có tên...". Đếm trước khi xong.
-- **Hư Không hiếm khi nói.** Phần lớn chương là cảnh, kể ở ngôi thứ ba gần với bạn, không có "tôi". Hư Không chỉ hiện ra khi bạn chạm tới một điều không tự gỡ được: đau, rối, mông lung, một nỗi tò mò lớn hơn mình, một cảm xúc không gọi được tên. Mỗi chương một, nhiều nhất hai lần.
-- **Khi hiện ra, Hư Không gợi chứ không giải thích.** Vài câu ngắn, bằng hình ảnh, nới lỏng điều đang thắt lại cho bạn, rồi lùi về khoảng trắng. Không trả lời hộ câu hỏi lớn.
-- **Không nói lại điều cảnh vừa cho thấy.** Cảnh đã tả bà cụ ngồi nhìn thì không thêm câu giải nghĩa vì sao bà nhìn.
-- **Không nói hộ người đọc nên hiểu nỗi đau, cái đẹp, sự kết thúc thế nào.** Không danh sách "cái đẹp là..., nỗi đau là...".
-- **Dám để ngỏ.** Câu hỏi lớn nhất của chương có thể vẫn còn mở khi chương khép lại. Kết bằng một hình ảnh thì tốt hơn kết bằng một câu kết luận.
+- **Hư Không là người kể**, ngôi thứ nhất "tôi", suốt cuốn sách. Hư Không là trời đêm, sương, khoảng trắng, nên thấy nhân vật từ mọi phía: từ trên cao, từ trong sương, từ ngọn đèn của người khác. Không hình, không giới; ấm, chậm, đôi khi hóm. Không ra lệnh, không giảng đạo, không chấm than.
+- **Nhân vật là "anh bạn của tôi"**, gọi ngắn là **"anh"**: một lữ khách, không bao giờ có tên, không nói nghề. Tóc dài búi trên đỉnh đầu, áo khoác xám tro, ba lô vải bạc màu, khăn đỏ son bay ngang trong gió: nét màu duy nhất giữa tranh mực. Hay ngồi một mình ở mép vách, ôm gối nhìn biển mây (ảnh mẫu `references/nhan-vat-ban.webp`). Không laptop, không code. "Anh bạn của tôi" dùng ở lần đầu mỗi chương và lúc cần trìu mến; còn lại là "anh" hoặc lược hẳn.
+- **Không dùng "bạn"** để gọi nhân vật hay người đọc. Không "ta", "ngươi", "con", "các bạn". Dùng "bản ngã", không dùng "cái tôi".
+- **Hư Không kể bằng cảnh, không giảng.** Không giải nghĩa lại điều cảnh vừa cho thấy. Không nói hộ người đọc nên hiểu nỗi đau, cái đẹp, sự kết thúc thế nào; không danh sách "cái đẹp là..., nỗi đau là...".
+- **Hư Không chỉ nói thẳng với anh** khi anh chạm tới một điều không tự gỡ được: đau, rối, mông lung, một nỗi tò mò lớn hơn mình, một cảm xúc không gọi được tên. Mỗi chương một, nhiều nhất hai lần. Vài câu ngắn, khẽ như sương, bằng hình ảnh, nới lỏng điều đang thắt lại, rồi lùi về khoảng trắng. Anh không biết ai vừa nói. Không trả lời hộ câu hỏi lớn.
+- **Tiết kiệm đại từ.** "Tôi" thưa, chỉ ở chỗ Hư Không hiện diện (mục tiêu dưới 10 mỗi chương). "Anh" cũng thưa (dưới 15): lược chủ ngữ ("Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên."), để hình ảnh thay người ("chiếc khăn đỏ vượt lên", "một bàn tay đặt lên thân cây"). Đếm trước khi xong.
+- **Dám để ngỏ.** Câu hỏi lớn của chương có thể còn mở khi chương khép lại. Kết bằng hình ảnh, nhất là hình ảnh nhìn từ chỗ Hư Không.
 
 ## 5. Lời văn
 
@@ -62,7 +61,7 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
 - Giác quan trước hết: **lạnh, gió, mùi, tiếng**. Mùi nhựa thông, đá ướt dưới bàn tay, tiếng chuông ngân.
 - Màu thủy mặc: mực đen, xám bạc, trắng sương, xanh rêu. Bình minh chỉ là một vệt.
 - **Ý tưởng đi qua cảnh**: người đọc thấy trước, hiểu sau. Không gạch đầu dòng, không "làm ba việc", không "bài học", không ngụ ngôn kiểu "có thể làm hai điều khác".
-- Cảnh phải là điều bạn thật sự thấy, nghe, chạm được ở chỗ mình đứng.
+- Cảnh phải là điều anh thật sự thấy, nghe, chạm được ở chỗ mình đứng.
 
 ## 6. Thơ ba dòng
 
@@ -80,12 +79,12 @@ Dòng một là thời điểm hoặc mùa, kết bằng " —". Hai dòng sau l
 
 1. `# Chương X: Tên chương` (ngắn, là hình ảnh), rồi `*Cuộn thứ ... · Tên cuộn*`.
 2. `---`, thơ mở, `---`.
-3. Cảnh mở 150–350 chữ: nơi, giờ, thời tiết, bạn đang làm gì.
-4. Không bắt buộc Hư Không mở lời. Hư Không lên tiếng (sau dấu `·`) ở khoảnh khắc bạn rối, đau, tò mò, hay nghẹn một cảm xúc không tên; lần đầu cả sách là ở chương I: "Tôi là Hư Không. ...".
+3. Cảnh mở 150–350 chữ: nơi, giờ, thời tiết, anh đang làm gì; Hư Không thấy anh từ đâu.
+4. Hư Không nói thẳng với anh (thường sau dấu `·`) ở khoảnh khắc anh rối, đau, tò mò, hay nghẹn một cảm xúc không tên. Chương I là nơi Hư Không tự giới thiệu: "Vùng đêm ấy là tôi. Tôi là Hư Không."
 5. Các mục `##`, mỗi mục một khoảnh khắc trong cảnh; hình ảnh chủ đạo trở lại ít nhất ba lần.
 6. Một hai nhân vật đi qua như người gặp trên đường: một câu, một cử chỉ. Không ai nói quá ba câu.
 7. `·`, thơ ba dòng, **cảnh kết**: quay lại cảnh mở, thời gian đã trôi. Kết bằng hình ảnh; để ngỏ nếu được.
-8. `---`, `*Lời nguyện:*`, 4–7 dòng, lược chủ ngữ, giản dị, đọc to được, có hình ảnh.
+8. `---`, `*Lời nguyện:*`, 4–7 dòng, là lời của anh, lược chủ ngữ, giản dị, đọc to được, có hình ảnh.
 
 Độ dài 1.000–1.800 chữ.
 
@@ -97,7 +96,7 @@ Chi tiết nhân vật, năm cuộn, bản đồ hình ảnh từng chương, qu
 
 ## 9. Tranh minh họa
 
-Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người nhỏ, nhìn từ xa, không thấy mặt. Khi bạn có trong cảnh, vẽ đúng nhân vật: tóc búi, áo xám, ba lô vải, khăn đỏ son bay ngang trong gió (nét đỏ duy nhất trong tranh). Prompt nằm ở `tools/plates.json` (`_traveller`), sinh bằng `codex/gpt-image-2` qua `tools/gen-plates.py`; watermark mỗi chương ở `tools/gen-washes.py`.
+Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người nhỏ, nhìn từ xa, không thấy mặt. Khi anh có trong cảnh, vẽ đúng nhân vật: tóc búi, áo xám, ba lô vải, khăn đỏ son bay ngang trong gió (nét đỏ duy nhất trong tranh). Prompt nằm ở `tools/plates.json` (`_traveller`), sinh bằng `codex/gpt-image-2` qua `tools/gen-plates.py`; watermark mỗi chương ở `tools/gen-washes.py`.
 
 ## 10. Tự kiểm trước khi xong
 
@@ -107,6 +106,6 @@ Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người n
 - Có lặp nguyên văn chương bên cạnh không?
 - 3–5 thơ ba dòng, bài nào cũng là cảnh?
 - Ý gốc của chương còn nguyên không? 1.000–1.800 chữ?
-- Đếm "bạn" và "tôi": "bạn" dưới 5, "tôi" chỉ trong lời Hư Không.
-- Hư Không có nói ở chỗ bạn không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
+- Đếm: "tôi" dưới 10, "anh" dưới 15, không còn chữ "bạn" gọi nhân vật.
+- Hư Không có nói thẳng với anh ở chỗ anh không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
 - Đặt cạnh chương II, có cùng một giọng không?
