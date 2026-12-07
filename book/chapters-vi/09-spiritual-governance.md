@@ -12,25 +12,19 @@
 
 Bìa rừng. Năm giờ chiều.
 
-Bạn ra khỏi rừng già sau ba ngày, đứng trên một mỏm đồi trọc nhìn xuống thung lũng. Dưới kia là một bản người Dao, mười mấy mái nhà, khói bếp bay lên thẳng rồi bị gió bẻ ngang. Quanh bản là ruộng bậc thang vừa đổ nước. Mỗi thửa ruộng là một tấm gương nhỏ, soi một mảnh trời.
+Ba ngày trong rừng già, giờ mới ra tới một mỏm đồi trọc. Anh bạn của tôi đứng nhìn xuống thung lũng. Dưới kia là một bản người Dao, mười mấy mái nhà, khói bếp bay thẳng lên rồi bị gió bẻ ngang. Quanh bản là ruộng bậc thang vừa đổ nước. Mỗi thửa ruộng là một tấm gương nhỏ, soi một mảnh trời.
 
-Gió từ phía đỉnh núi thổi xuống, mang hơi lạnh của rừng. Trời chưa tối nhưng đã ngả xám bạc. Mây trên các đỉnh cao đứng yên như được vẽ bằng một nét mực loãng.
+Gió từ phía đỉnh núi thổi xuống, mang hơi lạnh của rừng. Trời chưa tối nhưng đã ngả xám bạc. Mây trên các đỉnh cao đứng im như vẽ bằng một nét mực loãng.
 
-Ông Phong ngồi trên một tảng đá cạnh bạn, cái bình giữ nhiệt quen thuộc dưới chân. Ông là người rủ bạn lên đây, nói là để "đi bộ cho đầu óc nhẹ". Hôm nay ông ít nói hơn mọi khi.
+Ông Phong ngồi trên tảng đá bên cạnh, cái bình giữ nhiệt quen thuộc dưới chân, hai chiếc giày cởi ra phơi, đôi tất len thủng một lỗ ở ngón cái. Hôm nay ông ít nói hơn mọi khi.
 
 Rồi từ mép rừng sau lưng, một đàn chim bay lên.
 
-Vài trăm con, có khi cả nghìn, nhỏ như những hạt tiêu ném lên trời. Chúng bay qua đầu hai người, ra giữa thung lũng, rồi cả đàn nghiêng một cái. Cùng một lúc. Như một tấm lụa đen bị gió lật. Bóng chúng lướt qua những thửa ruộng nước, và trong mỗi tấm gương nhỏ lại có một đàn chim nữa.
+Vài trăm con, có khi cả nghìn, nhỏ như những hạt tiêu ai ném lên trời. Chúng bay qua đầu hai người, ra giữa thung lũng, rồi cả đàn nghiêng một cái. Cùng một lúc. Như một tấm lụa đen bị gió lật. Bóng chúng lướt qua những thửa ruộng nước, và trong mỗi tấm gương nhỏ lại có thêm một đàn chim.
 
-"Chim gì thế bác?" bạn hỏi.
+"Chim gì thế bác?"
 
-Ông Phong cười. "Chịu. Ba mươi năm đi rẫy cà phê, chim nào tôi cũng gọi là chim."
-
-·
-
-Tôi là Hư Không. Tôi là khoảng trời mà đàn chim đang vẽ lên.
-
-Hôm qua, dưới tán rừng, bạn hỏi tôi về những ai ở trên cao. Chiều nay tôi cho bạn xem một thứ khác. Một đàn chim không có ai ở trên cao cả.
+Ông Phong cười. "Chịu. Ba mươi năm đi rẫy, chim nào tôi cũng gọi là chim."
 
 ## Không con nào dẫn đầu
 
@@ -38,57 +32,51 @@ Hôm qua, dưới tán rừng, bạn hỏi tôi về những ai ở trên cao. C
 > *một con nghiêng cánh*
 > *cả đàn nghiêng theo.*
 
-Hãy nhìn thật kỹ. Tìm xem con nào đang chỉ huy.
+Nhìn mãi, không tìm ra con nào chỉ huy.
 
-Bạn sẽ không tìm thấy. Không có con đầu đàn. Không có ai ra lệnh rẽ trái, rẽ phải. Vậy mà cả nghìn con chim xoay như một, không con nào va vào con nào.
+Không có con đầu đàn. Không ai ra lệnh rẽ trái, rẽ phải. Mỗi con chỉ để ý tới mấy con bay sát bên mình. Vậy mà cả nghìn con xoay như một, không con nào va vào con nào.
 
-Người ta đã quay phim những đàn chim như thế, xem chậm từng khung hình. Họ thấy mỗi con chỉ để ý tới sáu, bảy con gần mình nhất. Giữ khoảng cách, giữ hướng bay, giữ tốc độ với mấy con hàng xóm. Chỉ có vậy. Không con nào thấy được toàn đàn. Nhưng vì con nào cũng để ý tới con bên cạnh, cả đàn biết cách bay.
+Khi một con ở rìa đàn thấy bóng chim ưng, nó nghiêng cánh trước. Mấy con bên cạnh nghiêng theo. Cái nghiêng ấy chạy qua cả đàn nhanh hơn một cái chớp mắt. Một hơi sau, con ở rìa lại chỉ là một con chim giữa đàn, và một con khác, ở một rìa khác, thấy điều gì đó trước.
 
-Khi một con ở rìa đàn thấy bóng chim ưng, nó nghiêng cánh trước. Mấy con bên cạnh nghiêng theo. Cái nghiêng ấy chạy qua cả đàn nhanh hơn một cái chớp mắt.
+## Con chim đầu đàn
 
-Trong khoảnh khắc ấy, con chim ở rìa là con dẫn đầu. Vì nó thấy rõ nhất. Một hơi sau, nó lại chỉ là một con chim giữa đàn, và một con khác, ở một rìa khác, thấy điều gì đó trước.
+Ông Phong rót cà phê ra cái nắp bình, đưa sang trước.
 
-## Những gì đã học được
+"Hồi trước tôi điều hành công ty y như con chim đầu đàn," ông nói. "Việc gì cũng phải qua tay tôi. Có năm tôi ốm một tháng, cả công ty đứng im chờ tôi khỏi." Ông gãi gãi ngón chân thò ra khỏi lỗ tất. "Bà nhà tôi bảo: ông mà là chim thì cả đàn chết đói từ lâu."
 
-Ông Phong rót cà phê ra cái nắp bình, đưa bạn trước.
+Ông không nói thêm. Anh cũng không hỏi.
 
-"Hồi trước tôi điều hành công ty như một con chim đầu đàn," ông nói. "Việc gì cũng qua tay tôi. Có năm tôi ốm một tháng, cả công ty đứng im chờ."
-
-Ông không nói thêm. Bạn cũng không hỏi.
-
-Người ta đã thử nhiều cách để bay cùng nhau: ngồi quanh bếp lửa, để người già nói sau cùng; xếp hàng, người trên bảo người dưới làm; bỏ phiếu, đếm tay. Cách nào cũng để lại một bài học, và đàn người mang tất cả theo.
-
-Còn nỗi sợ? Hãy nhìn khi chim ưng tới. Cả đàn giật mình cùng lúc, rất nhanh. Nhưng chim ưng bay đi rồi, đàn vẫn bay cùng nhau. Cái giữ chúng lại cả buổi chiều không phải nỗi sợ. Là việc mỗi con vẫn để ý tới con bên cạnh.
-
-## Vòng trong vòng
-
-Nhìn xuống bản.
-
-Một người. Một bếp lửa. Một mái nhà. Mười mấy mái nhà quanh một con suối. Những bản khác ở những thung lũng khác, cùng uống nước từ một dãy núi.
-
-Những thửa ruộng bậc thang cũng thế. Người ta đắp bờ, mở một khe nhỏ ở góc thửa trên cùng. Rồi nước tự chảy xuống, đầy thửa này thì tràn sang thửa dưới. Không ai đứng chia nước cho từng thửa. Người chỉ làm phần của người: đắp cho đúng, mở cho vừa. Phần còn lại, nước tự biết.
+Dưới bản, nước trên thửa ruộng cao nhất tràn qua một khe nhỏ ở góc bờ, chảy xuống thửa dưới. Đầy thửa này thì tràn sang thửa kia. Không ai đứng chia nước cho từng thửa. Người chỉ làm phần của người: đắp bờ cho đúng, mở khe cho vừa. Phần còn lại, nước tự biết.
 
 ## Khi có con lạc nhịp
 
 > *Chạng vạng —*
-> *một con chệch hướng*
+> *một con chệch hướng,*
 > *đàn mở ra, khép lại.*
 
-Có lúc, một con chim bay chệch. Nó chậm một nhịp, va cánh vào con bên cạnh, rơi ra khỏi đàn.
+Có lúc, một con chim bay chệch. Chậm một nhịp, va cánh vào con bên cạnh, rơi tuột ra khỏi đàn.
 
-Đàn không đuổi nó đi. Đàn cũng không dừng lại để phạt. Chỗ ấy chỉ mở ra một chút, rồi khép lại, và con chim lạc đã ở trong đàn từ lúc nào.
+Đàn không đuổi nó đi. Cũng không dừng lại chờ. Chỗ ấy chỉ mở ra một chút, rồi khép lại, và con chim lạc đã ở trong đàn từ lúc nào.
 
-Một nhóm người sống lâu với nhau thì ai cũng có lúc lạc nhịp. Nói một câu làm người khác đau. Làm hỏng một việc chung. Lúc ấy người ta có thể trả đũa. Cũng có thể hỏi vì sao nó lạc, rồi đỡ nó vào lại.
+Anh nhìn chỗ khép lại ấy rất lâu.
 
-Bạn nghĩ tới em trai. Đã bao lâu rồi hai người không nói chuyện. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra, chừa một chỗ cho người kia.
+Có một đứa em trai. Đã ba năm hai anh em không nói chuyện. Một câu nói lúc nóng giận, một cánh cửa đóng sầm, rồi cứ thế. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra. Tết nào mẹ cũng bày hai đôi đũa, rồi lặng lẽ cất đi một đôi.
+
+Cổ họng nghẹn lại. Không hẳn giận, không hẳn hối. Như con chim rơi ra khỏi đàn mà không biết nên vỗ cánh về phía nào.
+
+·
+
+Tôi là khoảng trời đàn chim đang bay qua. Tôi không nói gì. Tôi chỉ giữ cho cái khoảng hở trong đàn đừng khép vội, thêm một nhịp, thêm một nhịp nữa.
+
+Đủ rộng cho một đôi cánh.
 
 ## Mẹ gọi đàn về
 
 Trời tối dần. Đàn chim bay vòng thêm mấy lượt, mỗi lượt thấp hơn, gần mép rừng hơn.
 
-Rồi cả đàn sà xuống tán rừng sau lưng bạn. Chỉ một hơi thở. Nghìn con chim biến mất vào lá, như mực thấm vào giấy. Cả cánh rừng xao lên một lúc, rồi im.
+Rồi cả đàn sà xuống tán rừng sau lưng. Chỉ một hơi thở. Nghìn con chim biến vào lá, như mực thấm vào giấy. Cả cánh rừng xao lên một lúc, rì rào, rồi im.
 
-Mẫu Thượng Ngàn mở tán lá đón chúng về. Mẹ không đếm con nào về trước, con nào về sau, con nào đã bay lạc. Con nào cũng có một cành để đậu.
+Mẫu Thượng Ngàn mở tán lá đón chúng về. Mẹ không đếm con nào về trước, con nào về sau, con nào từng bay lạc. Con nào cũng có một cành để đậu.
 
 ·
 
@@ -98,23 +86,22 @@ Mẫu Thượng Ngàn mở tán lá đón chúng về. Mẹ không đếm con n�
 
 Bảy giờ. Thung lũng đã tối.
 
-Dưới bản, từng ô cửa sáng lên ánh lửa bếp. Ruộng nước không còn soi mây nữa, giờ soi mấy ngôi sao đầu tiên. Gió lạnh hơn. Bạn kéo khóa áo lên tới cằm.
+Dưới bản, từng ô cửa sáng lên ánh lửa bếp. Ruộng nước không soi mây nữa, giờ soi mấy ngôi sao đầu tiên. Gió lạnh hơn. Khóa áo kéo lên tới cằm, khăn đỏ quấn thêm một vòng.
 
-Ông Phong rót nốt chỗ cà phê trong bình, đưa cả cho bạn. Ông không giữ lại phần mình.
+Ông Phong rót nốt chỗ cà phê trong bình, đưa cả sang. Ông không giữ lại phần mình.
 
 "Tôi mất ba mươi năm mới hiểu," ông nói, mắt nhìn về phía cánh rừng vừa nuốt cả đàn chim. "Mình không cần bay ở đầu. Chỉ cần bay cho tử tế với mấy người ở cạnh mình."
 
-Bạn cầm cốc cà phê còn ấm, nhìn lên. Bầu trời nơi đàn chim vừa bay giờ trống trơn, sâu thăm thẳm, đầy sao.
+Anh cầm cốc cà phê còn ấm. Trong túi áo, chiếc điện thoại đã tắt cả tuần nay. Ngón tay chạm vào nó, dừng ở đó một lúc. Chưa bật.
 
-Không con chim nào cầm lái. Chỉ có cả đàn, và một khoảng trời đủ rộng cho tất cả.
+Bầu trời nơi đàn chim vừa bay giờ trống trơn, sâu thăm thẳm, đầy sao.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi không cần bay ở đầu.
-> Tôi để ý tới người ở cạnh tôi.
-> Khi tôi thấy rõ, tôi nghiêng cánh trước. Khi người khác thấy rõ hơn, tôi nghiêng theo.
-> Khi ai lạc nhịp, tôi chừa một chỗ để họ về.
-> Sửa là để lành lại, không phải để trả thù.
+> Không cần bay ở đầu.
+> Để ý tới người ở cạnh mình.
+> Thấy rõ thì nghiêng cánh trước; người khác thấy rõ hơn thì nghiêng theo.
+> Ai lạc nhịp, chừa một chỗ cho họ về.
 > Cả đàn bay, và bầu trời đủ rộng cho tất cả.
