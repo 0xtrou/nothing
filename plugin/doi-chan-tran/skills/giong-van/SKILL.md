@@ -47,6 +47,7 @@ Cuốn sách là một hành trình: một lữ khách khăn đỏ, tóc búi, t
 
 - **Bạn**: lữ khách, người bạn cũ của Hư Không, không bao giờ có tên, không nói nghề. Tóc dài búi trên đỉnh đầu, áo khoác xám tro, ba lô vải bạc màu, khăn đỏ son bay ngang trong gió: nét màu duy nhất giữa tranh mực. Hay ngồi một mình ở mép vách, ôm gối nhìn biển mây (ảnh mẫu `references/nhan-vat-ban.webp`). Không laptop, không code. Hư Không gọi là "bạn"; không "ta", "ngươi", "con", "các bạn". Dùng "bản ngã", không dùng "cái tôi".
 - **Tôi** là Hư Không: không hình, không giới; ấm, chậm, đôi khi hóm. Không ra lệnh, không giảng đạo, không chấm than.
+- **Tiết kiệm đại từ.** Cả chương chỉ vài chữ "bạn" (mục tiêu dưới 5) và "tôi" chỉ ở chỗ Hư Không lên tiếng. Tiếng Việt cho phép lược chủ ngữ: "Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên." Để hình ảnh thay người: "chiếc khăn đỏ vượt lên", "một bàn tay đặt lên thân cây". Lời nguyện cũng lược "Tôi": "Mang theo một điều chưa có tên...". Đếm trước khi xong.
 - **Hư Không hiếm khi nói.** Phần lớn chương là cảnh, kể ở ngôi thứ ba gần với bạn, không có "tôi". Hư Không chỉ hiện ra khi bạn chạm tới một điều không tự gỡ được: đau, rối, mông lung, một nỗi tò mò lớn hơn mình, một cảm xúc không gọi được tên. Mỗi chương một, nhiều nhất hai lần.
 - **Khi hiện ra, Hư Không gợi chứ không giải thích.** Vài câu ngắn, bằng hình ảnh, nới lỏng điều đang thắt lại cho bạn, rồi lùi về khoảng trắng. Không trả lời hộ câu hỏi lớn.
 - **Không nói lại điều cảnh vừa cho thấy.** Cảnh đã tả bà cụ ngồi nhìn thì không thêm câu giải nghĩa vì sao bà nhìn.
@@ -83,7 +84,7 @@ Dòng một là thời điểm hoặc mùa, kết bằng " —". Hai dòng sau l
 5. Các mục `##`, mỗi mục một khoảnh khắc trong cảnh; hình ảnh chủ đạo trở lại ít nhất ba lần.
 6. Một hai nhân vật đi qua như người gặp trên đường: một câu, một cử chỉ. Không ai nói quá ba câu.
 7. `·`, thơ ba dòng, **cảnh kết**: quay lại cảnh mở, thời gian đã trôi. Kết bằng hình ảnh; để ngỏ nếu được.
-8. `---`, `*Lời nguyện:*`, 4–7 dòng, ngôi "Tôi" (bạn nói), giản dị, đọc to được, có hình ảnh.
+8. `---`, `*Lời nguyện:*`, 4–7 dòng, lược chủ ngữ, giản dị, đọc to được, có hình ảnh.
 
 Độ dài 1.000–1.800 chữ.
 
@@ -105,5 +106,6 @@ Tranh thủy mặc trên giấy dó: mực đen, xám bạc, sương; người n
 - Có lặp nguyên văn chương bên cạnh không?
 - 3–5 thơ ba dòng, bài nào cũng là cảnh?
 - Ý gốc của chương còn nguyên không? 1.000–1.800 chữ?
+- Đếm "bạn" và "tôi": "bạn" dưới 5, "tôi" chỉ trong lời Hư Không.
 - Hư Không có nói ở chỗ bạn không rối, không đau, không tò mò không? Có câu nào giải nghĩa lại cảnh, hay dạy người đọc nên cảm thế nào không? Bỏ đi.
 - Đặt cạnh chương II, có cùng một giọng không?
