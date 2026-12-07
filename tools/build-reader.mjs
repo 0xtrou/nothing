@@ -203,11 +203,20 @@ for (const id of Object.keys(PLATES)) {
   for (const w of [800, 1400]) readFileSync(join(PUB, 'plates', id + '-' + w + '.webp')); // fail the build if a plate is missing
 }
 
+// Chapter washes: the chapter's scene again, as a faint monochrome ink wash fixed behind the text
+// (tools/gen-washes.py). Greyscale on white: multiplied on the light themes, inverted and screened on dark.
+const WASHES = Object.keys(PLATES).filter(id => id.startsWith('ch-'));
+for (const id of WASHES) {
+  for (const w of [900, 1600]) readFileSync(join(PUB, 'washes', id + '-' + w + '.webp')); // fail the build if a wash is missing
+}
+
 const data = {
   arcs: ARC_META,
   str: STR,
   plates: PLATES,
   plateBase: 'plates/',
+  washes: WASHES,
+  washBase: 'washes/',
   editions: { en: loadEdition('en'), vi: loadEdition('vi') },
 };
 
@@ -269,7 +278,18 @@ const PAGE = `<!DOCTYPE html>
     padding:8px 14px; border-radius:9px; cursor:pointer; }
   .navbtn:hover { background:var(--card); }
   .navbtn[disabled] { opacity:.25; cursor:default; }
-  main { max-width:41rem; margin:0 auto; padding:76px 22px 110px; }
+  main { position:relative; z-index:1; max-width:41rem; margin:0 auto; padding:76px 22px 110px; }
+  /* The chapter's wash: fixed behind the text like the grain of rice paper. #wash's opacity follows the
+     scroll (in as you enter the scene, out toward the end); its two layers cross-fade between chapters. */
+  #wash { position:fixed; inset:0; z-index:0; pointer-events:none; opacity:0; transition:opacity .4s linear; }
+  #wash i { position:absolute; inset:0; background:no-repeat center 62% / cover; opacity:0; transition:opacity 1.4s ease;
+    mix-blend-mode:multiply; }
+  #wash i.on { opacity:var(--wash); }
+  html[data-theme=light] { --wash:.62; }
+  html[data-theme=sepia] { --wash:.58; }
+  html[data-theme=dark]  { --wash:.38; }
+  html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
+  @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
   article { display:none; }
   article.active { display:block; }
   .plate { margin:1.2rem 0 0; }
@@ -431,6 +451,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   <button class="ibtn" id="bTheme" title="Theme">\u25d0</button>
   <button class="ibtn" id="bHome" title="Cover">\u2302</button>
 </header>
+<div id="wash" aria-hidden="true"><i></i><i></i></div>
 <main id="main"></main>
 <nav class="botbar" id="botbar">
   <button class="navbtn" id="bPrev" title="Previous chapter">\u2190</button>
@@ -663,6 +684,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       if (!opts.anchor && opts.frac == null) { state.frac = 0; state.anchor = null; }
       save();
     });
+    setWash(cur);
     state.ch = cur;
     save();
     els.cover.classList.add('hide');
@@ -683,10 +705,30 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   }
 
   // ---------- progress ----------
+  // ---------- wash ----------
+  var washEl = document.getElementById('wash'), washLayers = washEl.querySelectorAll('i'), washId = null, washTop = 0;
+  function setWash(id) {
+    var has = D.washes.indexOf(id) >= 0;
+    if (id === washId) return;
+    washId = id;
+    var prev = washLayers[washTop], next = washLayers[1 - washTop];
+    prev.classList.remove('on');
+    if (!has) return;
+    var w = (window.innerWidth || 800) * (window.devicePixelRatio || 1) > 1100 ? 1600 : 900;
+    var url = D.washBase + id + '-' + w + '.webp';
+    var img = new Image();
+    img.onload = function () { if (washId !== id) return; next.style.backgroundImage = 'url("' + url + '")'; next.classList.add('on'); };
+    img.src = url;
+    washTop = 1 - washTop;
+  }
+  // Faint as you enter the chapter, fullest a little before the middle, fading again toward its end.
+  function washLevel(f) { return 0.3 + 0.7 * Math.sin(Math.PI * Math.pow(Math.min(1, Math.max(0, f)), 0.75)); }
+
   function updateBars() {
     if (!cur) return;
     var sec = byId[cur];
     var f = scrollFrac();
+    washEl.style.opacity = washLevel(f).toFixed(3);
     els.pbar.style.width = (f * 100).toFixed(1) + '%';
     var leftMin = Math.max(0, Math.round(sec.words * (1 - f) / WPM));
     var bookPct = Math.round(((sec.cum || 0) + f * sec.words) / ED().totalWords * 100);
@@ -887,8 +929,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
 const render = (d) => PAGE.replace('__PAYLOAD__', () => JSON.stringify(d).replace(/</g, '\\u003c'))
   .replace('__MARK__', () => MARK).replace('__SPLASH__', () => SPLASH);
 const page = render(data);
-// The repo-root copy is opened straight from a checkout, so its plates point into deploy/public.
-writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/' }));
+// The repo-root copy is opened straight from a checkout, so its plates and washes point into deploy/public.
+writeFileSync(OUT, render({ ...data, plateBase: 'deploy/public/book/barefoot/plates/', washBase: 'deploy/public/book/barefoot/washes/' }));
 writeFileSync(join(PUB, 'index.html'), page);
 
 // ---------- PWA: manifest + service worker ----------
