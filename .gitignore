@@ -1,3 +1,4 @@
 .vercel
 .wrangler/
 tools/.plate-masters/
+.claude/worktrees/

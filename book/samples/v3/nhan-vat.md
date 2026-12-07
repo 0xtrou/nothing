@@ -10,19 +10,21 @@ Những người đồng hành là nhân vật hư cấu. Hai người đi trư�
 
 ## Bạn · người bạn của Hư Không
 
-Người mà Hư Không gọi là "bạn" suốt hai mươi ba chương. Cũng là người viết cuốn sách này.
+Người mà Hư Không gọi là "bạn" suốt hai mươi ba chương. Một lữ khách.
 
-**Con người.** Một kỹ sư làm một mình. Ban ngày và nửa đêm đều ở trước màn hình, dựng những thứ nhỏ rồi đem cho đi: mã nguồn mở, một thư viện sách, những trang web không ai bắt làm. Thông minh, bướng, làm nhanh, hay quên ăn. Sống ở thành phố, nhưng chỉ thấy đầu óc mình thật sự rộng ra khi lên núi hoặc ra biển.
+**Dáng người.** Trẻ, gầy, tóc dài búi gọn trên đỉnh đầu. Áo khoác xám tro, quần tối màu. Một chiếc ba lô vải bạc màu. Một chiếc khăn đỏ son quàng cổ, gió núi lúc nào cũng kéo nó bay ngang ra sau như một nét mực đỏ duy nhất giữa tranh thủy mặc. Hay ngồi một mình ở mép vách đá, hai tay ôm gối, nhìn ra biển mây. Ảnh mẫu: `references/nhan-vat-ban.webp` trong skill `giong-van`.
 
-**Con đường.** Bạn không đi tu, không theo đoàn nào. Bạn leo Yên Tử lúc nửa đêm vì một câu hỏi không chịu nằm yên: *làm một mình thế này, rốt cuộc để làm gì, cho ai?* Trên đường, bạn gặp những người đi chậm, những người đi trước, và một giọng nói không có hình: Hư Không.
+**Con người.** Không nói nghề, không nói tuổi, không nói quê. Bạn đến từ thành phố, và thành phố chỉ hiện ra như nơi bạn vừa rời đi: một chiếc điện thoại đã tắt, một chuyến xe đêm. Ít nói, hay nhìn, tò mò với mọi thứ: một vệt rêu, một tiếng chuông, một người lạ. Đi chậm khi muốn, đi vội khi bứt rứt.
 
-**Quan hệ với Hư Không.** Không phải thầy với trò. Là hai người bạn. Hư Không nói nhiều hơn, nhưng chỉ vì bạn đang mỏi, cần được nghe. Có lúc bạn cãi lại. Có lúc bạn im rất lâu. Cuối sách, bạn là người tự xuống núi.
+**Con đường.** Bạn không đi tu, không theo đoàn nào. Bạn lên đường vì một điều không gọi được tên, như một câu hỏi chưa thành lời. Trên đường, bạn gặp những người đi chậm, những người đi trước, và một giọng nói không có hình: Hư Không.
 
-**Vết nứt.** Quen tự làm hết nên ngại nhờ ai. Quen nói chuyện với máy hơn với người. Có một người em trai đã lâu không nói chuyện.
+**Quan hệ với Hư Không.** Không phải thầy với trò. Là hai người bạn cũ. Hư Không ít khi lên tiếng: chỉ khi bạn đau, rối, tò mò, hay nghẹn một cảm xúc không tên, và khi ấy cũng chỉ gợi, không giải thích. Có lúc bạn im rất lâu. Cuối sách, bạn là người tự xuống núi.
 
-**Hình ảnh gắn với bạn.** Cái laptop dán đầy sticker trong ba lô, lần đầu tiên tắt hẳn suốt một đêm. Đôi giày leo núi mòn gót. Điện thoại mất sóng từ chùa Hoa Yên trở lên.
+**Vết nứt.** Quen đi một mình nên ngại nhờ ai. Có một người em trai đã lâu không nói chuyện.
 
-**Cách viết.** Không đặt tên. Bạn là "bạn", để người đọc nào cũng có thể bước vào đôi giày ấy. Nhưng những chi tiết thì cụ thể và thật: người làm một mình, những dòng code lúc nửa đêm, cuộc gọi cho em trai.
+**Hình ảnh gắn với bạn.** Chiếc khăn đỏ bay trong gió. Búi tóc ướt sương. Chiếc ba lô vải. Đôi giày mòn gót, và những lúc bạn cởi giày, đi chân trần trên đá lạnh, trong suối.
+
+**Cách viết.** Không đặt tên. Bạn là "bạn", để người đọc nào cũng có thể bước vào. Những chi tiết thì cụ thể và thật: khăn đỏ, búi tóc, ba lô, cuộc gọi cho em trai. Không laptop, không code, không nghề.
 
 ---
 

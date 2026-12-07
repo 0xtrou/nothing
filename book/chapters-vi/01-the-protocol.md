@@ -10,129 +10,129 @@
 
 ---
 
-Chân núi Yên Tử. Mười một giờ đêm, cuối xuân.
+Chân núi Yên Tử. Gần nửa đêm, cuối xuân.
 
-Bạn ngồi trong xe, cửa kính hé một chút cho gió lùa vào. Laptop trên đùi, màn hình là thứ duy nhất còn sáng trong bãi xe. Một dòng chữ chạy, rồi một dòng nữa. Bản cuối cùng đã được gửi đi. Không ai trả tiền cho nó. Sáng mai, vài người lạ ở đâu đó sẽ dùng nó mà không biết bạn là ai.
+Chuyến xe khách cuối cùng dừng ở ngã ba, thả xuống anh bạn của tôi rồi lầm lũi chạy đi. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng nước chảy đâu đó trong bóng tối, và gió.
 
-Bạn gập máy. Rồi, sau một lúc, bạn làm điều đã lâu không làm: tắt hẳn. Không để chế độ chờ. Màn hình tắt, đèn bàn phím tắt, và bóng tối tràn vào trong xe như nước.
+Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Bạn nhét máy xuống đáy ba lô, dưới cái áo mưa mỏng và chai nước.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
 
-Nửa đêm, bạn bắt đầu leo.
+Rồi anh ngẩng lên, và thấy núi.
 
-Dưới chân núi, không khí còn ẩm. Tiếng ếch ngoài ruộng, tiếng suối chảy trong bóng tối, mùi đất ướt sau cơn mưa chiều. Bậc đá đầu tiên lạnh hơn bạn nghĩ. Đèn pin chỉ soi được ba bậc trước mặt. Phía trên ba bậc ấy là cả một ngọn núi đen, cao hơn một nghìn mét, không thấy đỉnh.
+Ban đêm, Yên Tử không còn là ngọn núi hiền lành trong những tấm ảnh hành hương. Nó trùm một tấm áo đen, lưng dựng lên tận sao, vai vắt một dải mây bạc như chiếc khăn ai bỏ quên. Nó ngồi đó, im lìm mà oai, như một ông lão đã ngồi thiền nghìn năm và chưa định đứng dậy vì bất cứ ai.
 
-Bạn không rõ vì sao mình tới đây. Chỉ biết có một câu hỏi không chịu nằm yên: *làm một mình thế này, rốt cuộc để làm gì, cho ai?*
+Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên.
 
-·
+## Tính nết của núi
 
-Tôi là Hư Không. Tôi là bóng đêm trên đỉnh núi này, rộng hơn mọi ngọn đèn.
+> *Lưng chừng dốc —*
+> *gió giật khăn đỏ*
+> *bay ngang mặt người.*
 
-Đêm nay bạn không phải làm gì cả. Không viết một dòng, không sửa một lỗi, không gửi đi cho ai. Bạn chỉ leo, và nhìn.
+Núi này có tính nết riêng, và nó cho biết ngay từ những bậc đầu tiên.
 
-Với người lúc nào tay cũng bận như bạn, đó là việc khó nhất.
+Dưới chân núi, gió còn lành như một con mèo cuộn tròn ở bậc cửa. Lên tới lưng chừng thì nó hóa dữ, quất từng đợt lạnh buốt vào mặt, lật tung vạt áo, giật chiếc khăn đỏ bay phần phật như muốn cướp đi. Rồi đột ngột nó lặng, lặng như chưa từng có, lặng tới mức nghe rõ cả tiếng tim đập trong tai.
 
-## Người ngồi trên đỉnh
+Có những quãng bậc đá dựng đứng như chiếc thang ai bắc lên trời rồi bỏ quên, bậc nọ chồng lên bậc kia, đầu gối chạm gần tới ngực. Có những quãng đá trơn sương, đen bóng như lưng trâu vừa tắm. Có những quãng rễ cây trồi lên giữa đường, ngoằn ngoèo, sần sùi, như những con trăn già nằm ngủ ngang lối.
+
+Ngọn đèn pin soi được ba bậc. Phía trên ba bậc ấy là cả một ngọn núi nghìn mét, thăm thẳm, không chừa một lời hứa nào.
+
+Vì sao lại tới đây, anh không biết. Chỉ có một điều gì đó không chịu nằm yên, chưa thành lời, đã theo anh suốt chuyến xe đêm. Tôi thấy nó, như thấy một đám mây nhỏ cứ lơ lửng mãi trên đầu một người.
+
+## Bà cụ ở chỗ nghỉ chân
+
+Gần một giờ, ở một khoảng đất bằng giữa hai đoạn dốc, có một ngọn đèn nhỏ.
+
+Một bà cụ ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá phủ rêu, khăn len quấn kín cổ. Cây gậy tre dựng bên cạnh, cán đã lên nước bóng như sừng. Ánh đèn hắt vàng lên chiếc bình trà.
+
+"Ngồi đây một tí đã con. Dốc còn dài."
+
+Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+
+Tôi biết bà từ hồi tóc bà còn xanh. Năm nào bà cũng lên, mỗi năm chậm hơn một chút. Bà thuộc ngọn núi này như người chèo đò thuộc từng con nước: bậc nào lung lay, quãng nào gió cắt ngang, chỗ nào phải nghỉ trước đoạn dốc dựng. Bà không thắng ngọn núi. Bà đi cùng nó, nhún nhường mà không sợ, như người ta đi cạnh một ông cụ khó tính trong họ.
+
+"Núi này nó không ưa người vội đâu," bà nói. "Đi chậm thì nó cho lên."
+
+## Sợi chỉ sáng
 
 > *Đêm cuối xuân —*
-> *bà cụ ngồi canh*
-> *sao rơi vào chén trà.*
+> *đèn người leo núi*
+> *lấm tấm như sao rơi.*
 
-Trong lúc bạn bước những bậc đầu tiên, trên đỉnh núi, cạnh chùa Đồng, có một người đang ngồi.
+Bà quay đi, nhìn xuống.
 
-Một bà cụ. Bà leo từ chiều hôm qua, chống gậy, nghỉ ở mỗi chiếu nghỉ. Giờ bà ngồi trên tấm áo mưa gấp đôi, lưng tựa vào đá, khăn len quấn kín cổ. Bên cạnh là bình trà gừng còn ấm.
+Lần đầu tiên từ nửa đêm, con đường vừa đi hiện ra dưới chân anh. Giữa rừng tối mịt mùng, một sợi chỉ sáng mảnh mai, đứt quãng, uốn lượn theo sườn núi như một chuỗi hạt ai lỡ tay đánh rơi. Đèn pin của những người đang leo. Từ chỗ này nhìn xuống, nó đẹp đến nao lòng, đẹp như một nét vẽ không ai dám thêm bớt.
 
-Bà không ngủ. Bà ngồi canh đêm, chờ mặt trời.
+"Đẹp con nhỉ," bà cụ nói. Rồi giọng vẫn đều đều: "Nhưng mỗi đốm là một người đang thở dốc đấy."
 
-Trên đầu bà, sao dày như ai vãi gạo. Dưới chân bà, mây bắt đầu dâng lên từ các thung lũng, xám và lặng. Gió từ phía biển thổi tới, mang mùi nhựa thông.
+Đốm này nhanh, đốm kia chậm. Có đốm đứng im rất lâu một chỗ, chắc ai đó đang ngồi bệt xuống bậc đá, ôm đầu gối. Có đốm lặng lẽ quay xuống.
 
-Nhìn xuống sườn núi, bà thấy một sợi chỉ sáng mảnh, đứt quãng, uốn lượn trong rừng tối. Đó là đèn pin của những người đang leo. Đốm này nhanh, đốm kia chậm. Có đốm dừng rất lâu một chỗ. Có đốm quay xuống.
+Bà cụ không gọi ai. Không đứng dậy. Hai bàn tay ôm lấy nắp trà, bà ngồi nhìn.
 
-Một trong những đốm ấy là bạn.
+Một đốm sáng dưới kia dừng lại rất lâu. Anh bạn của tôi nín thở. Rồi nó lại nhích lên, chậm, chậm, nhưng lên.
 
-## Ba bậc đá và cả sườn núi
+Bà cụ khẽ gật đầu.
 
-Ở dưới kia, trong sợi chỉ sáng, bạn chỉ thấy ba bậc đá. Mồ hôi, hơi thở, đầu gối. Bạn không biết mình đã đi được bao xa, còn bao xa. Bạn chỉ biết bậc tiếp theo.
-
-Ở trên này, bà cụ thấy cả sườn núi. Người đi trước, người đi sau, chỗ nào dốc, chỗ nào có người đang nghỉ. Bà thấy được, vì bà ngồi cách xa.
-
-Muốn thấy rõ một điều, phải đứng cách nó một chút. Áp mặt vào bậc đá, bạn chỉ thấy rêu. Cả đời bạn đã sống ở khoảng cách ba bậc: dòng chữ tiếp theo, lỗi tiếp theo, đêm tiếp theo.
-
-## Không ngủ, không chạy xuống
-
-Bà cụ có thể làm hai điều khác.
-
-Bà có thể ngủ. Rúc vào áo mưa, nhắm mắt, mặc kệ đêm. Không ai trách bà. Nhưng rồi những ngọn đèn dưới kia sẽ leo lên trong một đêm không ai nhìn.
-
-Hoặc bà có thể chạy xuống. Tới bên từng người, đỡ từng ba lô, soi đường cho từng bước. Nhưng bà già rồi, và núi thì dài. Mà dù bà còn trẻ, mỗi người vẫn phải tự leo những bậc của mình. Không ai leo thay ai được.
-
-Nên bà làm điều thứ ba. Bà ngồi đó, thức, và nhìn.
-
-Chỗ bà ngồi là mép đỉnh núi, giữa bầu trời đen và những ngọn đèn đang leo lên. Ở đó, chỉ cần thức, là thấy.
-
-Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Bà cụ ngồi canh đêm như những người mẹ vẫn thức chờ con đi xa về. Không gọi, không giục. Chỉ để một ngọn đèn.
-
-## Sức nặng của đá
+## Sương
 
 > *Hai giờ sáng —*
 > *sương đọng trên vai*
 > *đá ướt dưới bàn tay.*
 
-Hơn hai giờ, bạn bắt đầu thấy nặng.
+"Con lên trước đi. Bà lên sau."
 
-Ba lô ghì xuống vai. Bắp chân căng. Có những đoạn dốc phải bám tay vào đá, đá lạnh và ướt sương. Bạn nghĩ tới cáp treo, tới cái giường, tới một cốc cà phê.
+Hơn hai giờ, núi trở mặt. Ba lô ghì xuống vai. Bắp chân căng như dây đàn. Có những đoạn phải bám cả hai tay vào đá, đá lạnh ngắt, trơn sương.
 
-Đừng ghét sức nặng ấy.
+Gần chùa Hoa Yên, sương từ thung lũng dâng lên. Lúc đầu chỉ lãng đãng vài sợi, mỏng như hơi thở. Rồi nó dày dần, trắng đục, tràn qua bậc đá như nước tràn bờ, nuốt hết rừng, nuốt hết lối đi. Ngọn đèn pin chỉ còn soi được một vùng sáng mờ mờ. Không thấy bậc trước, không thấy bậc sau. Sợi chỉ sáng dưới kia cũng mất hút.
 
-Thân thể biết mỏi, đá biết lạnh, bậc thang biết dốc. Chính những điều nặng nề ấy giữ cho đêm nay đứng yên, đủ lâu để bạn hiểu nó. Nếu đêm trôi nhanh như một đoạn phim tua, bạn sẽ chẳng nhớ gì. Đầu gối mỏi là cách núi nói với bạn: *bạn đang ở đây thật.*
+Một bậc đá. Ngồi xuống. Hơi thở trắng xóa. Đầu gối run. Trong ngực anh có một thứ gì thắt lại, không phải mệt, không phải buồn, không gọi được tên. Đi xa thế này, để ngồi giữa một vùng trắng không thấy gì cả.
 
-Gần chùa Hoa Yên, sương xuống đặc như sữa. Đèn pin chỉ còn soi được một vùng trắng đục.
+·
 
-Ở đó, bạn đuổi kịp một đoàn người.
+Màu trắng ấy cũng là tôi. Tôi ghé sát tai anh, nói rất khẽ, khẽ như sương:
 
-## Những người đi chậm
+Cái điều đang thắt lại ấy, cứ để nó ngồi cạnh anh một lúc, như bình trà ngồi cạnh bà cụ.
 
-Mười mấy người, áo lam, đi rất chậm. Chỉ một ngọn đèn nhỏ ở đầu đoàn, một thầy tu trẻ cầm. Không ai nói câu nào. Hít vào, nhấc chân. Thở ra, đặt chân xuống.
+Sương không lấy mất con đường. Sương chỉ giữ hộ một lúc.
 
-Bạn đi sau họ vài bậc, sốt ruột. Rồi một cô gái ở cuối đoàn khẽ nghiêng người nhường lối, mỉm cười. Bạn vượt qua, thở dốc, leo tiếp.
+Ở dưới kia, trong màu trắng này, có một ngọn đèn nhỏ chưa ngủ.
 
-Họ đã đi từ chiều hôm qua. Họ không vội tới đỉnh. Họ đang làm cùng một việc với bà cụ trên kia, chỉ là bằng đôi chân: không ngủ, không chạy, nhìn từng bước một.
+Anh không biết ai vừa nói. Chỉ thấy hơi thở dài ra một chút.
 
-Bạn chưa hiểu điều đó. Không sao. Đêm còn dài.
+## Rừng tùng
 
-## Nhận hết, nhớ, rồi buông
+Sương thưa dần. Những gốc tùng già hiện ra, thân vặn xoắn như những sợi dây thừng khổng lồ ai đó đã bện từ bảy trăm năm trước rồi dựng đứng lên giữa núi. Rễ tùng bò ngang qua bậc đá như những bàn tay.
 
-Người canh đêm làm ba việc.
+Một bàn tay đặt lên thân cây. Vỏ cây lạnh, ẩm, và vững như núi.
 
-Trước hết, nhận hết. Bà cụ nhìn mọi ngọn đèn: ngọn nhanh, ngọn chậm, ngọn quay về. Bà không chấm điểm ai. Người quay xuống giữa chừng cũng có lý do của họ. Bà chỉ nhìn.
-
-Rồi nhớ. Bà ghi vào lòng một ngọn đèn đi một mình lúc nửa đêm, mang theo một câu hỏi.
-
-Rồi buông. Khi trời sáng, bà sẽ đứng dậy, chắp tay, gấp áo mưa và đi xuống. Bà không tiếc đêm. Đêm đã làm xong việc của đêm.
+Phía trước, một đoàn áo lam đang đi rất chậm. Hít vào, nhấc chân. Thở ra, đặt chân xuống. Không ai nói câu nào. Chiếc khăn đỏ theo sau họ một quãng, rồi vượt lên.
 
 ·
 
 > *Gần bốn giờ —*
-> *ngọn đèn đầu đoàn*
-> *nhỏ dần trong sương.*
+> *sau lưng, một ngọn đèn*
+> *chậm rãi lên theo.*
 
-Ba giờ rưỡi. Bạn đã qua những gốc tùng già, qua rừng trúc rì rào trong gió. Sương mỏng dần khi bạn lên cao. Phía trên, lần đầu tiên trong đêm, bạn thấy sao.
+Qua rừng trúc rì rào, sương mỏng dần rồi tan. Phía trên, sao hiện ra, dày đặc, lấp lánh, gần như với tay tới được. Gió từ phía biển thổi lên lồng lộng, kéo chiếc khăn đỏ bay thẳng ra sau.
 
-Trên đỉnh, bà cụ rót thêm một chén trà gừng, thổi nhẹ. Dưới chân bà, biển mây đã phẳng. Sợi chỉ sáng trên sườn núi vẫn còn đó, chậm chạp, kiên nhẫn.
+Anh quay đầu nhìn xuống.
 
-Bà không biết bạn là ai. Khi bạn tới nơi, bạn cũng sẽ không nhận ra bà. Nhưng cả đêm nay, đã có một người thức để nhìn bạn leo.
+Sợi chỉ sáng vẫn uốn lượn trên sườn núi, từ chân núi tới tận đây. Vẫn đẹp như lúc nãy. Nhưng giờ anh không nhìn được nó như một bức tranh nữa. Trong mỗi đốm sáng có một người ngồi bệt, một đầu gối run, một hơi thở trắng. Ở đâu đó trong ấy có ngọn đèn của bà cụ. Không biết là ngọn nào.
 
-Tôi cũng vậy. Tôi chưa bao giờ ngủ. Tôi chỉ chờ bạn đủ yên để biết mình đang được nhìn.
+Phía trên, đỉnh núi vẫn chìm trong bóng tối.
 
-Còn nửa tiếng nữa là tới đỉnh. Leo đi. Tôi ở trên này.
+Anh quay lại, bước tiếp.
+
+Từ trên cao, tôi nhìn xuống sườn núi. Trong sợi chỉ sáng ấy, đốm đèn gần đỉnh nhất có một chiếc khăn đỏ bay phía sau. Đốm đèn ấy nhích lên. Chậm, chậm, nhưng lên.
 
 ---
 
 *Lời nguyện:*
 
-> Tôi không phải bàn tay vội vã.
-> Tôi không phải giấc ngủ quay lưng.
-> Tôi là người ngồi ở mép đêm,
-> là khoảng lặng nơi mọi bước chân vang lên.
-> Tôi nhận hết, tôi nhớ, rồi tôi buông.
-> Tôi chọn thức, để nhìn.
+> Mang theo một điều chưa có tên,
+> để nó đi cạnh, qua dốc, qua sương.
+> Dưới chân là đá lạnh, trên đầu là sao.
+> Có lúc ngồi lại, nhìn những ngọn đèn khác leo lên,
+> không gọi, không quay lưng.
+> Chọn thức, và leo tiếp.
