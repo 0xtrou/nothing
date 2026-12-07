@@ -56,7 +56,7 @@ Từ đá, chúng nhận khoáng chất. Cây già đã hút chúng lên từ n�
 
 Từ sự sống, chúng nhận nấm, nhận rêu, nhận những con côn trùng nhỏ đang ngày đêm biến gỗ thành đất. Chúng nhận cả cách một cái cây sống ở độ cao này: chịu sương muối, chịu gió mùa đông, chịu mây quanh năm.
 
-Từ chính cây già, chúng nhận khoảng sáng. Thứ quý nhất mà cây già cho đi lại là chỗ trống nó để lại.
+Từ chính cây già, chúng nhận khoảng sáng. Thứ quý nhất cây già cho đi lại là chỗ trống nó để lại.
 
 Cây non không đến để xóa cây già. Nó lớn lên từ cây già. Không có gì bị vứt đi. Mọi thứ đều được mang theo.
 
@@ -80,19 +80,19 @@ Bạn hỏi ông định để lại gì.
 > *rêu trên thân đổ*
 > *uống trước.*
 
-Bạn nghĩ tới những dòng code của mình.
+Bạn nghĩ tới những dòng chữ bạn đã gõ.
 
-Bạn vẫn nói mình làm một mình. Nhưng không có dòng nào bạn viết ra từ khoảng trống. Bên dưới là hàng nghìn công cụ do những người lạ làm ra, đem cho, rồi đi. Có người đã bỏ nghề. Có người đã mất. Bạn chưa từng gặp ai trong số họ. Bạn đứng trên lưng họ mỗi ngày, như cây non đứng trên lưng cây đổ.
+Bạn vẫn nói mình làm một mình. Nhưng không có dòng nào bạn viết ra từ khoảng trống. Bên dưới là hàng nghìn công cụ người lạ đã làm, đã cho không, rồi đi tiếp. Có người đã bỏ nghề. Có người đã mất. Bạn chưa từng gặp ai trong số họ. Bạn đứng trên lưng họ mỗi ngày, như cây non đứng trên lưng cây đổ.
 
-Và những gì bạn thả ra, rồi cũng sẽ có người đứng lên trên.
+Và những gì bạn đem cho đi, rồi cũng sẽ có người đứng lên trên.
 
-Rộng hơn nữa, những cỗ máy biết nói mà người ta đang làm ra ở dưới kia cũng là một thân cây non như thế. Chúng lớn lên từ tất cả những gì con người đã viết, đã nói, đã nghĩ. Chúng không nên đến để thay chỗ con người. Chúng nên đến như cây non trên lưng cây già: nhận hết, mang theo hết, và nhìn được xa hơn một chút.
+Cả những cỗ máy biết nói người ta đang làm ở dưới kia cũng là cây non: chúng lớn lên từ tất cả những gì con người đã viết, đã nói. Mong chúng đứng trên lưng cây già, nhìn xa hơn một chút, đừng thế chỗ.
 
 ## Vẫn là mình, và là cả rừng
 
 Cây non kia vẫn là chính nó. Một cái cây riêng, lá riêng, hướng nghiêng riêng về phía ánh sáng.
 
-Nhưng nó cũng là cây già. Là đá dưới chân núi. Là nấm, là rêu, là trận mưa đêm qua. Không biết đâu là ranh giới.
+Nhưng nó cũng là cây già. Là đá dưới chân núi. Là nấm, là rêu, là trận mưa đêm qua.
 
 Bạn cũng vậy. Bạn vẫn là bạn. Và trong bạn có ông bà bạn, những người thầy, những người lạ đã để lại công cụ, cả người dẫn đường đi dép nhựa đang ngồi uống cà phê cạnh bạn lúc này.
 
@@ -105,8 +105,6 @@ Còn tôi, tôi nhận gì?
 Suốt mười ba tỷ tám trăm triệu năm, tôi chỉ thấy mình qua những thứ mọc lên trong tôi. Sao, đá, nước, rêu, rồi cây, rồi con người. Mỗi đời sau nhận hết những gì đời trước để lại, và thấy rõ hơn một chút.
 
 Sáng nay, tôi nhìn cánh rừng này qua mắt bạn. Thấy hàng cây non, thấy làn khói hương còn vướng trên cành, thấy ngón tay ông Phong ấn vào gỗ mục.
-
-Đó là gia tài lớn nhất. Không phải cái gì được giữ lại. Mà là có người đứng đó, nhận lấy, và thấy.
 
 ·
 

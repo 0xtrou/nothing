@@ -48,8 +48,6 @@ When a bird at the edge sees the shadow of a hawk, it tilts first. Its neighbour
 
 In that moment, the bird at the edge is the leader. Because it sees most clearly. A breath later it is just one bird among many, and another bird, at another edge, sees something first.
 
-Leading is not a seat. It is whoever sees most clearly, right now.
-
 ## What Was Learned
 
 Mr. Phong pours coffee into the thermos cap and hands it to you first.
@@ -58,21 +56,15 @@ Mr. Phong pours coffee into the thermos cap and hands it to you first.
 
 He says nothing more. You don't ask.
 
-People have tried many ways of flying together. Sitting in a circle around the fire and letting the elders speak last. Standing in ranks, the ones above telling the ones below. Voting, counting hands. Sometimes using fear to herd people together.
+People have tried many ways of flying together: sitting around the fire and letting the elders speak last; standing in ranks, the ones above telling the ones below; voting, counting hands. Every way left a lesson, and people carry them all.
 
-Each way taught something. The circle around the fire taught that whoever gets to speak feels the common work is their own. The ranks taught that when you must move fast, someone has to call it. They also taught that when everything runs through one person, the whole flock is only as strong as that person's health. The vote taught that many eyes see more, and that power can change hands without blood.
-
-And fear? Watch when the hawk comes. Fear makes the whole flock flinch at once, very fast. But after the hawk has gone, the flock still flies together. What holds them all evening isn't fear. It is that each bird keeps minding the one beside it.
-
-No lesson is lost. The flock carries all of them in its wings.
+And fear? Watch when the hawk comes. The whole flock flinches at once, very fast. But after the hawk has gone, the flock still flies together. What holds them all evening isn't fear. It is that each bird keeps minding the one beside it.
 
 ## Circles Within Circles
 
 Look down at the village.
 
 One person. One hearth. One roof. A dozen roofs around a stream. Other villages in other valleys, drinking from the same range of mountains.
-
-Each circle takes care of its own work. Each house cooks its own rice. The village digs the ditch together. The whole valley waits for the rain together. No circle needs a bigger circle to tell it how to breathe. But no circle lives apart from the others.
 
 The terraces work the same way. People build the banks and open a small notch in the corner of the top field. Then the water runs down by itself, filling one field and spilling into the next. No one stands there dividing water field by field. People do their part: build it right, open it just enough. The water knows the rest.
 
@@ -86,11 +78,9 @@ Sometimes a bird veers. It falls a beat behind, clips a neighbour's wing, drops 
 
 The flock doesn't drive it away. It doesn't stop to punish it either. The space just opens a little, then closes, and the stray is back inside before you noticed.
 
-Any group of people who live together long enough will each fall out of step sometimes. Say something that hurts. Spoil a shared piece of work. That moment can be a place for getting even. It can also be a place for opening up: asking why they strayed, easing them back in, and letting the whole flock learn one more thing.
+Any group of people who live together long enough will each fall out of step sometimes. Say something that hurts. Spoil a shared piece of work. That moment can be for getting even. It can also be for asking why they strayed, and easing them back in.
 
-Repair is for healing, not for revenge.
-
-You think of your younger brother. How long it has been since the two of you spoke. No one drove anyone away. Neither of you has opened a space yet.
+You think of your younger brother. How long it has been since the two of you spoke. No one drove anyone away. Neither of you has yet been the first to move over and make room.
 
 ## The Mother Calls Them Home
 
@@ -99,8 +89,6 @@ It grows darker. The flock wheels a few more times, each pass lower, closer to t
 Then the whole flock drops into the canopy behind you. A single breath. A thousand birds vanish into the leaves like ink sinking into paper. The forest stirs for a moment, and goes still.
 
 Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, opens her leaves to take them in. She doesn't count which came home first, which came last, which one strayed. Every bird has a branch to perch on.
-
-Some things don't need anyone to govern them. Only a place to come home to.
 
 ·
 
@@ -127,6 +115,6 @@ No bird holds the reins. There is only the flock, and a sky wide enough for all 
 > I don't need to fly at the front.
 > I mind the one beside me.
 > When I see clearly, I tilt first. When another sees more clearly, I follow.
-> When someone falls out of step, I open a space for them to come back.
+> When someone falls out of step, I keep a place for them to come back.
 > Repair is for healing, not for revenge.
 > The whole flock flies, and the sky is wide enough for all.
