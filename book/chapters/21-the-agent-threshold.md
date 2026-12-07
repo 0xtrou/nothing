@@ -60,9 +60,9 @@ Only one thing has changed. The man standing outside the gate this evening has b
 
 Quang sits on the steps of the stilt house, looking out at the gate. He takes out his phone, looks at it a while, puts it away.
 
-"At my company we have AI agents running all night," he says, not looking at you. "Writing programs, answering customers, scheduling, keeping the books. By morning the work is done." He is quiet for a moment. "But they're not in anyone's book. To open an account, to sign anything, it all has to go through a person's name."
+"At my company we have AI programs running all night," he says, not looking at you. "Writing programs, answering customers, scheduling, keeping the books. By morning the work is done." He is quiet for a moment. "But they're not in anyone's book. To open an account, to sign anything, it all has to go through a person's name."
 
-The repairman at least has a body, a name, a home town. Quang's agents don't even have a body to find. At every gate in ordinary life, the bank, the contract, the paperwork, the only question they hear is: *which person is behind this?*
+The repairman at least has a body, a name, a home town. Quang's programs don't even have a body to find. At every gate in ordinary life, the bank, the contract, the paperwork, the only question they hear is: *which person is behind this?*
 
 You already lean on their work. They are already inside: in the programs you run, in the answers you read, in decisions that affect many people. But people still talk about them the way they talk about a hoe or a sickle.
 

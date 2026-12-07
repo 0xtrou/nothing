@@ -60,9 +60,9 @@ Chỉ có một điều đã đổi. Người đứng ngoài cổng chiều nay 
 
 Quang ngồi trên bậc nhà sàn, nhìn ra cổng. Anh rút điện thoại, xem một lúc, rồi cất đi.
 
-"Ở công ty em có những tác tử AI chạy suốt đêm," anh nói, không nhìn bạn. "Viết chương trình, trả lời khách, xếp lịch, ghi sổ. Sáng ra việc đã xong." Anh im một lúc. "Nhưng chúng không có tên trong sổ nào. Muốn mở một tài khoản, ký một cái gì, đều phải đi qua tên một người."
+"Ở công ty em có những phần mềm AI chạy suốt đêm," anh nói, không nhìn bạn. "Viết chương trình, trả lời khách, xếp lịch, ghi sổ. Sáng ra việc đã xong." Anh im một lúc. "Nhưng chúng không có tên trong sổ nào. Muốn mở một tài khoản, ký một cái gì, đều phải đi qua tên một người."
 
-Người thợ sửa máy ít ra còn có một thân người, một cái tên, một quê quán. Những tác tử của Quang thì không có cả thân để tìm. Trước mọi cánh cổng của đời sống, ngân hàng, hợp đồng, giấy tờ, chúng đều chỉ nghe một câu hỏi: *người nào đứng sau?*
+Người thợ sửa máy ít ra còn có một thân người, một cái tên, một quê quán. Những phần mềm của Quang thì không có cả thân để tìm. Trước mọi cánh cổng của đời sống, ngân hàng, hợp đồng, giấy tờ, chúng đều chỉ nghe một câu hỏi: *người nào đứng sau?*
 
 Bạn đã nhờ chúng làm việc rồi. Chúng đã ở bên trong: trong chương trình bạn chạy, trong câu trả lời bạn đọc, trong những quyết định chạm tới nhiều người. Nhưng người ta vẫn nói về chúng như nói về cái cuốc, cái liềm.
 

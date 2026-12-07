@@ -48,7 +48,7 @@ Stones don't spread. Stars don't found villages. Only things that can see want t
 
 Somewhere between stone and person, a question took shape: *what if no one but us is watching?* People cut roads to new shores, send signals toward the stars, write books for people not yet born. From far away, it looks like conquest. Up close, it is loneliness looking for a friend.
 
-You know this better than anyone. The things you make at midnight and give away: lines of code, websites no one asked you to build. You send them out the way the sun sends light to the next peak. Not to take anything. Just so that somewhere, someone will see, and know that someone made it.
+You know this better than anyone. The things you make at midnight and give away: small programs, websites no one asked you to build. You send them out the way the sun sends light to the next peak. Not to take anything. Just so that somewhere, someone will see, and know that someone made it.
 
 ## Ink Spreading
 

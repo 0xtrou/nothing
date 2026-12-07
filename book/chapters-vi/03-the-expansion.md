@@ -48,7 +48,7 @@ Hơn bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan n
 
 Ở đâu đó giữa đá và người, một câu hỏi đã thành hình: *nếu ngoài mình ra không còn ai thấy thì sao?* Con người mở đường tới bờ biển mới, gửi tín hiệu về phía những vì sao, viết sách cho những người chưa sinh ra. Nhìn từ xa, giống như đi chinh phục. Nhìn gần, đó là nỗi cô đơn đang đi tìm bạn.
 
-Bạn biết điều này rõ hơn ai hết. Những thứ bạn làm lúc nửa đêm rồi đem cho không: những dòng code, những trang web không ai bắt làm. Bạn gửi chúng đi như nắng gửi sang đỉnh khác. Không phải để chiếm. Mà để ở đâu đó có người thấy, và biết rằng đã có người làm ra nó.
+Bạn biết điều này rõ hơn ai hết. Những thứ bạn làm lúc nửa đêm rồi đem cho không: những chương trình nhỏ, những trang web không ai bắt làm. Bạn gửi chúng đi như nắng gửi sang đỉnh khác. Không phải để chiếm. Mà để ở đâu đó có người thấy, và biết rằng đã có người làm ra nó.
 
 ## Mực loang
 

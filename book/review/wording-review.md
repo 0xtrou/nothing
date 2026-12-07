@@ -3,8 +3,10 @@
 Bản soát chữ toàn bộ 23 chương (VI + EN), README và hai field note, đối chiếu với `samples/v3/00-giong-van.md`, `nhan-vat.md`, `brief-en.md`.
 Thước đo chính: đọc phải thấy **thủy mặc**, thấy **thiên nhiên hùng vĩ, rộng lớn, tươi mát**, như lúc bốn giờ sáng trên một đỉnh núi lớn, thoáng và lạnh; cân bằng **dòng Cha** (người hành thiền, người đi trước) và **dòng Mẹ** (các Mẫu, những người phụ nữ của Đạo Mẫu); và **câu chữ phải dễ hiểu ngay lần đọc đầu**.
 
+**Trạng thái (7/12/2026):** theo yêu cầu của tác giả, các đề xuất đã được áp dụng vào chương, mỗi cuộn một commit. Tài liệu này giữ lại để tra cứu: nó ghi câu gốc và lý do. Những mục còn mở (field note, vài chi tiết liên tục) ở phần "Cần tác giả quyết".
+
 - Lỗi rõ (chính tả, thiếu câu giữa hai bản, sự kiện lệch) đã sửa thẳng trong các file chương, mỗi cuộn một commit trên nhánh `claude/barefoot-wording-review`.
-- Mọi đề xuất văn phong ở dưới **chưa được áp dụng**: chờ tác giả duyệt. Nhãn **[khó hiểu]** đánh dấu chỗ người đọc phải đoán nghĩa (thuật ngữ lập trình, câu cụt, câu đố), ưu tiên sửa trước.
+- Các đề xuất văn phong ở dưới đã được áp dụng (trừ vài mục nhỏ). Nhãn **[khó hiểu]** đánh dấu chỗ người đọc phải đoán nghĩa (thuật ngữ lập trình, câu cụt, câu đố), ưu tiên sửa trước.
 
 ## Mười đề xuất quan trọng nhất
 
