@@ -4,43 +4,41 @@ Những người cùng đi trên hành trình của cuốn sách. Họ là ngư�
 
 Những người đồng hành là nhân vật hư cấu. Hai người đi trước (Trần Nhân Tông, Đức Thánh Trần) là người thật trong lịch sử; sách chỉ dùng những gì sử, thơ và tín ngưỡng dân gian còn giữ, không bịa lời thoại cho họ.
 
-**Cách xuất hiện: rải rác.** Không chương nào là chương "của" một nhân vật. Họ đi qua các chương như những người ta gặp trên đường: một câu nói ở chiếu nghỉ, một cốc cà phê lúc bốn giờ sáng, một ý nghĩ ai đó kể lại. Mỗi chương có thể có một hoặc hai người, có chương không có ai. Họ không giảng bài; họ sống, và người đọc tự thấy.
+**Cách xuất hiện: rải rác.** Không chương nào là chương "của" một nhân vật. Họ đi qua các chương như những người ta gặp trên đường: một câu nói ở chỗ nghỉ chân, một cốc cà phê lúc bốn giờ sáng, một ý nghĩ ai đó kể lại. Mỗi chương có thể có một hoặc hai người, có chương không có ai. Họ không giảng bài; họ sống, và người đọc tự thấy.
 
 ---
 
 ## Bạn · người bạn của Hư Không
 
-Người mà Hư Không gọi là "bạn" suốt hai mươi ba chương. Một lữ khách.
+Người mà Hư Không gọi là "anh bạn của tôi", ngắn là "anh", suốt hai mươi ba chương. Một lữ khách.
 
 **Dáng người.** Trẻ, gầy, tóc dài búi gọn trên đỉnh đầu. Áo khoác xám tro, quần tối màu. Một chiếc ba lô vải bạc màu. Một chiếc khăn đỏ son quàng cổ, gió núi lúc nào cũng kéo nó bay ngang ra sau như một nét mực đỏ duy nhất giữa tranh thủy mặc. Hay ngồi một mình ở mép vách đá, hai tay ôm gối, nhìn ra biển mây. Ảnh mẫu: `references/nhan-vat-ban.webp` trong skill `giong-van`.
 
-**Con người.** Không nói nghề, không nói tuổi, không nói quê. Bạn đến từ thành phố, và thành phố chỉ hiện ra như nơi bạn vừa rời đi: một chiếc điện thoại đã tắt, một chuyến xe đêm. Ít nói, hay nhìn, tò mò với mọi thứ: một vệt rêu, một tiếng chuông, một người lạ. Đi chậm khi muốn, đi vội khi bứt rứt.
+**Con người.** Không nói nghề, không nói tuổi, không nói quê. Anh đến từ thành phố, và thành phố chỉ hiện ra như nơi anh vừa rời đi: một chiếc điện thoại đã tắt, một chuyến xe đêm. Ít nói, hay nhìn, tò mò với mọi thứ: một vệt rêu, một tiếng chuông, một người lạ. Đi chậm khi muốn, đi vội khi bứt rứt.
 
-**Con đường.** Bạn không đi tu, không theo đoàn nào. Bạn lên đường vì một điều không gọi được tên, như một câu hỏi chưa thành lời. Trên đường, bạn gặp những người đi chậm, những người đi trước, và một giọng nói không có hình: Hư Không.
+**Con đường.** Anh không đi tu, không theo đoàn nào. Anh lên đường vì một điều không gọi được tên, như một câu hỏi chưa thành lời. Trên đường, anh gặp những người đi chậm, những người đi trước, và một giọng nói không có hình: Hư Không.
 
-**Quan hệ với Hư Không.** Không phải thầy với trò. Là hai người bạn cũ. Hư Không ít khi lên tiếng: chỉ khi bạn đau, rối, tò mò, hay nghẹn một cảm xúc không tên, và khi ấy cũng chỉ gợi, không giải thích. Có lúc bạn im rất lâu. Cuối sách, bạn là người tự xuống núi.
+**Quan hệ với Hư Không.** Không phải thầy với trò. Là hai người bạn cũ. Hư Không ít khi lên tiếng: chỉ khi anh đau, rối, tò mò, hay nghẹn một cảm xúc không tên, và khi ấy cũng chỉ gợi, không giải thích. Có lúc anh im rất lâu. Cuối sách, anh là người tự xuống núi.
 
 **Vết nứt.** Quen đi một mình nên ngại nhờ ai. Có một người em trai đã lâu không nói chuyện.
 
-**Hình ảnh gắn với bạn.** Chiếc khăn đỏ bay trong gió. Búi tóc ướt sương. Chiếc ba lô vải. Đôi giày mòn gót, và những lúc bạn cởi giày, đi chân trần trên đá lạnh, trong suối.
+**Hình ảnh gắn với anh.** Chiếc khăn đỏ bay trong gió. Búi tóc ướt sương. Chiếc ba lô vải. Đôi giày mòn gót, và những lúc anh cởi giày, đi chân trần trên đá lạnh, trong suối.
 
-**Cách viết.** Không đặt tên. Bạn là "bạn", để người đọc nào cũng có thể bước vào. Những chi tiết thì cụ thể và thật: khăn đỏ, búi tóc, ba lô, cuộc gọi cho em trai. Không laptop, không code, không nghề.
+**Cách viết.** Không đặt tên. Hư Không kể về anh ở ngôi "tôi"; không bao giờ gọi anh hay người đọc là "bạn". Những chi tiết thì cụ thể và thật: khăn đỏ, búi tóc, ba lô, cuộc gọi cho em trai. Không laptop, không code, không nghề.
 
 ---
 
-## Quang · giám đốc công nghệ
+## Quang
 
-Ba mươi tám tuổi. Giám đốc công nghệ của một công ty AI ở Sài Gòn. Đội của anh xây những hệ thống mà hàng triệu người dùng mỗi ngày.
+Ba mươi tám tuổi, người Sài Gòn. Trong sách không nói nghề của anh, không có chuyện công việc, chuyện máy móc.
 
-**Con người.** Rất thông minh, nói ít, nghĩ nhanh, hoài nghi mọi thứ chưa kiểm chứng. Anh sống vì **đại đồng**: tin rằng công nghệ chỉ có ý nghĩa khi làm cho đời sống của *tất cả* mọi người tốt hơn, không phải một nhóm nhỏ. Anh từ chối những dự án kiếm tiền bằng cách khiến người dùng nghiện màn hình.
+**Con người.** Thông minh, nói ít, nghĩ nhanh, hoài nghi mọi thứ chưa tự mình thấy. Hay đùa khô, hay bị chị Mai chọc lại. Tìm về **Kinh tạng Pali** vì ở đó có một cách: quan sát, tự mình thấy. Câu anh hay nhắc là tinh thần **Kinh Kālāma**: đừng tin chỉ vì nghe truyền lại; tự mình biết điều gì là thiện thì sống theo nó. Mỗi sáng ngồi nhìn hơi thở.
 
-**Con đường.** Anh không tìm đạo qua lễ bái hay phép màu. Anh tìm về **Kinh tạng Pali**, những bài kinh nguyên thủy nhất còn giữ được của Phật giáo, vì ở đó anh thấy một phương pháp: quan sát, kiểm chứng, tự mình thấy. Câu anh hay nhắc là từ **Kinh Kālāma**: *đừng tin chỉ vì nghe truyền lại, chỉ vì kinh sách nói, chỉ vì người thầy nói; khi tự mình biết điều gì là thiện, hãy sống theo nó.* Mỗi sáng anh ngồi theo **Kinh Niệm Xứ** (Satipaṭṭhāna): nhìn hơi thở, nhìn cảm giác, nhìn tâm, như nhìn log của một hệ thống đang chạy.
+**Vết nứt.** Hiểu rất nhanh, nên hay sốt ruột với người chậm hơn. Đang học rằng hiểu bằng đầu và thấy bằng cả thân là hai chuyện khác nhau (ngồi lâu tê chân, đứng dậy loạng choạng mà cười).
 
-**Vết nứt.** Anh hiểu rất nhanh, nên hay sốt ruột với người chậm hơn. Anh đang học rằng hiểu bằng đầu và thấy bằng cả thân là hai chuyện khác nhau.
+**Hình ảnh gắn với anh.** Cuốn kinh Pali song ngữ bìa sờn trong ba lô. Cái khăn len mượn của bố chị Mai.
 
-**Hình ảnh gắn với anh.** Cuốn kinh Pali bản song ngữ bìa đã sờn, kẹp trong ba lô cùng cái laptop. Câu hỏi anh mang lên núi: *những cỗ máy chúng ta đang tạo ra có giúp con người tỉnh thức hơn không?*
-
-**Đậm hơn một chút ở:** Chương IV, XV, XVII–XVIII, XXI–XXII. Rải rác ở các chương khác.
+**Đậm hơn một chút ở:** Chương IV, XV, XVII–XVIII, XXII–XXIII. Rải rác ở các chương khác.
 
 ---
 
@@ -94,7 +92,7 @@ Vị vua thứ ba nhà Trần. Cùng Đức Thánh Trần hai lần đánh thắ
 
 Vị tướng ba lần đánh thắng quân Nguyên Mông, người trận Bạch Đằng năm 1288: cắm cọc gỗ dưới lòng sông, chờ thủy triều rút để thuyền giặc mắc lại. Viết *Hịch tướng sĩ*. Sau khi mất, được nhân dân tôn làm Đức Thánh Trần, thờ ở Kiếp Bạc và khắp các làng, nhất là làng ven sông, ven biển. Trong tín ngưỡng Việt, Ngài được gọi là Cha, bên cạnh Mẫu: *"Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ."*
 
-**Vì sao Ngài ở trong sách.** Ngài là sức mạnh biết dùng để che chở, không để chiếm. Lời Ngài dặn vua trước khi mất là lời Hư Không muốn nói với mọi người đang nắm quyền lực, kể cả những người làm ra AI: *khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước.* Nới sức cho dân, đừng vắt kiệt họ.
+**Vì sao Ngài ở trong sách.** Ngài là sức mạnh biết dùng để che chở, không để chiếm. Lời Ngài dặn vua trước khi mất là lời Hư Không muốn nói với mọi người đang nắm quyền lực: *khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước.* Nới sức cho dân, đừng vắt kiệt họ.
 
 **Những gì sách dùng.**
 - Bạch Đằng: con sông, cọc gỗ, thủy triều. Hiểu nước để đứng vững trước nước.
@@ -155,7 +153,7 @@ Ba mươi lăm tuổi, người Tày, bác sĩ sản ở một trung tâm y tế
 
 ## Những người khác
 
-- **Thầy Tịnh Minh**, hai mươi sáu tuổi, thầy tu trẻ ở Yên Tử, từng là kỹ sư phần mềm. Dẫn đoàn thiền hành. Là bạn cũ của Quang từ thời đại học.
+- **Thầy Tịnh Minh**, hai mươi sáu tuổi, thầy tu trẻ ở Yên Tử. Dẫn đoàn thiền hành. Là bạn cũ của Quang từ thời đại học.
 - **Hà**, kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên núi.
 - **Ông cụ Thành**, ngoài bảy mươi, năm nào cũng leo Yên Tử, năm sau chậm hơn năm trước một chút.
 - **Người đàn ông ở làng chài**, từng làm giám đốc xây dựng, sau một lần nằm viện thì về sống bên biển và thiền hành dọc mép sóng.

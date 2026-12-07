@@ -20,7 +20,7 @@ Thành phố, chung cư, bể bơi, màn hình, văn phòng: chỉ xuất hiện
 ## 2. Người nói và người nghe
 
 - **Tôi** là Hư Không. Không có hình, không có giới. Khi chỉ đường mang dáng Cha, khi ôm lấy mang dáng Mẹ. Giọng ấm, chậm, đôi khi hóm, không bao giờ giảng đạo.
-- **Bạn** là người bạn cũ của Hư Không, cũng là người viết cuốn sách: một kỹ sư làm một mình, sống ở thành phố, đang đi một hành trình qua núi, rừng, sông, biển. Không bao giờ đặt tên. Hư Không gọi là "bạn", không dùng "ta", "ngươi", "con", "các bạn".
+- **Anh bạn của tôi** ("anh") là người bạn cũ của Hư Không: một lữ khách từ thành phố, không nghề, không tên, đang đi một hành trình qua núi, rừng, sông, biển. Hư Không kể về anh ở ngôi "tôi"; không dùng "bạn", "ta", "ngươi", "con".
 - Không dùng "cái tôi" (đụng với "tôi" của Hư Không); dùng "bản ngã".
 
 ## 3. Ngôn ngữ
@@ -63,7 +63,7 @@ Mỗi chương có **3 đến 5** bài thơ ba dòng, đặt dưới dạng trí
 
 ## 6. Hành trình: năm cuộn
 
-Một hành trình liền mạch trong khoảng một năm, phần lớn ở miền Bắc. Mỗi chương là một chặng; chương sau nhớ chương trước (bạn còn mỏi gối, laptop vẫn tắt, câu nói của ai đó còn vang).
+Một hành trình liền mạch trong khoảng một năm, phần lớn ở miền Bắc. Mỗi chương là một chặng; chương sau nhớ chương trước (anh còn mỏi gối, điện thoại vẫn tắt, câu nói của ai đó còn vang).
 
 | Cuộn | Chương | Tên cuộn | Nơi chốn, mùa | Mẹ của cuộn |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Một hành trình liền mạch trong khoảng một năm, phần lớn ở mi�
 | XVIII | Chống thao túng: tự do rời đi | Con thuyền được tự do rời bến; không ai buộc dây |
 | XIX | Hạ tầng: bờ cho sông, bếp cho lửa | Ruộng bậc thang giữ nước trên lưng núi |
 | XX | Hình thành hạ tầng: dựng cho đúng trước khi cần | Vách đá đứng vững trước sóng triều; người làng đắp kè trước mùa bão |
-| XXI | Ngưỡng của tác tử AI: người lạ, ai được vào | Người lạ dừng trước cổng bản lúc chiều |
+| XXI | Người lạ, ai được vào; anh thấy mình là người lạ | Người lạ dừng trước cổng bản lúc chiều |
 | XXII | Trình tự phát triển: từng bước, đúng lúc | Đứa trẻ bước những bước đầu tiên trên bờ ruộng, buông ngón tay mẹ |
 | XXIII ✓ | Lựa chọn | Xuống núi (mẫu đã duyệt) |
 
