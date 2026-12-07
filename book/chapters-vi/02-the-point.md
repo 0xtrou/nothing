@@ -12,11 +12,9 @@
 
 Yên Tử. Đỉnh cao một nghìn không trăm sáu mươi tám mét.
 
-Mười một giờ đêm qua, bạn còn ngồi trong xe, laptop trên đùi, gửi đi bản cuối cùng của một dự án không ai trả tiền. Rồi bạn gập máy, tắt hẳn, nhét vào đáy ba lô. Lần đầu tiên sau rất lâu.
+Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa.
 
-Bạn đã leo từ nửa đêm. Hơn sáu nghìn bậc đá, qua rừng trúc, qua những gốc tùng già hơn bảy trăm năm, qua chùa Hoa Yên khi sương còn đặc như sữa. Đèn pin chỉ soi được ba bậc trước mặt. Phía sau là tiếng thở của chính mình.
-
-Đoạn gần chùa Hoa Yên, bạn đã vượt qua một đoàn người đi rất chậm. Mười mấy người, áo lam, chỉ một ngọn đèn nhỏ ở đầu đoàn, không ai nói câu nào. Một thầy tu trẻ cầm đèn đi trước. Mỗi bước chân là một hơi thở: hít vào, nhấc chân; thở ra, đặt chân xuống. Họ đang thiền hành. Họ đã đi từ chiều hôm qua.
+Đoạn gần chùa Hoa Yên, bạn đã vượt qua đoàn áo lam ấy. Mười mấy người, chỉ một ngọn đèn nhỏ ở đầu đoàn do một thầy tu trẻ cầm, không ai nói câu nào. Họ đang thiền hành. Họ đã đi từ chiều hôm qua.
 
 Bạn leo vội qua họ, thở dốc. Một cô gái trong đoàn, chắc cũng chỉ trạc tuổi bạn, khẽ nghiêng người nhường lối và mỉm cười. Cô không vội. Cô không cần tới đỉnh trước ai.
 
@@ -136,7 +134,7 @@ Vệt sáng phía đông dày lên, từ bạc sang cam. Rồi mặt trời nhô
 
 Ánh sáng chạy trên mặt mây như nước tràn. Những đỉnh núi đen bỗng có màu. Dưới thung lũng, một con chim cất tiếng hót, rồi con thứ hai, rồi cả khu rừng thức dậy.
 
-Bên cạnh bạn, một bà cụ chống gậy, đã leo từ hôm qua, chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
+Bên cạnh bạn, bà cụ ở chiếu nghỉ lúc gần một giờ đã lên tới, chống gậy, khăn len còn quấn kín cổ. Bà chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười, khẽ nói như với người nhà: "Con chào Mẹ."
 
 Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của mây, mưa và ánh sáng. Những người lên núi tìm Cha, tìm thầy, tìm đường. Nhưng thứ ôm lấy họ suốt đêm qua, thứ đang sưởi ấm họ lúc này, là Mẹ.
 
