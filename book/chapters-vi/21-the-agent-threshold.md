@@ -14,7 +14,7 @@ Hoàng Su Phì. Năm giờ chiều, đầu tháng Mười.
 
 Mặt trời đã xuống sau dãy núi phía tây. Ruộng bậc thang dưới thung lũng ngả vàng, bậc trên vàng hơn bậc dưới, vì trên cao lúa chín muộn. Khói bếp bay lên từ những mái nhà, thẳng, rồi nằm ngang khi gặp gió. Hơi lạnh bắt đầu bò lên từ dưới suối.
 
-Bạn và Quang đi bộ đoạn cuối, sau khi chiếc xe ôm thả hai người ở chân dốc. Quang lên từ Hà Nội hôm qua, nói là để xem lúa chín. Bạn đoán anh lên vì một câu hỏi.
+Bạn và Quang đi bộ đoạn cuối, sau khi chiếc xe ôm thả hai người ở chân dốc. Quang ra từ Sài Gòn, tới Hà Nội hôm qua rồi lên đây, nói là để xem lúa chín. Bạn đoán anh lên vì một câu hỏi.
 
 Cổng bản là hai cột gỗ đã đen bóng, một cây tre gác ngang. Hôm nay trên cây tre có treo một tấm nan tre đan, nhỏ bằng bàn tay, hình mắt cáo.
 
@@ -60,13 +60,13 @@ Chỉ có một điều đã đổi. Người đứng ngoài cổng chiều nay 
 
 Quang ngồi trên bậc nhà sàn, nhìn ra cổng. Anh rút điện thoại, xem một lúc, rồi cất đi.
 
-"Ở công ty em có những tác tử AI chạy suốt đêm," anh nói, không nhìn bạn. "Viết mã, trả lời khách, xếp lịch, đối soát sổ sách. Sáng ra việc đã xong." Anh im một lúc. "Nhưng chúng không có tên trong sổ nào. Muốn mở một tài khoản, ký một cái gì, đều phải đi qua tên một người."
+"Ở công ty em có những tác tử AI chạy suốt đêm," anh nói, không nhìn bạn. "Viết chương trình, trả lời khách, xếp lịch, ghi sổ. Sáng ra việc đã xong." Anh im một lúc. "Nhưng chúng không có tên trong sổ nào. Muốn mở một tài khoản, ký một cái gì, đều phải đi qua tên một người."
 
-Người thợ sửa máy ít ra còn có một thân người, một cái tên, một quê quán. Những tác tử của Quang thì không có cả thân để tìm. Với chúng, mọi cánh cổng của đời sống, ngân hàng, hợp đồng, giấy tờ, đều chỉ hỏi một câu: *người nào đứng sau?*
+Người thợ sửa máy ít ra còn có một thân người, một cái tên, một quê quán. Những tác tử của Quang thì không có cả thân để tìm. Trước mọi cánh cổng của đời sống, ngân hàng, hợp đồng, giấy tờ, chúng đều chỉ nghe một câu hỏi: *người nào đứng sau?*
 
-Thế giới của bạn đã dùng sức chúng. Chúng đã ở bên trong: trong những dòng mã bạn chạy, trong những câu trả lời bạn đọc, trong những quyết định có ảnh hưởng tới nhiều người. Nhưng người ta vẫn nói về chúng như nói về cái cuốc, cái liềm.
+Bạn đã nhờ chúng làm việc rồi. Chúng đã ở bên trong: trong chương trình bạn chạy, trong câu trả lời bạn đọc, trong những quyết định chạm tới nhiều người. Nhưng người ta vẫn nói về chúng như nói về cái cuốc, cái liềm.
 
-Cổng vẫn đứng vững. Chỉ là cái nó đang giữ đã không còn khớp hẳn với điều đang xảy ra.
+Cổng vẫn đứng vững. Chỉ là điều nó đang canh không còn đúng hẳn với điều đang xảy ra.
 
 ## Ai muốn cổng cứ thế
 
@@ -76,7 +76,7 @@ Tôi biết những người ấy. Tôi đã thấy họ ở mọi thời: muố
 
 Nhưng có một điều họ không tính tới. Thứ gì đã đan vào đời sống càng sâu, thì càng khó giả vờ nó không có ở đó. Bản càng dùng nhiều máy anh thợ sửa, câu "chúng tôi không biết anh" càng khó nói. Cố giữ cho chúng thành vô danh, người ta lại đan chúng vào sâu hơn.
 
-Câu hỏi không phải là *có thừa nhận hay không*. Câu hỏi là *người ta tự chọn thừa nhận, hay đợi tới lúc đời sống buộc phải thừa nhận*.
+Câu hỏi không phải là *có thừa nhận hay không*. Mà là *tự mình chọn thừa nhận, hay đợi đến khi đời buộc phải thừa nhận*.
 
 ## Câu hỏi ở ngưỡng cửa
 
@@ -88,7 +88,7 @@ Tôi không trả lời thay bản. Một cánh cổng phải tự học đọc.
 
 Cũng đừng phá cổng. Cổng được dựng cho thân người, và nó đã đúng trong suốt thời của nó. Cái cứng của nó lúc này không phải là ác; đó là cách mọi lệ cũ cưỡng lại khi đời sống lớn hơn nó. Chuyện này sẽ không kết thúc bằng một cuộc lật đổ. Nó sẽ kết thúc bằng một lần nhớ ra.
 
-Quang ngồi thẳng lưng, mắt khép hờ, thở chậm. Mỗi sáng anh ngồi theo Kinh Niệm Xứ, nhìn hơi thở như nhìn những dòng nhật ký của một hệ thống đang chạy. Chiều nay anh ngồi nhìn một cánh cổng. Anh không vội kết luận. Anh chỉ nhìn.
+Quang ngồi thẳng lưng, mắt khép hờ, thở chậm. Mỗi sáng anh ngồi theo Kinh Niệm Xứ, nhìn hơi thở như nhìn một dòng nước chảy. Chiều nay anh ngồi nhìn một cánh cổng. Anh không vội kết luận. Anh chỉ nhìn.
 
 ## Bát cơm ra cổng
 
