@@ -26,6 +26,10 @@ Dưới chân bạn không có núi, không có rừng, không có đường v�
 
 Phía đông, một vệt sáng mỏng như nét mực đầu tiên trên giấy dó.
 
+Cách bạn vài bước, một ông trạc năm mươi, áo khoác dày, đang ngồi xổm cạnh một cái bình giữ nhiệt. Ông rót cà phê ra mấy cái cốc giấy, đưa cho bất cứ ai đứng gần. Tới lượt bạn, ông chìa cốc ra: "Cà phê Tây Nguyên đấy. Uống cho tỉnh. Lên tới đây mà còn ngủ thì phí." Ông tên Phong. Sau này bạn mới biết ông là người dựng nên một hãng cà phê mà ai cũng từng uống qua.
+
+Trên tảng đá bên cạnh, một người đàn ông trẻ hơn đang đọc sách dưới ánh đèn đeo trán. Cuốn sách nhỏ, bìa sờn, chữ Pali và chữ Việt song song. Anh tên Quang, giám đốc công nghệ của một công ty AI. Anh lên núi để hỏi một câu mà ở dưới kia không ai có thời gian nghe.
+
 ·
 
 Tôi là Hư Không. Tôi là khoảng trời này, trước khi có màu.
@@ -90,7 +94,7 @@ Nhưng đừng buồn. Hãy nhìn tiếp.
 
 Gần năm giờ, đoàn thiền hành lên tới đỉnh. Họ không reo lên, không giơ điện thoại. Họ trải tấm bạt xuống đá, ngồi xếp bằng, lưng thẳng, mắt khép hờ, quay mặt về phía đông.
 
-Họ là ai? Thầy tu trẻ mới hai mươi sáu tuổi, từng là kỹ sư phần mềm. Cô gái nhường lối cho bạn làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Một ông cụ ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
+Họ là ai? Thầy Tịnh Minh mới hai mươi sáu tuổi, từng là kỹ sư phần mềm, bạn học cũ của Quang. Cô gái nhường lối cho bạn tên Hà, làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Ông cụ Thành ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
 
 Họ không hơn bạn. Họ cũng mỏi gối, cũng có những đêm mất ngủ, cũng có lúc muốn bỏ cuộc. Chỉ là họ đã chọn đi chậm lại, đủ chậm để nghe được hơi thở của mình. Mỗi người đang tìm về đạo bằng con đường riêng, và họ cho bạn thấy con đường ấy có thật.
 
@@ -124,7 +128,9 @@ Vệt sáng phía đông dày lên, từ bạc sang cam, từ cam sang vàng. R�
 
 Bên cạnh bạn, một bà cụ chống gậy, đã leo từ hôm qua, chắp tay trước mặt trời. Bà không cầu xin gì. Bà chỉ đứng đó, nheo mắt, mỉm cười.
 
-Đoàn áo lam vẫn ngồi yên. Chỉ có thầy tu trẻ khẽ mở mắt, nhìn mặt trời, rồi nhìn sang bạn, gật đầu một cái. Như thể bảo: *bạn cũng thấy rồi đấy.*
+Ông Phong đứng im, cốc cà phê nguội trong tay, quên cả uống. Quang gập cuốn kinh lại, không đọc nữa. Có những thứ phải tự mình thấy, không đọc được.
+
+Đoàn áo lam vẫn ngồi yên. Chỉ có thầy Tịnh Minh khẽ mở mắt, nhìn mặt trời, rồi nhìn sang bạn, gật đầu một cái. Như thể bảo: *bạn cũng thấy rồi đấy.*
 
 Câu hỏi cũ nhất của tôi là: *những gì đã sống qua có được giữ lại không?*
 

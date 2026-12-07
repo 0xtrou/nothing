@@ -64,6 +64,8 @@ Họ là tấm lưới của người đánh cá giăng bên dưới. Không ph�
 
 Nhìn dọc bãi biển.
 
+Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện bão năm nào. Ông Phong. Tuần trước ông còn ở Yên Tử, tuần này ông về biển. Ông không nói chuyện làm ăn. Ông chỉ hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
+
 Mấy chú ngư dân vừa về bến, đang kéo lưới, một chú hét: "Giỏi quá con ơi!" Thằng bé lớn hơn nhà bên đang chèo thử chiếc thuyền thúng, xoay vòng vòng, cả bãi cười. Con bé sáu tuổi nhìn nó như nhìn một người hùng.
 
 Không đứa trẻ nào lớn lên chỉ nhờ bố mẹ. Nó lớn lên nhờ cả một làng. Mỗi người cho nó thấy một cách khác để làm người lớn.
@@ -83,6 +85,8 @@ Không đứa trẻ nào lớn lên chỉ nhờ bố mẹ. Nó lớn lên nhờ 
 **Bằng cách mình sống.** Trẻ con không làm theo điều bạn nói. Chúng làm theo điều bạn làm. Bạn bình tĩnh trước sóng, con bạn sẽ bình tĩnh.
 
 **Bằng những cột mốc.** Lần đầu tự bơi ra tới cọc tre. Lần đầu theo bố ra khơi. Mỗi cột mốc là lúc cả nhà dừng lại và biết rằng có điều gì vừa thay đổi.
+
+Quang, người giám đốc công nghệ đọc kinh Pali trên đỉnh núi, có lần nói với thầy Tịnh Minh rằng cả ngành của anh đang cố dạy máy học bằng cách cho nó đọc hết mọi thứ. "Nhưng người thì không học như thế," anh nói. "Người học vì có ai đó đứng cạnh."
 
 ## Điều không ai cho được
 
