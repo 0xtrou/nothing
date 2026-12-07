@@ -110,7 +110,7 @@ You sit on a low wooden stool by the stove. White porridge, a little salt, a few
 
 You laugh. She laughs too, and turns back to her pot.
 
-People call this forest the Mother's: Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, who shelters the whole forest without choosing a favorite tree. This morning the Mother isn't in the incense. She is in a hot bowl of porridge, handed to a stranger.
+People call this forest the Mother's: Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, who shelters the whole forest without choosing a favourite tree. This morning the Mother isn't in the incense. She is in a hot bowl of porridge, handed to a stranger.
 
 ## I Don't Mind Which Road You Take
 

@@ -112,7 +112,7 @@ So is the code you write at midnight and give away to no one in particular. You 
 
 Half past nine. The mist in the valleys is gone.
 
-Now you can see the whole land below: low hills, patches of rice, silk-cotton trees standing alone in the fields, each crown still trailing white. The wind still blows from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds over to the next range, westward, where the mountains pile up one behind another until they become the color of the sky.
+Now you can see the whole land below: low hills, patches of rice, silk-cotton trees standing alone in the fields, each crown still trailing white. The wind still blows from the sea, steady and patient, carrying kapok up the mountain, carrying pine seeds over to the next range, westward, where the mountains pile up one behind another until they become the colour of the sky.
 
 You pick a wisp of kapok off your shoulder and look at it for a while. One small black seed, light as nothing.
 
