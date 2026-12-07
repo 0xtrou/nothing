@@ -116,7 +116,7 @@ The meditator and the child are learning the same lesson, one at the start of li
 
 In our time, information is as plentiful as seawater, and understanding as scarce as fresh water. Any child can watch a video on swimming. Few have a father standing in the waves with them all morning.
 
-The generations live far apart: grandparents in the village, parents in the city, children in front of screens. But water always finds a way. Some families bring their children back every summer, so they know what the real sea smells like. The tools are not the problem. The question is whether anyone is truly standing in the water with the child.
+The generations live far apart: grandparents in the village, parents in the city, children in front of screens. But water always finds a way. Some old people teach their trades to the young over the internet. Some families bring their children back every summer, so they know what the real sea smells like. The tools are not the problem. The question is whether anyone is truly standing in the water with the child.
 
 ## What we raise children for
 
