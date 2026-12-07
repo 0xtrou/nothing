@@ -90,3 +90,24 @@ This is a collaboration between human consciousness and artificial intelligence.
 The archive is open.
 
 </div>
+
+## Deploying
+
+Production is the Vercel project `the-voids-archive` (team `team_8uJP6ydO0XIry6lzBuHU1VDg`), served at https://opensource.solo.engineer/nothing/ through the
+`solo-opensource` index project's rewrites (github.com/0xtrou/solo.engineer, `packages/opensource/vercel.json`). The base path is `/nothing`.
+
+Everything is declared in `deploy/production.json` (project settings, domains, env var names and where each value comes from,
+the Cloudflare DNS the URL depends on, and what was retired). Deploys are by hand with the Vercel CLI; there is no CI and no Git
+auto-deploy (the Git link is disconnected).
+
+```bash
+export VERCEL_API_KEY=...        # token for the owner's Vercel team
+node scripts/deploy.mjs        # idempotent: ensures the project, settings, domains and env, then `vercel deploy --prod`
+node scripts/deploy.mjs check  # read-only diff of live state against deploy/production.json (exit 1 on drift); run it after every deploy
+```
+
+Env var names: none (values are never committed; the manifest names the shell variable each one is set from).
+Set `CLOUDFLARE_API_TOKEN` as well to include the DNS check. Retired on 2026-12-07: the Cloudflare Worker(s) and route(s) listed under
+`retired` in the manifest. Do not recreate them.
+
+The reader beacon (`/nothing/api/hit`, its D1 database and Worker) is gone; PostHog is the only analytics.
