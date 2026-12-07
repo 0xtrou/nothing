@@ -1,121 +1,95 @@
-# Chapter XV: The Wave That Knew the Sea
+# Chapter XV: The Wave Recognises the Sea
 
 *Scroll Four · River and Sea*
 
 ---
 
 > *Before dawn —*
-> *a wave stands up*
+> *a wave rears up*
 > *and lies back down in the sea.*
 
 ---
 
-The rocky point at the far end of the fishing village. Four forty in the morning.
+The rocky point at the end of the fishing village. Four-forty in the morning.
 
-The sky has no colour yet. The sea is a sheet of grey paper running out to the horizon, marked only by the white edges of waves coming in, one after another. The wind off the water is salty and cold. The rock under your hand is wet with dew and rough with barnacles.
+The sky has no colour yet. The sea is a sheet of grey paper laid out to the horizon, with only the white borders of waves running in to shore, one line after another, endless. The wind comes in from offshore, salty and cold. The rock under his hands is wet with dew, rough with barnacles.
 
-It has been a few days since the night you went out with the boats, and those lights are still in your eyes. This morning, out on the water, most of them are already out. A few boats are coming home, engines low, each pulling a thin silver wake.
+Several days have passed since the night out on the boat, yet the lamps from that night still burn in his eyes. This morning, out there, they have nearly all gone out. A few boats are coming home, engines puttering, trailing a silver wake.
 
-You barely slept. Your head is strangely clear. The laptop is still at the bottom of your pack, back at the guesthouse. It has not been opened in weeks.
+A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He arrived in the village yesterday afternoon at Mr. Phong's invitation, eight straight hours on a bus, and the moment he got off he demanded jellyfish noodle soup. The worn Pali book lies closed beside his foot. Every morning he sits like this, watching his breath.
 
-A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He came to the village yesterday afternoon because Mr. Phong asked him to. His worn Pali sutta book lies closed by his foot. Every morning he sits like this: watching the breath, watching sensation, watching the mind. He once told you, half joking, that it is how he reads his own notebook.
+My friend sits down without a word. In front of them both, the waves keep coming.
 
-You sit down and say nothing. In front of you both, the waves keep coming.
+## One Wave
 
-You pick one wave to watch. It starts far out, just a place where the water swells a little. Then it rises, takes a shape, a back, a crest. It runs toward the shore as if it had somewhere urgent to be. Near the rocks its crest turns white, curls, falls. A long sigh runs down the shore.
+He chooses one wave to watch.
 
-And then that wave is gone. There is only water, sliding back, becoming sea again.
+It begins far out, only a place where the surface swells slightly. Then it rises, takes shape, gets a back, a crest. It runs toward shore in a hurry, as if it had some urgent errand. Near the rocks its crest turns white, curls like a horse's neck, and comes crashing down. A long sigh runs the length of the shore.
 
-·
+Then that wave is gone. Only water, drawing back, becoming sea again.
 
-I am Nothingness. I am the still surface of the sea, underneath every wave.
-
-This morning I want to tell you about one wave.
-
-## A wave with a name
-
-The wave you just watched, while it was high, was something entirely its own. Its own height, its own direction, a crest of foam unlike any other. If it could speak, it would say: *I*.
-
-That is not a mistake. The sea has to become a wave to learn what being a wave is like: to rise, to have a shape, to run toward one shore, to be afraid just before it breaks. The sea has to borrow a small shape to find out what small feels like.
-
-You are a wave like that. A name, an age, a pair of hiking boots worn at the heel, a habit of doing everything yourself. Nights in front of a screen until two, sure that if you don't do it, nobody will.
-
-You don't have to stop being a wave. Your shape is precious. It only happens once.
-
-But every wave is made of water. And that water, right now, is one body with the whole ocean.
-
-## Waves within waves
-
-> *Tide coming in —*
-> *ripples on the wave's back,*
-> *waves on the sea's.*
-
-Look closer. On the back of each wave there are small ripples where the wind just passed. Each wave rides on a longer swell rolling in from far offshore. The swell rides on the rising tide. The tide follows the moon.
-
-A person lives inside a family. A family inside a village. This village inside a people who have lived with the sea for thousands of years. That people inside all of humankind, all living things, the whole earth turning slowly toward the sun.
-
-Each layer thinks it is something separate. The ripple thinks it is a ripple. The village thinks it is a village. That's fine. Only because they think they are separate can they meet each other, love each other, learn from each other.
-
-But sooner or later, every layer remembers: it is all one body of water.
-
-## The one who watches waves
-
-Close to five, Quang opens his eyes. He looks at the sea for a long time before he speaks, his voice rough from the wind.
-
-"I've been sitting for years. I thought I was watching my thoughts. This morning I saw that thoughts come in like waves. Rise, peak, break, slide back. I'm not any of the waves."
-
-He is quiet for a moment. "I read about it ages ago. Understanding it with your head is easy. Seeing it with your whole body, that was this morning."
-
-Quang believes nothing he hasn't checked for himself. It took him many mornings on cold rock to see this.
-
-He picks up the book, brushes off the sand, doesn't open it. "My team builds machines that can imitate human thought," he says. "I don't know if a machine can see the sea. But the people using it can. As long as the machine doesn't stir the waves higher."
-
-## Not to win
-
-> *Surf on the sand —*
-> *a strand of seaweed*
-> *carried in and set down.*
-
-A wave doesn't race the wave beside it. It doesn't need to reach the shore first. It doesn't need to be the tallest.
-
-On its way in, it lifts a basket boat, carries a strand of seaweed, wets a child's feet. Then it lies down. That is enough.
-
-A human life is the same. Not to win. Not to escape. Not to finish first. To live fully, and then return.
-
-A wave that knows it is the sea lives differently. It still rises, still falls, but it doesn't cling to its shape. It loves without conditions. It works without dreading the break. It gives without needing anyone to remember its name.
-
-Because it knows: breaking is not losing. Breaking is coming home.
-
-## The white flag
-
-On the way back you pass the little shrine to Mẫu Thoải, the Mother of the Waters, at the head of the beach. The old woman who keeps it is up, sweeping almond leaves off the yard. The white flag snaps sideways in the morning wind.
-
-She looks up at the two of you, then out at the sea, and says it the way you'd mention the weather: "Every wave goes back to Mother in the end."
-
-Every child who goes out to sea is a wave. The Mother doesn't hold them back. She is only the water, underneath, holding them up, and waiting.
+Something in his chest drops a beat. A moment ago it had a shape, a direction, a crest of white foam unlike any other. Now there's no finding it. For no reason he can say, he thinks of himself: the name, the topknot, the worn-down heels, the habit of doing everything alone. One day that too. Crashing down, drawing back. And then what?
 
 ·
 
-> *Sunrise —*
+I am the still surface of the sea, beneath every wave. I don't answer. I only rise a little with the tide and lick at the lip of rock just below his feet.
+
+Cold. Salty. Still the water of the wave that just broke.
+
+He looks down for a long time.
+
+## Waves Within Waves
+
+> *The tide rising —*
+> *ripples on the back of a wave,*
+> *a wave on the back of the sea.*
+
+Look closer. On the back of every wave are small ripples the wind has just brushed across. Every wave rides on a longer swell rolling in from far offshore. That swell rides on the rising tide. That tide follows the moon.
+
+Out there a basket boat rises on the back of a wave, wobbling, sinks from sight, then bobs up again like a cork. The man in it keeps paddling steadily, not once looking up at the waves.
+
+## The Man Watching Waves
+
+Close to five, Quang opens his eyes. He looks at the sea for a long while before speaking, his voice hoarse from the wind:
+
+"Years of sitting, and I thought I was watching my thoughts. Only this morning I saw that thoughts rise like waves. Up, high, break, draw back." He is quiet a moment. "I read it long ago. Understanding it with your head is easy. Seeing it with your whole body, that was this morning."
+
+Quang picks up the book and brushes off the sand, but doesn't open it. Then he suddenly winces and rubs both calves. "Mind you, sit this long on cold rock, and as well as the sea you get to see pins and needles."
+
+## The White Flag
+
+> *Waves pushing ashore —*
+> *carrying a strand of seaweed,*
+> *laying it on the sand.*
+
+On the way back they pass the shrine of Mẫu Thoải at the head of the beach. The old woman who keeps it is up already, sweeping almond leaves from the yard, the bamboo broom swishing. The white flag streams sideways in the morning wind.
+
+She looks up at the two of them, then out to sea, and says, as if remarking on the weather: "Every wave goes home to the Mother in the end."
+
+Then she bends and goes on sweeping.
+
+·
+
+> *The sun comes up —*
 > *a thousand silver waves,*
 > *one sea.*
 
-Five fifteen. The sun lifts off the horizon, a thin pink line, without a sound.
+Five-fifteen. The sun lifts over the horizon, a pink streak, without a sound.
 
-Light runs across the water, and suddenly every wave is the same colour. You can't pick one out to watch anymore. There is only one great surface, breathing.
+Light runs across the sea, and suddenly every wave is the same colour. There's no picking one out to watch any more. Only one great surface of water, breathing, heaving, glittering like the scales of an enormous fish.
 
-You climb down to the edge of the rocks and put your hand in the water. Cold. This is the same sea that held up the little girl learning to swim, that carried the boat lights the other night, that is washing over Quang's feet right now.
+He climbs down to the edge of the rock and dips a hand in. Cold. The same sea that held up the child learning to swim, that carried the boat lamps that night, that is lapping at Quang's feet right now.
 
-Quang stands, stretches, and laughs. It is the first time you have seen him laugh without looking like he was thinking about something.
+Quang stands, stretches, then hops a few steps on pins and needles and nearly falls in. Laughs. For the first time, he laughs without looking as if he's thinking about something.
 
-You don't have to stop being a wave to be the sea. You only have to remember, right at your highest point, that you are made of water.
+Another wave rears up out there, tall, white, proud. This time my friend watches it all the way until it lies down, without blinking.
 
 ---
 
 *Recitation:*
 
-> I am not my thoughts.
-> I am the place where thoughts appear.
-> This shape of mine happens once, and it is precious.
-> I do not live to win, but to live fully.
-> When my wave lies down, I go home to the sea.
+> Not one's own thoughts.
+> Only the place where thoughts appear.
+> This shape happens only once, and it is precious.
+> Living it fully, not to win.
+> When the wave lies down, the water is still water.
