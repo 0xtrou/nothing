@@ -870,10 +870,20 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     }
     return { set: set, sEnd: sEnd, destroy: function () { svg.remove(); top.style.clipPath = ''; } };
   }
+  // Remove any leftover turn layers (frozen page copies, curl overlays) once no turn is running.
+  function sweepTurns() {
+    if (turning) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.pgturn, svg.curl'), function (n) { n.remove(); });
+    if (!coverCurl) { els.cover.classList.remove('opening', 'closing'); els.cover.style.clipPath = ''; }
+  }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) setTimeout(sweepTurns, 50); });
+  window.addEventListener('pageshow', function () { setTimeout(sweepTurns, 50); });
   function easePeel(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
   function runCurl(curl, reverse, ms, done) {
     var t0 = null, raf = 0, ended = false;
-    function fin() { if (ended) return; ended = true; cancelAnimationFrame(raf); done(); }
+    // Safety net: if the browser pauses animation frames (low-power mode, a hidden tab), finish on a timer so no half-turned page is left on screen.
+    var guard = setTimeout(function () { fin(); }, ms + 400);
+    function fin() { if (ended) return; ended = true; cancelAnimationFrame(raf); clearTimeout(guard); done(); sweepTurns(); }
     function step(now) {
       if (t0 === null) t0 = now;
       var p = Math.min(1, (now - t0) / ms), e = easePeel(p);
@@ -1381,7 +1391,7 @@ self.addEventListener('fetch', (e) => {
 
   // The book itself: network first (so new editions arrive), cache when offline.
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then((res) => {
+    e.respondWith(fetch(req, { cache: 'no-store' }).then((res) => {
       if (res.ok) caches.open(BOOK).then((c) => c.put(BASE, res.clone()));
       return res;
     }).catch(() => caches.match(BASE, { ignoreSearch: true })));
