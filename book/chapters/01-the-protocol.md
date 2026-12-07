@@ -5,134 +5,132 @@
 ---
 
 > *Midnight —*
-> *one flashlight*
-> *steps into the mountain's shadow.*
+> *a single flashlight*
+> *walks into the mountain's shadow.*
 
 ---
 
-The foot of Yên Tử. Eleven at night, late spring.
+The foot of Yên Tử. Close to midnight, late spring.
 
-You sit in the car with the window cracked open for the breeze. The laptop is on your knees, its screen the only light left in the parking lot. A line of text scrolls, then another. The last version has gone out. Nobody is paying for it. Tomorrow morning, a few strangers somewhere will use it without knowing who you are.
+The last bus of the night stops at the crossroads, lets out my friend, and grinds away. Two red tail lights shrink and vanish round the bend. The engine dissolves into the dark. What is left is the frogs in the rice fields, water running somewhere unseen, and the wind.
 
-You close the lid. Then, after a moment, you do something you haven't done in a long time: you shut it down completely. Not sleep. Not standby. The screen goes dark, the keyboard light goes dark, and the night pours into the car like water.
+I see him from very high up. A tiny fleck of red scarf at the foot of the mountain, in a great black field of night. That night is me. I am Nothingness.
 
-You push the laptop to the bottom of your pack, under a thin raincoat and a bottle of water.
+His phone lights up in his hand for a while. A few unread messages. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
 
-At midnight, you start to climb.
+Then he looks up, and sees the mountain.
 
-Down here the air is still damp. Frogs in the rice fields, a stream running somewhere in the dark, the smell of wet earth after an afternoon rain. The first stone step is colder than you expected. Your flashlight reaches three steps ahead. Above those three steps is a whole black mountain, more than a thousand metres of it, and no summit in sight.
+At night Yên Tử is not the gentle mountain of pilgrimage photographs. It wears a black cloak, its back rising into the stars, a band of silver cloud thrown across its shoulder like a scarf someone forgot. It sits there, silent and imposing, like an old man who has been meditating for a thousand years and has no intention of getting up for anyone.
 
-You are not sure why you came. You only know there is a question that won't lie still: *working alone like this, what is it all for, and for whom?*
+Topknot pulled tight. Flashlight on. The first stone step.
 
-·
+## The Mountain's Temper
 
-I am Nothingness. I am the night over this summit, wider than any lamp.
+> *Halfway up the slope —*
+> *the wind snatches the red scarf*
+> *across his face.*
 
-Tonight you have nothing to make. No writing a line, no fixing a bug, nothing to send out to anyone. You will only climb, and look.
+This mountain has a temper of its own, and it makes that clear from the very first steps.
 
-For someone whose hands are always busy, that is the hardest thing of all.
+At the bottom the wind is as mild as a cat curled on a doorstep. By halfway up it has turned savage, lashing the face with cold, flinging the coat open, tearing at the red scarf as if to steal it. Then all at once it drops, so completely it might never have been, so quiet that a heartbeat can be heard in the ears.
 
-## The One on the Summit
+There are stretches where the steps stand straight up, like a ladder someone propped against the sky and walked away from, one step stacked on the next, knees nearly reaching the chest. There are stretches where the stone is slick with dew, black and gleaming like the back of a buffalo fresh from its bath. There are stretches where roots break through the path, twisting and knotted, like old pythons asleep across the way.
+
+The flashlight reaches three steps. Above those three steps is a whole mountain a thousand metres high, bottomless, making no promises at all.
+
+Why he has come, he doesn't know. Only that something won't lie still, something not yet in words, that has ridden with him all the way on the night bus. I can see it, the way one might see a small cloud that keeps hanging over one person's head.
+
+## The Old Woman at the Resting Place
+
+Near one o'clock, on a level patch between two steep flights, there is a small lamp.
+
+An old woman sits on a raincoat folded in two, her back against a mossy slab of rock, a wool shawl wrapped tight around her neck. Her bamboo stick leans beside her, the handle worn glossy as horn. The lamplight falls gold on a flask of tea.
+
+"Sit a minute, child. It's a long climb yet."
+
+She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
+
+I have known her since her hair was black. Every year she comes, a little slower each year. She knows this mountain the way a boatman knows every current of his river: which steps rock, where the wind cuts across, where to rest before the steep part. She doesn't conquer the mountain. She walks with it, humble but unafraid, the way one walks beside a difficult old uncle.
+
+"This mountain doesn't like people in a hurry," she says. "Go slowly, and it lets you up."
+
+## The Thread of Light
 
 > *Late spring night —*
-> *the old woman keeps watch,*
-> *stars fall into her tea.*
+> *the climbers' lamps*
+> *scattered like falling stars.*
 
-While you take your first steps, someone is sitting on the summit, beside chùa Đồng, the little bronze temple at the very top.
+She turns and looks down.
 
-An old woman. She started climbing yesterday afternoon, with a walking stick, resting at every landing. Now she sits on a folded raincoat, her back against the rock, a wool scarf wrapped up to her chin. Beside her is a flask of ginger tea, still warm.
+For the first time since midnight, the road he has climbed appears below him. Deep in the black forest, a thin thread of light, broken here and there, winds along the mountainside like a string of beads someone let slip. The flashlights of the people climbing. From here it is so beautiful it aches, beautiful as a brushstroke no one would dare to add to or take from.
 
-She is not sleeping. She is keeping watch through the night, waiting for the sun.
+"Beautiful, isn't it, child," the old woman says. Then, in the same even voice: "But every one of those dots is somebody gasping for breath."
 
-Above her the stars are thick as scattered rice. Below her the clouds are beginning to rise out of the valleys, grey and silent. A wind comes in from the sea, carrying the smell of pine resin.
+Some dots move quickly, some slowly. One stays still a long time in the same place: someone sitting down hard on a step, holding their knees. One slips quietly back down.
 
-Looking down the mountainside, she can see a thin, broken thread of light winding through the dark forest. Flashlights. The people climbing. This light moves fast, that one slowly. One stays in the same place for a long time. One turns back down.
+The old woman doesn't call to anyone. She doesn't get up. Both hands around the cap of tea, she sits and watches.
 
-One of those lights is you.
+Far below, one point of light stops for a very long time. My friend holds his breath. Then it moves again, slowly, slowly, but upward.
 
-## Three Steps and the Whole Mountain
+The old woman gives a small nod.
 
-Down there, inside the thread of light, you see three stone steps. Sweat, breath, knees. You don't know how far you've come or how far is left. You only know the next step.
-
-Up here, the old woman sees the whole slope. Who is ahead, who is behind, where it gets steep, where someone has stopped to rest. She can see it because she sits far away.
-
-To see a thing clearly, you have to stand a little apart from it. Press your face to the stone and all you see is moss. You have lived your whole life three steps deep: the next line, the next bug, the next night.
-
-## Not Sleeping, Not Running Down
-
-The old woman could do two other things.
-
-She could sleep. Curl into her raincoat, close her eyes, let the night go by. No one would blame her. But then all those lights below would climb through a night no one was watching.
-
-Or she could run down. Go to each climber, carry each pack, light each step. But she is old, and the mountain is long. And even if she were young, everyone still has to climb their own steps. No one can climb for anyone else.
-
-So she does the third thing. She sits there, awake, and watches.
-
-Where she sits is the edge of the summit, between the black sky and the lamps climbing toward it. Out here, all it takes is to stay awake, and you see.
-
-People here have long called the sky a Mother. Mẫu Thượng Thiên, the Mother of the Sky, of clouds and rain and light. The old woman keeps her watch the way mothers stay up for a child who is far from home. No calling, no hurrying. Just a lamp left on.
-
-## The Weight of Stone
+## Mist
 
 > *Two in the morning —*
-> *mist settles on my shoulders,*
-> *wet rock under my hand.*
+> *dew settles on the shoulders,*
+> *wet stone under the hand.*
 
-A little after two, you start to feel the weight.
+"You go on ahead. I'll come after."
 
-The pack drags at your shoulders. Your calves are tight. On the steep stretches you have to grab the rock with your hands, and the rock is cold and slick with dew. You think about the cable car, about your bed, about a cup of coffee.
+After two, the mountain turns its other face. The pack drags at the shoulders. Calves pulled tight as strings. There are stretches where both hands have to grip the rock, ice-cold and slippery with dew.
 
-Don't hate that weight.
+Near chùa Hoa Yên, mist rises from the valley. At first only a few drifting threads, thin as breath. Then it thickens, milky white, spilling over the steps like water over a bank, swallowing the forest, swallowing the path. The flashlight lights only a blur. No step ahead, no step behind. The thread of light below is gone too.
 
-A body that gets tired, stone that is cold, steps that are steep. These heavy things are what hold the night still, long enough for you to understand it. If the night rushed past like a video on fast-forward, you would remember nothing. Aching knees are the mountain's way of telling you: *you are really here.*
-
-Near chùa Hoa Yên, the mist comes down thick as milk. Your flashlight shows only a patch of cloudy white.
-
-There, you catch up with a group of people.
-
-## The Slow Walkers
-
-A dozen or so of them, in áo lam, the grey-blue robes of lay practitioners, walking very slowly. Only one small lamp at the front, carried by a young monk. No one speaks. Breathe in, lift the foot. Breathe out, set it down.
-
-You trail behind them for a few steps, impatient. Then a young woman at the back of the line leans aside to let you pass, and smiles. You go by, breathing hard, and keep climbing.
-
-They have been walking since yesterday afternoon. They are in no hurry to reach the top. They are doing the same thing as the old woman up there, only with their feet: not sleeping, not running, watching one step at a time.
-
-You don't understand that yet. That's all right. The night is long.
-
-## Take It All In, Remember, Let Go
-
-The one who keeps watch does three things.
-
-First, she takes it all in. The old woman looks at every light: the fast ones, the slow ones, the ones that turn back. She grades no one. The person who turns around halfway has their reasons too. She only watches.
-
-Then, she remembers. She keeps one lamp in her heart, a lamp going up alone at midnight, carrying a question.
-
-Then, she lets go. When the sky grows light, she will stand, put her palms together, fold her raincoat, and walk down. She will not mourn the night. The night will have done its work.
+A stone step. Sit down. Breath white in the air. Knees trembling. Something in his chest pulls tight, not tiredness, not sadness, nothing with a name. All this way, to sit in a white space where nothing can be seen.
 
 ·
 
-> *Almost four —*
-> *the lamp at the head of the line*
-> *shrinks into the mist.*
+That whiteness is me too. I lean close to his ear and speak very softly, as softly as mist:
 
-Half past three. You have passed the old pine trees, passed the bamboo forest rustling in the wind. The mist thins as you climb. Above you, for the first time tonight, you see stars.
+The thing pulling tight in you, let it sit beside you for a while, the way the tea flask sits beside the old woman.
 
-On the summit, the old woman pours herself another cup of ginger tea and blows on it gently. Below her, the sea of clouds has gone flat. The thread of light on the mountainside is still there, slow and patient.
+Mist doesn't take the path away. It only keeps it for a while.
 
-She doesn't know who you are. When you reach the top, you won't recognize her either. But all night long, someone stayed awake to watch you climb.
+Down there, inside this whiteness, there is a small lamp still awake.
 
-So did I. I have never slept. I have only been waiting for you to be still enough to know that you are being watched over.
+He doesn't know who spoke. Only that his breath comes a little longer.
 
-Half an hour more to the summit. Keep climbing. I am up here.
+## The Pines
+
+The mist thins. Old pines appear, their trunks twisted like giant ropes someone braided seven hundred years ago and stood upright in the mountain. Their roots crawl across the steps like hands.
+
+A hand rests on a trunk. The bark is cold, damp, and as steady as the mountain.
+
+Ahead, a line of people in áo lam, the grey-blue robes of lay practitioners, walks very slowly. Breathe in, lift the foot. Breathe out, set it down. No one speaks. The red scarf follows them a while, then passes.
+
+·
+
+> *Nearly four —*
+> *behind him, one lamp*
+> *slowly climbing.*
+
+Through the rustling bamboo, the mist thins and is gone. Overhead the stars come out, crowded and glittering, almost close enough to touch. The wind blows up from the sea, wide and free, pulling the red scarf straight out behind.
+
+He turns and looks down.
+
+The thread of light still winds along the mountainside, from the foot of the mountain all the way to here. As beautiful as before. But he can no longer see it as a painting. In every point of light there is someone sitting down hard, a trembling knee, a white breath. Somewhere among them is the old woman's lamp. He can't tell which.
+
+Above, the summit is still lost in darkness.
+
+From where I am, in the middle of that thread of light, a fleck of red scarf moves upward. Slowly, slowly, but upward.
 
 ---
 
 *Recitation:*
 
-> I am not the hand that hurries.
-> I am not the sleep that turns away.
-> I am the one who sits at the edge of the night,
-> the silence in which every footstep sounds.
-> I take it all in, I remember, and I let go.
-> I choose to stay awake, and see.
+> Carrying something that has no name yet,
+> letting it walk alongside, through the climb, through the mist.
+> Cold stone underfoot, stars overhead.
+> Sometimes sitting down to watch the other lamps climb,
+> not calling out, not turning away.
+> Choosing to stay awake, and keep climbing.
