@@ -60,6 +60,8 @@ Cuốn sách là một hành trình, do Hư Không kể về "anh bạn của t�
 ## 5. Lời văn
 
 - Lời thường, người thành phố đọc là hiểu; ít Hán Việt nặng.
+- Con nói với mẹ: câu cú rõ ràng, lễ phép ("mẹ ạ", "con..."), rất yêu thương mẹ. Không nói trống không, không cụt lủn.
+- Dùng "yêu thương", không dùng "thương" đứng một mình để chỉ tình cảm.
 - Đoạn hai đến bốn câu, nhiều chỗ thở.
 - Giác quan trước hết: **lạnh, gió, mùi, tiếng**. Mùi nhựa thông, đá ướt dưới bàn tay, tiếng chuông ngân.
 - Màu thủy mặc: mực đen, xám bạc, trắng sương, xanh rêu. Bình minh chỉ là một vệt.
