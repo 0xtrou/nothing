@@ -80,12 +80,20 @@ At the head of the beach, Bà Hòa has lit the day's first incense. The white fl
 
 He goes to say goodbye. She asks where he's going. Up into the mountains. She nods, gives no long advice. Her eyes go past his shoulder, out to the jetty, where a back is squatting. Just goes into the house without a word and comes back with a packet of dried fish wrapped in newspaper, tied with banana fibre. "For your mother. Grill it, tear it up, dip it in chilli sauce."
 
-Duyên sits on the shrine step with little Sò in her lap. The child isn't fully awake, cheek pressed to her mother's shoulder. Duyên doesn't go out to the jetty. She looks out at it and sings under her breath, the voice that keeps twelve oars in time every morning now small as a breath:
+Lực carries his bag up to the shrine step. Duyên asks if he’s put the letter in the inside pocket. He feels his shirt pocket and sets the bag down again.
+
+“If Uncle Tư asks about the engine, go ahead and sell it,” he says.
+
+“I’ve asked him to come and look. He can borrow it till the end of the month. He pays for diesel and I take the fish to market. If there’s still hardly anything by then, I’ll sell it.”
+
+Lực looks at her for a moment. He unzips his bag and puts the letter inside. “All right. You work it out with him.”
+
+Little Sò is barely awake, her cheek against her mother’s shoulder. As Lực goes down to the jetty, Duyên shifts the girl onto her lap and sings under her breath:
 
 *"Boat, when you come home, will you remember the landing?*
 *The landing, with one whole heart, keeps waiting for the boat."*
 
-Little Sò slips off her mother's lap, runs after the red scarf, and presses a white cockle shell into his hand, thin as a flower petal. "You're on Dad's boat. Look after my dad." Then she runs straight back to the shrine step without another word.
+Little Sò slips off her mother's lap, runs after the red scarf, and presses a white cockle shell into his hand, thin as a flower petal. "You're taking the same ferry as Dad. Look after him, will you?" Then she runs straight back to the shrine step without another word.
 
 ·
 

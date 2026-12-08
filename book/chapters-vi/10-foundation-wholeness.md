@@ -104,8 +104,7 @@ Trên vách đá, cây pơ mu đứng trong nắng, cả hai nửa, một gốc.
 
 *Lời nguyện:*
 
-> Không chặt bỏ phần nào của mình.
-> Gom tất cả về, quanh cùng một gốc.
-> Đói thì nhận một nắm xôi.
-> Gặp người đang nứt vỡ, làm vách đá, không vội sửa.
-> Vết nứt không làm mất gốc.
+> Nước lạnh qua từng kẽ tay.
+> Mở lá chuối, chia nắm xôi.
+> Nắng lên tới nửa thân khô.
+> Ngồi thêm một lúc trên đá.

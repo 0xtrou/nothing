@@ -20,7 +20,7 @@ Làng chài trên đảo Quan Lạn, ngoài vịnh Bái Tử Long. Năm giờ r�
 
 Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng lì tới tận chân trời, nơi mặt trời vừa nhô lên một nửa, đỏ như lòng đỏ trứng. Những chiếc mủng tre, thứ thuyền thúng nhỏ của người vùng này, nằm úp trên cát như những cái bát khổng lồ ai úp sau bữa cơm. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
 
-Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ các tướng nhà Trần, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
+Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ vua Lý Anh Tông cùng các vị có công với làng đảo, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
 
 Theo sông Hồng xuôi về tới đây, anh bạn của tôi ngồi trên một chiếc mủng úp ngược, ba lô dưới chân, chân trần vùi trong cát. Tới đây vì muốn nhìn biển. Ở lại vì cảnh trước mặt.
 

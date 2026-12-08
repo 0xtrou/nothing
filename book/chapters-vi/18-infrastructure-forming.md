@@ -70,7 +70,7 @@ Chiều hôm sau, trời đổi màu. Mây từ ngoài khơi kéo vào thành t�
 
 Hai đêm sau, bão về.
 
-Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Không ai ngủ.
+Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Nhiều nhà còn thức.
 
 Ông Phong gọi về nhà, bật loa ngoài vì tai đã kém. Lần đầu tiên nghe tiếng bà nhà ông, nhỏ nhẹ, chẳng sáng nắng chiều mưa gì: "Ông ăn gì chưa? Bão thì ngồi trong nhà, đừng ra." Ông dạ, dạ, như cậu học trò. Cúp máy, ông ngồi im một lúc. "Bão qua, tôi về. Lâu lắm rồi chưa ăn cơm nhà."
 

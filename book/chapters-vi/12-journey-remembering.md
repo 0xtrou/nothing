@@ -96,8 +96,7 @@ Ngón tay chạm vào màn hình, gõ chậm từng chữ: *"Con ăn tối rồi
 
 *Lời nguyện:*
 
-> Rời vũng nước yên, để thành dòng.
-> Vòng qua đá, và đá dạy mình hát.
-> Vỡ ra, rồi gom lại ở chỗ sâu hơn.
-> Không cần biết trước đường,
-> chỉ cần cứ xuống, như nước.
+> Dò từng gờ đá dưới chân.
+> Vắt đôi giày ướt lên vai.
+> Ở chỗ hai dòng gặp nhau,
+> nhìn đường ranh nhạt dần.

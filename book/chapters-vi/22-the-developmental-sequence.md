@@ -109,9 +109,11 @@ Người giữ nghĩa trang là một ông già gầy, đi dép cao su. Nghe h�
 
 Tùng.
 
-Những đêm cuối ở viện, người ngồi cạnh giường bố là Tùng. Anh thì bận: giấy tờ, viện phí, thuốc men, họ hàng, chỗ kê bàn thờ.
+Có đêm ở viện, Tùng xuống tận quầy thu tiền tìm anh. "Bố thức đấy. Anh lên ngồi với bố đi."
 
-Lời dặn cuối của bố là cho đứa em.
+Anh còn xếp hàng, trong tay là một xấp giấy biên lai ghim lệch. Nếu bỏ hàng, sáng mai lại phải xin nghỉ để xuống đóng. Anh bảo Tùng lên trước, anh lên ngay.
+
+Lúc lên, bố đã ngủ. Tùng ngồi bóc quả quýt bên giường, gỡ từng sợi xơ trắng cho vào cái đĩa nhựa. Nó đẩy nửa quả sang. Anh ăn hết. Hai anh em nói chuyện tiền thuốc.
 
 ·
 

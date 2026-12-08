@@ -109,9 +109,11 @@ The keeper of the cemetery is a thin old man in rubber sandals. When asked, he d
 
 Tùng.
 
-Those last nights in the hospital, the one sitting by their father's bed was Tùng. He himself was busy: forms, hospital fees, medicines, relatives, where the altar should go.
+One night at the hospital Tùng came all the way down to the cashier’s desk to find him. “Dad’s awake. Go sit with him.”
 
-Their father's last wish was for the younger son.
+He was still in the queue, holding a sheaf of receipts stapled crookedly together. If he left it, he’d have to take time off again in the morning to come down and pay. He told Tùng to go on up. He’d be right there.
+
+By the time he went up, their father was asleep. Tùng sat peeling a mandarin by the bed, picking off each white thread of pith and dropping it on a plastic plate. He pushed half the fruit over. His brother ate it. They talked about what the medicine cost.
 
 ·
 

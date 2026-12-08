@@ -70,7 +70,7 @@ The next afternoon the sky changes colour. Cloud comes in from the open sea in l
 
 Two nights later, the storm arrives.
 
-Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. No one sleeps.
+Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. Many are still awake.
 
 Mr. Phong rings home with the speaker on, his hearing not what it was. For the first time his wife's voice is heard, soft, no sunshine or rain about it: "Have you eaten? If there's a storm, stay indoors, don't go out." He says yes, yes, like a schoolboy. When he hangs up he sits quiet for a while. "When the storm's passed, I'm going home. It's been a long time since I ate at my own table."
 

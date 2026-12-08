@@ -104,8 +104,7 @@ On the cliff, the cypress stands in the sun, both halves, one root.
 
 *Recitation:*
 
-> Not cutting away any part of oneself.
-> Gathering everything back around one root.
-> Hungry, accepting a ball of sticky rice.
-> Meeting someone who is cracking, being the cliff, not rushing to fix.
-> A crack does not mean losing the root.
+> Cold water between each finger.
+> Open the banana leaf and share the rice.
+> Sun reaches the dry half of the trunk.
+> Sit a little longer on the stone.

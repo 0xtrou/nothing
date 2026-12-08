@@ -67,8 +67,6 @@ And one more. From his younger brother, three years without a single word betwee
 
 *"Anh, are you free? I want to talk."*
 
-For three years Tùng has looked at every one of his cloud-and-mountain photos, and never pressed a thing.
-
 His finger stops on the screen. He can't press it. Three years. Something said in anger, a door slammed. A bunch of dried chrysanthemums on a grave without a name. So much rises in his throat at once, bitter as strong green tea.
 
 From the bell tower, the old monk has just drawn back the ram.
@@ -93,7 +91,7 @@ My friend stands in the middle of the courtyard at chùa Hoa Yên, facing the va
 
 I only see him standing there a long time. When his shoulders drop, he speaks.
 
-"The ground floor. You decide."
+“Downstairs. Talk it over with Mum, will you? As far as I’m concerned, go ahead.”
 
 Then he laughs. Then he lifts a hand to wipe his eyes, and tells the novice sweeping the courtyard that it's the mountain wind, it stings.
 
@@ -133,7 +131,7 @@ Mr. Phong sets his cup down and stops laughing. Quang sits very still too.
 
 Three in the afternoon. A tea stall at the foot of the mountain, right by the Giải Oan stream, charcoal smoke drifting blue.
 
-Out in the car park, the pilgrim group has just come down. Their leader still has the loudspeaker clipped to his belt, still preaching on letting go, while he hurries everyone to squeeze onto the coach on time, his other arm clamped round his bag of offerings.
+Out in the car park, the pilgrim group has just come down. Their leader still has the loudspeaker clipped to his belt, still preaching on letting go. At roll call he tells everyone to take their time, then urges the driver to shut the doors and keep to the timetable. His bag of offerings gets the seat beside him.
 
 The sound of a motorbike turning in from the road, familiar as the bicycle bell of long ago. Tùng props the bike up and takes off his helmet. Hair cut short, oil still in the creases round his nails. He stands looking at his elder brother a while, then sits down on the plastic stool opposite.
 

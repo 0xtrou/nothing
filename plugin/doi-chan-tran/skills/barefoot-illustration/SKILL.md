@@ -1,6 +1,6 @@
 ---
 name: barefoot-illustration
-description: Illustration pipeline of "Đôi chân trần" (Barefoot) — the ink-wash house style, the traveller's look, cultural-accuracy guards, tools/plates.json, generating chapter plates and the watermark washes behind the text (landscape and portrait), and how to check every image before it ships. Use when adding, fixing or regenerating any chapter plate, wash, cover or appendix image, or when a chapter moves position.
+description: Illustration pipeline of "Đôi chân trần" (Barefoot) — the ink-wash house style, the traveller's look, cultural-accuracy guards, tools/plates.json, generating chapter plates and the watermark washes behind the text (landscape and portrait), and how to prompt and verify believable human anatomy, poses, tools, and crops before an image ships. Use when adding, fixing or regenerating any chapter plate, wash, cover or appendix image, or when a chapter moves position.
 ---
 
 # Barefoot · Illustration
@@ -24,7 +24,14 @@ Every chapter has three images of the same scene: a **plate** (colour-accented i
 - Sea scenes at sea (casuarinas, sandbars, islands), river scenes on rivers; never mix.
 - No real martyr's name or readable grave text; no identifiable real private person.
 
-## 3. Files
+## 3. Human figures: design the pose before the image
+
+- Specify shot distance, view angle, action, and what supports each principal figure: ground, footboard, bench, wall. When the action allows it, use a stable seated or planted stance and a side or three-quarter view. Keep people small in the overall composition, with enough separation to inspect the figure that carries the scene.
+- Describe visible points of contact in order. For a seated steerer: hips on the stern bench, knees naturally bent, hands on the same continuous steering oar, blade entering the water. Ask for a readable gap where arms, torso and handle might merge. Give every visible tool a single owner and a plausible place to bind, rest or enter the material. State the visible headcount when the prose gives a count.
+- For a failed reference, ask for a full redraw. Specify which parts to carry over, such as palette and setting, and replace the pose or viewpoint that failed. Do not use a distorted close-up as an anatomy reference. For a portrait wash, choose the crop or redraw deliberately and inspect what it enlarges.
+- Before exporting, inspect the master at full size. Trace head, neck, shoulders, elbows, wrists, pelvis, knees and feet as far as the scene reveals them. Check that weight has a support, that limb endpoints belong to the right figure, and that grips, blades, overlaps and perspective are plausible. Open the final plate and both wash orientations too. Redraw if a prominent figure has a fused or extra limb, a joint that bends the wrong way, a floating stance or a broken grip. A smaller export does not fix the pose.
+
+## 4. Files
 
 - `tools/plates.json`: `_style` (plate style), `_traveller`, and `plates` keyed by `ch-N`, `appendix`, `appendix-2`; each has `prompt`, `en`, `vi` (captions / alt text, one sentence, describes the picture plainly).
 - Plates: `deploy/public/book/barefoot/plates/<id>-{800,1400}.webp` (16:9).
@@ -32,7 +39,7 @@ Every chapter has three images of the same scene: a **plate** (colour-accented i
 - Masters (PNG, gitignored, may be wiped between sessions): `tools/.plate-masters/<id>.png`, `wash-<id>.png`, `wash-<id>-p.png`.
 - Ids follow **position**: chapter N is the Nth sorted file. If chapters are reordered, rotate the plates.json keys and rename every plate, wash and master file in the same commit (`git mv`), or the build will attach the wrong picture.
 
-## 4. Generate
+## 5. Generate
 
 Needs `SOLO_ENGINEER_API_URL` and `SOLO_ENGINEER_API_KEY` in the environment (never print them). Model: `codex/gpt-image-2` (override with `PLATE_MODEL`).
 
@@ -45,7 +52,7 @@ python3 tools/gen-washes.py --reprocess ch-17     # re-level from the master, no
 
 Several ids may be passed at once; they run in parallel. The wash prompt is the plate prompt plus the wash style in gen-washes.py (`STYLE`, `LAND`, `PORT`); fix the scene in plates.json, the treatment in the script.
 
-## 5. Check before shipping
+## 6. Check before shipping
 
 Look at every new image yourself (Read the webp) and confirm:
 

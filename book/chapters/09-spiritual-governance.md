@@ -64,7 +64,13 @@ His younger brother. Tùng. When they were small, every afternoon the two of the
 
 Every summer the same. Even a single ice lolly went back and forth between them. They shared out the marbles and played right there in the lane. Once Tùng came off his bicycle and split his knee open, and he carried him home on his back; the whole way the boy cried into his collar, and at the gate he stopped, afraid their mother would scold.
 
-Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to open a motorbike repair shop on the ground floor of their mother’s house. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out:
+Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to open a motorbike repair shop on the ground floor of their mother’s house. Tùng turned over an old calendar sheet and sketched a workbench by the shutter. His brother asked where customers would leave their bikes. The lane was so narrow even the rubbish cart had to squeeze through.
+
+Their mother bent over the sketch. “Leave me room to get to the stairs. And no starting engines while I eat.”
+
+He folded the sheet. “Leave it with me, Mum.”
+
+Tùng reached for it. His brother held on to one corner.
 
 "What would you know."
 
@@ -112,8 +118,7 @@ The sky where the flock was flying is empty now, fathomlessly deep, full of star
 
 *Recitation:*
 
-> No need to fly at the front.
-> Watching out for the one alongside.
-> Seeing clearly, tilting first; when another sees more clearly, following.
-> When someone falls out of step, leaving a space for them to return.
-> The whole flock flies, and the sky is wide enough for all.
+> The flooded fields hold the first few stars.
+> The sky is empty of wings.
+> The phone is still off in a coat pocket.
+> Hold the coffee to warm both hands.

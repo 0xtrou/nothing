@@ -84,9 +84,7 @@ But for now, the sun has reached the red scarf, and it blazes like the smallest 
 
 *Recitation:*
 
-> Wanting what one makes to live forever,
-> and knowing the light will draw back this afternoon.
-> The further ink spreads, the paler the stroke.
-> Reaching out not to own, but to be seen.
-> Standing between two peaks, taut as a band of cloud,
-> so the light can cross.
+> The coffee cool in the hand.
+> Sun still on the far summit.
+> Down in the valley, smoke rises from one roof.
+> Come evening, watch where the light goes first.

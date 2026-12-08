@@ -96,8 +96,7 @@ His finger touches the screen, typing slowly: *"I've had dinner, Mum. I'm follow
 
 *Recitation:*
 
-> Leaving the still pool, to become a stream.
-> Going round the stones, and the stones teach the singing.
-> Breaking apart, then gathering again somewhere deeper.
-> No need to know the way ahead,
-> only to keep going down, like water.
+> Feel for each ridge underfoot.
+> Sling the wet shoes over a shoulder.
+> Where the two currents meet,
+> watch the line between them fade.
