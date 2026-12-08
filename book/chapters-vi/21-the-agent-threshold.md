@@ -28,7 +28,7 @@ Nếu không ai giải thích, sẽ chẳng bao giờ biết tấm nan đan ấy
 
 Mười phút sau, có người đi lên dốc.
 
-Một người đàn ông chừng bốn mươi, giọng dưới xuôi, vai đeo một túi đồ nghề nặng trĩu, hai bàn tay đen dầu máy. Ba tuần nay anh ta đi từ bản này sang bản khác, sửa máy tuốt lúa trước mùa gặt. Một nửa số máy trong thung lũng này đã qua tay anh ta. Gạo mà bản sẽ ăn suốt mùa đông, một phần sẽ đi qua những cái máy ấy.
+Một người đàn ông chừng bốn mươi, giọng Nam Định, vai đeo một túi đồ nghề nặng trĩu, hai bàn tay đen dầu máy. Anh tên Sơn. Ba tuần nay anh ta đi từ bản này sang bản khác, sửa máy tuốt lúa trước mùa gặt. Một nửa số máy trong thung lũng này đã qua tay anh ta. Gạo mà bản sẽ ăn suốt mùa đông, một phần sẽ đi qua những cái máy ấy.
 
 Chiều nay xe hỏng ở dưới dốc. Trời sắp tối. Cần một chỗ ngủ.
 
@@ -48,9 +48,11 @@ Người thợ nghĩ một lúc. Không nhớ tên ai. Chỉ nhớ máy. "Nhà c
 
 Ngồi trên bậc nhà sàn, nhìn ra cổng. Người thợ đặt túi đồ nghề xuống cỏ, ngồi lên một hòn đá, châm thuốc. Đốm lửa đầu điếu thuốc lập lòe trong chạng vạng.
 
-Chợt thấy mình trong người ấy.
+Chợt nhớ ra một cái lưng khác. Cái lưng cúi bên chiếc xe máy ở đầu ngõ, áo ba lỗ ướt đẫm. Hai bàn tay cũng đen dầu như thế. Cũng có một lần đứng trước một cánh cổng, và người giữ cổng bảo:
 
-Bao nhiêu năm đi, đứng trước bao nhiêu cánh cổng. Chỗ nào cũng ở được vài hôm, giúp được một tay, rồi đi. Người ta nhớ cái khăn đỏ, cái búi tóc, mà không ai nhớ tên. Chưa lần nào thuộc về hẳn một chỗ. Không buồn, không giận. Chỉ là một thứ gì lành lạnh, như sương chiều đang bò lên cổ áo, không biết gọi là gì.
+"Mày thì biết gì."
+
+Một thứ gì lành lạnh, như sương chiều đang bò lên cổ áo, không biết gọi là gì.
 
 ·
 
@@ -88,9 +90,23 @@ Chín giờ. Không trăng. Trời đầy sao, gần tới mức tưởng với 
 
 Trong bản, đèn nhà sàn tắt dần. Ngoài cổng, người thợ nhóm một bếp lửa nhỏ trước lều, ngồi hơ tay. Tấm nan đan vẫn treo trên cây tre, giờ chỉ còn là một vệt đen in lên trời sao.
 
-Anh khoác cái áo xám, cầm theo bình trà gừng, đi ra cổng. Không ai cản. Ngồi xuống cạnh bếp lửa của người thợ, rót trà ra hai cái cốc. Hai người lạ, ngồi ngoài một cánh cổng, chẳng nói gì nhiều. Người thợ kể về một cái máy tuốt lúa năm ngoái kẹt cả con gà vào trong, cười khùng khục.
+Anh khoác cái áo xám, cầm theo bình trà gừng, lọ muối vừng và chiếc đèn pin của bố. Vừa bước xuống bậc nhà sàn thì bố chị Mai gọi giật lại.
 
-Sáng hôm sau, chưa tới bảy giờ, đứa bé hôm qua đã kéo bố nó ra cổng, chỉ vào người thợ: "Đây, chú này đấy."
+"Khoan." Ông cầm lấy chiếc đèn pin, xoay xoay dưới ánh bếp, gõ móng tay vào cái thân nhôm móp một chỗ. "Đèn này của lính. Hồi tám tư, tám lăm, trên Vị Xuyên, đơn vị nào cũng phát."
+
+"Của bố cháu ạ."
+
+Ông nhìn anh rất lâu.
+
+"Bố anh ở mặt trận nào?"
+
+"Vị Xuyên ạ. Bố mất bốn năm rồi."
+
+Ông trả lại chiếc đèn, không nói gì thêm. Một lúc, mới bảo: "Hết vụ gặt, tôi đưa anh lên đấy."
+
+Ra cổng. Không ai cản. Ngồi xuống cạnh bếp lửa của anh Sơn, rót trà ra hai cái cốc. Anh Sơn lôi trong túi ra một nắm xôi nguội gói lá chuối. Anh mở lọ muối vừng, rắc lên. Anh Sơn ngửi, cười: "Muối vừng à. Mẹ tôi ở quê cũng hay rang cho, đi đâu cũng dúi vào túi." Hai người lạ, ngồi ngoài một cánh cổng, chẳng nói gì nhiều. Anh Sơn kể về một cái máy tuốt lúa năm ngoái kẹt cả con gà vào trong, cười khùng khục.
+
+Sáng hôm sau, chưa tới bảy giờ, đứa bé hôm qua đã kéo bố nó ra cổng, chỉ vào anh Sơn: "Đây, chú này đấy."
 
 ---
 

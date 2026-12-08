@@ -16,9 +16,9 @@ Above, the steps went straight up into cloud, each one appearing only when the t
 
 Old Mr. Thành stopped there too, leaning on his stick, breathing out a thread of white. "Every step has to be walked," he said. "But only the resting spots let you sit." Then he went on, slow, steady, not counting.
 
-He was counting. He had been counting since the foot of the mountain: a hundred, two hundred, three hundred, murmured to the rhythm of his breath like house numbers down a long street. Counting so as not to think. Counting because a number was the one thing he could hold for certain in the dark. It was how he did everything: grip it tight, take hold of the whole, and only then feel at ease.
+He was counting. He had been counting since the foot of the mountain: a hundred, two hundred, three hundred, murmured to the rhythm of his breath like house numbers down a long street. Counting so as not to think. Counting because a number was the one thing he could hold for certain in the dark.
 
-For three years he had been counting like that, counting things no one can count. How much work the house still held. How many meals his mother still ate alone. How many questions his brother still had, the ones he hadn't yet asked, or that he hadn't let him ask for himself.
+For three years he had been counting like that, counting things no one can count. How much work the house still held. How many meals his mother still ate alone. How many questions Tùng still had, not yet asked. How many more days the ground floor would stand empty.
 
 ·
 
@@ -42,8 +42,6 @@ Above, Mr. Thành has gone round the bend. Only the sound of his stick on the st
 
 He stops counting. He keeps climbing.
 
-The numbers were never a cage. They were stone steps.
-
 ---
 
 *Recitation:*
@@ -52,4 +50,4 @@ The numbers were never a cage. They were stone steps.
 > not counting, to know where I stand.
 > Light three steps, take three steps.
 > Sit at the resting spot, look back along the road.
-> Then let go, so whoever follows can count their own.
+> Leaving the stone steps for whoever follows to count.

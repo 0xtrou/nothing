@@ -12,15 +12,23 @@
 
 Mù Cang Chải. Five in the morning, early September.
 
-My friend wakes because of the cold. Out on the stilt-house veranda, mist lies in the valley like milk poured into a bowl. Then it thins, and the paddies appear: tier upon tier, circling the backs of the rolling mountains. As if someone had taken a brush and drawn hundreds of curving strokes across the hillsides, not one touching another.
+My friend wakes because of the cold. Out on the veranda of the wooden house, mist lies in the valley like milk poured into a bowl. Then it thins, and the paddies appear: tier upon tier, circling the backs of the rolling mountains. As if someone had taken a brush and drawn hundreds of curving strokes across the hillsides, not one touching another.
 
 There is still water in the paddies. The rice is heavy with grain, the tips beginning to turn gold, but the stalks still stand in a layer of clear water. Each terrace holds a piece of sky: this one still grey, that one already blushing with a streak of pink.
 
 From the high forest, water runs down through little channels dug along the slope. You hear it before you see it. Trickling, steady, unhurried.
 
-Summer by the sea. Then a night bus over the Khau Phạ pass while cloud still smothered the summit, the wind lashing the windows as if it meant to fling the whole bus into the gorge, brought him here.
+From the sea, back through Hà Nội. This time he went as far as the head of the lane.
 
-Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. He is watching a Hmong man walk along the paddy banks with a small hoe, stooping here, patting the earth there.
+Tùng's repair shop is right at the head of the lane, a tin sign lettered in red paint, the roller shutter pulled half up. Inside, a back bent over a motorbike, vest soaked through, both hands black with oil. A spanner knocking on metal, steady.
+
+He stood at the head of the lane, exactly where his mother always stands.
+
+A while. Then he turned away.
+
+The night coach from Mỹ Đình along Highway 32, through Nghĩa Lộ, through Tú Lệ fragrant with new green rice flakes, then up the Khau Phạ pass while cloud still smothered the summit, the wind lashing the windows as if it meant to fling the whole bus into the gorge, brought him here.
+
+Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. He is watching Mr. Giàng A Páo, the Hmong man of the house, walk along the paddy banks with a small hoe, stooping here, patting the earth there.
 
 "He's checking the banks," Mr. Phong says without turning. "Does it every morning."
 
@@ -42,17 +50,19 @@ Look more closely, and the banks aren't sealed.
 
 Each one has a small notch cut across it, stopped with a fistful of mud or a stone. When the upper paddy has enough water, the notch is opened and the water spills down into the one below. In heavy rain it's opened wider, so the bank won't burst. In a long dry spell it's closed, to keep water round the roots.
 
-The Hmong man has reached the bank right below the veranda. He stops, nods a greeting, and walks on along that very bank, nimble, between two sheets of water, as if on a tightrope.
+Mr. Páo has reached the bank right below the veranda. He stops, nods a greeting, and walks on along that very bank, nimble, between two sheets of water, as if on a tightrope.
 
 There are no roads here. The banks are the roads. Children walk to school along the banks. People carry rice, lead buffalo, visit each other along the banks. Two families with neighbouring paddies share a bank, and meet each other on it every day.
 
 ## The Seep
 
-Close to seven. The Hmong man stops at a lower stretch of bank where water is seeping in a thin line into the paddy below. He bends, scoops a hoe-load of mud, packs it on and smooths it flat with the back of his hand. Then stands looking a while, waiting to see if it still seeps.
+Close to seven. Mr. Páo stops at a lower stretch of bank where water is seeping in a thin line into the paddy below. He bends, scoops a hoe-load of mud, packs it on and smooths it flat with the back of his hand. Then stands looking a while, waiting to see if it still seeps.
 
 My friend watches that seep for a long time.
 
-So many years of going, just going, building no banks at all. Going wherever anyone suggested, nodding to whatever anyone asked, able to stay anywhere for a few days and then drift on. He called that freedom. But watching that thin line of water, quiet, unnoticed, he suddenly sees himself in it: seeping away little by little, with no idea how low he has run. A tiredness with no name, very old, only now recognised.
+The narrow house behind Chùa Bộc street. For three years the ground floor has stood empty. His father's tea table pushed against the wall under a thin film of dust. The key to the roller shutter in his pocket, carried wherever he goes.
+
+A tiredness with no name, very old, seeping out little by little, like that line of water, thin, quiet, unnoticed.
 
 ·
 
@@ -68,11 +78,11 @@ At the edge of that piece of sky, a red scarf.
 > *several terraces*
 > *now one brown smear.*
 
-On the far side of the valley is a landslip. The family in the stilt house tell it: in last year's rains, a bank high up burst in the night. The water flooded the terrace below, which couldn't hold and burst too. By morning, seven or eight terraces were nothing but a long brown smear sliding down into the stream.
+On the far side of the valley is a landslip. The family in the house tell it: in last year's rains, a bank high up burst in the night. The water flooded the terrace below, which couldn't hold and burst too. By morning, seven or eight terraces were nothing but a long brown smear sliding down into the stream.
 
 "That spot had been seeping since the dry season," the man of the house says flatly. "The family'd gone off to work far away. No one came back to fix it."
 
-Next spring, before the water goes in, people will rebuild the banks on every terrace again. Every year, since their grandparents' time. Not because the banks are broken. Because a bank only stays a bank when someone keeps it.
+Next spring, before the water goes in, people will rebuild the banks on every terrace again. Every year, since their grandparents' time.
 
 ·
 
@@ -82,13 +92,15 @@ Next spring, before the water goes in, people will rebuild the banks on every te
 
 The sun clears the eastern range. Light runs down the terraces, the upper ones first, the lower after, as if someone were pouring honey from the top of the hill.
 
-Eight o'clock. The mist has all burned off. The valley is gold and green now, blazing, each terrace a slightly different shade. The Hmong man has walked the full round of the banks and sits by the channel, washing his hands in the cold water from the forest. The water passes over his hands, runs into the first paddy, spills through the notch into the second, the third, all the way to the foot of the hill.
+Eight o'clock. The mist has all burned off. The valley is gold and green now, blazing, each terrace a slightly different shade. Mr. Páo has walked the full round of the banks and sits by the channel, washing his hands in the cold water from the forest. The water passes over his hands, runs into the first paddy, spills through the notch into the second, the third, all the way to the foot of the hill.
 
-Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. A few words carry: "...I won't be at the meeting this week. You decide. I trust you."
+Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. A few words carry:
+
+"...I won't be at the meeting this week. You decide. I trust you."
 
 His own father never once said those words. He only let go of the bicycle seat.
 
-My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after the Hmong man. The man hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
+My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after Mr. Páo. He hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
 
 ---
 
