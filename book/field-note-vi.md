@@ -18,7 +18,7 @@ Phía trên, bậc đá đi thẳng vào mây, mỗi bậc chỉ hiện ra khi �
 
 Anh thì đếm. Anh đã đếm suốt từ chân núi: một trăm, hai trăm, ba trăm, đọc nhẩm theo nhịp thở, như đọc số nhà trên một con phố dài. Đếm cho khỏi nghĩ. Đếm vì con số là thứ duy nhất anh cầm chắc trong tay giữa đêm đen.
 
-Ba năm nay anh cũng đếm như vậy, đếm những thứ đáng ra không ai đếm được. Nhà còn bao nhiêu việc. Mẹ còn bao nhiêu bữa cơm một mình. Tùng còn bao nhiêu chuyện chưa kịp hỏi. Tầng một còn bao nhiêu ngày để trống.
+Ba năm nay anh vẫn đếm như thế. Bao nhiêu tối mẹ ăn cơm một mình? Đã mấy cái Tết hai anh em về thắp hương lệch giờ?
 
 ·
 

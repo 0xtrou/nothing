@@ -74,7 +74,7 @@ Chị lau mặt vào tay áo, nhìn cái quần ướt tới thắt lưng, cư�
 
 Chị hất hàm về phía đầu gối anh: "Không ghé trung tâm chứ gì." Anh cười, chịu. Chị bảo duỗi chân ra, ấn mấy chỗ bằng hai ngón cái, anh nhăn mặt, chị gật gù. "Chưa sao. Xuống tới đồng bằng thì đi chậm lại."
 
-Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Muốn ra biển. Nói xong lại lắc đầu, như chưa tin mình dám. Anh bảo mình đang theo sông ra biển, ra một hòn đảo ngoài Vân Đồn, có cái làng chài tên Quan Lạn. Chị nhẩm lại cái tên, như cất vào túi áo.
+Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Muốn ra biển. Nói xong lại lắc đầu, như chưa tin mình dám. Anh bảo mình sẽ theo sông Hồng ra biển rồi ghé một làng chài trên đảo Quan Lạn. Chị nhẩm lại cái tên, như cất vào túi áo.
 
 ·
 

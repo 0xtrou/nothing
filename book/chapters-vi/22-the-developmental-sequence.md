@@ -28,7 +28,7 @@ Trên bờ ruộng rộng nhất, nơi người cả bản vẫn đi qua, một 
 
 Người mẹ trẻ không kéo con đi. Lúc con bé đứng khựng lại, chị cũng đứng lại, chờ. Lúc nó ngồi phệt xuống nhặt một hạt thóc rơi, chị cũng ngồi xuống, chờ nó nhặt xong, ngắm xong, định bỏ vào miệng thì gạt ra.
 
-Quang ngồi bệt bên cạnh, cổ quàng cái khăn len vay của bố chị Mai, nhìn con bé không chớp mắt. "Tôi cũng từng đi thế này à?" Quang lẩm bẩm. Chị Mai đáp ngay: "Anh thì chắc bò tới năm tuổi." Quang ngã ngửa ra bờ ruộng mà cười.
+Quang ngồi bệt bên cạnh, cổ quàng cái khăn len mượn của bố chị Mai, nhìn con bé không chớp mắt. "Tôi cũng từng đi thế này à?" Quang lẩm bẩm. Chị Mai đáp ngay: "Anh thì chắc bò tới năm tuổi." Quang ngã ngửa ra bờ ruộng mà cười.
 
 ## Ngón tay
 
@@ -76,7 +76,7 @@ Dưới đôi chân trần của con bé là đất. Đất không báo trước
 > *nắm cơm nắm*
 > *một nhúm muối vừng.*
 
-Lúc gánh lúa về, chị Mai đứng dậy định ghé vai vào một gánh, rồi chững lại, tay chống ngang lưng. Chị quay sang anh: "Anh gánh hộ em gánh này với. Lưng em hôm nay không được." Nói xong chị bật cười, như vừa nghe mình nói một câu lạ. Anh ghé vai vào gánh. Nặng hơn tưởng. Chị đi bên cạnh, tay không, hai bàn tay cứ đưa lên rồi lại thả xuống, chẳng biết để đâu.
+Lúc gánh lúa về, chị Mai đứng dậy định ghé vai vào một gánh, rồi chững lại, tay chống ngang lưng. Chị quay sang anh: "Anh gánh hộ em gánh này với. Hôm nay em đau lưng." Nói xong chị bật cười, như vừa nghe mình nói một câu lạ. Anh ghé vai vào gánh. Nặng hơn tưởng. Chị đi bên cạnh, tay không, hai bàn tay cứ đưa lên rồi lại thả xuống, chẳng biết để đâu.
 
 Trưa, cả nhà ngồi ăn cơm nắm trên bờ ruộng, lưng tựa vào những bó lúa. Anh mở lọ muối vừng, giờ chỉ còn non nửa, rắc cho mỗi người một nhúm.
 
@@ -95,7 +95,7 @@ Năm tám tư, lần đầu tiên mẹ rang muối vừng, là rang cho bố man
 > *khói hương bay thấp*
 > *qua những hàng bia.*
 
-Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ của ông bò qua những con dốc đá tai mèo, ba tiếng đường núi, xuống tới quốc lộ 2 thì rẽ vào nghĩa trang. Ông dựng xe, bảo anh cứ đi, rồi một mình đi về phía một hàng mộ trên lưng đồi, mũ cầm tay.
+Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ bò qua những con dốc đá tai mèo. Ba tiếng sau, xuống tới quốc lộ 2, ông rẽ vào nghĩa trang. Ông dựng xe, bảo anh cứ đi, rồi một mình đi về phía một hàng mộ trên lưng đồi, mũ cầm tay.
 
 Núi đá tai mèo xám ngắt mọc lên giữa những nương ngô đã thu, mỏm nào cũng sắc như lưỡi cuốc. Núi chồng lên núi, lớp gần xám đá, lớp xa xanh lam, lớp xa nữa chỉ còn là một vệt mờ nối vào trời. Gió đầu đông rít qua những khe đá, lạnh và khô.
 
@@ -121,8 +121,6 @@ Nén hương anh vừa cắm bốc khói. Khói bay thấp, sang bên bệ, qu�
 
 Rồi tan.
 
-·
-
 > *Chiều muộn —*
 > *trên con dốc về*
 > *một vệt đèn vàng.*
@@ -134,6 +132,18 @@ Gió đầu đông lùa vào cổ áo. Anh quấn chiếc khăn đỏ thêm mộ
 Dưới chân dốc, thung sông Lô chìm vào bóng tối. Chỉ còn mấy đốm đèn nhà ai lấm tấm ven sông, và trên trời, những dãy núi đá đen sẫm in lên nền xanh thẫm, nhọn như răng cưa, lặng như một hàng người đứng gác.
 
 Lúc dừng đổ xăng ở một quán ven đường, có sóng. Ngón tay gõ chậm từng chữ: *"Mẹ ơi, con ở trên này thêm ít lâu, phụ nhà chị Mai mẹ ạ. Mùng một tháng Mười Một con lên Yên Tử thắp hương, xong con về ăn cơm với mẹ. Mẹ giữ sức khỏe, đợi con nhé."*
+
+·
+
+> *Sáng đầu đông —*
+> *một viên gạch cũ*
+> *còn ấm một mặt.*
+
+Mấy hôm sau, hai người tháo bếp. Chân tường đã ẩm, vữa chỉ cần cạy nhẹ là rơi từng mảng. Bố chị Mai ngồi xổm, lấy sống bay gõ vữa khô khỏi từng viên gạch. Viên còn lành xếp một chồng, viên vỡ để riêng.
+
+Anh bê cả chồng qua sân. Tới cửa, viên dưới cùng tuột ra, vỡ làm đôi. Ông ngẩng lên. "Để đấy. Kê chân kiềng vừa."
+
+Trưa, mẹ chị Mai bắc nồi cơm ngoài hiên. Anh lấy nửa viên gạch chèn dưới chân kiềng. Nồi hết cập kênh. Cơm chín, bà nhấc nồi xuống. Anh rút viên gạch ra, mặt quay về phía lửa đã ấm. Anh đặt nó lại chỗ cũ để chiều bà bắc nồi canh.
 
 ---
 

@@ -111,8 +111,7 @@ My friend stands beside Lực at the stern, saying nothing. The island falls awa
 
 *Recitation:*
 
-> Night boats go out, and in the morning come home.
 > A packet of dried fish in newspaper, tied with banana fibre.
-> A cockle shell thin as a petal in my pocket.
+> A cockle shell thin as a petal in the outer pocket of the pack.
 > Standing at the stern, not waving.
 > Letting the one on the shrine step sing the song through.

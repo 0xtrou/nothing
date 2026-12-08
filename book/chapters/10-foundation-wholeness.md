@@ -60,8 +60,6 @@ Her name is Mai, she is Tày, from Hoàng Su Phì several ranges away; she studi
 
 "Two thousand and something babies," she says, flicking water from her hands. "Every one like the first. This one cried the loudest. Voice like the commune party secretary."
 
-She doesn't mention the ones she couldn't save. Two thousand babies, they can't all be saved.
-
 A tail of red thread pokes out of her coat pocket. Her grandmother tied it, she says. Her grandmother keeps the Mẫu Thượng Ngàn shrine in her village. She looks up at the cypress: "My grandmother says the old trees in the forest belong to the Mother. Nobody's allowed to cut them. Not even the dead half."
 
 ## A Ball of Sticky Rice

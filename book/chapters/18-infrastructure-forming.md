@@ -36,8 +36,6 @@ Cụ Đoàn says little. When a boy tries to set a stone in a hurry, he says jus
 
 Then he lifts the stone out, turns it half round, and sets it back. Snug. "A stone set in its place, the sea can't slap its way in," he mutters, like a line someone taught him long, long ago.
 
-On a storm night the water comes into the village, or it doesn't. The wall holds, or it doesn't. At the edge of the wall there are only those two words.
-
 ## The Cliff Doesn't Bargain
 
 > *Waves at the cliff's foot —*
@@ -106,8 +104,7 @@ Mr. Phong stands watching, both hands bandaged in places. He says nothing about 
 
 *Recitation:*
 
-> Yes is yes, no is no.
-> A wall holds, or it is no wall.
+> Tap the slanted stone with the end of a stick.
 > Building it while the weather is still calm.
 > The path along the top always left open.
 > Between two waves, there is always a beat of stillness.

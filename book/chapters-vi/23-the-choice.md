@@ -12,7 +12,7 @@
 
 Yên Tử, lần nữa. Đầu đông, ngày mùng một tháng Mười Một âm lịch. Năm giờ mười lăm sáng.
 
-Từ Vị Xuyên về, anh ở lại bản chị Mai hơn một tháng, phụ ông bà dựng lại gian bếp sau mùa gặt, chiều chiều theo ông ra đồng đốt rạ. Rồi một chuyến xe đêm, lại đúng con đường bảy tháng trước.
+Từ Vị Xuyên về, anh ở lại bản chị Mai hơn một tháng, chiều chiều theo ông ra đồng đốt rạ. Rồi một chuyến xe đêm, lại đúng con đường bảy tháng trước.
 
 Hôm nay là ngày giỗ Phật hoàng. Từ nửa đêm, người đã đổ về chân núi, đèn pin nối nhau thành một dòng sáng chảy ngược lên trời, dài hơn mọi đêm. Trên đỉnh, gió buốt như dao lam. Hơi thở trắng xóa. Đá lạnh tới mức đặt tay lên là tê dại cả cổ tay.
 
@@ -87,11 +87,11 @@ Trong khoảng ấy, ngón tay bấm gọi.
 
 "Anh à?"
 
-Anh bạn của tôi đứng giữa sân chùa Hoa Yên, quay mặt về phía thung lũng. Lần này, anh không nói trước.
+Anh bạn của tôi đứng giữa sân chùa Hoa Yên, quay mặt về phía thung lũng.
 
 "Em nói đi. Anh nghe."
 
-Tôi không nghe họ nói gì. Có những điều không phải để Hư Không nghe. Chỉ thấy anh đứng rất lâu, không ngắt lời lần nào. Rồi vai anh hạ xuống. Rồi anh nói một câu, ngắn.
+Tôi chỉ thấy anh đứng rất lâu. Khi vai hạ xuống, anh mới lên tiếng.
 
 "Tầng một ấy. Em quyết đi."
 
@@ -103,7 +103,7 @@ Rồi anh cười. Rồi đưa tay lên quệt mắt, và bảo với chú tiể
 > *nắp bình trà gừng*
 > *lại được chìa ra.*
 
-Dưới Hoa Yên một quãng, ở khoảng đất bằng giữa hai đoạn dốc, chỗ nghỉ chân đêm nào, có một bóng người nhỏ thó ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá phủ rêu.
+Dưới Hoa Yên một quãng, ở khoảng đất bằng giữa hai đoạn dốc, chỗ anh dừng nghỉ đêm ấy, có một bóng người nhỏ thó ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá phủ rêu.
 
 Bà Nhàn. Khăn len quấn cổ, cây gậy tre bóng như sừng dựng bên cạnh, bình trà gừng trên đùi.
 
@@ -139,9 +139,11 @@ Tiếng xe máy từ ngoài đường vào, quen như tiếng chuông xe đạp 
 
 "Anh em như thể tay chân," Tùng nói, hất hàm về phía cái búi tóc. "Mà tay chân nhà mình thì mỗi cái mọc một kiểu."
 
-Chủ quán bưng ra hai cốc chè xanh. Hai anh em ngồi uống, nói chuyện như hai người đàn ông. Về cái xe Tùng vừa sửa cho một ông khách khó tính. Về con bé nhà Tùng mới biết nói, gọi cái gì cũng là "ạ", chưa gặp bác bao giờ. Về mẹ, dạo này hay quên chỗ để kính. Về chú Tâm, rất ít, mấy câu.
+Chủ quán bưng ra hai cốc chè xanh. Tùng kể chuyện cái xe nó vừa sửa cho một ông khách khó tính. Về con bé nhà Tùng mới biết nói, gọi cái gì cũng là "ạ", chưa gặp bác bao giờ. Về mẹ, dạo này hay quên chỗ để kính. Về chú Tâm, rất ít, mấy câu.
 
 Lúc đứng dậy, Tùng ném cho anh cái mũ bảo hiểm thứ hai.
+
+Trước khi lên xe, anh móc chìa khóa cửa cuốn tầng một ra khỏi vòng, đặt cạnh cái cốc của Tùng. Tùng ngừng đội mũ, nhìn xuống. Rồi nó cầm chìa, bỏ vào túi áo.
 
 Anh ngồi sau xe em. Lần đầu tiên. Hai tay không biết để đâu, một lúc lâu, rồi đặt lên đầu gối mình.
 
@@ -175,8 +177,7 @@ Một nén hương trên bàn thờ bố.
 
 *Lời nguyện:*
 
-> Đói thì ăn, mệt thì ngủ.
-> Một lọ muối vừng rỗng trên bàn bếp,
-> một cái vỏ sò trong bàn tay nhỏ.
-> Đũa bày đủ, không cất đôi nào.
-> Và bấm gọi.
+> Trên đá, nghe tiếng chuông mỏng dần.
+> Tới đầu ngõ, nghe hai đôi dép.
+> Ngồi xuống.
+> Đợi cho khói hương bay qua mặt.

@@ -88,7 +88,7 @@ Chiếc thuyền đua về sát bờ. Mười hai người nhảy xuống nướ
 
 Chị lội vào sau cùng. Bé Sò chạy ra ôm chân mẹ. Chị bế nó lên, vừa đi vừa ư ử một câu gì đó. Nghe không rõ là câu hò hay câu ru. Có lẽ là cả hai.
 
-Quang đứng chờ trên cát, điện thoại còn giơ lưng chừng: vừa chụp được một tấm, cả đoàn thuyền ngược nắng, mười hai cái lưng cùng nghiêng, và một chấm đỏ lạc nhịp ở hàng thứ ba. Quang cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước." Rồi hỏi tên tài khoản của anh, để gắn vào ảnh. Anh ngần ngừ, rồi đọc cho Quang. Cái tài khoản mấy năm nay chỉ đăng ảnh mây núi, không một dòng chữ.
+Quang đứng chờ trên cát, điện thoại còn giơ lưng chừng: vừa chụp được một tấm, cả đội chèo ngược nắng, mười hai cái lưng cùng nghiêng, và một chấm đỏ lạc nhịp ở hàng thứ ba. Quang cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước." Rồi hỏi tên tài khoản của anh, để gắn vào ảnh. Anh ngần ngừ, rồi đọc cho Quang. Cái tài khoản mấy năm nay chỉ đăng ảnh mây núi, không một dòng chữ.
 
 Hai bàn tay phồng rộp, rát bỏng. Mà trong ngực thì nhẹ tênh.
 

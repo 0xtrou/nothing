@@ -36,11 +36,11 @@ The light touching his eyes tonight set out a very long time ago. Some of those 
 
 Hà asked, her voice small, as if afraid of breaking the sky: looking up like this, is there someone on the other side looking back?
 
-No one answered. Quang shook his head and smiled gently: nobody knows. Whoever says they know, either way, is standing somewhere no one can stand. We are inside that band of light, so we see only a piece of it.
+Quang shook his head. “Nobody knows.”
 
 I did not answer either. I only left the question where it was, between the three of them, the way you leave a lamp in the middle of a table.
 
-He thought: if there is someone over there, surely they are tipping their face up too, asking this very thing. *Do I belong to something?* That someone asks, on both banks, is already a trace. Not proof. Only a trace.
+He thought someone on the far bank might be looking up too. *Do I belong to something?* That someone asks, on both banks, is already a trace. Not proof. Only a trace.
 
 Quang kept looking up and said nothing. After a while he unwound his wool scarf and passed it to Hà, huddled beside him.
 
@@ -56,7 +56,7 @@ Hà stands and puts her palms together toward the east, saying nothing. Quang is
 
 He can no longer see the silver river. But he knows it is still there, behind the daylight.
 
-He takes the phone out from the bottom of his pack, looks at the dark screen, and puts it back. Not yet. But he has begun to think of building a bridge, even if only for one night.
+He takes the phone out from the bottom of his pack, looks at the dark screen, and puts it back in his pack. He doesn’t call yet.
 
 ---
 

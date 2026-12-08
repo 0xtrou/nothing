@@ -111,8 +111,7 @@ Anh bạn của tôi đứng cạnh anh Lực ở đuôi tàu, không nói gì. 
 
 *Lời nguyện:*
 
-> Thuyền đi đêm, sáng lại về.
 > Một gói cá khô bọc giấy báo, buộc dây chuối.
-> Một cái vỏ sò mỏng như cánh hoa trong túi áo.
+> Một cái vỏ sò mỏng như cánh hoa trong ngăn ba lô.
 > Đứng ở đuôi tàu, không vẫy.
 > Để người trên bậc miếu hát cho trọn câu.

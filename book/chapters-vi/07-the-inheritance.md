@@ -18,7 +18,7 @@ Chuyến tàu đêm rời ga Hà Nội lúc chín giờ ba mươi lăm, lắc l�
 
 Mưa đầu mùa đã về. Đêm qua mưa, sáng nay tạnh. Mây không nằm dưới chân như trên Yên Tử. Mây ở ngay đây, trôi lững lờ giữa những thân cây, lạnh và ướt, chạm vào mặt như hơi thở của ai. Mỗi khi một dải mây đi qua, cả cánh rừng mờ đi, rồi hiện lại, từng lớp, từng lớp, như tranh thủy mặc vừa được vẩy nước.
 
-Dẫn đường là Lở, một chàng trai Dao Đỏ mười chín tuổi, ít nói, đi dép nhựa mà bước như không chạm đất. Tới bìa rừng, cậu dừng lại, đặt tay lên một gốc cây lớn, nói khẽ mấy câu bằng tiếng Dao. Không hiểu chữ nào, mà vẫn hiểu.
+Dẫn đường là Lở, một chàng trai Dao Đỏ mười chín tuổi, ít nói, đi dép nhựa mà bước như không chạm đất. Tới bìa rừng, cậu dừng lại, đặt tay lên một gốc cây lớn, nói khẽ mấy câu bằng tiếng Dao.
 
 Ông Phong rút ba nén hương trong ba lô, châm lửa, cắm vào khe đất dưới gốc cây. Ông cúi đầu. "Con xin phép Mẹ cho vào rừng." Khói hương bay thẳng lên một quãng, rồi tan vào mây.
 
@@ -76,7 +76,7 @@ Anh đứng dậy, cúi đầu thật khẽ trước thân cây đổ, như chà
 
 ·
 
-Tôi để một dải mây trôi qua, thật chậm, phủ lên cả cây già lẫn hàng cây non, lẫn người ngồi bên cạnh. Một lúc, không còn phân biệt được đâu là gỗ mục, đâu là lá non, đâu là vai áo xám.
+Tôi để một dải mây trôi qua, thật chậm, phủ lên cả cây già lẫn hàng cây non, lẫn người đứng bên cạnh. Một lúc, không còn phân biệt được đâu là gỗ mục, đâu là lá non, đâu là vai áo xám.
 
 Rồi mây đi. Mọi thứ hiện lại, ướt và sáng hơn.
 

@@ -68,9 +68,7 @@ Một nỗi mệt không tên, cũ lắm rồi, rỉ ra từng chút, từng ch�
 
 Tôi là mặt nước trong thửa ruộng ngay dưới chân hiên. Tôi đứng yên, phẳng lặng, và giữ lấy một mảnh trời đang hửng.
 
-Vừa vặn bằng bờ ruộng. Không hơn. Không kém.
-
-Mảnh trời ấy có một chiếc khăn đỏ ở mép.
+Mảnh trời vừa bằng một thửa ruộng. Ở mép nước có một chấm khăn đỏ.
 
 ## Khi bờ vỡ
 

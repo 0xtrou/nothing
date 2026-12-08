@@ -12,11 +12,11 @@
 
 Chân núi Yên Tử. Gần nửa đêm, cuối xuân.
 
-Chuyến xe khách cuối cùng từ bến Mỹ Đình dừng ở ngã ba chùa Trình, bên quốc lộ 18, thả xuống anh bạn của tôi rồi lầm lũi chạy tiếp về phía Hạ Long. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Một chiếc xe ôm còn thức chở nốt quãng đường tối hun hút vào chân núi, qua những mái ngói lớn của thiền viện chìm trong đêm, rồi thả người xuống bên suối Giải Oan. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng suối róc rách trong bóng tối, và gió.
+Chuyến xe khách cuối cùng từ bến Mỹ Đình dừng ở ngã ba chùa Trình, bên quốc lộ 18, thả anh bạn của tôi xuống rồi lầm lũi chạy tiếp về phía Hạ Long. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Một bác xe ôm còn thức chở anh qua quãng đường tối hun hút vào chân núi, qua những mái ngói lớn của thiền viện chìm trong đêm, rồi thả người xuống bên suối Giải Oan. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng suối róc rách trong bóng tối, và gió.
 
 Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ chỉ một dòng, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng, chai nước, và lọ muối vừng mẹ gửi sang từ tuần trước.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ ngắn, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng, chai nước, và lọ muối vừng mẹ gửi sang từ tuần trước.
 
 Rồi anh ngẩng lên, và thấy núi.
 

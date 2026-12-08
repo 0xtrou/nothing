@@ -54,7 +54,7 @@ Thirty-five years ago, she taught her own son to swim on this very beach. Her hu
 
 ## The Whole Village
 
-At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea, keeping that promise of *come by when you're down the mountain.* He doesn't talk business. He asks whether the sea has been calm lately. One old man draws on his bamboo pipe and lets out the smoke: "Calm. The fish aren't." Then Mr. Phong asks: "Back then, how did you teach your kids to go to sea?"
+At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea. He doesn't talk business. He asks whether the sea has been calm lately. One old man draws on his bamboo pipe and lets out the smoke: "Calm. The fish aren't." Then Mr. Phong asks: "Back then, how did you teach your kids to go to sea?"
 
 One old man snorts and points at the water. "Chucked them in. Swallow a few mouthfuls of salt water and you can swim."
 

@@ -18,7 +18,7 @@ The night train left Hà Nội station at nine thirty-five, rocked for eight hou
 
 The first rains have come. It rained last night and cleared this morning. The clouds don't lie underfoot the way they did on Yên Tử. They are right here, drifting between the trunks, cold and wet, touching his face like someone's breath. Each time a band of cloud passes, the whole forest blurs, then reappears, layer by layer, like an ink-wash painting just sprinkled with water.
 
-Their guide is Lở, a nineteen-year-old Red Dao, few words, plastic sandals, stepping as if he never touches the ground. At the forest edge he stops, lays a hand on a great trunk and murmurs a few words in Dao. Not one word is understood, and yet it is understood.
+Their guide is Lở, a nineteen-year-old Red Dao, few words, plastic sandals, stepping as if he never touches the ground. At the forest edge he stops, lays a hand on a great trunk and murmurs a few words in Dao.
 
 Mr. Phong pulls three incense sticks from his backpack, lights them and sets them in a crack of earth at the foot of the tree. He bows his head. "I ask the Mother's leave to enter the forest." The smoke rises straight for a while, then melts into the cloud.
 
@@ -76,7 +76,7 @@ He gets up and bows, very slightly, to the fallen trunk, the way you might greet
 
 ·
 
-I let a band of cloud drift through, very slowly, covering the old tree and the saplings and the man sitting beside them. For a while there's no telling rotten wood from new leaves from the shoulder of a grey jacket.
+I let a band of cloud drift through, very slowly, covering the old tree and the saplings and the man standing beside them. For a while there's no telling rotten wood from new leaves from the shoulder of a grey jacket.
 
 Then the cloud moves on. Everything reappears, wetter and brighter.
 

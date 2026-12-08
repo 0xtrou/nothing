@@ -14,7 +14,7 @@ Hoàng Liên Sơn. Gần hai nghìn mét. Chín giờ sáng.
 
 Sương đã rút khỏi sườn núi, chỉ còn nằm dưới thung lũng, trắng và đặc như sữa trong bát. Trong rừng vẫn lạnh. Cái lạnh của đá ướt, của rêu, của những gốc cây cả đời chưa thấy nắng trực tiếp.
 
-Cậu dẫn đường đã đi trước dò lối, ông Phong lạch bạch theo sau, hẹn gặp lại ở suối. Anh bạn của tôi ngồi một mình trên một cái rễ to bằng bắp chân, cạnh thân cây pơ mu đổ hôm qua, ngửa cổ nhìn lên.
+Cậu dẫn đường đã đi trước dò lối, ông Phong lạch bạch theo sau, hẹn gặp lại ở suối. Anh bạn của tôi ngồi một mình trên một cái rễ to bằng bắp chân, cạnh thân pơ mu họ gặp hôm qua, ngửa cổ nhìn lên.
 
 Rừng ở đây có tầng có lớp, như một ngôi nhà nhiều mái. Trên cùng là những cây pơ mu, cây dẻ, cây sồi già, ngọn cao vút hai ba chục mét, rêu treo lòng thòng trên cành. Dưới nữa là những cây nhỡ đang rướn mình. Dưới nữa là đỗ quyên, trúc lùn. Rồi tới sát đất: dương xỉ, rêu, một khóm lan đất nhỏ bằng bàn tay, mấy cây non chỉ cao tới mắt cá chân.
 
@@ -90,8 +90,7 @@ Anh đứng dậy, phủi quần, đi về phía tiếng nước.
 
 *Lời nguyện:*
 
-> Không giả vờ rằng không có tranh giành.
-> Nhưng không đóng kín bầu trời.
-> Ở bất cứ độ cao nào, chừa lại một khe sáng cho người phía dưới.
-> Nới sức cho người, để rễ còn sâu, gốc còn bền.
-> Mưa không chọn ai. Nắng cũng vậy.
+> Ngẩng lên, thấy tán rừng sáng.
+> Cúi xuống, đất dưới tay còn lạnh.
+> Một chiếc lá ướt dính vào đầu gối.
+> Đứng dậy, mang nó theo một quãng.

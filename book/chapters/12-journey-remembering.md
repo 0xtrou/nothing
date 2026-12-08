@@ -74,7 +74,7 @@ She wipes her face on her sleeve, sees his trousers soaked to the waist, and lau
 
 She jerks her chin at his knee. "Didn't stop by the clinic, did you." He grins, caught. She has him stretch the leg out, presses a few places with both thumbs, he winces, she nods. "Nothing broken. Once you're down on the plains, walk slower."
 
-She says that for the first time in three years she has asked for a week's leave. She wants to see the sea. Then she shakes her head, as if she can't believe she dared. He tells her he is following the river to the sea, out to an island off Vân Đồn with a fishing village called Quan Lạn. She repeats the name under her breath, as if tucking it into a pocket.
+She says that for the first time in three years she has asked for a week's leave. She wants to see the sea. Then she shakes her head, as if she can't believe she dared. He tells her he’s following the Red River to the sea, then on to a fishing village on Quan Lạn. She repeats the name under her breath, as if tucking it into a pocket.
 
 ·
 

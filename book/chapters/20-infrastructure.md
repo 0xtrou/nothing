@@ -68,9 +68,7 @@ A tiredness with no name, very old, seeping out little by little, like that line
 
 I am the water in the paddy right below the veranda. I lie still, flat, holding a piece of sky that is starting to brighten.
 
-Exactly the size of the banks. No more. No less.
-
-At the edge of that piece of sky, a red scarf.
+A piece of sky the size of a paddy. At the water’s edge, a fleck of red scarf.
 
 ## When a Bank Breaks
 

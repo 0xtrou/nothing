@@ -54,7 +54,7 @@ Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng b�
 
 ## Cả làng
 
-Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện cơn bão năm nào. Ông Phong. Mùa xuân ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển, theo đúng cái hẹn "xuống núi nhớ ghé". Ông không nói chuyện làm ăn. Ông hỏi biển dạo này có yên không. Một ông già rít điếu thuốc lào, nhả khói: "Yên. Cá thì không." Rồi ông Phong hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
+Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện cơn bão năm nào. Ông Phong. Mùa xuân ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển. Ông không nói chuyện làm ăn. Ông hỏi biển dạo này có yên không. Một ông già rít điếu thuốc lào, nhả khói: "Yên. Cá thì không." Rồi ông Phong hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
 
 Một ông già cười khẩy, chỉ ra biển: "Thì quẳng xuống đấy. Uống vài ngụm nước mặn là biết bơi."
 

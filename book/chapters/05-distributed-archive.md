@@ -50,7 +50,7 @@ The pine in front of him has stood here for centuries. Its bark has cracked into
 
 Every season, thousands of seeds leave its branches. Most land where nothing can grow: bare rock, dark crevices, the bellies of birds. A few will sprout on some slope the mother tree will never see.
 
-A bird carries a fruit to the next hill. A stream washes a seed down into the valley. The wisp of kapok that just flew by may become a silk-cotton tree standing at the head of a paddy three hills from here, blazing red next season like a torch.
+A bird carries a fruit to the next hill. A stream washes a seed down into the valley. The wisp of kapok that just flew by may become a silk-cotton tree standing at the head of a paddy three hills from here, its flowers blazing red like a torch years from now.
 
 ## Tịnh Minh Blows a Seed
 
