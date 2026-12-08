@@ -14,7 +14,7 @@ Hoàng Liên Sơn. Nearly two thousand metres. Nine in the morning.
 
 The mist has drawn back from the slopes and lies only in the valleys, white and thick as milk in a bowl. It is still cold in the forest. The cold of wet rock, of moss, of tree roots that have never in their lives seen direct sun.
 
-Mr. Phong and the guide have gone ahead to find the way, agreeing to meet at the stream. My friend sits alone on a root as thick as a calf, beside yesterday's fallen cypress, head tipped back, looking up.
+The guide has gone ahead to find the way, Mr. Phong puffing along behind him, agreeing to meet at the stream. My friend sits alone on a root as thick as a calf, beside yesterday's fallen cypress, head tipped back, looking up.
 
 The forest here has storeys, like a house with many roofs. At the top, the cypresses, chestnuts and old oaks, their crowns towering twenty or thirty metres up, moss trailing from their branches. Below them, the middle trees stretching upward. Below those, rhododendron and dwarf bamboo. Then, right at the ground: ferns, moss, a clump of ground orchid no bigger than a hand, a few seedlings only ankle-high.
 
@@ -42,8 +42,6 @@ Look closely and the highest crowns don't touch. Between one and the next, here 
 
 The spots don't stay still. They drift over the moss, slide across the fern fronds, rest a while on a finger-thin seedling, then move on. All morning each small plant gets a few minutes of sun. And it's enough. They live, they grow, they wait.
 
-The forest has no king. No one sits up high handing out the sun. And still the whole forest lives, as it has for a thousand years.
-
 ## The Leaf Gatherer
 
 Toward ten, a Dao woman comes up from the direction of the stream. A red headscarf, an indigo jacket, a small basket on her back. She walks very slowly, eyes on the ground, like someone hunting for a dropped needle.
@@ -62,19 +60,15 @@ Then she goes on, fading into the colour of the leaves.
 
 Seven hundred years ago, the general the Vietnamese call Đức Thánh Trần, the Holy Father Trần, lay gravely ill. The chronicles record that the king came to visit and asked what to do if the invaders came again. His answer contains a line people still remember today: *"Ease the burden on the people, to make roots deep and the trunk firm; that is the highest way to keep the country."*
 
-A man who had won the greatest battles of his age, at the end of his life, spoke not of strategy, not of high walls and deep moats. He spoke of roots.
-
 At my friend's feet, the roots of the fallen cypress still grip a boulder, holding it tight the way an old person holds a grandchild. The tree lay down long ago. The roots haven't let go.
 
 ## Rain That Chooses No One
 
 Then the rain comes. Without warning, like early-summer rain in the mountains: a short shower, fine drops, cool, drumming on the high leaves before it ever reaches the ground.
 
-Rain falls on the tallest cypress crown. It falls too on the fern at ground level, on the little orchid, on the topknot, on the back of his hand. Not a single drop asks which tree is tall and which is short.
+Rain falls on the tallest cypress crown. It falls too on the fern at ground level, on the little orchid, on the topknot, on the back of his hand.
 
 He remembers the three incense sticks Mr. Phong set at the forest edge yesterday, the words asking the Mother's leave. Mẫu Thượng Ngàn shelters the whole forest, leaving no one out.
-
-The tall trees keep the wind off the low ones. The low ones hold the soil, hold the damp for the tall trees' roots. Two storeys, one forest.
 
 ·
 
@@ -88,7 +82,7 @@ The sun is high now, almost straight overhead. The gaps between the crowns blaze
 
 On the moss, the finger-thin seedling is still standing, rain still on its leaves, drinking its share of light.
 
-From the stream comes the leaf gatherer's voice, calling to someone in a language he doesn't understand. Someone calls back. Then Mr. Phong's voice, booming, unmistakable: "The coffee's gone stone cold down here!"
+From the stream comes the leaf gatherer's voice, calling to someone in a language he doesn't understand. Someone calls back. Then the guide's voice, calling up to say the rice is ready down by the stream.
 
 My friend gets up, brushes off his trousers, and heads toward the sound of water.
 

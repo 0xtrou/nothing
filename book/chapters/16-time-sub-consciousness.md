@@ -44,7 +44,7 @@ His father was a soldier holding a river too. Three years at Vị Xuyên, on the
 
 Mr. Khải is still standing there. As my friend comes closer, he speaks, his eyes still on the river:
 
-"I used to live as if I had to haul the tide in by hand. Always afraid of being slow, of missing it. A month in hospital, and I learned the water rises and falls without me."
+"A month in hospital, I asked for the bed by the window. Every day I could see a stretch of river. The water rising, the water falling."
 
 Then he laughs, a little embarrassed, like a man who has said too much. He digs two cold pâté bánh mì out from under the motorbike seat and hands one over. "Eat. If you're waiting for the tide, you need something in your stomach."
 
@@ -89,7 +89,7 @@ One last look at the tips of the stakes slowly going under. Seven hundred years 
 *Recitation:*
 
 > Standing on the shore, in one's own hour.
-> Not hauling the tide in, not holding it back.
-> Driving the stakes in firmly, then letting the tide do the rest.
+> Driving the stakes in firmly.
+> The water rising, the water falling.
 > What has ebbed will return.
 > The moon is still there, whether or not anyone looks.

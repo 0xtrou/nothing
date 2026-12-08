@@ -28,7 +28,7 @@ Lớp đồng chỉ là cái vỏ. Tiếng ngân là từ khoảng rỗng bên t
 
 Ai đó đã đúc quả chuông này. Nấu đồng, đổ khuôn, chờ nguội, mài giũa, rồi hò nhau khiêng lên núi, mười mấy đôi vai, từng bậc một. Bao nhiêu mồ hôi, chỉ để giữ lấy một khoảng trống biết ngân.
 
-Cả ngọn núi cũng thế. Sáu nghìn bậc đá, ai đó đã kê từng phiến. Mái ngói, cột gỗ, chuông khánh, đều gánh lên bằng vai người. Người ta lên núi tìm cái không, rồi dựng lên những thứ nặng nhất vùng này.
+Cả ngọn núi cũng thế. Sáu nghìn bậc đá, ai đó đã kê từng phiến. Mái ngói, cột gỗ, chuông khánh, đều gánh lên bằng vai người.
 
 ## Chẳng phải tìm xa
 
@@ -38,9 +38,9 @@ Cả ngọn núi cũng thế. Sáu nghìn bậc đá, ai đó đã kê từng ph
 
 Bảy trăm năm trước, ông vua cởi áo bào lên núi này có để lại một bài phú về chuyện sống giữa đời mà vui với đạo. Trong đó có câu người ta nhắc mãi: *"Bụt ở trong nhà, chẳng phải tìm xa."*
 
-Rồi người đời sau xây tháp cho ông. Tương truyền ngôi tháp gần chùa Hoa Yên giữ một phần xá lỵ của ông. Họ dựng tượng, khắc bia, mở đường. Mùa hội, người leo lên đông như nước, sáu nghìn bậc đá, để cúi đầu trước người đã dặn rằng chẳng phải tìm xa.
+Rồi người đời sau xây tháp cho ông. Tương truyền ngôi tháp gần chùa Hoa Yên giữ một phần xá lợi của ông. Họ dựng tượng, khắc bia, mở đường. Mùa hội, người leo lên đông như nước, sáu nghìn bậc đá, để cúi đầu trước người đã dặn rằng chẳng phải tìm xa.
 
-Mà cũng dễ thương. Con người muốn chạm vào cái không có hình, mà chỉ có đôi tay. Nên họ kê đá. Họ đúc chuông.
+Họ kê đá. Họ đúc chuông. Bằng đôi tay.
 
 ## Bát cháo
 

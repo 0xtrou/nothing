@@ -22,15 +22,11 @@ Mai came home last night, taking two days off to help her parents with the harve
 
 On the widest bank, the one the whole village walks along, a young mother is leading her daughter. The child is thirteen months old, in a red wool hat, clutching one of her mother's fingers. She walks in wobbly steps, staring down at her own feet as if at something marvellous.
 
-"I delivered that one," Mai says. "September last year, a rainy night. Rode over the pass at two in the morning. She came out and didn't even bother to cry, just frowned, like a little old man."
+"I delivered that one," Mai says. "September last year I was home for the new-rice meal, and that very night her mother went into labour, pouring rain. She came out and didn't even bother to cry, just frowned, like a little old man."
 
 ## Step by Step
 
-Every child goes along the same road. Rolling over. Crawling. Pulling up to stand. Walking holding a hand. Only then walking alone. No child jumps from crawling to running.
-
 The young mother doesn't pull her daughter along. When the child stops short, she stops too, and waits. When the child plops down to pick up a fallen grain of rice, she crouches too, waits for her to pick it up, finish looking at it, and brushes it away just as it heads for her mouth.
-
-Mai says, without anyone asking: "Never pull a child's hand. Pull, and they fall; fall, and they get scared."
 
 Quang is sitting on the ground beside her, a wool scarf borrowed from Mai's father round his neck, watching the child without blinking. "Did I walk like that once?" Quang mutters. Mai shoots back: "You probably crawled till you were five." Quang falls backward onto the bank laughing.
 
@@ -70,7 +66,7 @@ One step. Two steps. Three steps. She plops down on the ground, stunned for a se
 
 The whole bank cheers. Quang claps loudest. The repairman at the top of the village looks round too and waves his spanner in the air.
 
-Mai takes a frayed red thread out of her pocket, the one her grandmother tied for her long ago. Looks at it a while, then puts it away again.
+Mai takes a frayed red thread out of her pocket, the one her grandmother tied for her long ago. She goes over, crouches, and ties it round the little girl's wrist, two knots. The young mother bows her head in thanks. Mai only smiles and brushes the dirt off the two small hands.
 
 Under the child's bare feet is earth. The earth gives no warning that one more person is about to learn to walk. It only holds each step.
 
@@ -97,9 +93,9 @@ In eighty-four, the first time she ever roasted sesame salt, it was for his fath
 > *incense smoke drifts low*
 > *across the rows of headstones.*
 
-When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst, three hours of mountain road, down to Highway 2, then turns in at the cemetery.
+When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst, three hours of mountain road, down to Highway 2, then turns in at the cemetery. He props up the bike, tells him to go on, and walks off alone toward a row of graves up the shoulder of the hill, hat in hand.
 
-Vị Xuyên Martyrs' Cemetery lies beneath grey hills. The graves stand in rows, row after row, all one white, climbing to the shoulder of the hill. Many headstones carry only a few words: *Martyr, identity not yet established.*
+Vị Xuyên Martyrs' Cemetery lies beneath grey hills. The graves stand in rows, row after row, all one white, climbing to the shoulder of the hill. Many headstones carry only a few words: *Martyr, identity not yet established.* Below the hill the Lô river moves slowly, mist still lying across the water, grey as incense smoke. The river his father said was cold enough to ache in your bones.
 
 Standing among those rows, he doesn't know where to begin. His father mentioned one name, once, when he was small: Uncle Tâm. He never said more.
 
@@ -111,7 +107,7 @@ Tùng.
 
 Those last nights in the hospital, the one sitting by their father's bed was Tùng. He himself was busy: forms, hospital fees, medicines, relatives, where the altar should go.
 
-Their father's last wish was for his younger brother.
+Their father's last wish was for the younger son.
 
 ·
 
@@ -129,16 +125,16 @@ Then it is gone.
 
 Five o'clock. Early winter darkens fast. The old Win coasts downhill, engine puttering, Mai's father in front, silent all the way.
 
-My friend switches on his father's flashlight and points it at the road ahead of the wheel. A streak of yellow light, small, trembling on the stony slope.
+The early-winter wind gets in at his collar. He winds the red scarf round once more, tighter than ever. Then my friend switches on his father's flashlight and points it at the road ahead of the wheel. A streak of yellow light, small, trembling on the stony slope.
 
-When they stop for petrol at a roadside stall, there is signal. His finger types slowly, word by word: *"Mum, I'm nearly home now. Please look after yourself, and wait for me to come and eat with you."*
+When they stop for petrol at a roadside stall, there is signal. His finger types slowly, word by word: *"Mum, I'll stay up here a while longer to help Mai's family. On the first of the eleventh month I'll go up Yên Tử to light incense, and then I'll come home and eat with you. Please look after yourself and wait for me."*
 
 ---
 
 *Recitation:*
 
 > One stick of incense for someone without a name.
-> Standing still, finger held out, and waiting.
-> Not pulling; crouching down to clap at the child's height.
+> A finger held out, a little curved.
+> Three steps, then sitting down hard.
 > Falling, then planting both hands and getting up.
 > Going far, and remembering the way home.

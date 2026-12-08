@@ -14,11 +14,11 @@ Hoàng Su Phì. Five in the afternoon, early October.
 
 The sun has gone down behind the western range. The terraces in the valley have turned gold, the upper tiers more golden than the lower, because rice ripens later higher up. Kitchen smoke rises from the roofs, dead straight, then lies flat when it meets the wind. Cold begins to creep up from the stream and slide in at the collar.
 
-My friend and Quang walk the last stretch on foot after the motorbike taxi drops them at the foot of the slope. Quang has come up from Hà Nội, saying he wants to see the rice ripen. Halfway up he is already panting like a bellows, cursing the slope between breaths.
+My friend and Quang walk the last stretch on foot after the motorbike taxi drops them at the foot of the slope. Quang has come up from Hà Nội, saying he wants to see the rice ripen, and take the last few pictures for his set. Halfway up he is already panting like a bellows, cursing the slope between breaths.
 
 The village gate is two wooden posts polished black with age and a bamboo pole laid across them. Today a small woven bamboo charm hangs from the pole, the size of a hand, an open hexagonal weave.
 
-Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the clinic in the lowlands; she phoned home at noon. He says to the village head sitting by the gate: "Mai's guests." The village head looks at the two of them a while, nods, then gets up and lifts the bamboo pole.
+Mai's father is waiting there, in a padded jacket, a bamboo water pipe in his hand. Mai is on duty at the clinic up in Sa Pa; she phoned home at noon. He says to the village head sitting by the gate: "Mai's guests." The village head looks at the two of them a while, nods, then gets up and lifts the bamboo pole.
 
 "The village has a ceremony today," Mai's father explains. "That woven charm is a taboo sign, it tells outsiders not to come in. If someone who knows you brings you in, that's all right."
 
@@ -37,8 +37,6 @@ The village head asks: "Who are you? Who in the village knows you?"
 The repairman thinks a moment. He doesn't remember anyone's name. Only machines. "The house with the green machine, near the silk-cotton tree. The house with the two yellow dogs. I changed the drive belts for both."
 
 The village head shakes his head, not harshly. "Not today."
-
-He didn't ask whether the man was skilled, or good. He only asked: *who knows you?*
 
 ## The Man Outside the Gate
 
@@ -76,9 +74,9 @@ A small child runs after her, stares at the repairman, then turns and shouts to 
 
 The whole village laughs. The village head draws on his water pipe, smoke rising in the lamplight. "The ceremony ends tomorrow," he says. "Whichever houses he fixed machines for, come out and bring him in."
 
-The gate doesn't open tonight. Custom is custom. But the bowl of rice has gone through the gate.
+The gate doesn't open tonight.
 
-Quang sits beside him, watching the old woman. "Down in the city there are so many people like that repairman," Quang says. "They keep the whole city running, and no one knows their faces, or their names."
+Quang raises his camera toward the hut, where the repairman sits alone beside his bowl of rice. Then lowers it, without taking the picture.
 
 ·
 
@@ -92,7 +90,7 @@ In the village, the stilt-house lamps go out one by one. Outside the gate, the r
 
 My friend pulls on his grey jacket, takes the flask of ginger tea, the jar of sesame salt and his father's flashlight. He has just stepped down from the stilt house when Mai's father calls him back.
 
-"Wait." He takes the flashlight, turns it in the firelight, taps a fingernail on the dent in its aluminium body. "This is a soldier's torch. Eighty-four, eighty-five, up at Vị Xuyên, every unit was issued these."
+"Wait." He takes the flashlight, turns it in the firelight, taps a fingernail on the dent in its aluminium body. "This is a soldier's torch. Eighty-four, eighty-five, up at Vị Xuyên, our lads often had a torch like this."
 
 "It was my father's."
 

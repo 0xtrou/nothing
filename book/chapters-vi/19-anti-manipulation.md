@@ -50,7 +50,13 @@ Trên cát, một ông lão đang vá lưới dưới ngọn đèn bão, con tho
 
 "Vâng. Lên núi, xem ruộng bậc thang mùa lúa."
 
-Ông gật đầu, cúi xuống vá tiếp. "Ừ. Đi một ngày đàng học một sàng khôn. Biển nó có chạy đâu." Con thoi dừng một nhịp. "Thằng Lực cũng đi chuyến sáu giờ."
+Ông gật đầu, cúi xuống vá tiếp. "Ừ. Đi một ngày đàng học một sàng khôn. Biển nó có chạy đâu."
+
+Anh nhìn tấm lưới vắt trên đầu gối ông. Mắt lưới vuông vức, đều như mắt cái sàng tre của mẹ. Nước lọt qua, cát lọt qua, gió cũng lọt qua. Đi đã gần nửa năm. Chẳng biết trong sàng của mình còn đọng lại được gì.
+
+Con thoi dừng một nhịp.
+
+"Thằng Lực cũng đi chuyến sáu giờ."
 
 ## Tờ giấy gập tư
 
@@ -62,17 +68,15 @@ Anh Lực ngồi xổm trên cầu tàu, cái túi vải dưới chân, rít m�
 
 ## Vỏ ốc
 
-Quang ra bến lúc trời vừa hửng, ba lô trên vai. Cũng chuyến sáu giờ, về lại thành phố.
+Quang ra bến lúc trời vừa hửng, ba lô trên vai. Cũng chuyến sáu giờ, về lại thành phố. Tập ảnh những người ngồi một mình đã được quá nửa.
 
 Đứng cạnh nhau, nhìn những chiếc thuyền không buộc dây. Quang nhặt một vỏ ốc, xoay xoay trong tay, áp lên tai nghe một lúc. Rồi đặt nó xuống mép nước. Một con sóng tới, lật nó hai vòng, rồi để nó nằm yên ở chỗ khác.
 
-## Bến không giữ thuyền
+## Gói cá khô
 
 Đầu bãi, bà cụ giữ miếu Mẫu Thoải đã thắp xong nén hương đầu ngày. Lá cờ trắng bay ngang theo gió biển, như mọi buổi sáng ở đây.
 
 Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không dặn dài. Mắt bà nhìn qua vai anh, ra phía cầu tàu, nơi có một cái lưng đang ngồi xổm. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
-
-"Bến không giữ thuyền đâu," bà nói. "Thuyền về là vì có người chờ."
 
 Chị Duyên ngồi ở bậc miếu, bế bé Sò trong lòng. Con bé chưa tỉnh hẳn, má áp vào vai mẹ. Chị không ra cầu tàu. Chị nhìn ra đấy, khe khẽ hát, giọng hò sáng nào cũng giữ nhịp cho mười hai mái chèo giờ nhỏ như hơi thở:
 

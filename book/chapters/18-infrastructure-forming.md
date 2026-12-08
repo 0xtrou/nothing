@@ -10,6 +10,10 @@
 
 ---
 
+At the Quan Lạn festival that year, Duyên's boat came in third. Little Sò stood on her father's shoulders and cheered herself hoarse, as if her family's boat had won. He sat in the third row, and this time didn't miss a single stroke.
+
+August passed on the island, slow as a neap tide. Mornings on the beach helping haul nets, afternoons on the shrine step with bà Hòa, nights listening to the boat engines heading out. At the end of the month Mr. Phong rang and told him to come ashore to Cửa Ông with him for a few days.
+
 A small fishing village tucked beneath a cliff near Cửa Ông, on the mainland, looking out over the stone islands of Bái Tử Long bay. Half past five in the morning, late August.
 
 The wind has changed. No more of summer's warm, humid southerly. Today's wind is cool, clean, bitingly salty, blowing in from offshore in long gusts. Out on the East Sea there is a low-pressure system. The radio says it may become a storm in a few days.
@@ -30,7 +34,7 @@ My friend came ashore yesterday afternoon at his invitation, meaning to stay one
 
 Cụ Đoàn says little. When a boy tries to set a stone in a hurry, he says just one thing: "One gap, and the sea gets into the whole stretch."
 
-Then he lifts the stone out, turns it half round, and sets it back. Snug. "A stone set in its place, the sea comes in by its own way," he mutters, like a line someone taught him long, long ago.
+Then he lifts the stone out, turns it half round, and sets it back. Snug. "A stone set in its place, the sea can't slap its way in," he mutters, like a line someone taught him long, long ago.
 
 On a storm night the water comes into the village, or it doesn't. The wall holds, or it doesn't. At the edge of the wall there are only those two words.
 
@@ -68,7 +72,9 @@ Two nights later, the storm arrives.
 
 Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. No one sleeps.
 
-My friend sits hugging his knees by the window of the house belonging to Mr. Phong's friend, looking out toward the wall. Pitch black. Only streaks of white foam flaring up and vanishing, flaring up and vanishing. Each time a wave hits, the floor trembles faintly underfoot. The new stretch of wall, the stones he passed by hand, will it hold? Is there a gap somewhere? Something in his chest pulls taut, like a string no one has plucked.
+Mr. Phong rings home with the speaker on, his hearing not what it was. For the first time his wife's voice is heard, soft, no sunshine or rain about it: "Have you eaten? If there's a storm, stay indoors, don't go out." He says yes, yes, like a schoolboy. When he hangs up he sits quiet for a while. "When the storm's passed, I'm going home. It's been a long time since I ate at my own table."
+
+My friend sits hugging his knees by the window of the house belonging to Mr. Phong's friend, looking out toward the wall. Pitch black. Only streaks of white foam flaring up and vanishing, flaring up and vanishing. Each time a wave hits, the floor trembles faintly underfoot. The new stretch of wall, the stones he passed by hand, will it hold? Is there a gap somewhere? His hands are clenched on his knees, as if still holding a stone.
 
 ·
 

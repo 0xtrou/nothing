@@ -68,7 +68,7 @@ Rượu ngô cay xé cổ. Ông Phong uống một hơi, nhăn mặt, rồi giơ
 
 Ông không nói thêm. Ông chìa hai tay đỡ bát canh từ tay con dâu, cảm ơn như một đứa trẻ.
 
-Người Kinh dưới xuôi có chuyện ba ông đầu rau: tương truyền hai người đàn ông và một người đàn bà yêu thương nhau quá, hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Bà cụ không biết chuyện ấy. Bà chỉ đẩy thêm một thanh củi vào giữa ba hòn đá.
+Người Kinh dưới xuôi có chuyện ba ông đầu rau: tương truyền một người đàn bà và hai người chồng, người trước người sau, vì nghĩa mà cùng chết trong một đám lửa, hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Bà cụ không biết chuyện ấy. Bà chỉ đẩy thêm một thanh củi vào giữa ba hòn đá.
 
 ## Bếp nhà
 
@@ -76,7 +76,7 @@ Mười giờ. Cả nhà đã ngủ.
 
 Mưa rơi lộp độp trên mái. Ngoài kia, rừng già thở trong bóng tối, mây lại phủ kín thung lũng. Nằm trong chăn, nghe tiếng bà cụ lần cuối cùng trong ngày khom người bên bếp, vùi những hòn than đỏ vào tro.
 
-Bỗng nhớ bếp nhà. Cái bếp ga hai lò ở một căn bếp chật dưới phố, cái nồi cơm điện mẹ vẫn cắm từ năm giờ chiều dù chẳng biết con có về ăn không. Đã bao lâu rồi không ngồi cạnh nó. Một thứ gì nhói lên, không phải nhớ, không phải có lỗi, mà như cả hai cùng lúc, lẫn vào nhau như khói lẫn vào mây.
+Bỗng nhớ bếp nhà. Cái bếp ga hai lò ở một căn bếp chật dưới phố, cái nồi cơm điện mẹ vẫn cắm từ năm giờ chiều dù chẳng biết con có về ăn không. Đã bao lâu rồi không ngồi cạnh nó. Khói bếp nhà người ta bay lên, lẫn vào mây ngoài mái.
 
 ·
 

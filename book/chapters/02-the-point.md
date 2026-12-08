@@ -28,7 +28,7 @@ A few steps away, a man of about fifty in a heavy coat, a wool hat pulled down t
 
 "Coffee from the Central Highlands. Drink up and wake up. Coming all this way just to stay asleep would be a waste."
 
-The coffee is thick and bitter, with a scorched smell like a burning hillside field. Its steam rises in a white wisp and is gone into the wind. His name is Phong, from Buôn Ma Thuột, with a roastery and a handful of small cafés. A talkative old man, boasting that this is his eleventh time up here. "The clouds are different every time. Like my wife. Sunshine in the morning, rain by the afternoon." The people nearby burst out laughing, and the laughter blows away too.
+The coffee is thick and bitter, with a scorched smell like a burning hillside field. Its steam rises in a white wisp and is gone into the wind. His name is Phong, from Buôn Ma Thuột, with a roastery and a handful of small cafés. A talkative man, boasting that this is his eleventh time up here. "The clouds are different every time. Like my wife. Sunshine in the morning, rain by the afternoon." The people nearby burst out laughing, and the laughter blows away too.
 
 On the rock beside him, a younger man is reading by the light of a headlamp. A small book with a worn cover, Pali and Vietnamese running side by side. Quang. He reads slowly, a finger feeling along each line the way a foot feels for each step in the dark. Now and then he looks up at the sea of clouds, then down again, as if comparing the two.
 
@@ -41,6 +41,8 @@ On the rock beside him, a younger man is reading by the light of a headlamp. A s
 My friend sits down on the edge of the rock, the warm cup in both hands, knees drawn up, looking out at the clouds.
 
 The thing with no words that rode with him all the way on the night bus finally becomes a question, here between sky and cloud, when nobody is asking: *what is all of it for? Walking alone like this, for whom?*
+
+His mother's message held only the first half of the old saying. She never sends the second half, but he has known it since he was small: *stay home with your mother, and when will you ever grow wise?* What is wisdom, then, that you have to go so far to find it?
 
 The buildings, the wars, the lullabies, the years of going to work. Thousands of years of building and tearing down, tearing down and building. From up here, all of it shrinks to grains of sand sunk at the bottom of the sea of clouds.
 
@@ -94,7 +96,7 @@ People of old called the sky Mother. Mẫu Thượng Thiên, the Mother of the S
 
 Mr. Phong stands still, the coffee gone cold in his hand, forgetting to drink it. The group in áo lam sits on, unmoving. Only Tịnh Minh opens his eyes a little, looks at the sun, then over at the red scarf, and gives a single nod.
 
-The sunlight reaches down into the hollowed steps. In each one a small pool of dew has gathered, and each pool throws back a spot of gold, as if seven hundred years of footsteps had lit up at once.
+The sunlight reaches down into the hollowed steps. In each one a small pool of dew has gathered, and each pool throws back a spot of gold, as if generations of footsteps had lit up at once.
 
 There is a question I have been asking since before there were stars: *is what has been lived kept, somewhere?*
 

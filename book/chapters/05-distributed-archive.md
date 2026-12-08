@@ -50,7 +50,7 @@ The pine in front of him has stood here for centuries. Its bark has cracked into
 
 Every season, thousands of seeds leave its branches. Most land where nothing can grow: bare rock, dark crevices, the bellies of birds. A few will sprout on some slope the mother tree will never see.
 
-Those layers of mountains below: no one wrote them in words. They were written in seeds, in wind, in birds carrying fruit to the next hill, in streams washing seeds down into the valleys. A tree on the western range may carry a little of this pine. The wisp of kapok that just flew by may become a silk-cotton tree standing at the head of a paddy three hills from here, blazing red next season like a torch.
+A bird carries a fruit to the next hill. A stream washes a seed down into the valley. The wisp of kapok that just flew by may become a silk-cotton tree standing at the head of a paddy three hills from here, blazing red next season like a torch.
 
 ## Tịnh Minh Blows a Seed
 
@@ -72,6 +72,8 @@ Under the old pine, the earth is damp and dark. Not one seedling can grow there.
 
 Forest people of old asked the Mother's leave before entering the woods. Mẫu Thượng Ngàn, Mother of the mountains and every growing thing. Far off, at the cliff's edge, a few young pines stand teetering in the wind, a hundred paces from their mother's roots.
 
+Tùng. The year his younger brother was born, their father named him after this tree: a son, he said, should be able to stand in the wind. As a boy Tùng kept begging to go up the mountain and see the tree he was named for. The two brothers never once went together.
+
 He thinks of his own mother, down there, in a narrow lane behind Chùa Bộc street. She comes from Bắc Ninh; thirty years at a loom in the textile mill, and retired now she still gets up at five. When the two brothers were small she didn't sing them the usual lullabies. She sang quan họ, under her breath, the same line over and over: *"Stay, dear one, don't go."*
 
 She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. Each time she only tucks a jar of sesame salt into his backpack, the sesame sifted carefully on the bamboo sieve, roasted golden, and says, smiling, "Go and see this place and that. Stay home with your mother, and when would you ever grow wise?" Then she stands at the end of the lane, not waving, until he is out of sight.
@@ -80,9 +82,9 @@ She has never quite understood a son who keeps wandering off for months, his top
 
 The guesthouse owner's little daughter runs up the hill chasing kapok. She snatches with both hands, again and again, and every time she opens them they are empty. She isn't upset. She laughs her head off and keeps running, her shirt billowing like a sail.
 
-He watches the girl, then the ranges. The pine on that far ridge wears no sign saying whose child it is. A forest is only a forest. Wind is only wind.
+He watches the girl, then the ranges.
 
-This morning's breath has already mixed into that wind. The few wisps caught on his grey jacket will drop off at some bend on the way down the mountain. He too is carrying seeds, without knowing.
+This morning's breath has already mixed into that wind. The few wisps caught on his grey jacket will drop off at some bend on the way down the mountain.
 
 ·
 

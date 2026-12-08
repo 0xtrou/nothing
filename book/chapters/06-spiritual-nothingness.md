@@ -28,7 +28,7 @@ The bronze is only the shell. The ringing comes from the hollow inside. That hol
 
 Someone cast this bell. Melted the bronze, poured the mould, waited for it to cool, filed and polished it, then hauled it up the mountain with a dozen pairs of shoulders, chanting, one step at a time. All that sweat, just to hold an emptiness that knows how to ring.
 
-The whole mountain is the same. Six thousand stone steps, someone laid each slab. Roof tiles, wooden pillars, bells and chimes, all carried up on human shoulders. People climb the mountain to look for nothing, and then they build the heaviest things in the region.
+The whole mountain is the same. Six thousand stone steps, someone laid each slab. Roof tiles, wooden pillars, bells and chimes, all carried up on human shoulders.
 
 ## No Need to Look Far
 
@@ -40,7 +40,7 @@ Seven hundred years ago, the king who took off his robes and came up this mounta
 
 Then later generations built him a stupa. Legend has it that the stupa near chùa Hoa Yên holds part of his relics. They raised statues, carved steles, cut roads. In festival season the crowds pour up like water, six thousand stone steps, to bow before the man who told them there was no need to look far.
 
-It's rather lovely, really. People want to touch what has no shape, and all they have is their hands. So they lay stones. They cast bells.
+They lay stones. They cast bells. With their hands.
 
 ## The Bowl of Rice Porridge
 

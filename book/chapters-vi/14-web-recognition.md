@@ -34,9 +34,9 @@ Rồi thấy chúng.
 
 Khắp mặt biển, những đốm đèn. Gần thì vàng, xa thì trắng, xa hơn nữa chỉ còn là một chấm nhỏ như sao rơi xuống nước. Mười, rồi ba mươi, rồi thôi không đếm nữa. Mỗi đốm là một con thuyền. Mỗi con thuyền là một người, hai người, đang thức.
 
-Người chủ thuyền chỉ tay. "Kia là thuyền chú Tư. Kia là thuyền ông Thắng làng bên, đèn treo lệch thế kia là ông ấy chứ không ai. Cái xa xa nhấp nháy là tàu to, tỉnh khác ra." Hỏi sao biết, anh ta nhún vai: nhìn đèn cao hay thấp, sáng kiểu gì, đứng chỗ nào, là biết. "Như nhìn dáng đi là biết ai."
+Người chủ thuyền chỉ tay. "Kia là thuyền chú Tư. Kia là thuyền ông Thắng làng bên, đèn treo lệch thế kia là ông ấy chứ không ai. Cái xa xa nhấp nháy là tàu to, tỉnh khác ra." Hỏi sao biết, anh Lực nhún vai: nhìn đèn cao hay thấp, sáng kiểu gì, đứng chỗ nào, là biết. "Như nhìn dáng đi là biết ai."
 
-Năm ngoái, anh ta kể, có một thuyền chết máy giữa đêm, gió lên. Nó chớp đèn ba lần. Bốn thuyền quanh đó bỏ lưới, kéo về phía nó. Không ai bảo. Thấy đèn, thì biết.
+Năm ngoái, anh Lực kể, có một thuyền chết máy giữa đêm, gió lên. Nó chớp đèn ba lần. Bốn thuyền quanh đó bỏ lưới, kéo về phía nó. Không ai bảo. Thấy đèn, thì biết.
 
 ## Nửa đêm
 
@@ -68,7 +68,7 @@ Ngồi im, nhìn một ngọn đèn bé xíu trên mũi thuyền nối với m�
 
 Ba giờ, tin nhắn đến. Một tấm ảnh mờ: đứa bé đỏ hỏn, mắt nhắm nghiền. *"Mẹ tròn con vuông chị ơi."*
 
-Chị Mai ngồi phịch xuống, ôm đầu gối, cười, rồi khóc, rồi lại cười. "Em ấy tự làm được đấy," chị nói. "Chị cứ tưởng mình phải là ngọn đèn duy nhất trên núi."
+Chị Mai ngồi phịch xuống, ôm đầu gối, cười, rồi khóc, rồi lại cười. "Em ấy tự làm được đấy," chị nói.
 
 Anh Lực gãi đầu: "Thế điện thoại tôi có được tính công không chị?"
 
@@ -101,5 +101,5 @@ Trên bờ, bà cụ cúi xuống thổi tắt ngọn đèn ở bậc miếu. L�
 > Treo đèn lên, để người khác thấy ở đây có người đang thức.
 > Nhận ra người qua ánh đèn của họ.
 > Thấy đèn chớp giữa đêm thì bỏ lưới mà tới.
-> Không phải ngọn đèn duy nhất,
-> chỉ là một ngọn giữa trăm ngọn.
+> Ngoài kia, trăm ngọn đèn nhỏ
+> nhấp nhô trên sóng.

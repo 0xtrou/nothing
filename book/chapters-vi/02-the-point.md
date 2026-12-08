@@ -28,7 +28,7 @@ Cách vài bước, một ông trạc năm mươi, áo khoác dày, mũ len sụ
 
 "Cà phê Tây Nguyên đấy. Uống cho tỉnh. Lên tới đây mà còn ngủ thì phí."
 
-Cà phê đặc, đắng, thơm khét như mùi rẫy đốt. Hơi nóng bốc lên thành một làn khói trắng, tan ngay vào gió. Ông tên Phong, ở Buôn Ma Thuột, có một xưởng rang và dăm quán cà phê nhỏ. Một ông già lắm chuyện, khoe đã lên đây mười một lần. "Lần nào mây cũng khác. Như bà nhà tôi, sáng nắng chiều mưa." Mấy người đứng gần bật cười, tiếng cười tan ngay vào gió.
+Cà phê đặc, đắng, thơm khét như mùi rẫy đốt. Hơi nóng bốc lên thành một làn khói trắng, tan ngay vào gió. Ông tên Phong, ở Buôn Ma Thuột, có một xưởng rang và dăm quán cà phê nhỏ. Một người lắm chuyện, khoe đã lên đây mười một lần. "Lần nào mây cũng khác. Như bà nhà tôi, sáng nắng chiều mưa." Mấy người đứng gần bật cười, tiếng cười tan ngay vào gió.
 
 Trên tảng đá bên cạnh, một người đàn ông trẻ hơn ngồi đọc sách dưới ánh đèn đeo trán. Cuốn sách nhỏ, bìa sờn, chữ Pali và chữ Việt chạy song song. Quang. Đọc chậm, ngón tay dò từng dòng như dò từng bậc đá trong đêm. Thỉnh thoảng ngẩng lên nhìn biển mây, rồi lại cúi xuống, như đang so hai thứ với nhau.
 
@@ -41,6 +41,8 @@ Trên tảng đá bên cạnh, một người đàn ông trẻ hơn ngồi đọ
 Anh ngồi xuống mép đá, cốc cà phê ấm trong hai bàn tay, ôm gối nhìn ra biển mây.
 
 Cái điều chưa thành lời theo suốt chuyến xe đêm, giờ mới chịu thành câu. Giữa trời và mây, vào lúc không ai hỏi: *rốt cuộc, tất cả để làm gì? Đi một mình thế này, cho ai?*
+
+Tin nhắn của mẹ chỉ có nửa đầu câu ca dao. Nửa sau mẹ không nhắn, mà anh thuộc từ hồi còn bé: *ở nhà với mẹ, biết ngày nào khôn.* Khôn là cái gì, mà phải đi tận đâu mới gặp?
 
 Những tòa nhà, những cuộc chiến, những bài hát ru, những năm tháng đi làm. Mấy nghìn năm người ta xây rồi phá, phá rồi xây. Ngồi trên này, tất cả nhỏ lại như hạt cát chìm dưới đáy biển mây.
 
@@ -94,7 +96,7 @@ Người xưa gọi bầu trời là Mẹ. Mẫu Thượng Thiên, Mẹ của m�
 
 Ông Phong đứng im, cốc cà phê nguội trong tay, quên cả uống. Đoàn áo lam vẫn ngồi yên. Chỉ có thầy Tịnh Minh khẽ mở mắt, nhìn mặt trời, rồi nhìn sang chiếc khăn đỏ, gật đầu một cái.
 
-Nắng chạm xuống những bậc đá lõm. Trong lòng mỗi bậc đọng một vũng sương nhỏ, và mỗi vũng sương hắt lên một đốm vàng, như bảy trăm năm bước chân cùng lúc sáng lên.
+Nắng chạm xuống những bậc đá lõm. Trong lòng mỗi bậc đọng một vũng sương nhỏ, và mỗi vũng sương hắt lên một đốm vàng, như bao nhiêu đời bước chân cùng lúc sáng lên.
 
 Có một câu tôi vẫn hỏi từ trước khi có sao: *những gì đã sống qua, có được giữ lại không?*
 

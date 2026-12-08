@@ -14,7 +14,7 @@ Hoàng Liên Sơn. Gần hai nghìn mét. Chín giờ sáng.
 
 Sương đã rút khỏi sườn núi, chỉ còn nằm dưới thung lũng, trắng và đặc như sữa trong bát. Trong rừng vẫn lạnh. Cái lạnh của đá ướt, của rêu, của những gốc cây cả đời chưa thấy nắng trực tiếp.
 
-Ông Phong và cậu dẫn đường đã đi trước dò lối, hẹn gặp lại ở suối. Anh bạn của tôi ngồi một mình trên một cái rễ to bằng bắp chân, cạnh thân cây pơ mu đổ hôm qua, ngửa cổ nhìn lên.
+Cậu dẫn đường đã đi trước dò lối, ông Phong lạch bạch theo sau, hẹn gặp lại ở suối. Anh bạn của tôi ngồi một mình trên một cái rễ to bằng bắp chân, cạnh thân cây pơ mu đổ hôm qua, ngửa cổ nhìn lên.
 
 Rừng ở đây có tầng có lớp, như một ngôi nhà nhiều mái. Trên cùng là những cây pơ mu, cây dẻ, cây sồi già, ngọn cao vút hai ba chục mét, rêu treo lòng thòng trên cành. Dưới nữa là những cây nhỡ đang rướn mình. Dưới nữa là đỗ quyên, trúc lùn. Rồi tới sát đất: dương xỉ, rêu, một khóm lan đất nhỏ bằng bàn tay, mấy cây non chỉ cao tới mắt cá chân.
 
@@ -42,8 +42,6 @@ Nhìn kỹ mới thấy, những tán cây cao nhất không chạm vào nhau. G
 
 Những đốm nắng không đứng yên. Chúng trôi trên mặt rêu, trượt qua lá dương xỉ, dừng một lúc trên cây non bằng ngón tay, rồi đi tiếp. Cả buổi sáng, mỗi cây dưới thấp được vài phút nắng. Vậy mà đủ. Chúng sống được, lớn được, chờ được.
 
-Rừng không có vua. Không ai ngồi trên cao mà chia nắng. Vậy mà cả cánh rừng vẫn sống, nghìn năm nay.
-
 ## Người hái lá
 
 Gần mười giờ, một người phụ nữ Dao đi lên từ phía con suối. Khăn đỏ trên đầu, áo chàm, sau lưng một cái gùi nhỏ. Bà đi rất chậm, mắt nhìn xuống đất, như người tìm cái kim đánh rơi.
@@ -62,19 +60,15 @@ Rồi bà đi tiếp, lẫn dần vào màu lá.
 
 Bảy trăm năm trước, vị tướng mà người Việt gọi là Đức Thánh Trần nằm ốm nặng. Sử còn chép: vua tới thăm, hỏi nếu giặc lại sang thì nên tính thế nào. Trong lời đáp có câu người ta còn nhớ tới hôm nay: *"Khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước."*
 
-Một người đã thắng những trận lớn nhất của thời mình, đến cuối đời không nói về binh pháp, không nói về thành cao hào sâu. Ông nói về rễ.
-
 Dưới chân, rễ cây pơ mu đổ còn bám chặt lấy một tảng đá, ôm khư khư như bàn tay người già ôm lấy cháu. Cây đã nằm xuống từ lâu. Rễ vẫn chưa buông.
 
 ## Cơn mưa không chọn ai
 
 Rồi mưa tới. Không báo trước, như mưa đầu hè trên núi: một cơn ngắn, hạt nhỏ, mát lạnh, rào rào trên tầng lá cao rồi mới lọt xuống tới đất.
 
-Mưa rơi trên ngọn pơ mu cao nhất. Mưa cũng rơi trên cây dương xỉ sát đất, trên khóm lan nhỏ, trên búi tóc, trên mu bàn tay. Không giọt nào hỏi cây nào cao, cây nào thấp.
+Mưa rơi trên ngọn pơ mu cao nhất. Mưa cũng rơi trên cây dương xỉ sát đất, trên khóm lan nhỏ, trên búi tóc, trên mu bàn tay.
 
 Anh nhớ ba nén hương ông Phong cắm ở bìa rừng hôm qua, câu ông xin phép Mẹ. Mẫu Thượng Ngàn che cho cả cánh rừng, không chừa ai.
-
-Cây cao giữ gió cho cây thấp. Cây thấp giữ đất, giữ ẩm cho rễ cây cao. Hai tầng, một cánh rừng.
 
 ·
 
@@ -88,7 +82,7 @@ Mặt trời lên cao, đứng gần thẳng trên đầu. Những khe trời gi
 
 Trên rêu, cây non bằng ngón tay vẫn đứng đó, lá còn đọng nước mưa, đang uống phần nắng của mình.
 
-Từ phía suối vọng lên tiếng người hái lá gọi ai đó, bằng một thứ tiếng không hiểu. Có tiếng đáp lại. Rồi tiếng ông Phong, oang oang, chẳng lẫn vào đâu được: "Cà phê nguội hết rồi đây này!"
+Từ phía suối vọng lên tiếng người hái lá gọi ai đó, bằng một thứ tiếng không hiểu. Có tiếng đáp lại. Rồi tiếng cậu dẫn đường gọi vọng lên, bảo xuống suối mà ăn cơm.
 
 Anh đứng dậy, phủi quần, đi về phía tiếng nước.
 

@@ -42,7 +42,7 @@ Chỗ cây già nằm xuống, tán rừng mở ra một khoảng. Ánh sáng l�
 > *dọc lưng nó*
 > *một hàng cây non.*
 
-Cây già đã hút khoáng từ đá núi suốt mấy trăm năm, giữ trong thớ gỗ. Giờ nó trả lại, từng chút, từng chút. Nấm, rêu, những con mối con kiến ngày đêm cần mẫn biến gỗ thành đất. Và khoảng sáng kia: thứ cây già cho đi sau cùng lại là chỗ trống nó để lại.
+Cây già đã hút khoáng từ đá núi suốt mấy trăm năm, giữ trong thớ gỗ. Giờ nó trả lại, từng chút, từng chút. Nấm, rêu, những con mối con kiến ngày đêm cần mẫn biến gỗ thành đất.
 
 ## Ông Phong và những mùa hoa
 
@@ -72,7 +72,7 @@ Ai kê những phiến đá ấy? Không ai biết tên. Cái ba lô vải đang
 
 Kể cả cái cách cầm đèn pin đi đêm, chếch ánh sáng ra sau cho người phía sau thấy bậc. Ai dạy? Bố. Mà bố có dạy đâu. Bố chỉ đi trước.
 
-Trong ngực dâng lên một thứ gì nghèn nghẹn. Không hẳn biết ơn, không hẳn buồn. Như muốn cúi đầu chào một đám đông mà không thấy mặt ai.
+Anh đứng dậy, cúi đầu thật khẽ trước thân cây đổ, như chào một đám đông mà không thấy mặt ai.
 
 ·
 
@@ -83,8 +83,6 @@ Rồi mây đi. Mọi thứ hiện lại, ướt và sáng hơn.
 Anh cúi đầu. Không biết là chào ai.
 
 ## Cây nằm, cây đứng
-
-Cây non kia vẫn là chính nó: lá riêng, dáng riêng, nghiêng riêng về phía ánh sáng. Mà nó cũng là cây già, là đá dưới chân núi, là nấm, là rêu, là trận mưa đêm qua.
 
 Mưa rừng rơi xuống cây đang đứng, và rơi cả xuống cây đã nằm. Rêu phủ lên cả hai, cùng một màu xanh.
 

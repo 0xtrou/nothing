@@ -56,7 +56,7 @@ Tôi ở ngay đó, trong khoảng giữa câu hỏi và tiếng chổi. Ghé s�
 
 Hạt vừa gieo, đất còn đang ngậm.
 
-Hét vào vách núi thì núi đáp liền. Nhưng là tiếng mình vọng lại.
+Hét vào vách núi thì núi đáp liền.
 
 Mấy ngón tay thôi vê mép khăn.
 

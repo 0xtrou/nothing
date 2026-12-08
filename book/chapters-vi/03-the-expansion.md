@@ -20,13 +20,13 @@ Bên dưới, mây vẫn xám. Thung lũng còn tối, sâu hun hút. Ánh sáng
 
 Gió vẫn lạnh. Nhưng trên mu bàn tay, chỗ nắng vừa đậu xuống, đã có một chút ấm.
 
-Ông Phong đứng cạnh, lắc lắc cái bình giữ nhiệt xem còn bao nhiêu, nheo mắt nhìn theo vệt nắng, một lúc lâu không nói gì. Với một ông già lắm chuyện, thế là lâu lắm.
+Ông Phong đứng cạnh, lắc lắc cái bình giữ nhiệt xem còn bao nhiêu, nheo mắt nhìn theo vệt nắng, một lúc lâu không nói gì. Với một người lắm chuyện, thế là lâu lắm.
 
 ## Đèn mồi sang đèn
 
 Tôi đã nhìn ánh sáng làm việc này hàng tỷ buổi sáng. Nó không muốn chiếm đỉnh nào. Nó lan ra, vì nó là ánh sáng.
 
-Người ta cũng lan ra như thế. Một ngôi làng nằm một mình bên sông thì mong manh: một trận lũ, một mùa dịch, một năm mất mùa, là mọi dấu vết bị xóa sạch. Nên người ta lập làng mới, mở đường mới, dạy con cháu một thứ tiếng chúng không tự nghĩ ra. Một đỉnh núi thì một đám mây cũng che được. Cả dãy núi thì không mây nào che hết.
+Dưới thung xa, ở một làng nào đó, có ai vừa nhóm bếp. Một sợi khói xanh dựng lên, mảnh như sợi tóc. Một lúc sau, ở làng bên, thêm một sợi nữa.
 
 Bảy trăm năm trước, dòng thiền trên ngọn núi này cũng lan đi như thế. Từ những mái am lẩn trong rừng trúc, sang những ngôi chùa khác, những làng khác. Có lúc tưởng đã tắt. Rồi lại được thắp lên ở nơi khác, bằng tay người khác. Như đèn mồi sang đèn.
 

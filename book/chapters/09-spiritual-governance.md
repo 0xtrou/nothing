@@ -62,6 +62,8 @@ My friend watches that closing space for a long time.
 
 His younger brother. Tùng. When they were small, every afternoon the two of them ran down to the Red River flats to fly kites. Tùng believed that if you flew one high enough it would touch an aeroplane. Tùng ran; he held the string. Always the same: he held the string.
 
+Every summer the same. Two ice lollies sucked from one stick, marbles split between them in the lane. Once Tùng came off his bicycle and split his knee open, and he carried him home on his back; the whole way the boy cried into his collar, and at the gate he stopped, afraid their mother would scold.
+
 Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to clear the ground floor of the narrow house and open a motorbike repair shop. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out:
 
 "What would you know."
@@ -70,11 +72,11 @@ Tùng stood up and said it back in their mother's very voice: "And you, all thes
 
 A door slammed.
 
-Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over.
+Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over. He still lives in a rented flat across town and comes home to eat with his mother on the evenings he can. Tùng rents a tin shed at the head of the lane for his shop, so cramped that customers' bikes stand out in the road.
 
-Every Tết their mother sets out two pairs of chopsticks, then quietly puts one pair away.
+Every Tết Tùng comes early to light incense, before his brother arrives, then goes. Their mother still sets out an extra pair of chopsticks, then quietly puts it away.
 
-His throat tightens. Not quite anger, not quite regret. Like a bird fallen out of the flock that doesn't know which way to beat its wings.
+His throat tightens, like a bird fallen out of the flock that doesn't know which way to beat its wings.
 
 ·
 
@@ -101,8 +103,6 @@ Seven o'clock. The valley is dark.
 Down in the village, one window after another glows with kitchen fire. The paddies no longer mirror clouds; now they hold the first stars. The wind grows colder. Zip up to the chin, the red scarf wound one more time.
 
 Mr. Phong pours the last of the coffee from the thermos and hands all of it over. He keeps none for himself.
-
-"Took me thirty years to understand," he says, looking toward the forest that has just swallowed the flock. "You don't need to fly at the front. You just need to fly decently with the few people beside you."
 
 My friend holds the still-warm cup. In his jacket pocket, the phone has been off all week. His fingers touch it, and rest there a while. Not switched on yet.
 

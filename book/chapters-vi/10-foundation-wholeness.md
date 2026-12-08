@@ -28,7 +28,7 @@ Bên dưới, nước từ khe đá được ai đó dẫn ra bằng một đo�
 
 Nhìn mãi cây pơ mu.
 
-Một nửa sống, một nửa chết. Mà không phải hai cây. Cùng một bộ rễ ôm lấy vách đá. Cùng bảy trăm năm gió.
+Một nửa sống, một nửa chết. Mà không phải hai cây. Cùng một bộ rễ ôm lấy vách đá. Cùng một đời gió.
 
 Nửa đã chết vẫn đỡ lấy sức nặng của nửa xanh, giữ cho cả thân cây khỏi đổ xuống vực. Chim làm tổ trong những hốc gỗ khô. Rêu sống trên nó. Khi gió quật, nó đứng chắn phía trước.
 
@@ -40,7 +40,7 @@ Ngực nặng trĩu. Không phải buồn. Một thứ gì khác, như xấu h�
 
 ·
 
-Tôi luồn qua khe nứt ấy, từ ngọn xuống gốc, như gió vẫn luồn qua bảy trăm năm nay. Gió qua, và cả hai nửa cùng khẽ rung, cùng một nhịp.
+Tôi luồn qua khe nứt ấy, từ ngọn xuống gốc, như gió vẫn luồn qua từ thuở nào. Gió qua, và cả hai nửa cùng khẽ rung, cùng một nhịp.
 
 Nước từ ống tre vẫn chảy, róc rách, không vội.
 
