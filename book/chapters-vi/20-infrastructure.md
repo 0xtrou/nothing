@@ -48,7 +48,7 @@ Nước từ rừng xuống không có hình. Đi đâu cũng được. Để m�
 
 Nhưng ở đây, người ta đã đắp bờ. Mỗi bờ đất chỉ cao hơn gang tay, rộng vừa một bàn chân. Vậy mà nhờ nó, nước dừng lại, đọng lại, và lúa mọc được trên lưng một ngọn núi.
 
-Ông Phong rót cà phê, đưa sang một cốc. "Hồi mới làm xưởng, tôi không có bờ. Ai gọi cũng nghe, việc gì cũng nhận, đêm nào cũng thức." Ông nhấp một ngụm. "Suýt trôi cả xưởng, trôi cả nhà. Bà nhà tôi phải đắp hộ."
+Ông Phong rót cà phê, đưa sang một cốc. Hai người đứng nép vào bờ cho ông Páo đi qua.
 
 ## Khe nước
 
@@ -104,7 +104,7 @@ Tám giờ. Sương đã tan hết. Thung lũng giờ vàng xanh, sáng rực, m
 
 Ông Phong vặn nắp bình cà phê, đứng dậy. "Tôi cũng phải đi xem bờ của tôi," ông nói, nửa đùa. Rồi ông lấy điện thoại ra, gọi cho ai đó, giọng nhỏ hẳn đi. Nghe được mấy chữ:
 
-"...tuần này bố không về họp đâu. Con quyết đi. Bố tin."
+"...tuần này bố không về họp đâu. Con họp với mọi người nhé. Xong nhắn bố một tiếng."
 
 Anh ngồi lại một mình. Một lúc, xắn quần, lội xuống bờ ruộng dưới hiên, theo ông Páo. Ông đưa cái cuốc, chỉ vào một chỗ bờ thấp. Xúc một cuốc bùn, đắp lên, miết cho phẳng. Méo xẹo. Ông bật cười, miết lại hộ.
 

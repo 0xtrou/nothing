@@ -24,13 +24,7 @@ Tầng nào cũng đang làm cùng một việc. Vươn về phía ánh sáng.
 
 Một cây pơ mu mất hai, ba trăm năm mới đưa được ngọn lên tầng trên cùng. Cây nào tới trước thì có nắng. Cây nào chậm thì sống trong bóng cây khác, có khi trọn đời. Hạt rơi xuống chỗ tối, nảy mầm, chờ, rồi lặng lẽ úa.
 
-Ngồi lâu dưới tầng thấp nhất, lạnh thấm dần qua lớp áo xám. Trên kia, những tán lá cao ngất khép lại gần như kín bưng, xanh thẫm, nặng trịch, như một mái vòm không chừa cửa. Bỗng thấy mình nhỏ như cây dương xỉ dưới chân. Ai được ở trên cao? Ai quyết định nắng rơi xuống đâu? Câu hỏi không có hình, chỉ có cái lạnh ở gáy.
-
-·
-
-Tôi ở ngay trên kia, trong một khe trời mảnh như sợi chỉ giữa hai tán cây. Không ai để ý tới tôi. Gió đến, hai ngọn cây khẽ nghiêng, và tôi rộng ra thêm một chút.
-
-Một đốm nắng rơi xuống, bằng đồng xu, đậu đúng lên mũi giày anh.
+Ngồi lâu dưới tầng thấp nhất, lạnh thấm dần qua lớp áo xám. Gió lùa qua, hai ngọn cây nghiêng về hai phía. Một đốm nắng bằng đồng xu rơi đúng mũi giày.
 
 ## Những khe trời
 

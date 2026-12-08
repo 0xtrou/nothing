@@ -91,7 +91,7 @@ Anh bạn của tôi đứng giữa sân chùa Hoa Yên, quay mặt về phía t
 
 Tôi chỉ thấy anh đứng rất lâu. Khi vai hạ xuống, anh mới lên tiếng.
 
-"Tầng một ấy. Em bàn với mẹ nhé. Phần anh, em cứ làm."
+"Cái tiệm ấy, em với mẹ xem kê bàn ở đâu. Anh về phụ dọn."
 
 Rồi anh cười. Rồi đưa tay lên quệt mắt, và bảo với chú tiểu đang quét sân rằng tại gió núi cay.
 
@@ -131,7 +131,7 @@ Rồi bà lục túi, lấy ra gói chè búp bọc giấy báo, buộc lạt c�
 
 Ba giờ chiều. Quán nước dưới chân núi, ngay bên suối Giải Oan, khói bếp than tỏa xanh.
 
-Ngoài bãi xe, đoàn hành hương vừa xuống tới. Ông trưởng đoàn vẫn đeo cái loa cài thắt lưng, vẫn giảng về buông bỏ. Đến hồi kiểm người, ông bảo cả đoàn thong thả, rồi giục bác tài đóng cửa cho đúng giờ. Túi đồ lễ được ông xếp một chỗ ngồi cạnh mình.
+Ngoài bãi xe, đoàn hành hương vừa xuống tới. Ông trưởng đoàn đeo loa ở thắt lưng, giảng về buông bỏ. Đến hồi kiểm người, ông bảo cả đoàn thong thả, rồi giục bác tài đóng cửa cho đúng giờ. Túi đồ lễ được ông xếp một chỗ ngồi cạnh mình.
 
 Tiếng xe máy từ ngoài đường vào, quen như tiếng chuông xe đạp ngày xưa. Tùng dựng xe, tháo mũ bảo hiểm. Tóc cắt ngắn, hai bàn tay vẫn còn vết dầu trong kẽ móng. Nó đứng nhìn ông anh một lúc, rồi ngồi xuống ghế nhựa đối diện.
 

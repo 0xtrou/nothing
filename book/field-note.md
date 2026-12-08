@@ -1,6 +1,6 @@
 # Field Note on the Stone Steps
 
-*A note added after twenty-three chapters, for readers who asked: why did my friend count the stone steps, and where did he stop counting?*
+*A note on a resting spot on the way up Yên Tử.*
 
 ---
 

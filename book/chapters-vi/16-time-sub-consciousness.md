@@ -56,15 +56,7 @@ Có một lúc, rất ngắn, nước không lên cũng không xuống. Người
 
 Gió cũng lặng. Con còng cũng đứng im. Cả cửa sông nín thở.
 
-Trong cái lặng ấy, bao nhiêu thứ cùng lúc ùa về. Câu nói lúc nóng giận với đứa em trai. Buổi chiều bố buông tay khỏi yên xe. Cái nồi cơm điện mẹ cắm lúc năm giờ chiều. Những chuyến đi chưa đi, những lời chưa nói. Cái đã qua và cái chưa tới, như hai con triều, đứng sững hai bên, và mình ở giữa, không biết nên quay về phía nào.
-
-·
-
-Tôi là con nước đứng ấy. Không lên, không xuống. Tôi để mặt sông phẳng thêm một chút nữa, cho trăng phía tây và vệt hồng phía đông cùng soi xuống một lúc.
-
-Hai thứ ánh sáng nằm cạnh nhau trên mặt nước, không cãi nhau.
-
-Anh cúi xuống. Đôi chân trần lấm bùn đang đứng đây, trên bãi này.
+Anh cúi xuống. Bùn đã se trên mu bàn chân. Một con còng lách ngang bóng cọc, tới mép nước thì dừng.
 
 ·
 
@@ -84,8 +76,7 @@ Nhìn lần cuối những đầu cọc đang chìm dần, từng cái một, c�
 
 *Lời nguyện:*
 
-> Đứng trên bãi, ở giờ của mình.
-> Cắm cọc cho chắc.
-> Nước lên, nước xuống.
-> Nước đã rút sẽ về.
-> Một bên trăng, một bên mặt trời.
+> Bùn se trên mu bàn chân.
+> Nước đứng ngang chân cọc.
+> Đợi con còng lách qua.
+> Lúc quay lại, nước đã lên.

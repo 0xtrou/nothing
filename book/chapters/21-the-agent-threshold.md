@@ -12,7 +12,7 @@
 
 Hoàng Su Phì. Five in the afternoon, mid-October.
 
-The sun has gone down behind the western range. The terraces in the valley have turned gold, the upper tiers more golden than the lower, because rice ripens later higher up. Kitchen smoke rises from the roofs, dead straight, then lies flat when it meets the wind. Cold begins to creep up from the stream and slide in at the collar.
+The sun has gone down behind the western range. In the valley the harvested terraces show their stubble. On a few higher tiers, patches of rice still stand gold. Kitchen smoke rises from the roofs, dead straight, then lies flat when it meets the wind. Cold begins to creep up from the stream and slide in at the collar.
 
 My friend and Quang walk the last stretch on foot after the motorbike taxi drops them at the foot of the slope. Quang has come up from Hà Nội, saying he wants to see the rice ripen, and take the last few pictures for his set. Halfway up he is already panting like a bellows, cursing the slope between breaths.
 

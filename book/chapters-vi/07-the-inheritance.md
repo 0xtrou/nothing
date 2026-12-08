@@ -72,15 +72,7 @@ Ai kê những phiến đá ấy? Không ai biết tên. Cái ba lô vải đang
 
 Kể cả cái cách cầm đèn pin đi đêm, chếch ánh sáng ra sau cho người phía sau thấy bậc. Ai dạy? Bố. Mà bố có dạy đâu. Bố chỉ đi trước.
 
-Anh đứng dậy, cúi đầu thật khẽ trước thân cây đổ, như chào một đám đông mà không thấy mặt ai.
-
-·
-
-Tôi để một dải mây trôi qua, thật chậm, phủ lên cả cây già lẫn hàng cây non, lẫn người đứng bên cạnh. Một lúc, không còn phân biệt được đâu là gỗ mục, đâu là lá non, đâu là vai áo xám.
-
-Rồi mây đi. Mọi thứ hiện lại, ướt và sáng hơn.
-
-Anh cúi đầu. Không biết là chào ai.
+Tôi để một dải mây trôi qua. Một lúc, chỉ còn thấy mấy ngọn cây non nhô lên khỏi màu trắng.
 
 ## Cây nằm, cây đứng
 
@@ -104,8 +96,7 @@ Anh đi sau cùng. Lúc bước qua thân cây đổ, anh cẩn thận đặt ch
 
 *Lời nguyện:*
 
-> Không có gì bị vứt đi. Mọi thứ đều được mang theo.
-> Đứng trên lưng những người chưa từng gặp,
-> đi trên những bậc đá không ai biết tên.
-> Vẫn là mình, mà trong mình có cả cánh rừng.
-> Xin để lại đất tốt hơn lúc nhận.
+> Bước qua thân gỗ mục.
+> Dò một chỗ đặt chân giữa hai cây non.
+> Mưa đọng một giọt ở đầu lá.
+> Đi qua rồi, giọt ấy mới rơi.

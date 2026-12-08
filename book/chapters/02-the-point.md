@@ -64,7 +64,7 @@ Seven hundred years ago, a king took off his robes of state, put on brown cloth 
 
 An old man with white hair, in áo lam, the grey-blue robes of lay practitioners, has come up ahead of his group. He points to a far silver gleam in the south-east, where the clouds are thinning. "That way is Bạch Đằng. Đức Thánh Trần drove stakes into the river there and waited for the tide to go out." One man went up the mountain, one held the river. The same age, the same land.
 
-The young woman in áo lam who stepped aside for him on the slope has arrived too, and stands beside the old man. She adds, quietly: "And this forest belongs to the Mother. My grandmother says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go in." She bows to the dark forest below. Without knowing why, he bows too.
+A young woman in áo lam reaches the summit and stands beside the old man. Hearing him, she says quietly: "And this forest belongs to the Mother. My grandmother says you have to ask Mẫu Thượng Ngàn, the Mother of the Mountains and Forests, before you go in." She bows to the dark forest below. Without knowing why, he bows too.
 
 ## The Slow Walkers
 
@@ -74,7 +74,7 @@ The young woman in áo lam who stepped aside for him on the slope has arrived to
 
 Close to five, the whole walking group reaches the summit. No one cheers, no one raises a phone. They spread a tarp on the stone and sit cross-legged, backs straight, eyes half closed, facing east.
 
-The young monk leading them, Tịnh Minh, is only twenty-six. The woman who stepped aside is called Hà; she keeps accounts for a firm in Hà Nội and takes one weekend off every month to come up here. Old Mr. Thành is past seventy, comes every year, and this year is a little slower than last.
+The young monk leading them, Tịnh Minh, is only twenty-six. The young woman is called Hà; she keeps accounts for a firm in Hà Nội and takes one weekend off every month to come up here. Old Mr. Thành is past seventy, comes every year, and this year is a little slower than last.
 
 Quang closes his book, squints at the young monk for a long moment, then laughs under his breath. "That monk sat next to me at university. Slept through every philosophy class." Tịnh Minh's eyes stay closed, but the corner of his mouth lifts.
 

@@ -56,15 +56,7 @@ There is a moment, very brief, when the water neither rises nor falls. River peo
 
 The wind drops too. The crabs stop still. The whole river mouth holds its breath.
 
-In that stillness, so many things come flooding back at once. What he said in anger to his younger brother. The afternoon his father let go of the bicycle seat. The rice cooker his mother switches on at five every afternoon. Journeys not taken, words not said. What has passed and what is yet to come, like two tides, standing frozen on either side, and him in the middle, not knowing which way to turn.
-
-·
-
-I am that slack water. Not rising, not falling. I let the river lie flat a little longer, so the moon in the west and the pink streak in the east can shine down on it together for a while.
-
-Two kinds of light lie side by side on the water, not quarrelling.
-
-He looks down. Two bare, mud-caked feet standing here, on this shore.
+He looks down. The mud has begun to dry on the tops of his feet. A crab scuttles across the reflection of a stake and stops at the water’s edge.
 
 ·
 
@@ -84,8 +76,7 @@ One last look at the tips of the stakes going under, one by one, the low ones fi
 
 *Recitation:*
 
-> Standing on the shore, in one's own hour.
-> Driving the stakes in firmly.
-> The water rising, the water falling.
-> What has ebbed will return.
-> The moon on one side, the sun on the other.
+> Mud drying on the tops of the feet.
+> Slack water at the foot of a stake.
+> Wait for the crab to scuttle past.
+> Look back. The water has risen.
