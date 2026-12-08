@@ -68,7 +68,7 @@ My friend sits still, watching one tiny light in the bow of a boat connected to 
 
 At three a message arrives. A blurry photo: a baby, red and wrinkled, eyes squeezed shut. *"Mother and baby both fine, chị."*
 
-Mai drops down, hugs her knees, laughs, then cries, then laughs again. "She did it herself," she says. "I always thought I had to be the only lamp on that mountain."
+Mai drops down, hugs her knees, laughs, then cries, then laughs again. "She did it herself," she says.
 
 Lực scratches his head. "So does my phone get any credit?"
 
@@ -101,5 +101,5 @@ On shore, Bà Hòa bends and blows out the lamp on the shrine step. The white fl
 > Hanging a lamp, so others see someone is awake here.
 > Knowing people by the light of their lamps.
 > Seeing a lamp blink in the night, leaving the nets and going.
-> Not the only lamp,
-> just one among a hundred.
+> Out there, a hundred small lamps
+> rising and falling on the swell.

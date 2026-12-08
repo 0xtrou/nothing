@@ -26,7 +26,7 @@ I sat down beside him, a small patch of mist on the stone.
 
 His father never knew how many steps lay above, either. His father lit three steps, took three steps, and lit again.
 
-Six thousand steps are only one step, set down many times. A number lets you stand outside and look in. The foot is always inside.
+One step. Then one more.
 
 He didn't hear me. Only the hand holding his knee loosened a little.
 

@@ -10,6 +10,10 @@
 
 ---
 
+Hội đình Quan Lạn năm ấy, thuyền của chị Duyên về thứ ba. Bé Sò đứng trên vai bố reo khản cả giọng, như thuyền nhà mình về nhất. Anh ngồi hàng thứ ba, lần này không lạc nhịp nào.
+
+Tháng Tám trôi qua trên đảo, chậm như con nước kém. Sáng ra bãi phụ kéo lưới, chiều ngồi bậc miếu với bà Hòa, tối nghe tiếng máy thuyền đi ra. Cuối tháng, ông Phong gọi, bảo vào bờ ra Cửa Ông với ông mấy hôm.
+
 Một làng chài nhỏ nép dưới chân vách đá gần Cửa Ông, trên đất liền, nhìn ra những đảo đá của vịnh Bái Tử Long. Năm giờ rưỡi sáng, cuối tháng Tám.
 
 Gió đã đổi. Không còn cái gió nam ấm và ẩm của mùa hè. Gió hôm nay mát, sạch, mặn chát, thổi từ ngoài khơi vào từng đợt dài. Ngoài Biển Đông đang có một vùng áp thấp. Đài nói vài ngày nữa nó có thể thành bão.
@@ -30,7 +34,7 @@ Anh bạn của tôi vào bờ từ chiều qua, theo lời ông rủ, định �
 
 Cụ Đoàn ít nói. Lúc một cậu thanh niên định đặt hòn đá cho nhanh, cụ chỉ bảo một câu: "Hở một chỗ là sóng vào cả đoạn."
 
-Rồi cụ nhấc hòn đá ra, xoay nửa vòng, đặt lại. Khít. "Đá kê có chỗ, sóng vào có lối," cụ lẩm bẩm, như đọc một câu ai dạy từ hồi nảo hồi nào.
+Rồi cụ nhấc hòn đá ra, xoay nửa vòng, đặt lại. Khít. "Đá kê có chỗ, sóng vỗ không vào," cụ lẩm bẩm, như đọc một câu ai dạy từ hồi nảo hồi nào.
 
 Đêm bão, nước vào làng, hoặc không vào. Kè giữ được, hoặc không. Ngay mép kè chỉ có hai chữ ấy.
 
@@ -68,7 +72,9 @@ Hai đêm sau, bão về.
 
 Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Không ai ngủ.
 
-Ngồi bó gối bên cửa sổ nhà người bạn của ông Phong, nhìn ra phía kè. Tối đen. Chỉ thấy những vệt bọt trắng bùng lên rồi tắt, bùng lên rồi tắt. Mỗi lần sóng đập, nền nhà rung khẽ dưới chân. Đoạn kè mới, đá mình chuyền tay, có giữ nổi không? Hở một chỗ nào không? Trong ngực có một thứ gì căng lên, như sợi dây đàn chưa ai gảy.
+Ông Phong gọi về nhà, bật loa ngoài vì tai đã kém. Lần đầu tiên nghe tiếng bà nhà ông, nhỏ nhẹ, chẳng sáng nắng chiều mưa gì: "Ông ăn gì chưa? Bão thì ngồi trong nhà, đừng ra." Ông dạ, dạ, như cậu học trò. Cúp máy, ông ngồi im một lúc. "Bão qua, tôi về. Lâu lắm rồi chưa ăn cơm nhà."
+
+Ngồi bó gối bên cửa sổ nhà người bạn của ông Phong, nhìn ra phía kè. Tối đen. Chỉ thấy những vệt bọt trắng bùng lên rồi tắt, bùng lên rồi tắt. Mỗi lần sóng đập, nền nhà rung khẽ dưới chân. Đoạn kè mới, đá mình chuyền tay, có giữ nổi không? Hở một chỗ nào không? Hai bàn tay nắm lại trên đầu gối, như còn đang giữ một hòn đá.
 
 ·
 

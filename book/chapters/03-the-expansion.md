@@ -20,13 +20,13 @@ Below, the clouds are still grey. The valleys are still dark, deep and hollow. T
 
 The wind is still cold. But on the back of his hand, where the sun has just landed, there is a little warmth.
 
-Mr. Phong stands beside him, shaking his thermos to hear how much is left, squinting after the light, saying nothing for a long while. For a talkative old man, that is a very long while.
+Mr. Phong stands beside him, shaking his thermos to hear how much is left, squinting after the light, saying nothing for a long while. For a talkative man, that is a very long while.
 
 ## Lamp to Lamp
 
 I have watched the light do this for billions of mornings. It doesn't want to own any peak. It spreads, because it is light.
 
-People spread the same way. A village alone by a river is fragile: one flood, one epidemic, one failed harvest, and every trace of it is wiped away. So people found new villages, open new roads, teach their grandchildren a language the children didn't invent. One peak, a single cloud can hide. A whole range, no cloud can hide.
+Far down in a valley, in some village, someone has just lit a kitchen fire. One thread of blue smoke stands up, thin as a hair. A while later, in the next village, another.
 
 Seven hundred years ago, the Zen that began on this mountain spread the same way. From little hermitages tucked in the bamboo to other temples, other villages. At times it seemed to have gone out. Then it was lit again somewhere else, by other hands. Like one lamp lighting the next.
 

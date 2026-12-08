@@ -10,7 +10,7 @@
 
 ---
 
-Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy dọc đê. Qua ngã ba Bạch Hạc, sông Lô, sông Đà đổ vào, nước đỏ đặc lại, rộng ra, lừ lừ như một đàn trâu đang lội. Ông lái đò hất hàm về phía núi Nghĩa Lĩnh mờ mờ bên kia sông, đọc như đọc câu chào khách: "Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mùng mười tháng Ba."
+Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy dọc đê. Qua ngã ba Bạch Hạc, sông Lô, sông Đà đổ vào, nước đỏ đặc lại, rộng ra, lừ lừ như một đàn trâu đang lội. Ông lái đò hất hàm về phía núi Nghĩa Lĩnh mờ mờ phía xa, đọc như đọc câu chào khách: "Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mùng mười tháng Ba."
 
 Rồi Hà Nội. Đò bãi giữa cập bến ngõ 76 An Dương lúc chiều tà. Cầu Long Biên nằm vắt ngang trời, gỉ đỏ, một đoàn tàu chạy qua rầm rập như sấm qua mái tôn. Đứng trên đê nhìn về phía Chùa Bộc, cách mấy cây số phố. Giờ này, ở đó, có một nồi cơm vừa cắm. Đứng lâu. Rồi ra bến xe, đón chuyến xe khách theo quốc lộ 18 ra Cái Rồng, sáng hôm sau lên tàu ra đảo.
 
@@ -18,7 +18,7 @@ Làng chài trên đảo Quan Lạn, ngoài vịnh Bái Tử Long. Năm giờ r�
 
 Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng lì tới tận chân trời, nơi mặt trời vừa nhô lên một nửa, đỏ như lòng đỏ trứng. Những chiếc mủng tre, thứ thuyền thúng nhỏ của người vùng này, nằm úp trên cát như những cái bát khổng lồ ai úp sau bữa cơm. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
 
-Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là đền thờ Trần Khánh Dư, mái rêu, cây đa già. Ông là tướng của Đức Thánh Trần, người năm xưa đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
+Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ các tướng nhà Trần, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
 
 Theo sông Hồng xuôi về tới đây, anh bạn của tôi ngồi trên một chiếc mủng úp ngược, ba lô dưới chân, chân trần vùi trong cát. Tới đây vì muốn nhìn biển. Ở lại vì cảnh trước mặt.
 
@@ -40,15 +40,13 @@ Con bé không biết. Biển đang đỡ nó.
 > *bà nhìn ra biển*
 > *nơi chồng bà đã đi.*
 
-Một bà cụ thắp hương ở miếu Mẫu xong, ngồi xuống bậc miếu, nheo mắt nhìn ra chỗ hai bố con. Thấy người lạ ngồi gần, bà nhích sang chừa chỗ, chẳng hỏi han gì, như thể ai ngồi bậc miếu này cũng là người trong làng. Bà tên Hòa, giữ cái miếu này đã ngót ba mươi năm.
+Một bà cụ thắp hương ở miếu Mẫu xong, ngồi xuống bậc miếu, nheo mắt nhìn ra chỗ hai bố con. Thấy người lạ ngồi gần, bà nhích sang chừa chỗ, chẳng hỏi han gì, như thể ai ngồi bậc miếu này cũng là người trong làng. Bà tên Hòa, giữ cái miếu này đã ngót bốn mươi năm.
 
 Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Ông đi biển một chuyến rồi không về. Giờ con trai bà, anh Lực, dạy cái Sò, cháu bà.
 
 "Nó dạy gấp lắm," bà nói, mắt không rời hai bố con. "Từ đầu tháng, sáng nào cũng ra. Như sợ biển bỏ đi mất."
 
 "Làng này thờ cả Mẫu cả Cha," bà nói. "Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha ở đây là Đức Thánh Trần, vị chủ tướng nhà Trần, người ngày xưa thắng giặc trên sông Bạch Đằng dưới thời ông vua sau này lên Yên Tử đi tu, vì hiểu con nước: lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế. Không thắng được biển. Chỉ hiểu được biển thôi."
-
-Bà nhìn ra chỗ hai bố con. "Cha dạy mình đứng cho vững. Mẹ dạy mình nổi được. Thiếu bên nào cũng chìm."
 
 ## Cả làng
 
@@ -61,14 +59,16 @@ Mấy chú ngư dân vừa về bến, đang kéo lưới, một chú hét toán
 ## Khoảng nước
 
 > *Câu hò trên sóng —*
-> *ông dạy cháu*
+> *bố dạy con*
 > *bằng giọng của biển.*
 
 Nhìn đôi bàn tay người bố, buông dần dưới nước, từng phân một, anh bỗng nhớ ra một buổi chiều rất xa.
 
-Con đường đất sau nhà. Chiếc xe đạp cũ của bố, cái yên cao quá đầu gối. Bàn tay bố giữ ở yên sau, chạy theo, thở hổn hển. "Bố vẫn giữ đây, cứ đạp đi." Đạp mãi, đạp mãi, tới cuối đường mới ngoái lại. Bố đứng tít đằng xa, hai tay chống gối, cười. Bố không bảo đạp về đâu. Chỉ trỏ tay về phía cuối đường một lần, rồi buông.
+Con đường đất sau nhà ông bà ngoại ở Bắc Ninh, một mùa hè. Chiếc xe đạp cũ của bố, cái yên cao quá đầu gối. Bàn tay bố giữ ở yên sau, chạy theo, thở hổn hển. "Bố vẫn giữ đây, cứ đạp đi." Đạp mãi, đạp mãi, tới cuối đường mới ngoái lại. Bố đứng tít đằng xa, hai tay chống gối, cười. Bố không bảo đạp về đâu. Chỉ trỏ tay về phía cuối đường một lần, rồi buông.
 
-Bố mất đã bốn năm. Cả bốn năm ấy không nhớ tới buổi chiều này. Giờ nó trở về, nguyên vẹn, cùng với mùi cỏ khô, tiếng xích xe kêu lạch cạch, và một thứ gì nghẹn ở cổ không gọi được tên.
+Bố mất đã bốn năm. Cả bốn năm ấy không nhớ tới buổi chiều này. Giờ nó trở về, nguyên vẹn, cùng với mùi cỏ khô, tiếng xích xe kêu lạch cạch, và cái nắng chiều vàng như mật.
+
+Bố ít nói. Thợ điện nhà máy, tối nào cũng vặn cái đài cũ nghe ca trù, rồi ghi chép gì đó vào một cuốn sổ bìa xanh. Cuối tháng Bảy năm nào bố cũng đi đâu mất hai ngày, về mang theo mùi khói hương lạ, không kể. Mẹ cũng không hỏi.
 
 ·
 
@@ -108,8 +108,8 @@ Lá cờ trắng của Mẫu vẫn bay.
 
 *Lời nguyện:*
 
-> Không bơi thay ai được.
-> Chỉ đứng trong nước, đủ gần để đỡ,
-> đủ xa để biển được dạy.
-> Giữ tấm bản đồ, còn biển là của người đi sau.
-> Hạ tay xuống từng phân một, để con sóng đỡ.
+> Nước tới ngang lưng, lạnh.
+> Hạ tay xuống từng phân một.
+> Một con sóng nhỏ tới,
+> nhấc đứa trẻ lên.
+> Lá cờ trắng trên miếu vẫn bay.

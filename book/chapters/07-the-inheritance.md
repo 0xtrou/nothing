@@ -42,7 +42,7 @@ Where the old tree lay down, the canopy has opened. Light falls through, for the
 > *along its back*
 > *a row of saplings.*
 
-For centuries the old tree drew minerals up from the mountain rock and held them in its grain. Now it gives them back, a little at a time. Fungus, moss, termites and ants working day and night to turn wood into soil. And that patch of light: the last thing the old tree gives away is the space it leaves behind.
+For centuries the old tree drew minerals up from the mountain rock and held them in its grain. Now it gives them back, a little at a time. Fungus, moss, termites and ants working day and night to turn wood into soil.
 
 ## Mr. Phong and the Flowering Seasons
 
@@ -72,7 +72,7 @@ Who laid those stones? Nobody knows their names. The canvas backpack on his shou
 
 Even the way he carries a flashlight at night, tilting the beam behind him so whoever follows can see the step. Who taught him that? His father. Though his father never taught it. He only walked ahead.
 
-Something rises in his chest, a tightness. Not quite gratitude, not quite sorrow. Like wanting to bow to a crowd without being able to see a single face.
+He gets up and bows, very slightly, to the fallen trunk, the way you might greet a crowd without seeing a single face.
 
 ·
 
@@ -83,8 +83,6 @@ Then the cloud moves on. Everything reappears, wetter and brighter.
 He bows his head. Without knowing to whom.
 
 ## Fallen Tree, Standing Tree
-
-The sapling is still itself: its own leaves, its own shape, its own lean toward the light. And it is also the old tree, the rock at the foot of the mountain, the fungus, the moss, last night's rain.
 
 The forest rain falls on the tree still standing, and falls too on the tree that has lain down. Moss covers them both, the same green.
 

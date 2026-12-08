@@ -14,11 +14,11 @@ Làng chài Quan Lạn. Bốn giờ năm mươi sáng.
 
 Biển lặng, màu chì. Một dải sương mỏng nằm ngang trên mặt nước, như ai kéo một nét bút lông khô qua giấy. Gió còn lạnh. Cát dưới chân ẩm và mịn.
 
-Còn hơn một tháng nữa là hội đình Quan Lạn, ngày cả đảo đổ ra xem bơi chải. Đội chèo tập từ lúc trời chưa sáng, để kịp về trước khi nắng lên gắt. Chiếc thuyền đua dài và hẹp, sơn đen, mũi vẽ đôi mắt trợn tròn. Mười hai người ngồi thành hai hàng, mỗi người một mái chèo ngắn. Phần lớn là ngư dân trẻ, vai rộng, da cháy nắng. Có một ông đã ngoài sáu mươi.
+Chưa đầy hai tuần nữa là hội đình Quan Lạn, ngày cả đảo đổ ra xem bơi chải. Đội chèo tập từ lúc trời chưa sáng, để kịp về trước khi nắng lên gắt. Chiếc thuyền đua dài và hẹp, sơn đen, mũi vẽ đôi mắt trợn tròn. Mười hai người ngồi thành hai hàng, mỗi người một mái chèo ngắn. Phần lớn là ngư dân trẻ, vai rộng, da cháy nắng. Có một ông đã ngoài sáu mươi.
 
 Ở đuôi thuyền, cầm mái chèo lái, là chị Duyên, ngoài ba mươi: mẹ của bé Sò, vợ anh Lực, con dâu bà Hòa. Chị không chèo. Chị giữ lái, và chị hò.
 
-Anh bạn của tôi ngồi trên một chiếc mủng úp ngược, cạnh Quang. Sáng nay Quang không ngồi thiền. Bảo muốn xem cái này.
+Anh bạn của tôi ngồi trên một chiếc mủng úp ngược, cạnh Quang. Sáng nay Quang không ngồi thiền. Bảo muốn xem cái này. Quang nghỉ việc từ mùa xuân, đi chụp cho xong một tập ảnh mười năm nay cứ để dở: những người ngồi một mình. Mẹ Quang ba hôm gọi một lần, hỏi bao giờ đi làm lại. Quang chưa biết trả lời thế nào.
 
 Thuyền rời bờ. Lúc đầu mỗi người chèo một kiểu. Mái này xuống, mái kia lên. Nước bắn tung tóe, thuyền lắc, mũi chệch sang trái.
 
@@ -84,7 +84,7 @@ Chiếc thuyền đua về sát bờ. Mười hai người nhảy xuống nướ
 
 Chị lội vào sau cùng. Bé Sò chạy ra ôm chân mẹ. Chị bế nó lên, vừa đi vừa ư ử một câu gì đó. Nghe không rõ là câu hò hay câu ru. Có lẽ là cả hai.
 
-Quang đứng chờ trên cát, điện thoại còn giơ lưng chừng: vừa chụp được một tấm, cả đoàn thuyền ngược nắng, mười hai cái lưng cùng nghiêng, và một chấm đỏ lạc nhịp ở hàng thứ ba. Quang cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước."
+Quang đứng chờ trên cát, điện thoại còn giơ lưng chừng: vừa chụp được một tấm, cả đoàn thuyền ngược nắng, mười hai cái lưng cùng nghiêng, và một chấm đỏ lạc nhịp ở hàng thứ ba. Quang cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước." Rồi hỏi tên tài khoản của anh, để gắn vào ảnh. Anh ngần ngừ, rồi đọc cho Quang. Cái tài khoản mấy năm nay chỉ đăng ảnh mây núi, không một dòng chữ.
 
 Hai bàn tay phồng rộp, rát bỏng. Mà trong ngực thì nhẹ tênh.
 

@@ -50,7 +50,13 @@ He looks up at the red scarf. "Off, are you?"
 
 "Yes. Up into the mountains, to see the rice terraces at harvest."
 
-He nods and goes back to his mending. "Mm. A day on the road, a sieve of wisdom. The sea's not running off anywhere." The shuttle stops for one beat. "Lực's on the six o'clock too."
+He nods and goes back to his mending. "Mm. A day on the road, a sieve of wisdom. The sea's not running off anywhere."
+
+He looks at the net draped over the old man's knee. The mesh is square and even, like the holes of his mother's bamboo sieve. Water slips through, sand slips through, the wind slips through too. Nearly half a year on the road. He has no idea what is left caught in his own sieve.
+
+The shuttle stops for one beat.
+
+"Lực's on the six o'clock too."
 
 ## The Paper Folded in Four
 
@@ -62,24 +68,22 @@ Lực squats on the jetty, a cloth bag at his feet, and draws on a cigarette. "S
 
 ## The Snail Shell
 
-Quang comes down to the landing just as the sky is lightening, backpack on his shoulder. The six o'clock for him too, back to the city.
+Quang comes down to the landing just as the sky is lightening, backpack on his shoulder. The six o'clock for him too, back to the city. The set of people sitting alone is more than half done.
 
 They stand side by side, watching the boats with no mooring lines. Quang picks up a snail shell, turns it over in his fingers, holds it to his ear a while. Then sets it down at the water's edge. A wave comes, rolls it over twice, and leaves it lying still somewhere else.
 
-## The Landing Doesn't Hold the Boat
+## The Dried Fish
 
 At the head of the beach, Bà Hòa has lit the day's first incense. The white flag streams sideways in the sea wind, as it has every morning here.
 
 He goes to say goodbye. She asks where he's going. Up into the mountains. She nods, gives no long advice. Her eyes go past his shoulder, out to the jetty, where a back is squatting. Just goes into the house without a word and comes back with a packet of dried fish wrapped in newspaper, tied with banana fibre. "For your mother. Grill it, tear it up, dip it in chilli sauce."
-
-"The landing doesn't hold the boat," she says. "The boat comes back because someone's waiting."
 
 Duyên sits on the shrine step with little Sò in her lap. The child isn't fully awake, cheek pressed to her mother's shoulder. Duyên doesn't go out to the jetty. She looks out at it and sings under her breath, the voice that keeps twelve oars in time every morning now small as a breath:
 
 *"Boat, when you come home, will you remember the landing?*
 *The landing, with one whole heart, keeps waiting for the boat."*
 
-Little Sò slips off her mother's lap, runs after the red scarf, and presses a white scallop shell into his hand, thin as a flower petal. "You're on Dad's boat. Look after my dad." Then she runs straight back to the shrine step without another word.
+Little Sò slips off her mother's lap, runs after the red scarf, and presses a white cockle shell into his hand, thin as a flower petal. "You're on Dad's boat. Look after my dad." Then she runs straight back to the shrine step without another word.
 
 ·
 
@@ -107,6 +111,6 @@ My friend stands beside Lực at the stern, saying nothing. The island falls awa
 
 > Night boats go out, and in the morning come home.
 > A packet of dried fish in newspaper, tied with banana fibre.
-> A scallop shell thin as a petal in my pocket.
+> A cockle shell thin as a petal in my pocket.
 > Standing at the stern, not waving.
 > Letting the one on the shrine step sing the song through.

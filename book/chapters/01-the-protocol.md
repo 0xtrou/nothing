@@ -16,7 +16,7 @@ The last coach from Mỹ Đình stops at the Trình pagoda junction on Highway 1
 
 I see him from very high up. A tiny fleck of red scarf at the foot of the mountain, in a great black field of night. That night is me. I am Nothingness.
 
-His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is a single line, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
+His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is a single line, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat, a bottle of water and the jar of sesame salt his mother sent round last week.
 
 Then he looks up, and sees the mountain.
 
@@ -26,7 +26,7 @@ The cable car stopped running in the afternoon. Its cables hang overhead, black 
 
 Topknot pulled tight. Flashlight on. The first stone step.
 
-The flashlight was his father's. Aluminium casing, the paint flaking, the switch needing two flicks before it catches. When he was small, the first time he followed his father out at night along the dyke to the edge of the village, his father walked ahead, the beam pointed at his own feet, never looking back, only tilting the light a little behind him so the child could see where to step. The whole length of the dyke, his father didn't say a word.
+The flashlight was his father's. Aluminium casing, the paint flaking, the switch needing two flicks before it catches. When he was small, one summer at his mother's village in Bắc Ninh, the first time he followed his father out at night along the dyke to the edge of the village, his father walked ahead, the beam pointed at his own feet, never looking back, only tilting the light a little behind him so the child could see where to step. The whole length of the dyke, his father didn't say a word.
 
 ## The Mountain's Temper
 
@@ -52,7 +52,7 @@ An old woman sits on a raincoat folded in two, her back against a mossy slab of 
 
 "Sit a minute, child. It's a long climb yet."
 
-She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. Then she rummages in a bag, pulls out a boiled sweet potato still a little warm, breaks it in two and presses the bigger half into his hand. In the bag there is also a packet of tea buds wrapped in newspaper and tied with bamboo string. She sets it aside, as if it belonged to someone else. She eyes his topknot and laughs a toothless laugh: "With hair like that, I took you for an old scholar come up the mountain to beg a word of calligraphy." She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
+She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. Then she rummages in a bag, pulls out a boiled sweet potato still a little warm, breaks it in two and presses the bigger half into his hand. In the bag there is also a packet of tea buds wrapped in newspaper and tied with bamboo string. She sets it aside, as if it belonged to someone else. She eyes his topknot and laughs a toothless laugh: "With hair like that, I took you for an old scholar come up the mountain to beg a word of calligraphy." Her name is Nhàn, from Đông Triều. She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
 
 She asks his age. "Thirty-seven." She nods slowly. "The heaviest age. Parents above, little ones below, and you think you have to hold up the whole house." He doesn't answer. His thumb flicks the flashlight switch, off, on, out of habit.
 
@@ -100,7 +100,7 @@ A stone step. Sit down. Breath white in the air. Knees trembling. Something in h
 
 That whiteness is me too. I lean close to his ear and speak very softly, as softly as mist:
 
-The thing pulling tight in you, let it sit beside you for a while, the way the tea flask sits beside the old woman.
+The thing pulling tight in you sits beside you for a while, the way the tea flask sits beside the old woman.
 
 Mist doesn't take the path away. It only keeps it for a while.
 

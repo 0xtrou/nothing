@@ -28,8 +28,6 @@ I am Nothingness. I am the dark between the stars, where the silver river runs.
 
 The light touching his eyes tonight set out a very long time ago. Some of those stars went dark before his father was born, and their light is still travelling, still reaching the hand that holds this knee.
 
-There are people who have gone far away, whose light is still on its way to us.
-
 ·
 
 > *Three at night —*
@@ -44,7 +42,7 @@ I did not answer either. I only left the question where it was, between the thre
 
 He thought: if there is someone over there, surely they are tipping their face up too, asking this very thing. *Do I belong to something?* That someone asks, on both banks, is already a trace. Not proof. Only a trace.
 
-Quang said, still looking up: not knowing for certain is all right. Show up. Add your voice to the shared song. Care for whoever is beside you. That answer doesn't change whether the sky holds anyone or not.
+Quang kept looking up and said nothing. After a while he unwound his wool scarf and passed it to Hà, huddled beside him.
 
 ·
 
@@ -56,7 +54,7 @@ In the east, a thin line of light. The stars go out one by one. The river overhe
 
 Hà stands and puts her palms together toward the east, saying nothing. Quang is still sitting, eyes closed.
 
-He can no longer see the silver river. But he knows it is still there, behind the daylight, like the people who no longer sit across from him and still hold him.
+He can no longer see the silver river. But he knows it is still there, behind the daylight.
 
 He takes the phone out from the bottom of his pack, looks at the dark screen, and puts it back. Not yet. But he has begun to think of building a bridge, even if only for one night.
 

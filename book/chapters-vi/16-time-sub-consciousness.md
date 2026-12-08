@@ -44,7 +44,7 @@ Bố cũng từng là lính giữ sông. Ba năm ở Vị Xuyên, bên bờ sôn
 
 Ông Khải vẫn đứng đó. Lúc anh lại gần, ông nói, mắt vẫn nhìn ra sông:
 
-"Hồi trước tôi sống như thể phải tự tay kéo nước lên. Cứ sợ chậm, sợ lỡ. Nằm viện một tháng mới biết nước vẫn lên, vẫn xuống, không cần tôi."
+"Nằm viện một tháng, tôi xin cái giường cạnh cửa sổ. Ngày nào cũng nhìn thấy một khúc sông. Nước lên, nước xuống."
 
 Rồi ông cười, hơi ngượng, như người vừa lỡ nói nhiều. Lôi trong cốp xe ra hai cái bánh mì pa tê đã nguội, đưa sang một cái. "Ăn đi. Chờ nước thì phải có cái gì trong bụng."
 
@@ -89,7 +89,7 @@ Nhìn lần cuối những đầu cọc đang chìm dần. Bảy trăm năm trư
 *Lời nguyện:*
 
 > Đứng trên bãi, ở giờ của mình.
-> Không kéo nước lên, không níu nước lại.
-> Cắm cọc cho chắc, rồi để con nước làm phần còn lại.
+> Cắm cọc cho chắc.
+> Nước lên, nước xuống.
 > Nước đã rút sẽ về.
 > Mặt trăng vẫn ở đó, dù không ai nhìn.

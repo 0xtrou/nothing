@@ -26,7 +26,7 @@ Tôi ngồi xuống bên anh, một khoảng sương nhỏ trên phiến đá.
 
 Bố anh cũng chưa bao giờ biết phía trên còn bao nhiêu bậc. Bố chỉ soi ba bậc, bước ba bậc, rồi soi tiếp.
 
-Sáu nghìn bậc cũng chỉ là một bậc, được đặt xuống nhiều lần. Con số cho anh đứng ở ngoài mà nhìn vào. Còn bàn chân thì lúc nào cũng ở trong.
+Một bậc. Rồi một bậc nữa.
 
 Anh không nghe thấy tôi nói. Chỉ thấy bàn tay đang giữ đầu gối lỏng ra một chút.
 

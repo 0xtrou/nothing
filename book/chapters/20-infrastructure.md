@@ -20,7 +20,7 @@ From the high forest, water runs down through little channels dug along the slop
 
 From the sea, back through Hà Nội. This time he went as far as the head of the lane.
 
-Tùng's repair shop is right at the head of the lane, a tin sign lettered in red paint, the roller shutter pulled half up. Inside, a back bent over a motorbike, vest soaked through, both hands black with oil. A spanner knocking on metal, steady.
+Tùng's repair shop is right at the head of the lane, a tin shed rented by the month, its sign lettered in red paint, so cramped that the bike under repair stands half out in the lane. Inside, a back bent over a motorbike, vest soaked through, both hands black with oil. A spanner knocking on metal, steady.
 
 He stood at the head of the lane, exactly where his mother always stands.
 
@@ -28,7 +28,7 @@ A while. Then he turned away.
 
 The night coach from Mỹ Đình along Highway 32, through Nghĩa Lộ, through Tú Lệ fragrant with new green rice flakes, then up the Khau Phạ pass while cloud still smothered the summit, the wind lashing the windows as if it meant to fling the whole bus into the gorge, brought him here.
 
-Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. He is watching Mr. Giàng A Páo, the Hmong man of the house, walk along the paddy banks with a small hoe, stooping here, patting the earth there.
+Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. After the storm he went home to Buôn Ma Thuột for ten days or so, then flew north again, this time bringing his wife to see the rice. She got carsick and is lying down at the guesthouse in the town below. He is watching Mr. Giàng A Páo, the Hmong man of the house, walk along the paddy banks with a small hoe, stooping here, patting the earth there.
 
 "He's checking the banks," Mr. Phong says without turning. "Does it every morning."
 
@@ -60,7 +60,7 @@ Close to seven. Mr. Páo stops at a lower stretch of bank where water is seeping
 
 My friend watches that seep for a long time.
 
-The narrow house behind Chùa Bộc street. For three years the ground floor has stood empty. His father's tea table pushed against the wall under a thin film of dust. The key to the roller shutter in his pocket, carried wherever he goes.
+The narrow house behind Chùa Bộc street. For three years the ground floor has stood empty. His father's tea table pushed against the wall under a thin film of dust. On it, the old radio his father listened to ca trù on, and the blue notebook no one has opened. The key to the roller shutter in his pocket, carried wherever he goes.
 
 A tiredness with no name, very old, seeping out little by little, like that line of water, thin, quiet, unnoticed.
 
@@ -98,8 +98,6 @@ Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my 
 
 "...I won't be at the meeting this week. You decide. I trust you."
 
-His own father never once said those words. He only let go of the bicycle seat.
-
 My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after Mr. Páo. He hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
 
 ---
@@ -107,7 +105,7 @@ My friend sits on alone. After a while he rolls up his trousers and wades down t
 *Recitation:*
 
 > Water needs banks, fire needs a hearth.
-> A bank is not a prison; a bank is a shape.
-> Keeping one's own banks, and leaving a notch for water to reach the next paddy.
 > Every season, walking the banks again.
-> Knowing where one stands, one can meet another.
+> One hoe of mud, lopsided,
+> and someone smooths it for me.
+> Water spills through the notch into the next paddy.

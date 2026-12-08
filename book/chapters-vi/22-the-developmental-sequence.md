@@ -22,15 +22,11 @@ Chị Mai về nhà từ tối qua, xin nghỉ hai ngày để gặt giúp bố 
 
 Trên bờ ruộng rộng nhất, nơi người cả bản vẫn đi qua, một người mẹ trẻ đang dắt con gái. Con bé mười ba tháng, đội mũ len đỏ, nắm chặt một ngón tay của mẹ. Nó đi từng bước loạng choạng, nhìn xuống chân mình như nhìn một điều kỳ lạ.
 
-"Đứa này chị đỡ đấy," chị Mai nói. "Tháng Chín năm ngoái, một đêm mưa. Chạy xe qua đèo lúc hai giờ sáng. Ra đời mà không thèm khóc, chỉ nhăn mặt, như ông cụ non."
+"Đứa này chị đỡ đấy," chị Mai nói. "Tháng Chín năm ngoái chị về ăn cơm mới, đúng đêm ấy mẹ nó trở dạ, mưa như trút. Ra đời mà không thèm khóc, chỉ nhăn mặt, như ông cụ non."
 
 ## Từng bước
 
-Đứa trẻ nào cũng đi qua cùng một con đường. Lật. Bò. Vịn mà đứng. Nắm tay mà đi. Rồi mới tự đi. Không đứa nào nhảy từ bò sang chạy.
-
 Người mẹ trẻ không kéo con đi. Lúc con bé đứng khựng lại, chị cũng đứng lại, chờ. Lúc nó ngồi phệt xuống nhặt một hạt thóc rơi, chị cũng ngồi xuống, chờ nó nhặt xong, ngắm xong, định bỏ vào miệng thì gạt ra.
-
-Chị Mai nói, chẳng cần ai hỏi: "Đừng kéo tay trẻ con. Kéo là nó ngã, ngã rồi nó sợ."
 
 Quang ngồi bệt bên cạnh, cổ quàng cái khăn len vay của bố chị Mai, nhìn con bé không chớp mắt. "Tôi cũng từng đi thế này à?" Quang lẩm bẩm. Chị Mai đáp ngay: "Anh thì chắc bò tới năm tuổi." Quang ngã ngửa ra bờ ruộng mà cười.
 
@@ -70,7 +66,7 @@ Một bước. Hai bước. Ba bước. Nó ngồi phịch xuống đất, ngơ 
 
 Cả bờ ruộng reo lên. Quang vỗ tay to nhất. Người thợ sửa máy từ đầu bản cũng ngoái lại, giơ cái cờ lê lên vẫy.
 
-Chị Mai lấy trong túi áo ra một sợi chỉ đỏ đã sờn, sợi chỉ bà ngoại buộc cho ngày xưa. Nhìn nó một lúc, rồi cất lại.
+Chị Mai lấy trong túi áo ra một sợi chỉ đỏ đã sờn, sợi chỉ bà ngoại buộc cho ngày xưa. Chị đi tới, ngồi xuống, buộc nó vào cổ tay con bé, thắt hai nút. Người mẹ trẻ cúi đầu cảm ơn. Chị Mai chỉ cười, phủi đất trên hai bàn tay nhỏ.
 
 Dưới đôi chân trần của con bé là đất. Đất không báo trước rằng sắp có thêm một người biết đi. Đất chỉ giữ lấy từng bước.
 
@@ -97,9 +93,9 @@ Năm tám tư, lần đầu tiên mẹ rang muối vừng, là rang cho bố man
 > *khói hương bay thấp*
 > *qua những hàng bia.*
 
-Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ của ông bò qua những con dốc đá tai mèo, ba tiếng đường núi, xuống tới quốc lộ 2 thì rẽ vào nghĩa trang.
+Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ của ông bò qua những con dốc đá tai mèo, ba tiếng đường núi, xuống tới quốc lộ 2 thì rẽ vào nghĩa trang. Ông dựng xe, bảo anh cứ đi, rồi một mình đi về phía một hàng mộ trên lưng đồi, mũ cầm tay.
 
-Nghĩa trang Liệt sĩ Vị Xuyên nằm dưới chân những quả đồi xám. Mộ xếp thành hàng, hàng nối hàng, trắng một màu, chạy lên tận lưng đồi. Nhiều tấm bia chỉ khắc mấy chữ: *Liệt sĩ chưa xác định được thông tin.*
+Nghĩa trang Liệt sĩ Vị Xuyên nằm dưới chân những quả đồi xám. Mộ xếp thành hàng, hàng nối hàng, trắng một màu, chạy lên tận lưng đồi. Nhiều tấm bia chỉ khắc mấy chữ: *Liệt sĩ chưa xác định được thông tin.* Dưới chân đồi, sông Lô chảy chậm, sương còn vắt ngang mặt nước, xám như khói hương. Con sông bố bảo nước lạnh buốt tới xương.
 
 Đứng giữa những hàng bia ấy, không biết bắt đầu từ đâu. Bố chỉ nhắc một cái tên, một lần, hồi anh còn bé: chú Tâm. Bố không kể thêm.
 
@@ -129,16 +125,16 @@ Rồi tan.
 
 Năm giờ. Trời đầu đông tối nhanh. Chiếc Win cũ đổ dốc, máy nổ lụp bụp, bố chị Mai ngồi trước, im lặng suốt.
 
-Anh bật chiếc đèn pin của bố, soi xuống mặt đường trước bánh xe. Một vệt sáng vàng, nhỏ, run run trên dốc đá.
+Gió đầu đông lùa vào cổ áo. Anh quấn chiếc khăn đỏ thêm một vòng, chặt hơn mọi lần. Rồi bật chiếc đèn pin của bố, soi xuống mặt đường trước bánh xe. Một vệt sáng vàng, nhỏ, run run trên dốc đá.
 
-Lúc dừng đổ xăng ở một quán ven đường, có sóng. Ngón tay gõ chậm từng chữ: *"Mẹ ơi, con sắp về rồi mẹ ạ. Mẹ giữ sức khỏe, đợi con về ăn cơm với mẹ nhé."*
+Lúc dừng đổ xăng ở một quán ven đường, có sóng. Ngón tay gõ chậm từng chữ: *"Mẹ ơi, con ở trên này thêm ít lâu, phụ nhà chị Mai mẹ ạ. Mùng một tháng Mười Một con lên Yên Tử thắp hương, xong con về ăn cơm với mẹ. Mẹ giữ sức khỏe, đợi con nhé."*
 
 ---
 
 *Lời nguyện:*
 
 > Một nén hương cho người không tên.
-> Đứng yên, chìa ngón tay ra, và chờ.
-> Không kéo; ngồi xuống ngang tầm mà vỗ tay.
+> Một ngón tay chìa ra, hơi cong.
+> Ba bước, rồi ngồi phịch xuống.
 > Ngã thì tự chống tay đứng dậy.
 > Đi xa, rồi nhớ đường về.

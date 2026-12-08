@@ -50,7 +50,7 @@ Cây tùng trước mặt đã đứng đây mấy trăm năm. Vỏ nứt thành
 
 Mỗi mùa, hàng nghìn hạt rời cành. Phần lớn rơi vào chỗ không mọc được: đá trơ, khe tối, bụng chim. Vài hạt sẽ nảy mầm ở một sườn núi mà cây mẹ không bao giờ nhìn thấy.
 
-Những lớp núi phía dưới kia, không ai viết chúng bằng chữ. Chúng được viết bằng hạt, bằng gió, bằng con chim ngậm quả bay sang đồi khác, bằng dòng suối cuốn hạt xuống thung. Cây trên dãy phía tây có khi mang một chút của cây tùng này. Sợi bông gạo vừa bay qua có khi sẽ thành một cây gạo đứng đầu bờ ruộng cách đây ba quả đồi, mùa sau đỏ rực như ngọn đuốc.
+Một con chim ngậm quả bay sang đồi khác. Một dòng suối cuốn hạt xuống thung. Sợi bông gạo vừa bay qua có khi sẽ thành một cây gạo đứng đầu bờ ruộng cách đây ba quả đồi, mùa sau đỏ rực như ngọn đuốc.
 
 ## Thầy Tịnh Minh thổi một hạt
 
@@ -72,6 +72,8 @@ Dưới gốc tùng già, đất ẩm và tối. Không một cây con nào mọ
 
 Người đi rừng xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượng Ngàn, Mẹ của núi non cây cỏ. Xa xa, ở mép vách, mấy cây tùng con đứng chênh vênh trong gió, cách gốc mẹ cả trăm bước.
 
+Tùng. Năm đứa em ra đời, bố đặt tên nó theo cây này, bảo con trai thì phải đứng được trong gió. Hồi nhỏ nó cứ đòi lên núi xem cây tên mình. Chưa lần nào hai anh em đi cùng nhau.
+
 Anh nhớ tới mẹ mình, ở dưới kia, trong một con ngõ nhỏ sau phố Chùa Bộc. Mẹ quê Bắc Ninh, ba mươi năm đứng máy ở nhà máy dệt, về hưu rồi vẫn dậy từ năm giờ. Hồi bé ru hai anh em, mẹ không à ơi, mẹ hát quan họ, khe khẽ, cứ một câu ấy lặp đi lặp lại: *"Người ơi người ở đừng về."*
 
 Mẹ chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, vừng sảy kỹ trên cái sàng tre, rang vàng, cười bảo: "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn." Rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
@@ -80,9 +82,9 @@ Mẹ chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi
 
 Đứa con gái bà chủ nhà khách chạy lên đồi đuổi bông gạo. Hai tay chụp lấy chụp để, mỗi lần mở ra lại trống trơn. Nó không buồn. Nó cười như nắc nẻ, chạy tiếp, vạt áo phồng lên như cánh buồm.
 
-Anh nhìn đứa bé, rồi nhìn những dãy núi. Cây tùng trên dãy kia không mang tấm biển nào ghi nó là con của cây nào. Rừng chỉ là rừng. Gió chỉ là gió.
+Anh nhìn đứa bé, rồi nhìn những dãy núi.
 
-Hơi thở sáng nay đã lẫn vào gió ấy. Mấy sợi bông vướng trên vai áo xám sẽ rơi xuống ở một khúc quanh nào đó trên đường xuống núi. Chính anh cũng đang mang hạt đi, mà không biết.
+Hơi thở sáng nay đã lẫn vào gió ấy. Mấy sợi bông vướng trên vai áo xám sẽ rơi xuống ở một khúc quanh nào đó trên đường xuống núi.
 
 ·
 

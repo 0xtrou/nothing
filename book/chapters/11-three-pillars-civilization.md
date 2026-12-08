@@ -68,7 +68,7 @@ Mr. Phong looks at the fire for a long time.
 
 He says no more. He holds out both hands for the bowl of soup from the daughter-in-law and thanks her like a child.
 
-The Kinh people of the lowlands have a story about the three kitchen gods: legend has it that two men and a woman loved one another so much they turned into three hearthstones, and at the end of each year they ride a carp up to heaven. The old woman doesn't know that story. She only pushes another stick of wood into the space between the three stones.
+The Kinh people of the lowlands have a story about the three kitchen gods: legend has it that a woman and her two husbands, the first and the second, died together in one fire for the sake of what they owed each other, and turned into three hearthstones, and at the end of each year they ride a carp up to heaven. The old woman doesn't know that story. She only pushes another stick of wood into the space between the three stones.
 
 ## The Hearth at Home
 
@@ -76,7 +76,7 @@ Ten o'clock. The family is asleep.
 
 Rain patters on the roof. Outside, the old forest breathes in the dark, and cloud has covered the valley again. Lying under the blanket, he hears the old woman bend over the hearth one last time for the day and bury the red coals in ash.
 
-Suddenly he misses the kitchen at home. A two-ring gas stove in a cramped kitchen down in the city, the rice cooker his mother still switches on at five every afternoon though she never knows if her son is coming home to eat. How long since he last sat beside it. Something stings, not missing, not guilt, but both at once, blurring together like smoke into cloud.
+Suddenly he misses the kitchen at home. A two-ring gas stove in a cramped kitchen down in the city, the rice cooker his mother still switches on at five every afternoon though she never knows if her son is coming home to eat. How long since he last sat beside it. The smoke from someone else's hearth rises and drifts into the cloud beyond the eaves.
 
 ·
 

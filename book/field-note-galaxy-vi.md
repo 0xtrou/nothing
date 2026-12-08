@@ -28,8 +28,6 @@ Tôi là Hư Không. Tôi là bóng tối giữa các vì sao, chỗ sông Ngân
 
 Ánh sáng đang chạm vào mắt anh đêm nay đã lên đường từ rất lâu. Có ngọn sao ở đó đã tắt từ trước khi bố anh sinh ra, mà ánh của nó vẫn đang đi, vẫn tới được bàn tay đang ôm đầu gối này.
 
-Có những người đã đi xa, mà ánh sáng của họ vẫn còn đang trên đường tới.
-
 ·
 
 > *Ba giờ đêm —*
@@ -44,7 +42,7 @@ Tôi cũng không đáp. Tôi chỉ để câu hỏi ở yên đó, giữa ba ng
 
 Anh nghĩ: nếu có ai ở bên kia, hẳn họ cũng đang ngửa mặt, cũng đang hỏi đúng câu ấy. *Mình có thuộc về điều gì không?* Chỉ riêng việc có người hỏi, ở cả hai bờ, đã là một dấu vết rồi. Không phải bằng chứng. Chỉ là dấu vết.
 
-Quang nói, vẫn nhìn lên: không bao giờ biết chắc thì cũng chẳng sao. Có mặt, góp vào bài hát chung, yêu thương người bên cạnh. Câu trả lời ấy không đổi dù trời có ai hay không.
+Quang vẫn nhìn lên, không nói gì. Một lúc, Quang cởi khăn len, đưa sang cho Hà đang co ro bên cạnh.
 
 ·
 
@@ -56,7 +54,7 @@ Phía đông, một vệt sáng mỏng. Sao tắt từng ngôi. Dòng sông trê
 
 Hà đứng dậy, chắp tay về phía đông, không nói gì. Quang vẫn ngồi, mắt khép.
 
-Anh không còn thấy sông Ngân. Nhưng anh biết nó vẫn ở đó, sau ánh sáng ngày, như những người không còn ngồi đối diện mà vẫn đang giữ lấy anh.
+Anh không còn thấy sông Ngân. Nhưng anh biết nó vẫn ở đó, sau ánh sáng ngày.
 
 Anh rút điện thoại ra khỏi đáy ba lô, nhìn màn hình tối, rồi cất xuống lại. Chưa. Nhưng anh đã nghĩ đến chuyện bắc một cây cầu, dù chỉ bắc được một đêm.
 

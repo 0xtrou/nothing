@@ -56,7 +56,7 @@ I am right there, in the gap between the question and the broom. I lean close to
 
 A seed just sown. The earth is still holding it.
 
-Shout at a cliff and the cliff answers at once. But the voice is your own, coming back.
+Shout at a cliff and the cliff answers at once.
 
 The fingers let go of the scarf.
 

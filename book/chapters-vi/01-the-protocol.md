@@ -16,7 +16,7 @@ Chuyến xe khách cuối cùng từ bến Mỹ Đình dừng ở ngã ba chùa 
 
 Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ chỉ một dòng, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ chỉ một dòng, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng, chai nước, và lọ muối vừng mẹ gửi sang từ tuần trước.
 
 Rồi anh ngẩng lên, và thấy núi.
 
@@ -26,7 +26,7 @@ Cáp treo đã ngừng từ chiều. Những sợi cáp vắt qua đầu, đen v
 
 Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên.
 
-Chiếc đèn pin là của bố. Vỏ nhôm tróc sơn, công tắc phải gạt hai lần mới sáng. Hồi bé, lần đầu theo bố đi đêm qua con đê ra đầu làng, bố đi trước, đèn soi xuống chân, không ngoảnh lại, chỉ hơi chếch ánh sáng ra sau cho con thấy chỗ đặt chân. Cả quãng đê, bố không nói câu nào.
+Chiếc đèn pin là của bố. Vỏ nhôm tróc sơn, công tắc phải gạt hai lần mới sáng. Hồi bé, một mùa hè về quê ngoại ở Bắc Ninh, lần đầu theo bố đi đêm qua con đê ra đầu làng, bố đi trước, đèn soi xuống chân, không ngoảnh lại, chỉ hơi chếch ánh sáng ra sau cho con thấy chỗ đặt chân. Cả quãng đê, bố không nói câu nào.
 
 ## Tính nết của núi
 
@@ -52,7 +52,7 @@ Một bà cụ ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá
 
 "Ngồi đây một tí đã con. Dốc còn dài."
 
-Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Trong túi còn một gói chè búp bọc giấy báo, buộc lạt cẩn thận. Bà gạt nó sang một bên, như của ai gửi. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Trong túi còn một gói chè búp bọc giấy báo, buộc lạt cẩn thận. Bà gạt nó sang một bên, như của ai gửi. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà tên Nhàn, người Đông Triều. Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
 
 Bà hỏi tuổi. "Ba mươi bảy ạ." Bà gật gù: "Cái tuổi gánh nặng nhất đấy. Trên thì bố mẹ, dưới thì em út, đứa nào cũng tưởng mình phải đỡ cả nhà." Anh không đáp. Ngón cái gạt công tắc cái đèn pin, tắt, bật, như một thói quen.
 
@@ -100,7 +100,7 @@ Một bậc đá. Ngồi xuống. Hơi thở trắng xóa. Đầu gối run. Tro
 
 Màu trắng ấy cũng là tôi. Tôi ghé sát tai anh, nói rất khẽ, khẽ như sương:
 
-Cái điều đang thắt lại ấy, cứ để nó ngồi cạnh anh một lúc, như bình trà ngồi cạnh bà cụ.
+Cái điều đang thắt lại ấy ngồi cạnh anh một lúc, như bình trà ngồi cạnh bà cụ.
 
 Sương không lấy mất con đường. Sương chỉ giữ hộ một lúc.
 

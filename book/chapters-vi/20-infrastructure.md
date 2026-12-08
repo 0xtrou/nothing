@@ -20,7 +20,7 @@ Từ rừng cao, nước chảy xuống theo những con mương nhỏ đào men
 
 Từ biển về, lại qua Hà Nội. Lần này vào tới đầu ngõ.
 
-Tiệm sửa xe của Tùng ở ngay đầu ngõ, cái biển tôn kẻ sơn đỏ, cửa cuốn kéo lên một nửa. Bên trong, một cái lưng cúi bên chiếc xe máy, áo ba lỗ ướt đẫm, hai bàn tay đen dầu. Tiếng cờ lê gõ vào sắt, đều đều.
+Tiệm sửa xe của Tùng ở ngay đầu ngõ, cái lều tôn thuê theo tháng, biển kẻ sơn đỏ, chật tới mức chiếc xe đang sửa phải dựng ra nửa lòng ngõ. Bên trong, một cái lưng cúi bên chiếc xe máy, áo ba lỗ ướt đẫm, hai bàn tay đen dầu. Tiếng cờ lê gõ vào sắt, đều đều.
 
 Anh đứng ở đầu ngõ, đúng chỗ mẹ vẫn đứng.
 
@@ -28,7 +28,7 @@ Một lúc. Rồi quay đi.
 
 Chuyến xe khách đêm từ Mỹ Đình theo quốc lộ 32, qua Nghĩa Lộ, qua Tú Lệ thơm mùi cốm mới, rồi lên đèo Khau Phạ lúc mây còn trùm kín đỉnh, gió quất vào cửa kính như muốn hất cả chiếc xe xuống vực, đưa về đây.
 
-Dưới bờ ruộng gần nhà, ông Phong đã ngồi đó từ bao giờ, bình giữ nhiệt bên cạnh, áo khoác kéo lên tận cằm, mũ len sụp tới lông mày y như hôm trên đỉnh Yên Tử. Ông đang nhìn ông Giàng A Páo, chủ nhà người Mông, đi dọc bờ ruộng, tay cầm cái cuốc nhỏ, chỗ này cúi xuống, chỗ kia vỗ đất.
+Dưới bờ ruộng gần nhà, ông Phong đã ngồi đó từ bao giờ, bình giữ nhiệt bên cạnh, áo khoác kéo lên tận cằm, mũ len sụp tới lông mày y như hôm trên đỉnh Yên Tử. Bão qua, ông về Buôn Ma Thuột được mươi hôm, rồi lại bay ra, lần này đưa cả bà nhà đi xem lúa. Bà say xe, đang nằm nghỉ ở nhà trọ dưới thị trấn. Ông đang nhìn ông Giàng A Páo, chủ nhà người Mông, đi dọc bờ ruộng, tay cầm cái cuốc nhỏ, chỗ này cúi xuống, chỗ kia vỗ đất.
 
 "Ông ấy đi xem bờ," ông Phong nói, không quay lại. "Sáng nào cũng đi."
 
@@ -60,7 +60,7 @@ Gần bảy giờ. Ông Páo dừng ở một chỗ bờ thấp hơn, nơi nư�
 
 Anh nhìn cái vệt nước rỉ ấy rất lâu.
 
-Căn nhà ống sau phố Chùa Bộc. Ba năm nay tầng một vẫn để trống. Cái bàn nước của bố kê sát tường, phủ một lớp bụi mỏng. Chìa khóa cửa cuốn nằm trong túi anh, đi đâu cũng mang theo.
+Căn nhà ống sau phố Chùa Bộc. Ba năm nay tầng một vẫn để trống. Cái bàn nước của bố kê sát tường, phủ một lớp bụi mỏng. Trên bàn, cái đài cũ bố vẫn nghe ca trù, và cuốn sổ bìa xanh chưa ai mở. Chìa khóa cửa cuốn nằm trong túi anh, đi đâu cũng mang theo.
 
 Một nỗi mệt không tên, cũ lắm rồi, rỉ ra từng chút, từng chút, như vệt nước kia, mảnh, lặng lẽ, không ai hay.
 
@@ -98,8 +98,6 @@ Tám giờ. Sương đã tan hết. Thung lũng giờ vàng xanh, sáng rực, m
 
 "...tuần này bố không về họp đâu. Con quyết đi. Bố tin."
 
-Bố mình thì chưa nói câu ấy bao giờ. Bố chỉ buông tay khỏi yên xe.
-
 Anh ngồi lại một mình. Một lúc, xắn quần, lội xuống bờ ruộng dưới hiên, theo ông Páo. Ông đưa cái cuốc, chỉ vào một chỗ bờ thấp. Xúc một cuốc bùn, đắp lên, miết cho phẳng. Méo xẹo. Ông bật cười, miết lại hộ.
 
 ---
@@ -107,7 +105,7 @@ Anh ngồi lại một mình. Một lúc, xắn quần, lội xuống bờ ruộ
 *Lời nguyện:*
 
 > Nước cần bờ, lửa cần bếp.
-> Bờ không phải nhà giam; bờ là hình dáng.
-> Giữ bờ của mình, và chừa một khe cho nước sang ruộng bên.
 > Mùa nào cũng đi xem lại bờ.
-> Biết mình đứng ở đâu, mới gặp được người.
+> Đắp một cuốc bùn, méo xẹo,
+> có người miết lại hộ.
+> Nước tràn qua khe, xuống ruộng bên.

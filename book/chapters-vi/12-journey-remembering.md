@@ -12,7 +12,7 @@
 
 Rừng già trên sườn Hoàng Liên Sơn. Năm giờ sáng, đầu hè.
 
-Anh bạn của tôi rời căn nhà sàn khi bà cụ vừa thổi than lên thành lửa. Bà dúi vào tay một nắm xôi gói lá chuối, còn ấm. Người con trai chỉ lên phía rừng: "Muốn xuống thì cứ theo suối. Suối biết đường."
+Anh bạn của tôi rời căn nhà gỗ khi bà cụ vừa thổi than lên thành lửa. Bà dúi vào tay một nắm xôi gói lá chuối, còn ấm. Người con trai chỉ lên phía rừng: "Muốn xuống thì cứ theo suối. Suối biết đường."
 
 Giờ anh đứng ở chỗ con suối bắt đầu.
 
@@ -72,9 +72,9 @@ Một người phụ nữ ngồi xổm trên phiến đá, vốc nước suối 
 
 Chị lau mặt vào tay áo, nhìn cái quần ướt tới thắt lưng, cười chảy cả nước mắt. "Anh tắm suối hay suối tắm anh thế?" Rồi lần này đến lượt chị chìa ra nửa cái bánh ngô, nhà sản phụ gói cho. Cầm lấy, không xua tay.
 
-Chị nhìn dòng nước, nói: "Đứa nào sinh ra cũng biết thở. Mình chỉ lau cho nó sạch, rồi để nó khóc. Phần còn lại nó tự biết."
+Chị hất hàm về phía đầu gối anh: "Không ghé trung tâm chứ gì." Anh cười, chịu. Chị bảo duỗi chân ra, ấn mấy chỗ bằng hai ngón cái, anh nhăn mặt, chị gật gù. "Chưa sao. Xuống tới đồng bằng thì đi chậm lại."
 
-Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Muốn ra biển. Nói xong lại lắc đầu, như chưa tin mình dám.
+Chị kể, lần đầu tiên sau ba năm, chị xin nghỉ phép một tuần. Muốn ra biển. Nói xong lại lắc đầu, như chưa tin mình dám. Anh bảo mình đang theo sông ra biển, ra một hòn đảo ngoài Vân Đồn, có cái làng chài tên Quan Lạn. Chị nhẩm lại cái tên, như cất vào túi áo.
 
 ·
 

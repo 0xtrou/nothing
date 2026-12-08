@@ -28,7 +28,7 @@ Below it, water from the rock has been led out by someone through a length of ba
 
 He looks at the cypress for a long time.
 
-Half alive, half dead. And yet not two trees. One set of roots gripping the cliff. One seven hundred years of wind.
+Half alive, half dead. And yet not two trees. One set of roots gripping the cliff. One lifetime of wind.
 
 The dead half still bears the weight of the green, keeping the whole trunk from toppling into the gorge. Birds nest in hollows in the dry wood. Moss lives on it. When the wind lashes, it stands in front.
 
@@ -40,7 +40,7 @@ His chest is heavy. Not sadness. Something else, like shame with no one watching
 
 ·
 
-I slip through the crack, from crown to root, the way wind has slipped through it for seven hundred years. The wind passes, and both halves tremble lightly, in one rhythm.
+I slip through the crack, from crown to root, the way wind has slipped through it since who knows when. The wind passes, and both halves tremble lightly, in one rhythm.
 
 The water from the bamboo pipe keeps running, unhurried.
 
