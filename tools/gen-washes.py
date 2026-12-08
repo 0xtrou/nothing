@@ -26,7 +26,8 @@ STYLE = ("Paint it as a clearly visible watermark for the page of a book: a Viet
          "darker accents (a few deep ink strokes on the main forms, dark pines, rocks, rooflines, figures), so the scene is "
          "immediately recognisable. Still lots of soft mist and untouched paper around the forms, and the ink fades into mist "
          "toward the edges. No hard outlines, no solid black fills, no frame. Calm, vast, atmospheric, like an old scroll seen "
-         "through morning mist. No text, no letters, no calligraphy, no signature, no red seal, no border.")
+         "through morning mist. No text, no letters, no calligraphy, no signature, no red seal, no border."
+         " Cultural accuracy: this is Vietnam. Any architecture is northern Vietnamese (low halls of brick and dark wood, heavy tiled roofs with gently upturned corners); never Chinese hexagonal pavilions, tall multi-tiered pagoda towers or Japanese torii gates. Any Buddhist monk is Vietnamese: shaven head, no beard, plain brown robe; never a Taoist sage or Chinese immortal.")
 LAND = " Wide landscape format. Compose the forms across the lower two thirds and the sides, with a calmer, mistier middle."
 PORT = (" Tall portrait format (2:3), for a phone screen. Compose it vertically: the main forms and ink accents sit at the bottom "
         "of the sheet and at the very top (peaks, branches, sky features), with a calm, open, misty band of paper in the middle "

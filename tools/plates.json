@@ -1,5 +1,5 @@
 {
-  "_style": "Vietnamese ink-wash painting (thuy mac), sumi-e brushwork on warm off-white rice paper (giay do). Vast, airy composition with generous empty space and mist; cool fresh early-morning air; majestic nature dwarfing any people, who are tiny and seen from afar, faces not shown. Palette: black and grey ink washes, silver mist, soft blue-grey, with at most one small accent of pale vermilion or pale dawn gold. Minimal brushstrokes, calm and luminous. Wide 16:9 landscape. No text, no letters, no calligraphy, no signature, no red seal stamp, no border.",
+  "_style": "Vietnamese ink-wash painting (thuy mac), sumi-e brushwork on warm off-white rice paper (giay do). Vast, airy composition with generous empty space and mist; cool fresh early-morning air; majestic nature dwarfing any people, who are tiny and seen from afar, faces not shown. Palette: black and grey ink washes, silver mist, soft blue-grey, with at most one small accent of pale vermilion or pale dawn gold. Minimal brushstrokes, calm and luminous. Wide 16:9 landscape. No text, no letters, no calligraphy, no signature, no red seal stamp, no border. Cultural accuracy: this is Vietnam. Any architecture is northern Vietnamese (low halls of brick and dark wood, heavy tiled roofs with gently upturned corners); never Chinese hexagonal pavilions, tall multi-tiered pagoda towers or Japanese torii gates. Any Buddhist monk is Vietnamese: shaven head, no beard, plain brown robe; never a Taoist sage or Chinese immortal.",
   "plates": {
     "front": {
       "prompt": "4 a.m. on the summit of Yen Tu mountain, northern Vietnam: a small bronze pagoda on a rocky crag, an ancient pine leaning far out over the edge, a boundless sea of clouds below, distant ridges rising like dark islands, one thin pale-gold line of dawn on the eastern horizon. On the cliff edge under the pine sits the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting, hugging his knees, small in the vast view, watching.",
@@ -12,27 +12,27 @@
       "vi": "Nửa đêm trên bậc đá: bà cụ với ngọn đèn nhỏ và lữ khách khăn đỏ ngồi ở chỗ nghỉ chân, nhìn sợi chỉ đèn pin leo lên sườn núi tối."
     },
     "ch-2": {
-      "prompt": "4 a.m. at a summit beside a small bronze pagoda: a vast flat sea of white clouds stretching to the horizon under a colourless pre-dawn sky, a few distant peaks breaking through like ink islands. A handful of tiny people stand at the edge; one man pours coffee from a thermos into paper cups. A little apart from them, on a rock at the very edge, sits the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting.",
+      "prompt": "4 a.m. at a summit beside a small low one-storey bronze temple (Chùa Đồng on Yên Tử: a single small hall with one gently curved tiled roof, no tower): a vast flat sea of white clouds stretching to the horizon under a colourless pre-dawn sky, a few distant peaks breaking through like ink islands. A handful of tiny people stand at the edge; one man pours coffee from a thermos into paper cups. A little apart from them, on a rock at the very edge, sits the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting.",
       "en": "The sea of clouds at four in the morning, before the sky has any colour; a few people at the edge, one pouring coffee from a flask.",
       "vi": "Biển mây lúc bốn giờ, khi trời chưa có màu; vài người đứng ở mép núi, một người rót cà phê từ bình giữ nhiệt."
     },
     "ch-3": {
-      "prompt": "Sunrise light spreading across endless layered mountain ranges seen from a high summit: the first ridge touched by pale gold, the light running from peak to peak into the far distance, valleys still filled with blue mist.",
+      "prompt": "Sunrise light spreading across endless layered mountain ranges seen from a high summit: the first ridge touched by pale gold, the light running from peak to peak into the far distance, valleys still filled with blue mist. Pure landscape: no buildings, no pavilions, no people.",
       "en": "Dawn light running from ridge to ridge across endless layers of mountains, the valleys still full of blue mist.",
       "vi": "Ánh bình minh chạy từ dãy núi này sang dãy núi khác, thung lũng còn đầy sương xanh."
     },
     "ch-4": {
-      "prompt": "A narrow mountain path between two distant temples, swallowed in thick morning fog among tall bamboo. An old monk in a brown robe with a walking staff has stopped and turned toward the traveller (the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting); the space of mist between them glows softly.",
+      "prompt": "A narrow stone path between two distant Vietnamese pagodas on Yên Tử mountain, swallowed in thick morning fog among tall bamboo and old pines. An old Vietnamese Buddhist monk of the Trúc Lâm Zen school has stopped and turned toward the traveller: a small, thin man with a cleanly shaven head and no beard, wearing a plain loose brown cotton robe (áo nâu) and cloth sandals, a wooden rosary in one hand and a simple bamboo broom resting on his shoulder; humble and gentle, like a village pagoda monk. He is NOT a Taoist sage or Chinese immortal: no long white beard, no topknot, no flowing scholar robes, no gnarled staff, no hat. Facing him stands the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting; the space of mist between them glows softly.",
       "en": "On a fog-bound path between two temples, an old monk stops and turns to the traveller; the mist between them softly bright.",
       "vi": "Trên con đường sương giữa hai ngôi chùa, vị sư già dừng lại, quay về phía người lữ khách; khoảng sương giữa hai người sáng dịu."
     },
     "ch-5": {
-      "prompt": "Wind sweeping over successive mountain ridges, carrying countless tiny seeds and winged pine seeds in long flowing streams across the valleys; young pine saplings already growing on far-off cliffs.",
+      "prompt": "Wind sweeping over successive mountain ridges, carrying countless tiny seeds and winged pine seeds in long flowing streams across the valleys; young pine saplings already growing on far-off cliffs. Pure landscape: no buildings, no pavilions, no people.",
       "en": "Wind carries streams of seeds across the ridges; on distant cliffs, young pines already growing.",
       "vi": "Gió mang những dòng hạt giống qua các dãy núi; trên vách đá xa, cây tùng non đã mọc."
     },
     "ch-6": {
-      "prompt": "An old mountain temple with curved tiled roofs half hidden in morning cloud and bamboo; a large bronze bell hanging in an open wooden bell tower, visible ripples of sound expanding outward from its hollow mouth through the mist over the valley.",
+      "prompt": "An old northern Vietnamese mountain pagoda on Yên Tử, half hidden in morning cloud, bamboo and old pines: low buildings of grey brick and dark wood with heavy brown tiled roofs whose corners curl gently upward. A large bronze bell hangs from a wooden beam in a low square two-tiered gate tower (gác chuông) of a Vietnamese pagoda, open on all sides; visible ripples of sound expand outward from the bell's hollow mouth through the mist over the valley. No Chinese hexagonal pavilion, no tall multi-storey pagoda tower.",
       "en": "The great bell of a mountain temple in the morning cloud, its sound spreading in rings from its hollow.",
       "vi": "Quả chuông lớn của ngôi chùa trên núi trong mây sớm, tiếng ngân lan thành vòng từ chính khoảng rỗng của nó."
     },
@@ -47,17 +47,17 @@
       "vi": "Những tán cây chen nhau đón nắng, vậy mà vẫn có những tia sáng mảnh lọt xuống tới cây nhỏ nhất dưới đất."
     },
     "ch-9": {
-      "prompt": "A huge flock of small birds turning together in one fluid curve above a misty forested valley at dawn, no single bird leading, the flock drawn as a flowing ink ribbon against pale sky.",
+      "prompt": "A huge flock of small birds turning together in one fluid curve above a misty forested valley at dawn, no single bird leading, the flock drawn as a flowing ink ribbon against pale sky. Pure landscape: no buildings, no pavilions, no people.",
       "en": "A great flock turns together over the misty valley, one curve, no bird leading.",
       "vi": "Đàn chim lớn cùng đổi hướng trên thung lũng sương, một đường cong, không con nào dẫn đầu."
     },
     "ch-10": {
-      "prompt": "An ancient pine tree, seven centuries old, growing from a cliff face: its trunk deeply split and scarred, yet its crown thick and green, clouds drifting below it.",
+      "prompt": "An ancient pine tree, seven centuries old, growing from a cliff face: its trunk deeply split and scarred, yet its crown thick and green, clouds drifting below it. Pure landscape: no buildings, no pavilions, no people.",
       "en": "An ancient tree on the cliff, its trunk split by lightning, its crown still green.",
       "vi": "Cây cổ thụ trên vách đá, thân bị sét đánh nứt toác mà tán vẫn xanh."
     },
     "ch-11": {
-      "prompt": "Interior of a wooden stilt house of the Dao people in the northern Vietnamese highlands at dusk: three hearth stones holding a blackened pot over a small fire on the floor, smoke rising to the rafters, a family seated around it seen from behind, an open doorway to misty mountains.",
+      "prompt": "Interior of a wooden stilt house of the Dao people in the northern Vietnamese highlands at dusk: three hearth stones holding a blackened pot over a small fire on the floor, smoke rising to the rafters, a family seated around it seen from behind, a plain rectangular open doorway of rough wooden planks giving onto misty mountains; the house has a steep thatched roof and earthen and wooden walls, no gate or arch.",
       "en": "Three hearth stones hold the pot over the fire in a Dao stilt house, the family around it, mountains in the doorway.",
       "vi": "Ba hòn đá kê bếp giữ nồi trên lửa trong nhà sàn người Dao, cả nhà ngồi quanh, núi sương ngoài khung cửa."
     },
@@ -77,7 +77,7 @@
       "vi": "Ban đêm, ánh đèn của những thuyền chài rải rác nhận ra nhau qua mặt nước tối."
     },
     "ch-15": {
-      "prompt": "Open ocean at early morning seen from a cliff: a single wave rising, cresting and folding back into the vast sea that stretches to the horizon, spray turning to mist.",
+      "prompt": "Open ocean at early morning seen from a cliff: a single wave rising, cresting and folding back into the vast sea that stretches to the horizon, spray turning to mist. Pure seascape: no buildings, no pavilions, no people.",
       "en": "One wave rises, crests and returns to the whole sea.",
       "vi": "Một con sóng dâng lên, bạc đầu, rồi trở về với cả biển."
     },
@@ -87,7 +87,7 @@
       "vi": "Triều rút ở cửa sông dưới vầng trăng sắp lặn; những hàng cọc gỗ cũ nhô lên khỏi mặt nước."
     },
     "ch-17": {
-      "prompt": "A long line of rowing boats on a broad river at sunrise, every oar lifted at the same moment in one rhythm, a single figure at the front singing, ripples spreading in identical patterns behind the boats.",
+      "prompt": "A northern Vietnamese village boat-race crew practising at sunrise on a broad misty river: one long, narrow black racing boat, its bow painted with a pair of round eyes, twelve young fishermen in plain short-sleeved shirts sitting in two rows, every short paddle lifted at the same moment in one rhythm; at the stern a village woman in a simple blouse holds the long steering oar and sings the rowing chant (hò). Ripples spread in identical patterns behind the boat; bamboo groves and a low village shore in the mist. Ordinary Vietnamese villagers: no Chinese robes, no commander figure, no dragon boat heads.",
       "en": "A line of boats on the river at sunrise, every oar lifting together to one song.",
       "vi": "Đoàn thuyền trên sông lúc mặt trời lên, mọi mái chèo cùng nhấc lên theo một câu hò."
     },
@@ -107,7 +107,7 @@
       "vi": "Vách đá đứng vững trước sóng triều, người làng đắp kè đá trước mùa bão."
     },
     "ch-21": {
-      "prompt": "Late afternoon at the bamboo gate of a highland village in the mountains: a lone stranger with a walking stick and bundle has stopped outside the gate, while villagers inside look toward him; long shadows, mist rising from the valley behind.",
+      "prompt": "Late autumn afternoon at the gate of a highland village in Hoàng Su Phì, northern Vietnam: two dark weathered wooden posts with a single bamboo pole laid across, a small hand-sized woven bamboo lattice sign hanging from the pole. Golden terraced rice fields step down the valley behind, cooking smoke rising straight from tiled and thatched roofs, mist rising from the stream. Outside the gate stands a tired ordinary mechanic of about forty from the lowlands: short hair, clean-shaven, a worn work jacket and trousers, a heavy canvas tool bag over his shoulder; NOT an old sage, no beard, no staff, no robe. Inside the gate the village head and an old man in a padded cotton jacket look toward him; long shadows.",
       "en": "A stranger stops at the village gate in the late afternoon; the villagers inside look toward him.",
       "vi": "Người lạ dừng trước cổng bản lúc chiều muộn; người trong bản nhìn ra."
     },
@@ -127,7 +127,7 @@
       "vi": "Bậc đá cổ leo qua từng tầng mây, bậc nối bậc, như nấc thang giữa đất và trời."
     },
     "appendix-2": {
-      "prompt": "Clear night over a mountain summit: the Milky Way arching across the whole sky like a silver river, mirrored faintly in a sea of clouds below; a tiny figure sits on a rock beside a small pagoda looking up: the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting.",
+      "prompt": "Clear night over a mountain summit: the Milky Way arching across the whole sky like a silver river, mirrored faintly in a sea of clouds below; a tiny figure sits on a rock beside a small low one-storey bronze temple with a single gently curved tiled roof (no tower, no pavilion) looking up: the traveller: a slim young person seen from behind or in profile, long dark hair tied in a topknot, ash-grey jacket, dark trousers, a faded canvas backpack, and a vermilion scarf streaming sideways in the wind, the only touch of red in the painting.",
       "en": "The Milky Way, the silver river of the sky, arches over the summit; a small figure looks up.",
       "vi": "Sông Ngân vắt ngang bầu trời trên đỉnh núi; một người nhỏ bé ngồi ngước nhìn."
     }
