@@ -66,7 +66,7 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 ### A5. Dàn diễn viên phụ (tên, nghề, nơi)
 - **Yên Tử:**
   - Bà cụ chỗ nghỉ chân: bà Nhàn, ở Đông Triều, mẹ của vị sư.
-  - Vị sư quét lá: thầy Viên Không, khoảng 60 tuổi.
+  - Vị sư quét lá: thầy Huệ Đăng (huệ là trí tuệ, đăng là ngọn đèn), khoảng 60 tuổi.
   - Thầy Tịnh Minh (26 tuổi), Quang (đọc kinh Pali, bạn đại học của Tịnh Minh), ông Thành (ngoài 70), Hà (kế toán ở Hà Nội).
   - Bà nấu bếp chùa.
 - **Ông Phong:**
@@ -101,7 +101,7 @@ Ký hiệu: **Giữ** = không động. **Sửa nhẹ** = thêm hoặc chỉnh v
 | I | Sửa nhẹ | "Ngã ba" → ngã ba chùa Trình trên QL18, xe ôm vào chân núi, mốc Giải Oan. Thêm 2 câu về anh (37 tuổi, ngõ Chùa Bộc, ba năm không nói chuyện với em). Đặt chuyện bà cụ năm nào cũng lên và "chậm hơn một chút", để dành cho cú bẻ lái 4. Giữ nguyên chuỗi đèn. |
 | II | Sửa nhẹ | Sửa lý lịch ông Phong. Giữ đúng lộ trình cuối từ Vân Tiêu lên chùa Đồng. Chương mẫu về giọng: giữ phần lớn. |
 | III | Giữ | Chỉ sửa câu "hãng" của ông Phong ("mở cửa hàng nhanh quá" vẫn được). |
-| IV | Sửa nhẹ | Cho vị sư một nét người: "bốn mươi năm" là thầy Viên Không. Thêm nửa câu: thầy hỏi anh có gặp một bà cụ chống gậy tre không. Đó là hạt giống cú bẻ lái 4, không giải thích. |
+| IV | Sửa nhẹ | Cho vị sư một nét người: "bốn mươi năm" là thầy Huệ Đăng. Thêm nửa câu: thầy hỏi anh có gặp một bà cụ chống gậy tre không. Đó là hạt giống cú bẻ lái 4, không giải thích. |
 | V | Sửa nhẹ | "Vườn tháp Tổ" → vườn tháp Huệ Quang (khoảng 97 tháp). Đoạn về mẹ: thêm muối vừng, mẹ là công nhân dệt nghỉ hưu, con ngõ. |
 | VI | Giữ | Đã đúng nơi và đúng giọng. |
 | VII | Sửa nhẹ | Lộ trình thật: tàu SP1 21:35 → Lào Cai 5:30 → xe 16 chỗ QL4D → Tả Phìn. Bản Dao ở khoảng 1.500 m, không phải "gần hai nghìn"; rừng phía trên mới cao hơn. Cậu dẫn đường có tên. |

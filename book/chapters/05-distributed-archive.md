@@ -60,7 +60,7 @@ Tịnh Minh comes up the slope, the hem of his brown robe wet with dew, a basket
 
 Then he pulls a handful of wet fern shoots from the basket and presses them into my friend's hand. "Come down to the temple for lunch. Forest greens are a bit bitter, but afterwards the mountain tastes sweet."
 
-He goes on along the path to the garden of the Patriarchs' stupas. There, dozens of moss-covered stone stupas stand silent among the pines, tall and short in a jumble, like a crowd of travellers who stopped to rest seven hundred years ago. The stupas keep ashes. The teaching left the mountain with people long ago, in more steps than anyone could count.
+He goes on along the path to the stupa garden of Huệ Quang. There, nearly a hundred moss-covered stone stupas stand silent among the pines, tall and short in a jumble, like a crowd of travellers who stopped to rest seven hundred years ago. The stupas keep ashes. The teaching left the mountain with people long ago, in more steps than anyone could count.
 
 ## The Mother Opens Her Hands
 
@@ -72,7 +72,9 @@ Under the old pine, the earth is damp and dark. Not one seedling can grow there.
 
 Forest people of old asked the Mother's leave before entering the woods. Mẫu Thượng Ngàn, Mother of the mountains and every growing thing. The Mother shelters. But look at that pine: the Mother also opens her hands.
 
-He thinks of his own mother, down there. She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. But she has never once held him back. Each time she only tucks a jar of sesame salt into his backpack, then stands at the end of the lane, not waving, until he is out of sight.
+He thinks of his own mother, down there, in a narrow lane behind Chùa Bộc street. She comes from Bắc Ninh; thirty years at a loom in the textile mill, and retired now she still gets up at five. When the two brothers were small she didn't sing them the usual lullabies. She sang quan họ, under her breath, the same line over and over: *"Stay, dear one, don't go."*
+
+She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. She sang "don't go", and never once held him back. Each time she only tucks a jar of sesame salt into his backpack, then stands at the end of the lane, not waving, until he is out of sight.
 
 ## The Girl Chasing Kapok
 

@@ -60,7 +60,7 @@ Thầy Tịnh Minh đi lên sườn đồi, vạt áo nâu ướt sương, tay x
 
 Rồi thầy rút trong giỏ ra một nắm rau dớn còn ướt, dúi vào tay anh: "Trưa xuống chùa ăn cơm. Rau rừng hơi đắng, nhưng ăn xong thấy núi ngọt."
 
-Thầy đi tiếp, theo lối mòn về vườn tháp Tổ. Ở đó, mấy chục ngọn tháp đá phủ rêu đứng lặng giữa rừng thông, cao thấp lô xô như một đoàn người đã dừng chân từ bảy trăm năm trước. Tháp giữ tro. Còn lời dạy thì đã theo người xuống núi từ lâu, chẳng ai đếm được bao nhiêu bước.
+Thầy đi tiếp, theo lối mòn về vườn tháp Huệ Quang. Ở đó, gần trăm ngọn tháp đá phủ rêu đứng lặng giữa rừng thông, cao thấp lô xô như một đoàn người đã dừng chân từ bảy trăm năm trước. Tháp giữ tro. Còn lời dạy thì đã theo người xuống núi từ lâu, chẳng ai đếm được bao nhiêu bước.
 
 ## Mẹ mở tay
 
@@ -72,7 +72,9 @@ Dưới gốc tùng già, đất ẩm và tối. Không một cây con nào mọ
 
 Người đi rừng xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượng Ngàn, Mẹ của núi non cây cỏ. Mẹ che chở. Nhưng nhìn cây tùng kia mà xem: Mẹ cũng mở tay.
 
-Anh nhớ tới mẹ mình, ở dưới kia. Bà chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Nhưng bà chưa bao giờ giữ lại. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
+Anh nhớ tới mẹ mình, ở dưới kia, trong một con ngõ nhỏ sau phố Chùa Bộc. Mẹ quê Bắc Ninh, ba mươi năm đứng máy ở nhà máy dệt, về hưu rồi vẫn dậy từ năm giờ. Hồi bé ru hai anh em, mẹ không à ơi, mẹ hát quan họ, khe khẽ, cứ một câu ấy lặp đi lặp lại: *"Người ơi người ở đừng về."*
+
+Mẹ chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Hát "đừng về", mà mẹ chưa bao giờ giữ lại. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
 
 ## Đứa bé đuổi bông
 

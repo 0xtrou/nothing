@@ -12,15 +12,17 @@
 
 Chân núi Yên Tử. Gần nửa đêm, cuối xuân.
 
-Chuyến xe khách cuối cùng dừng ở ngã ba, thả xuống anh bạn của tôi rồi lầm lũi chạy đi. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng nước chảy đâu đó trong bóng tối, và gió.
+Chuyến xe khách cuối cùng từ bến Mỹ Đình dừng ở ngã ba chùa Trình, bên quốc lộ 18, thả xuống anh bạn của tôi rồi lầm lũi chạy tiếp về phía Hạ Long. Hai đốm đèn đỏ nhỏ dần, khuất sau khúc quanh. Một chiếc xe ôm còn thức chở nốt quãng đường tối hun hút vào chân núi, qua những mái ngói lớn của thiền viện chìm trong đêm, rồi thả người xuống bên suối Giải Oan. Tiếng máy tan vào đêm. Còn lại tiếng ếch ngoài ruộng, tiếng suối róc rách trong bóng tối, và gió.
 
 Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
 
 Rồi anh ngẩng lên, và thấy núi.
 
 Ban đêm, Yên Tử không còn là ngọn núi hiền lành trong những tấm ảnh hành hương. Nó trùm một tấm áo đen, lưng dựng lên tận sao, vai vắt một dải mây bạc như chiếc khăn ai bỏ quên. Nó ngồi đó, im lìm mà oai, như một ông lão đã ngồi thiền nghìn năm và chưa định đứng dậy vì bất cứ ai.
+
+Cáp treo đã ngừng từ chiều. Những sợi cáp vắt qua đầu, đen và im, như nét mực ai kéo ngang trời rồi bỏ đó. Đêm nay chỉ còn một lối lên: sáu nghìn bậc đá.
 
 Búi tóc siết lại. Đèn pin bật. Bậc đá đầu tiên.
 
@@ -50,7 +52,11 @@ Một bà cụ ngồi trên tấm áo mưa gấp đôi, lưng tựa phiến đá
 
 "Ngồi đây một tí đã con. Dốc còn dài."
 
-Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+Bà rót trà gừng ra nắp bình, chìa sang. Trà cay xè, nóng ran tận ngực. Rồi bà lục túi, lôi ra một củ khoai lang luộc còn hơi ấm, bẻ đôi, dúi nửa to hơn vào tay anh. Trong túi còn một gói chè búp bọc giấy báo, buộc lạt cẩn thận. Bà gạt nó sang một bên, như của ai gửi. Bà nhìn cái búi tóc, cười móm mém: "Búi tóc thế kia, bà cứ tưởng ông đồ nào lên núi xin chữ." Bà leo từ chiều hôm qua, để kịp chào Mẹ lúc mặt trời mọc. Bà nói "Mẹ" như nói về một người nhà đang đợi trên kia.
+
+Bà hỏi tuổi. "Ba mươi bảy ạ." Bà gật gù: "Cái tuổi gánh nặng nhất đấy. Trên thì bố mẹ, dưới thì em út, đứa nào cũng tưởng mình phải đỡ cả nhà." Anh không đáp. Ngón cái gạt công tắc cái đèn pin, tắt, bật, như một thói quen.
+
+Rồi bà đọc, nửa nói nửa hát, như người ta đọc một câu đã thuộc từ thuở nằm nôi: *"Trăm năm tích đức tu hành, chưa về Yên Tử chưa thành quả tu."* Đọc xong bà cười móm mém: "Bà về bao nhiêu lần rồi, có thành gì đâu."
 
 Tôi biết bà từ hồi tóc bà còn xanh. Năm nào bà cũng lên, mỗi năm chậm hơn một chút. Bà thuộc ngọn núi này như người chèo đò thuộc từng con nước: bậc nào lung lay, quãng nào gió cắt ngang, chỗ nào phải nghỉ trước đoạn dốc dựng. Bà không thắng ngọn núi. Bà đi cùng nó, nhún nhường mà không sợ, như người ta đi cạnh một ông cụ khó tính trong họ.
 
@@ -86,7 +92,7 @@ Bà cụ khẽ gật đầu.
 
 Hơn hai giờ, núi trở mặt. Ba lô ghì xuống vai. Bắp chân căng như dây đàn. Có những đoạn phải bám cả hai tay vào đá, đá lạnh ngắt, trơn sương.
 
-Gần chùa Hoa Yên, sương từ thung lũng dâng lên. Lúc đầu chỉ lãng đãng vài sợi, mỏng như hơi thở. Rồi nó dày dần, trắng đục, tràn qua bậc đá như nước tràn bờ, nuốt hết rừng, nuốt hết lối đi. Ngọn đèn pin chỉ còn soi được một vùng sáng mờ mờ. Không thấy bậc trước, không thấy bậc sau. Sợi chỉ sáng dưới kia cũng mất hút.
+Qua chùa Hoa Yên, qua vườn tháp Huệ Quang, qua mái chùa Một Mái nép vào vách đá, sương từ thung lũng dâng lên. Lúc đầu chỉ lãng đãng vài sợi, mỏng như hơi thở. Rồi nó dày dần, trắng đục, tràn qua bậc đá như nước tràn bờ, nuốt hết rừng, nuốt hết lối đi. Ngọn đèn pin chỉ còn soi được một vùng sáng mờ mờ. Không thấy bậc trước, không thấy bậc sau. Sợi chỉ sáng dưới kia cũng mất hút.
 
 Một bậc đá. Ngồi xuống. Hơi thở trắng xóa. Đầu gối run. Trong ngực anh có một thứ gì thắt lại, không phải mệt, không phải buồn, không gọi được tên. Đi xa thế này, để ngồi giữa một vùng trắng không thấy gì cả.
 
@@ -116,7 +122,7 @@ Phía trước, một đoàn áo lam đang đi rất chậm. Hít vào, nhấc c
 > *sau lưng, một ngọn đèn*
 > *chậm rãi lên theo.*
 
-Qua rừng trúc rì rào, sương mỏng dần rồi tan. Phía trên, sao hiện ra, dày đặc, lấp lánh, gần như với tay tới được. Gió từ phía biển thổi lên lồng lộng, kéo chiếc khăn đỏ bay thẳng ra sau.
+Qua Bảo Sái, qua Vân Tiêu, những quãng cáp treo không với tới, chỉ có chân người. Qua rừng trúc rì rào, sương mỏng dần rồi tan. Phía trên, sao hiện ra, dày đặc, lấp lánh, gần như với tay tới được. Gió từ phía biển thổi lên lồng lộng, kéo chiếc khăn đỏ bay thẳng ra sau.
 
 Anh quay đầu nhìn xuống.
 

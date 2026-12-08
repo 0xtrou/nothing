@@ -28,7 +28,7 @@ Cách vài bước, một ông trạc năm mươi, áo khoác dày, mũ len sụ
 
 "Cà phê Tây Nguyên đấy. Uống cho tỉnh. Lên tới đây mà còn ngủ thì phí."
 
-Cà phê đặc, đắng, thơm khét như mùi rẫy đốt. Hơi nóng bốc lên thành một làn khói trắng, tan ngay vào gió. Ông tên Phong. Phải lâu sau mới biết ông là người dựng nên một hãng cà phê mà ai cũng từng uống qua. Lúc này ông chỉ là một ông già lắm chuyện, khoe đã lên đây mười một lần. "Lần nào mây cũng khác. Như bà nhà tôi, sáng nắng chiều mưa." Mấy người đứng gần bật cười, tiếng cười tan ngay vào gió.
+Cà phê đặc, đắng, thơm khét như mùi rẫy đốt. Hơi nóng bốc lên thành một làn khói trắng, tan ngay vào gió. Ông tên Phong, ở Buôn Ma Thuột, có một xưởng rang và dăm quán cà phê nhỏ. Một ông già lắm chuyện, khoe đã lên đây mười một lần. "Lần nào mây cũng khác. Như bà nhà tôi, sáng nắng chiều mưa." Mấy người đứng gần bật cười, tiếng cười tan ngay vào gió.
 
 Trên tảng đá bên cạnh, một người đàn ông trẻ hơn ngồi đọc sách dưới ánh đèn đeo trán. Cuốn sách nhỏ, bìa sờn, chữ Pali và chữ Việt chạy song song. Quang. Đọc chậm, ngón tay dò từng dòng như dò từng bậc đá trong đêm. Thỉnh thoảng ngẩng lên nhìn biển mây, rồi lại cúi xuống, như đang so hai thứ với nhau.
 

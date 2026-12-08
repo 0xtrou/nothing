@@ -12,15 +12,17 @@
 
 The foot of Yên Tử. Close to midnight, late spring.
 
-The last bus of the night stops at the crossroads, lets out my friend, and grinds away. Two red tail lights shrink and vanish round the bend. The engine dissolves into the dark. What is left is the frogs in the rice fields, water running somewhere unseen, and the wind.
+The last coach from Mỹ Đình stops at the Trình pagoda junction on Highway 18, lets out my friend, and grinds on towards Hạ Long. Two red tail lights shrink and vanish round the bend. A motorbike taxi still awake carries him the last dark stretch to the foot of the mountain, past the great tiled roofs of the monastery sunk in night, and sets him down by the Giải Oan stream. The engine dissolves into the dark. What is left is the frogs in the rice fields, the stream murmuring somewhere unseen, and the wind.
 
 I see him from very high up. A tiny fleck of red scarf at the foot of the mountain, in a great black field of night. That night is me. I am Nothingness.
 
-His phone lights up in his hand for a while. A few unread messages. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
+His phone lights up in his hand for a while. A few unread messages: work, his mother. Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
 
 Then he looks up, and sees the mountain.
 
 At night Yên Tử is not the gentle mountain of pilgrimage photographs. It wears a black cloak, its back rising into the stars, a band of silver cloud thrown across its shoulder like a scarf someone forgot. It sits there, silent and imposing, like an old man who has been meditating for a thousand years and has no intention of getting up for anyone.
+
+The cable car stopped running in the afternoon. Its cables hang overhead, black and silent, like a line of ink someone drew across the sky and left. Tonight there is only one way up: six thousand stone steps.
 
 Topknot pulled tight. Flashlight on. The first stone step.
 
@@ -42,7 +44,7 @@ The flashlight reaches three steps. Above those three steps is a whole mountain 
 
 Why he has come, he doesn't know. Only that something won't lie still, something not yet in words, that has ridden with him all the way on the night bus. I can see it, the way one might see a small cloud that keeps hanging over one person's head.
 
-## The Old Woman at the Resting Place
+## The Old Woman at the Resting Spot
 
 Near one o'clock, on a level patch between two steep flights, there is a small lamp.
 
@@ -50,7 +52,11 @@ An old woman sits on a raincoat folded in two, her back against a mossy slab of 
 
 "Sit a minute, child. It's a long climb yet."
 
-She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. Then she rummages in a bag, pulls out a boiled sweet potato still a little warm, breaks it in two and presses the bigger half into his hand. She eyes his topknot and laughs a toothless laugh: "With hair like that, I took you for an old scholar come up the mountain to beg a word of calligraphy." She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
+She pours ginger tea into the flask's cap and holds it out. It is fiery and sharp, burning all the way down. Then she rummages in a bag, pulls out a boiled sweet potato still a little warm, breaks it in two and presses the bigger half into his hand. In the bag there is also a packet of tea buds wrapped in newspaper and tied with bamboo string. She sets it aside, as if it belonged to someone else. She eyes his topknot and laughs a toothless laugh: "With hair like that, I took you for an old scholar come up the mountain to beg a word of calligraphy." She has been climbing since yesterday afternoon, to be in time to greet the Mother when the sun comes up. She says "Mother" the way one speaks of family waiting at home, up there.
+
+She asks his age. "Thirty-seven." She nods slowly. "The heaviest age. Parents above, little ones below, and you think you have to hold up the whole house." He doesn't answer. His thumb flicks the flashlight switch, off, on, out of habit.
+
+Then she recites, half speaking, half singing, the way one says a line learned in the cradle: *"A hundred years of merit and prayer; not yet to Yên Tử, the fruit's not there."* She laughs her toothless laugh. "I've come so many times, and look, nothing ripened yet."
 
 I have known her since her hair was black. Every year she comes, a little slower each year. She knows this mountain the way a boatman knows every current of his river: which steps rock, where the wind cuts across, where to rest before the steep part. She doesn't conquer the mountain. She walks with it, humble but unafraid, the way one walks beside a difficult old uncle.
 
@@ -86,7 +92,7 @@ The old woman gives a small nod.
 
 After two, the mountain turns its other face. The pack drags at the shoulders. Calves pulled tight as strings. There are stretches where both hands have to grip the rock, ice-cold and slippery with dew.
 
-Near chùa Hoa Yên, mist rises from the valley. At first only a few drifting threads, thin as breath. Then it thickens, milky white, spilling over the steps like water over a bank, swallowing the forest, swallowing the path. The flashlight lights only a blur. No step ahead, no step behind. The thread of light below is gone too.
+Past chùa Hoa Yên, past the stupa garden of Huệ Quang, past chùa Một Mái tucked into its cliff, mist rises from the valley. At first only a few drifting threads, thin as breath. Then it thickens, milky white, spilling over the steps like water over a bank, swallowing the forest, swallowing the path. The flashlight lights only a blur. No step ahead, no step behind. The thread of light below is gone too.
 
 A stone step. Sit down. Breath white in the air. Knees trembling. Something in his chest pulls tight, not tiredness, not sadness, nothing with a name. All this way, to sit in a white space where nothing can be seen.
 
@@ -116,7 +122,7 @@ Ahead, a line of people in áo lam, the grey-blue robes of lay practitioners, wa
 > *behind him, one lamp*
 > *slowly climbing.*
 
-Through the rustling bamboo, the mist thins and is gone. Overhead the stars come out, crowded and glittering, almost close enough to touch. The wind blows up from the sea, wide and free, pulling the red scarf straight out behind.
+Past Bảo Sái, past Vân Tiêu, where no cable car reaches, only feet. Through the rustling bamboo, the mist thins and is gone. Overhead the stars come out, crowded and glittering, almost close enough to touch. The wind blows up from the sea, wide and free, pulling the red scarf straight out behind.
 
 He turns and looks down.
 

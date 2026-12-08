@@ -32,7 +32,7 @@ The broom arrives first.
 
 Swish. A beat. Swish. Then out of the white an old monk appears, like a stroke of ink just soaking through paper. Faded brown robe, back a little bent, rubber sandals worn thin as leaves. The wet bamboo leaves cling to the stone, and he sweeps them slowly, one step at a time, as if the whole morning, the whole of a life, held only this one task.
 
-Quang puts his palms together. The monk nods without pausing.
+Quang puts his palms together. "Venerable Huệ Đăng." The monk nods without pausing.
 
 By the path, a dented aluminium kettle sits on a rock beside two chipped cups. His, perhaps. Or there for anyone passing.
 
@@ -71,6 +71,12 @@ Then the monk stops sweeping. He looks up, at my friend, for the first time. Eye
 "That one, I don't know." He bends and picks up a bamboo leaf that has just fallen on the step he swept clean. "Forty years on this mountain and I still don't know. But you asked truly, so I'm telling you truly."
 
 He drops the leaf into the bamboo basket beside him. Then goes on sweeping.
+
+A few steps on he stops again and asks something that has nothing to do with the question: "Last night, down there, did you meet an old woman with a bamboo stick?"
+
+My friend nods. "She made it to the top."
+
+"Ah." He goes on sweeping. The rhythm of the broom doesn't change, only slows a little.
 
 That's all.
 
