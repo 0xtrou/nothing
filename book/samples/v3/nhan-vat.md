@@ -12,7 +12,7 @@ Những người đồng hành là nhân vật hư cấu. Hai người đi trư�
 
 Người mà Hư Không gọi là "bạn" suốt hai mươi ba chương. Một lữ khách.
 
-**Dáng người.** Trẻ, gầy, tóc dài búi gọn trên đỉnh đầu. Áo khoác xám tro, quần tối màu. Một chiếc ba lô vải bạc màu. Một chiếc khăn đỏ son quàng cổ, gió núi lúc nào cũng kéo nó bay ngang ra sau như một nét mực đỏ duy nhất giữa tranh thủy mặc. Hay ngồi một mình ở mép vách đá, hai tay ôm gối, nhìn ra biển mây. Ảnh mẫu: `references/nhan-vat-ban.webp` trong skill `giong-van`.
+**Dáng người.** Trẻ, gầy, tóc dài búi gọn trên đỉnh đầu. Áo khoác xám tro, quần tối màu. Một chiếc ba lô vải bạc màu. Một chiếc khăn đỏ son quàng cổ, gió núi lúc nào cũng kéo nó bay ngang ra sau như một nét mực đỏ duy nhất giữa tranh thủy mặc. Hay ngồi một mình ở mép vách đá, hai tay ôm gối, nhìn ra biển mây. Ảnh mẫu: `references/nhan-vat-ban.webp` trong skill `barefoot-voice`.
 
 **Con người.** Không nói nghề, không nói tuổi, không nói quê. Bạn đến từ thành phố, và thành phố chỉ hiện ra như nơi bạn vừa rời đi: một chiếc điện thoại đã tắt, một chuyến xe đêm. Ít nói, hay nhìn, tò mò với mọi thứ: một vệt rêu, một tiếng chuông, một người lạ. Đi chậm khi muốn, đi vội khi bứt rứt.
 

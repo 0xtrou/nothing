@@ -29,15 +29,15 @@ The book is written in an ink-wash (thủy mặc) register: short scenes, three-
 | **The Night Climb** · Đêm lên núi | I–III | The night watch, the sea of clouds at four, light from ridge to ridge |
 | **Wind Over the Mountains** · Gió qua núi | IV–VI | The monk in the fog, the wind carries seeds, the bell of Hoa Yên |
 | **The Old Forest** · Rừng già | VII–XII | The fallen tree, light under the canopy, the flock, the split trunk, three hearth stones, the stream |
-| **River and Sea** · Sông và biển | XIII–XVIII | The first wave, boat lights, the wave that knew the sea, the Bạch Đằng stakes, the rowing call, the boat with no rope |
-| **Back to Life** · Về lại đời | XIX–XXIII | Terraces holding water, the cliff before the storms, a stranger at the gate, letting go of a mother's finger, down the mountain |
+| **River and Sea** · Sông và biển | XIII–XIX | The first wave, boat lights, the wave that knew the sea, the Bạch Đằng stakes, the rowing call, the cliff before the storm, the boat with no rope |
+| **Back to Life** · Về lại đời | XX–XXIII | Terraces holding water, a stranger at the gate, letting go of a mother's finger, down the mountain |
 
 **Appendix** — *Field Note on the Numbers* (the stone stairway through the clouds) and *Field Note on the Galaxy* (the Milky Way over the summit).
 
 ## Sources
 
 - `book/chapters-vi/`, `book/chapters/`: the chapters; `book/README-vi.md`, `book/README.md`: front matter; `book/field-note*`: appendices.
-- `book/samples/v3/`: the voice guide (`00-giong-van.md`), the English notes and the character sheet (`nhan-vat.md`).
+- `plugin/doi-chan-tran/skills/` (linked into `.claude/skills/`): the working rules, in five skills: `barefoot-voice` (prose voice), `barefoot-story` (story bible, cast, route, chapter map), `barefoot-illustration` (plates and washes), `barefoot-reader` (the web reader) and `barefoot-publishing` (build, merge, deploy, review). `book/review/rewrite-plan.md` and `book/samples/v3/` are the history they came from.
 - `tools/build-reader.mjs`: builds the reader into `deploy/public/book/barefoot/`.
 - `tools/plates.json` + `tools/gen-plates.py`: the 26 ink-wash plates; `tools/gen-washes.py`: the 23 chapter washes, the same scenes as faint monochrome ink fixed behind the text (`deploy/public/book/barefoot/washes/`); `tools/art.json` + `tools/gen-art.py` + `tools/build-logo.py`: cover art, logo and icons. Images are generated through the solo.engineer image API (`SOLO_ENGINEER_API_URL`, `SOLO_ENGINEER_API_KEY`).
 
