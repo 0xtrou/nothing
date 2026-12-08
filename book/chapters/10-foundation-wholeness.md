@@ -10,7 +10,7 @@
 
 ---
 
-A mountain pass across the Hoàng Liên range. Four-forty in the morning.
+Ô Quy Hồ pass, across the Hoàng Liên range. Four-forty in the morning.
 
 It rained all night and has only just stopped. The road over the pass is wet and black, the fog so thick the torch lights only a milky circle in front of his boots. Hands numb in his jacket pockets. Water running everywhere: trickling in the rock cracks, rushing in the roadside ditch, dripping from leaves still heavy with rain.
 
@@ -56,13 +56,13 @@ Close to five, a motorbike headlight appears at the foot of the pass, blurred in
 
 A woman in her thirties takes off her helmet. A windbreaker over a white coat, the hem splashed with red mud. She nods a greeting, then bends to the spout and washes her hands. For a long time. Scrubbing each finger, between each finger, the way she has done it thousands of times.
 
-Her name is Mai, she is Tày, an obstetrician at the district clinic down in the valley. At one in the morning a family up in the village called: a difficult birth. She rode up in the rain. The baby gave its first cry near four. The mother lost a lot of blood but is all right now.
+Her name is Mai, she is Tày, from Hoàng Su Phì several ranges away; she studied medicine in the lowlands and asked to come up here as the obstetrician at the clinic down in the valley. At one in the morning a family up in the village called: a difficult birth. She rode up in the rain. The baby gave its first cry near four. The mother lost a lot of blood but is all right now.
 
 "Two thousand and something babies," she says, flicking water from her hands. "Every one like the first. This one cried the loudest. Voice like the commune party secretary."
 
 She doesn't mention the ones she couldn't save. Two thousand babies, they can't all be saved.
 
-A tail of red thread pokes out of her coat pocket. Her grandmother tied it, she says. Her grandmother serves Mẫu Thượng Ngàn in the village. She looks up at the cypress: "My grandmother says the old trees in the forest belong to the Mother. Nobody's allowed to cut them. Not even the dead half."
+A tail of red thread pokes out of her coat pocket. Her grandmother tied it, she says. Her grandmother keeps the Mẫu Thượng Ngàn shrine in her village. She looks up at the cypress: "My grandmother says the old trees in the forest belong to the Mother. Nobody's allowed to cut them. Not even the dead half."
 
 ## A Ball of Sticky Rice
 

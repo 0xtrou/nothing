@@ -60,7 +60,11 @@ Có lúc, một con chim bay chệch. Chậm một nhịp, va cánh vào con bê
 
 Anh nhìn chỗ khép lại ấy rất lâu.
 
-Có một đứa em trai. Đã ba năm hai anh em không nói chuyện. Một câu nói lúc nóng giận, một cánh cửa đóng sầm, rồi cứ thế. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra. Tết nào mẹ cũng bày hai đôi đũa, rồi lặng lẽ cất đi một đôi.
+Đứa em trai. Thằng Tùng. Hồi bé, chiều nào hai anh em cũng kéo nhau ra bãi sông Hồng thả diều. Thằng Tùng tin rằng thả đủ cao thì diều chạm được máy bay. Nó chạy, anh cầm cuộn dây. Bao giờ cũng thế: anh cầm dây.
+
+Ba năm trước, sau giỗ đầu bố, cũng vì một cuộn dây như thế. Tùng muốn dọn tầng một căn nhà ống ra mở tiệm sửa xe. Anh không cho. Nhà của bố, mẹ còn ở đấy, bàn thờ ở đấy, việc gì cũng phải tính. Anh tính hết, tính cả phần đứa em. Rồi buột ra một câu: "Mày thì biết gì." Một cánh cửa đóng sầm. Từ đó không ai gọi ai. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra.
+
+Tết nào mẹ cũng bày hai đôi đũa, rồi lặng lẽ cất đi một đôi.
 
 Cổ họng nghẹn lại. Không hẳn giận, không hẳn hối. Như con chim rơi ra khỏi đàn mà không biết nên vỗ cánh về phía nào.
 

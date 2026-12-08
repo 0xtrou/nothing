@@ -14,11 +14,11 @@ Dãy Hoàng Liên Sơn, Tây Bắc. Đầu hè. Bảy giờ sáng.
 
 Rời Yên Tử đã gần một tháng. Chiếc điện thoại chỉ được bật lên mỗi tuần đôi lần, và một lần như thế có tin của ông Phong. Ông đang ở Tây Bắc, đi thăm mấy nhà trồng cà phê trên cao nguyên. *"Tôi lên rừng già mấy hôm. Đi không? Có cà phê đậm."*
 
-Một chuyến tàu đêm lắc lư lên Lào Cai, rồi một chuyến xe khách leo dốc hun hút. Giờ anh bạn của tôi đứng ở bìa rừng, phía trên một bản người Dao, gần hai nghìn mét.
+Chuyến tàu đêm rời ga Hà Nội lúc chín giờ ba mươi lăm, lắc lư suốt tám tiếng, thả người xuống sân ga Lào Cai khi trời còn xám ngắt. Rồi một chiếc xe mười sáu chỗ leo quốc lộ 4D, dốc nối dốc, sương nối sương, lên Sa Pa. Rồi một quãng xe ôm vào Tả Phìn. Giờ anh bạn của tôi đứng ở bìa rừng, phía trên bản Tả Phìn của người Dao Đỏ, nơi rừng già bắt đầu.
 
 Mưa đầu mùa đã về. Đêm qua mưa, sáng nay tạnh. Mây không nằm dưới chân như trên Yên Tử. Mây ở ngay đây, trôi lững lờ giữa những thân cây, lạnh và ướt, chạm vào mặt như hơi thở của ai. Mỗi khi một dải mây đi qua, cả cánh rừng mờ đi, rồi hiện lại, từng lớp, từng lớp, như tranh thủy mặc vừa được vẩy nước.
 
-Dẫn đường là một chàng trai người Dao, ít nói, đi dép nhựa mà bước như không chạm đất. Tới bìa rừng, cậu dừng lại, đặt tay lên một gốc cây lớn, nói khẽ mấy câu bằng tiếng Dao. Không hiểu chữ nào, mà vẫn hiểu.
+Dẫn đường là Lở, một chàng trai Dao Đỏ mười chín tuổi, ít nói, đi dép nhựa mà bước như không chạm đất. Tới bìa rừng, cậu dừng lại, đặt tay lên một gốc cây lớn, nói khẽ mấy câu bằng tiếng Dao. Không hiểu chữ nào, mà vẫn hiểu.
 
 Ông Phong rút ba nén hương trong ba lô, châm lửa, cắm vào khe đất dưới gốc cây. Ông cúi đầu. "Con xin phép Mẹ cho vào rừng." Khói hương bay thẳng lên một quãng, rồi tan vào mây.
 

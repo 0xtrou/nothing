@@ -14,11 +14,11 @@ The Hoàng Liên Sơn range, the north-west. Early summer. Seven in the morning.
 
 It has been nearly a month since Yên Tử. The phone gets switched on twice a week at most, and one of those times there is a message from Mr. Phong. He is in the north-west, visiting coffee growers on the high plateau. *"Going up into the old forest for a few days. Coming? There's strong coffee."*
 
-A night train rocking its way up to Lào Cai, then a bus grinding up endless switchbacks. Now my friend stands at the edge of the forest, above a Dao village, nearly two thousand metres up.
+The night train left Hà Nội station at nine thirty-five, rocked for eight hours, and set him down on the platform at Lào Cai while the sky was still iron grey. Then a sixteen-seat van up Highway 4D, slope after slope, mist after mist, to Sa Pa. Then a motorbike taxi out to Tả Phìn. Now my friend stands at the edge of the forest, above the Red Dao village of Tả Phìn, where the old forest begins.
 
 The first rains have come. It rained last night and cleared this morning. The clouds don't lie underfoot the way they did on Yên Tử. They are right here, drifting between the trunks, cold and wet, touching his face like someone's breath. Each time a band of cloud passes, the whole forest blurs, then reappears, layer by layer, like an ink-wash painting just sprinkled with water.
 
-Their guide is a young Dao man, few words, plastic sandals, stepping as if he never touches the ground. At the forest edge he stops, lays a hand on a great trunk and murmurs a few words in Dao. Not one word is understood, and yet it is understood.
+Their guide is Lở, a nineteen-year-old Red Dao, few words, plastic sandals, stepping as if he never touches the ground. At the forest edge he stops, lays a hand on a great trunk and murmurs a few words in Dao. Not one word is understood, and yet it is understood.
 
 Mr. Phong pulls three incense sticks from his backpack, lights them and sets them in a crack of earth at the foot of the tree. He bows his head. "I ask the Mother's leave to enter the forest." The smoke rises straight for a while, then melts into the cloud.
 

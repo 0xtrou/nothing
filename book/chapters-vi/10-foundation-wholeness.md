@@ -10,7 +10,7 @@
 
 ---
 
-Một con đèo vắt qua dãy Hoàng Liên. Bốn giờ bốn mươi sáng.
+Đèo Ô Quy Hồ, vắt qua dãy Hoàng Liên. Bốn giờ bốn mươi sáng.
 
 Mưa cả đêm, giờ mới tạnh. Đường đèo ướt đen, sương dày tới mức đèn pin chỉ soi được một vòng tròn trắng đục trước mũi giày. Hai bàn tay lạnh cóng trong túi áo. Tiếng nước chảy ở khắp nơi: róc rách trong khe đá, ào ạt dưới rãnh đường, tí tách trên những tán lá còn đọng mưa.
 
@@ -56,13 +56,13 @@ Gần năm giờ, có ánh đèn xe máy dưới chân đèo, mờ trong sương
 
 Một người phụ nữ ngoài ba mươi tháo mũ bảo hiểm. Áo khoác gió mặc ngoài áo blouse trắng, gấu áo lấm bùn đỏ. Chị gật đầu chào, rồi cúi xuống vòi nước, rửa tay. Rất lâu. Kỳ từng ngón, từng kẽ, như đã làm hàng nghìn lần.
 
-Chị tên Mai, người Tày, bác sĩ sản ở trung tâm y tế khu vực dưới thung lũng. Một giờ sáng, nhà trên bản gọi xuống: có người đẻ khó. Chị chạy xe lên trong mưa. Đứa bé khóc tiếng đầu tiên lúc gần bốn giờ. Người mẹ mất nhiều máu, giờ đã ổn.
+Chị tên Mai, người Tày, quê tận Hoàng Su Phì bên kia mấy dãy núi, học y dưới xuôi rồi xin lên làm bác sĩ sản ở trung tâm y tế dưới thung lũng. Một giờ sáng, nhà trên bản gọi xuống: có người đẻ khó. Chị chạy xe lên trong mưa. Đứa bé khóc tiếng đầu tiên lúc gần bốn giờ. Người mẹ mất nhiều máu, giờ đã ổn.
 
 "Hai nghìn mấy đứa rồi," chị nói, vẩy nước khỏi tay. "Đứa nào cũng như đứa đầu. Đứa này khóc to nhất. Giọng như ông bí thư xã."
 
 Chị không kể những đứa không giữ được. Hai nghìn đứa trẻ thì không thể đứa nào cũng giữ được.
 
-Trong túi áo blouse thò ra một đầu sợi chỉ đỏ. Bà ngoại buộc cho, chị bảo. Bà là người hầu Mẫu Thượng Ngàn ở bản. Chị ngước nhìn cây pơ mu: "Bà em bảo cây già trong rừng là của Mẫu. Không ai được chặt. Kể cả nửa chết."
+Trong túi áo blouse thò ra một đầu sợi chỉ đỏ. Bà ngoại buộc cho, chị bảo. Bà giữ đền Mẫu Thượng Ngàn ở bản. Chị ngước nhìn cây pơ mu: "Bà em bảo cây già trong rừng là của Mẫu. Không ai được chặt. Kể cả nửa chết."
 
 ## Nắm xôi
 

@@ -45,6 +45,17 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 
 **Hư Không** vẫn tối đa hai lần mỗi chương. Ở bốn chỗ bẻ lái này, Hư Không lên tiếng để nới căng thẳng bằng một hình ảnh, không giải nghĩa.
 
+### A3b. Lọ muối vừng (sợi chỉ mẹ, bố, về nhà)
+- **Ý:** lời mẹ không nói ra. Mẹ hát "người ở đừng về" mà không giữ; mẹ gửi muối vừng, thứ để được lâu, đi xa không hỏng.
+- **Đo đường đi:**
+  - V: mẹ dúi vào ba lô.
+  - XI: anh xúc một đĩa ra mâm cơm nhà Dao.
+  - XXI: chia cho anh thợ máy ngoài cổng bản.
+  - XXIII: lọ gần cạn.
+- **Nối với bố:** ở XXII, bố chị Mai nhìn lọ muối: "Hồi ấy lên đây, ai cũng có một gói mẹ hoặc vợ rang cho." Anh hiểu: lần đầu mẹ rang muối vừng là cho bố mang lên Vị Xuyên năm 1984.
+  - Câu ca dao đi kèm, một lần duy nhất (đối chiếu bản gốc): *"Tay bưng chén muối đĩa gừng, gừng cay muối mặn xin đừng quên nhau."*
+- **Kết:** anh đặt cái lọ rỗng lên bàn bếp. Mẹ không hỏi, bắc chảo rang vừng. Mùi vừng rang ngay trước "hai đôi đũa, một nén hương".
+
 ### A4. Cung đường và lịch (năm 2026)
 | Cuộn | Chương | Nơi, cách đi | Thời gian |
 |---|---|---|---|
