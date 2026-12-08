@@ -34,7 +34,7 @@ Con sóng đầu tiên · Đèn thuyền trong đêm · Con sóng nhận ra bi�
 **Cuộn thứ năm · Về lại đời** (XIX–XXIII)
 Ruộng bậc thang giữ nước · Vách đá trước mùa bão · Người lạ trước cổng bản · Buông ngón tay mẹ · Xuống núi
 
-**Phụ lục** · Ghi chú về những con số · Ghi chú về Ngân Hà
+**Phụ lục** · Ghi chú về những bậc đá · Ghi chú về sông Ngân
 
 ### Những người đi cùng
 
