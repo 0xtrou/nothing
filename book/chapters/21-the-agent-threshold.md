@@ -28,7 +28,7 @@ Had no one explained, there would be no knowing what that woven charm was saying
 
 Ten minutes later, someone comes up the slope.
 
-A man of about forty with a lowland accent, a heavy bag of tools on his shoulder, hands black with engine oil. For three weeks he has been going from village to village, fixing rice threshers before the harvest. Half the machines in this valley have been through his hands. The rice this village will eat all winter will partly pass through those machines.
+A man of about forty with a Nam Định accent, a heavy bag of tools on his shoulder, hands black with engine oil. His name is Sơn. For three weeks he has been going from village to village, fixing rice threshers before the harvest. Half the machines in this valley have been through his hands. The rice this village will eat all winter will partly pass through those machines.
 
 This afternoon his motorbike broke down at the bottom of the slope. Night is coming. He needs somewhere to sleep.
 
@@ -48,9 +48,11 @@ He didn't ask whether the man was skilled, or good. He only asked: *who knows yo
 
 Sitting on the steps of the stilt house, looking out at the gate. The repairman sets his tool bag down on the grass, sits on a rock and lights a cigarette. The tip glows and fades in the dusk.
 
-Suddenly my friend sees himself in that man.
+Suddenly my friend remembers another back. A back bent over a motorbike at the head of a lane, vest soaked through. Hands black with oil just like these. Someone who once stood before a gate too, and the gatekeeper said:
 
-So many years of travelling, standing before so many gates. Able to stay anywhere a few days, lend a hand, then move on. People remember the red scarf, the topknot, and nobody remembers the name. Never once belonging wholly to one place. Not sad, not angry. Just something chill, like the evening mist creeping up inside his collar, with no name to call it by.
+"What would you know."
+
+Something chill, like the evening mist creeping up inside his collar, with no name to call it by.
 
 ·
 
@@ -88,9 +90,25 @@ Nine o'clock. No moon. The sky full of stars, so close it seems you could reach 
 
 In the village, the stilt-house lamps go out one by one. Outside the gate, the repairman has made a small fire in front of the hut and sits warming his hands. The woven charm still hangs from the bamboo pole, now just a dark mark against the stars.
 
-My friend pulls on his grey jacket, takes the flask of ginger tea and walks out to the gate. No one stops him. He sits down by the repairman's fire and pours tea into two cups. Two strangers sitting outside a gate, not saying much. The repairman tells about a thresher last year that got a whole chicken jammed inside it, and wheezes with laughter.
+My friend pulls on his grey jacket, takes the flask of ginger tea, the jar of sesame salt and his father's flashlight. He has just stepped down from the stilt house when Mai's father calls him back.
 
-The next morning, before seven, the child from last night drags his father out to the gate and points at the repairman: "There, that's him."
+"Wait." He takes the flashlight, turns it in the firelight, taps a fingernail on the dent in its aluminium body. "This is a soldier's torch. Eighty-four, eighty-five, up at Vị Xuyên, every unit was issued these."
+
+"It was my father's."
+
+The old man looks at him a long time.
+
+"Which front was your father on?"
+
+"Vị Xuyên. He died four years ago."
+
+He hands the torch back and says nothing more. After a while: "When the harvest's in, I'll take you up there."
+
+Out to the gate. No one stops him. He sits down by Sơn's fire and pours tea into two cups. Sơn pulls a cold lump of sticky rice wrapped in banana leaf out of his bag. My friend opens the jar of sesame salt and sprinkles some on. Sơn sniffs it and grins: "Sesame salt. My mother back home roasts it for me too, tucks it in my bag wherever I go."
+
+Two strangers sitting outside a gate, not saying much. Sơn tells about a thresher last year that got a whole chicken jammed inside it, and wheezes with laughter.
+
+The next morning, before seven, the child from last night drags his father out to the gate and points at Sơn: "There, that's him."
 
 ---
 

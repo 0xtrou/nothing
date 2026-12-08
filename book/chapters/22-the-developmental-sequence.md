@@ -42,9 +42,9 @@ Quang is sitting on the ground beside her, a wool scarf borrowed from Mai's fath
 
 My friend looks at the young mother's finger, the index finger held out, slightly curved, not closing, just there to be held.
 
-Suddenly he remembers another finger. His mother's, thin, the tip calloused from years of picking greens and sewing. When was the last time he held that finger? He can't remember. Only that each time he left, his mother stood at the end of the lane, not waving, until he was out of sight. She never once pulled him back. Never asked when he'd come home. Only switched on the rice cooker at five in the afternoon.
+Suddenly he remembers another finger. His mother's, thin, the tip calloused from years of picking greens and sewing. When was the last time he held that finger? He can't remember. Only that each time he left, his mother stood at the end of the lane, not waving, until he was out of sight. Then went home and switched on the rice cooker at five in the afternoon.
 
-So many years of letting go of that finger, going and going. Not regret, but a lump in the throat. Like a child who has just managed three steps alone, turns round, and sees its mother so far away.
+A lump in the throat. Like a child who has just managed three steps alone, turns round, and sees its mother so far away.
 
 ·
 
@@ -72,15 +72,72 @@ The whole bank cheers. Quang claps loudest. The repairman at the top of the vill
 
 Mai takes a frayed red thread out of her pocket, the one her grandmother tied for her long ago. Looks at it a while, then puts it away again.
 
-On the phone screen, a message has just gone: *"Mẹ, I'm coming home soon."*
-
 Under the child's bare feet is earth. The earth gives no warning that one more person is about to learn to walk. It only holds each step.
+
+## Salt
+
+> *Noon on the paddy bank —*
+> *a rice ball*
+> *a pinch of sesame salt.*
+
+At noon the whole family eats rice balls on the paddy bank, backs against the sheaves. My friend opens the jar of sesame salt, under half full now, and sprinkles a pinch for each of them.
+
+Mai's father holds his rice ball and looks at the jar for a long time. "Back then, up here," he says, "everyone had a packet their mother or their wife had roasted." Then he chants softly, his voice hoarse as wind through stubble:
+
+*"Holding a bowl of salt, a dish of ginger in my hands,*
+*ginger hot, salt sharp, let us not forget each other."*
+
+My friend remembers something his mother once told him, he can't remember when, sifting sesame on the bamboo sieve as she talked.
+
+In eighty-four, the first time she ever roasted sesame salt, it was for his father to carry up to Vị Xuyên.
+
+## The Rows Without Names
+
+> *Early winter wind —*
+> *incense smoke drifts low*
+> *across the rows of headstones.*
+
+When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst, three hours of mountain road, down to Highway 2, then turns in at the cemetery.
+
+Vị Xuyên Martyrs' Cemetery lies beneath grey hills. The graves stand in rows, row after row, all one white, climbing to the shoulder of the hill. Many headstones carry only a few words: *Martyr, identity not yet established.*
+
+Standing among those rows, he doesn't know where to begin. His father mentioned one name, once, when he was small: Uncle Tâm. He never said more.
+
+The keeper of the cemetery is a thin old man in rubber sandals. When asked, he doesn't need to look anything up. He leads the way to a row of nameless headstones near the foot of the hill and stops at one grave. On its plinth lie a bunch of dried chrysanthemums and an unopened packet of Điện Biên cigarettes.
+
+"There used to be an old man from Hà Nội who came up every year, stood right here, said this was Tâm under here. Haven't seen him these last few years." The keeper bends to pick a dry leaf off the plinth. "Then this July, around the twenty-seventh, a young fellow from Hà Nội came up on a motorbike, asked for this very grave. Said his father had told him to."
+
+Tùng.
+
+Those last nights in the hospital, the one sitting by their father's bed was Tùng. He himself was busy: forms, hospital fees, medicines, relatives, where the altar should go.
+
+Their father's last wish was for his younger brother.
+
+·
+
+I am the stretch of sky above the nameless rows. The early winter wind passes through me, slow and cold.
+
+The incense he has just planted smokes. The smoke drifts low, across the plinth, and curls a while around the chrysanthemums dried since July.
+
+Then it is gone.
+
+·
+
+> *Late afternoon —*
+> *on the road down*
+> *a yellow streak of light.*
+
+Five o'clock. Early winter darkens fast. The old Win coasts downhill, engine puttering, Mai's father in front, silent all the way.
+
+My friend switches on his father's flashlight and points it at the road ahead of the wheel. A streak of yellow light, small, trembling on the stony slope.
+
+When they stop for petrol at a roadside stall, there is signal. His finger types slowly, word by word: *"Mum, I'm nearly home now. Please look after yourself, and wait for me to come and eat with you."*
 
 ---
 
 *Recitation:*
 
-> Skipping no step in order to grow faster.
+> One stick of incense for someone without a name.
 > Standing still, finger held out, and waiting.
 > Not pulling; crouching down to clap at the child's height.
 > Falling, then planting both hands and getting up.

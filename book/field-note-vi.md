@@ -16,9 +16,9 @@ Phía trên, bậc đá đi thẳng vào mây, mỗi bậc chỉ hiện ra khi �
 
 Ông cụ Thành cũng dừng ở đó, chống gậy, thở ra một làn hơi trắng. "Bậc nào cũng phải bước," ông nói. "Nhưng chỉ chỗ nghỉ chân mới ngồi được." Rồi ông đi tiếp, chậm, đều, không đếm.
 
-Anh thì đếm. Anh đã đếm suốt từ chân núi: một trăm, hai trăm, ba trăm, đọc nhẩm theo nhịp thở, như đọc số nhà trên một con phố dài. Đếm cho khỏi nghĩ. Đếm vì con số là thứ duy nhất anh cầm chắc trong tay giữa đêm đen. Anh vốn quen thế: việc gì cũng giữ cho chặt, nắm cho trọn, rồi mới yên tâm.
+Anh thì đếm. Anh đã đếm suốt từ chân núi: một trăm, hai trăm, ba trăm, đọc nhẩm theo nhịp thở, như đọc số nhà trên một con phố dài. Đếm cho khỏi nghĩ. Đếm vì con số là thứ duy nhất anh cầm chắc trong tay giữa đêm đen.
 
-Ba năm nay anh cũng đếm như vậy, đếm những thứ đáng ra không ai đếm được. Nhà còn bao nhiêu việc. Mẹ còn bao nhiêu bữa cơm một mình. Em trai còn bao nhiêu chuyện chưa kịp hỏi, hay anh chưa chịu để cho nó tự hỏi.
+Ba năm nay anh cũng đếm như vậy, đếm những thứ đáng ra không ai đếm được. Nhà còn bao nhiêu việc. Mẹ còn bao nhiêu bữa cơm một mình. Tùng còn bao nhiêu chuyện chưa kịp hỏi. Tầng một còn bao nhiêu ngày để trống.
 
 ·
 
@@ -42,8 +42,6 @@ Phía trên, ông cụ Thành đã khuất sau khúc quanh. Chỉ còn tiếng g
 
 Anh thôi đếm. Anh bước tiếp.
 
-Những con số chưa bao giờ là cái lồng. Chúng chỉ là bậc đá.
-
 ---
 
 *Lời nguyện:*
@@ -52,4 +50,4 @@ Những con số chưa bao giờ là cái lồng. Chúng chỉ là bậc đá.
 > thôi đếm để biết mình đang đứng đâu.
 > Soi ba bậc, bước ba bậc.
 > Ngồi ở chỗ nghỉ chân, nhìn lại đường vừa qua.
-> Rồi buông tay, cho người đi sau tự đếm bậc của mình.
+> Để lại những bậc đá cho người đi sau tự đếm.

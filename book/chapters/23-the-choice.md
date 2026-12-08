@@ -10,15 +10,19 @@
 
 ---
 
-Yên Tử, once more. Late autumn. Five-fifteen in the morning.
+Yên Tử, once more. Early winter, the first day of the eleventh lunar month. Five-fifteen in the morning.
 
-The sun has just left the sea of clouds. The whole dome of sky turns from orange to pale blue, clear as water at a stream's source. The wind has lost its bite. The night climbers are starting to pack up: one folding a raincoat, one pouring the last sip of ginger tea from a flask, one taking a final photo.
+Today is the death anniversary of the Buddha-king. Since midnight people have been pouring in at the foot of the mountain, their torches joining into one stream of light flowing up into the sky, longer than on any other night. On the summit the wind cuts like a razor. Breath comes out white. The stone is so cold that a hand laid on it goes numb to the wrist.
 
-The group in áo lam who have been sitting since dark are on their feet now, bowing to the sun, folding their tarp. Tịnh Minh passes by and puts his palms together lightly, the corner of his mouth lifting as it did that other morning.
+Then the sun leaves the sea of clouds. The whole dome of sky turns from orange to pale blue, clear as water at a stream's source. The night climbers are starting to pack up: one folding a raincoat, one pouring the last sip of ginger tea from a flask, one taking a final photo. Quang holds up his phone, takes one picture of the whole sea of cloud, then bends over it, tapping away, smiling to himself.
 
-My friend sits on the rock beside chùa Đồng, the very same rock as half a year ago, his knees still aching after six thousand steps. The topknot is longer. The red scarf a little faded from the sea sun. In his backpack: the dried fish from the old woman in the fishing village, the scallop shell from the little girl who learned to swim, and a jar of sesame salt almost empty.
+All night, the pilgrim group just ahead had a leader with a loudspeaker clipped to his belt. Six thousand steps, and he preached on letting go without missing a single one. Let go of fame and gain. Let go of anger and craving. Let go of your phone. At chùa Đồng he held up his phone to film the sunrise and told the whole group to stand aside so he could get the shot. The loudspeaker was still on.
 
-Ahead, the clouds are thinning, revealing layer after layer of green mountains, rolling bands of forest, and further still a glittering silver streak. Someone says it's the sea. This time he knows for certain it's the sea.
+Tịnh Minh passes by and puts his palms together lightly, the corner of his mouth lifting as it did that other morning.
+
+My friend sits on the rock beside chùa Đồng, the very same rock as seven months ago, his knees still aching after six thousand steps. The topknot is longer. The red scarf a little faded from the sea sun. In his backpack: Bà Hòa's dried fish, little Sò's scallop shell, and a jar of sesame salt scraped down to the bottom.
+
+Ahead, the clouds are thinning, revealing layer after layer of green mountains, rolling bands of forest, and further still a glittering silver streak. This time he knows for certain it's the sea.
 
 He could sit here forever. Here the wind is clean, the mind clear, nobody needs anything from him.
 
@@ -45,13 +49,11 @@ He stands up.
 
 His knee gives a crack. He laughs to himself, shoulders the backpack, and steps down onto the first stone step.
 
-The way down is different from the way up. It's light now, every step clear: the stones hollowed like the inside of a bowl, the tufts of moss, the rays of sun slanting through the bamboo in threads of gold. Birds singing everywhere, bright, chattering. A stream trickles beside the path, going down the mountain with him.
+The way down is different from the way up. It's light now, every step clear: the stones hollowed like the inside of a bowl, the tufts of moss beaded with frost, the rays of sun slanting through the bamboo in threads of gold. Birds singing, bright and shrill. A stream trickles beside the path, going down the mountain with him.
 
 His father's flashlight sits in his jacket pocket, switched off. Last night it lit the way up. Now it's light, and he can see the way down for himself.
 
-For a stretch he walks behind the group in áo lam. They still walk slowly, one breath to each step. At first he's impatient. Then, without knowing when, he finds he too has slowed. Breathe in, lift the foot. Breathe out, set it down. The stream, the birds, his own feet on stone.
-
-Old Mr. Thành walks at the back of the group, one hand on Hà's shoulder. This year he is a little slower than last. He looks round, recognises the red scarf, and nods as if to an old friend.
+Old Mr. Thành walks at the back of the group in áo lam, one hand on Hà's shoulder. This year he is a little slower than last. He looks round, recognises the red scarf, and nods as if to an old friend.
 
 ## The Resting Spot
 
@@ -61,27 +63,39 @@ Old Mr. Thành walks at the back of the group, one hand on Hà's shoulder. This 
 
 On the patch of level ground between two slopes, the resting spot from that night, a small figure sits on a raincoat folded double, back against a mossy slab.
 
-The old woman. Wool shawl round her neck, the bamboo stick glossy as horn propped beside her, the flask of ginger tea on her knee.
+Bà Nhàn. Wool shawl round her neck, the bamboo stick glossy as horn propped beside her, the flask of ginger tea on her knee.
 
 She squints at the topknot, then grins toothlessly. "Well, here's our scholar who came to ask for calligraphy. Get any characters yet?"
 
-He sits down beside her. She pours tea into the flask lid and holds it out. This time he digs into his backpack, takes out the dried fish from the old woman by the sea, tears it in half and presses one half into her hand. She sniffs it and her eyes light up. "Sea fish? A whole life climbing mountains, I hardly ever get sea fish."
+He sits down beside her. She pours tea into the flask lid and holds it out. This time he digs into his backpack, takes out Bà Hòa's dried fish, tears it in half and presses one half into her hand. She sniffs it and her eyes light up. "Sea fish? A whole life climbing mountains, I hardly ever get sea fish."
 
-Mr. Phong and Quang come down just then and drop onto the next rock, splitting the last of the coffee in the thermos. Mr. Phong jerks his chin at the valley. "Thirty years I've built this and that. Up here I finally see, all of it was just looking for a morning like this one." Then he holds his cup out to the old woman. She takes a sip and grimaces. "You can drink something this bitter?" Mr. Phong roars with laughter, so loud a bird bursts out of the bamboo.
+Mr. Phong and Quang come down just then and drop onto the next rock, splitting the last of the coffee in the thermos. Mr. Phong holds his cup out to her. She takes a sip and grimaces. "You can drink something this bitter?" Mr. Phong roars with laughter, so loud a bird bursts out of the bamboo.
 
-"Well then, go down and live decently," Mr. Phong says, standing and dusting off his trousers. "Nobody needs us up here."
+From further up the slope a monk in a brown robe comes down, an aluminium kettle in his hand, still steaming. Huệ Đăng. The bamboo broom is not in his hand today.
 
-The old woman says nothing. Only looks at the three men, then down at the valley, the way she looked at the headlamps that night.
+He stops in front of the old woman, bends, opens her flask of ginger tea, and tops it up with hot water. He says nothing.
+
+She looks up at him. A wrinkled hand reaches up and pulls the collar of his brown robe closed.
+
+"Tí, your robe's so thin."
+
+He puts his palms together, bows his head, and turns back up the slope. She watches the brown back until it disappears behind the bamboo. She doesn't call after him.
+
+Mr. Phong sets his cup down and stops laughing. Quang sits very still too.
 
 ## Two Messages
 
 At chùa Hoa Yên the phone has signal again. It buzzes and buzzes.
 
-He stops and opens it. A message from his mother, sent at five this morning: *"Are you down yet? Remember to eat breakfast."* All last night, while her son went looking, someone stayed awake waiting.
+He stops and opens it. A message from his mother, sent at five this morning: *"Are you down yet? Remember to eat breakfast."*
 
-And one more. From his younger brother, three years without a single word between them: *"Anh, are you free? I want to talk."*
+And one more. From his younger brother, three years without a single word between them. With it, the picture Quang has just posted: the sea of cloud, the summit, and at the edge of the frame, a tiny red dot.
 
-His finger stops on the screen. He can't press it. Three years. Something said in anger, a door slammed. So much rises in his throat at once, thick, bitter as strong green tea. Fear. Joy. Shame. Love. No separating one from another.
+*"The scarf I bought you at Bắc Hà market. You still wear it."*
+
+*"Anh, are you free? I want to talk."*
+
+His finger stops on the screen. He can't press it. Three years. Something said in anger, a door slammed. A bunch of dried chrysanthemums on a grave without a name. So much rises in his throat at once, thick, bitter as strong green tea. Fear. Joy. Shame. Love. No separating one from another.
 
 From the bell tower, the old monk has just drawn back the ram.
 
@@ -95,25 +109,61 @@ In that moment, his finger presses call.
 
 ·
 
-> *Leaving the mountain —*
-> *the red scarf*
-> *growing smaller in the sun.*
-
-At the other end, it rings. Once. Twice.
+The line rings. Once. Twice.
 
 "Anh?"
 
-My friend stands in the courtyard of chùa Hoa Yên, facing the valley, talking on the phone. I don't listen to what they say. Some things are not for Nothingness to hear.
+My friend stands in the middle of the courtyard at chùa Hoa Yên, facing the valley. This time, he doesn't speak first.
 
-I only see that after a while his shoulders drop. Then he laughs. Then he wipes his eyes with his hand, and tells the novice sweeping the courtyard that it's the mountain wind, it stings.
+"You go ahead. I'm listening."
 
-Then he walks on.
+I don't hear what they say. Some things are not for Nothingness to hear. I only see him standing a long time, not interrupting once. Then his shoulders drop. Then he says one thing, short.
 
-From high above, I look down at the mountainside. In the stream of people going down, grey-blue robes, raincoats, jackets of every colour, there is one tiny speck of red. It grows smaller and smaller, then mingles with the roofs, the roads, the kitchen fires in the valley.
+"The ground floor. You decide."
 
-I don't hold on. I have never held on to anyone.
+Then he laughs. Then he lifts a hand to wipe his eyes, and tells the novice sweeping the courtyard that it's the mountain wind, it stings.
 
-Tonight, in a cramped kitchen down in the city, there may be two pairs of chopsticks, and a stick of incense on his father's altar.
+## The Tea Stall at the Foot of the Mountain
+
+> *Early winter afternoon —*
+> *two glasses of hot green tea,*
+> *one motorbike.*
+
+Three in the afternoon. A tea stall at the foot of the mountain, right by the Giải Oan stream, charcoal smoke drifting blue.
+
+The sound of a motorbike turning in from the road, familiar as the bicycle bell of long ago. Tùng props the bike up and takes off his helmet. Hair cut short, oil still in the creases round his nails. He stands looking at his elder brother a while, then sits down on the plastic stool opposite.
+
+"Brothers are like hands and feet," Tùng says, jerking his chin at the topknot. "Only in our family the hands and feet each grew their own way."
+
+The stall owner brings two glasses of green tea. The two brothers sit and drink, talking the way two grown men talk. About a bike Tùng just fixed for a fussy customer. About Tùng's little girl, who has just learned to talk and says "ạ" to everything. About their mother, who keeps forgetting where she put her glasses lately. About Uncle Tâm, very little, a few sentences.
+
+When they stand up, Tùng tosses him the second helmet.
+
+He rides behind his younger brother. The first time ever. For a long while his hands don't know where to go, then they settle on his own knees.
+
+The bike pulls out onto Highway 18. In the stream of traffic heading down to the plains there is a tiny red dot, streaming sideways in the wind. It grows smaller and smaller, then blends into the roofs, the roads, the kitchen fires of the delta.
+
+·
+
+> *Kitchen at night —*
+> *sesame husks drifting*
+> *in the yellow lamplight.*
+
+Seven in the evening. The cramped kitchen in the lane behind Chùa Bộc street.
+
+He sets the empty jar of sesame salt on the kitchen table.
+
+His mother looks at the jar and asks nothing. She takes the bamboo sieve down from its hook, pours out the sesame, and winnows it. The husks float up into the yellow lamplight, light as motes of sun. Then she puts the pan on and roasts it. The smell of roasting sesame fills the whole lane.
+
+"Go and see this place and that," his mother says, still stirring the pan, not turning round. "So, have you grown any wiser, son?"
+
+"Not much wiser yet, Mum. I've come home to eat with you."
+
+At the head of the lane, the roller shutter of the repair shop rattles down. Tùng's sandals slap along the lane.
+
+His mother sets out two pairs of chopsticks.
+
+One stick of incense on their father's altar.
 
 ---
 
@@ -122,5 +172,5 @@ Tonight, in a cramped kitchen down in the city, there may be two pairs of chopst
 > Climbing the mountain to see wide,
 > coming down the mountain to live.
 > Hungry, eat; tired, sleep; the treasure is at home.
-> Present. Contributing. Loving.
+> An empty jar of sesame salt on the kitchen table.
 > And pressing call.

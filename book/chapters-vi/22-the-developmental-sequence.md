@@ -42,9 +42,9 @@ Quang ngồi bệt bên cạnh, cổ quàng cái khăn len vay của bố chị 
 
 Nhìn ngón tay người mẹ trẻ, ngón trỏ chìa ra, hơi cong, không nắm lại, chỉ để đó cho con bám.
 
-Bỗng nhớ ra một ngón tay khác. Ngón tay mẹ mình, gầy, đầu ngón chai sạn vì bao năm nhặt rau, khâu áo. Lần cuối nắm ngón tay ấy là bao giờ? Không nhớ. Chỉ nhớ mỗi lần đi, mẹ đứng đầu ngõ, không vẫy, cho tới khi con khuất. Mẹ chưa từng kéo lại. Chưa từng hỏi bao giờ về. Chỉ cắm nồi cơm lúc năm giờ chiều.
+Bỗng nhớ ra một ngón tay khác. Ngón tay mẹ mình, gầy, đầu ngón chai sạn vì bao năm nhặt rau, khâu áo. Lần cuối nắm ngón tay ấy là bao giờ? Không nhớ. Chỉ nhớ mỗi lần đi, mẹ đứng đầu ngõ, không vẫy, cho tới khi con khuất. Rồi về cắm nồi cơm lúc năm giờ chiều.
 
-Bao nhiêu năm buông ngón tay ấy, đi mãi, đi mãi. Không hối, mà nghẹn. Như đứa trẻ vừa tự bước được ba bước, ngoảnh lại, thấy mẹ ở xa quá.
+Nghẹn. Như đứa trẻ vừa tự bước được ba bước, ngoảnh lại, thấy mẹ ở xa quá.
 
 ·
 
@@ -72,15 +72,72 @@ Cả bờ ruộng reo lên. Quang vỗ tay to nhất. Người thợ sửa máy 
 
 Chị Mai lấy trong túi áo ra một sợi chỉ đỏ đã sờn, sợi chỉ bà ngoại buộc cho ngày xưa. Nhìn nó một lúc, rồi cất lại.
 
-Trên màn hình điện thoại, một dòng tin vừa gửi đi: *"Mẹ ơi, con sắp về."*
-
 Dưới đôi chân trần của con bé là đất. Đất không báo trước rằng sắp có thêm một người biết đi. Đất chỉ giữ lấy từng bước.
+
+## Chén muối
+
+> *Trưa trên bờ ruộng —*
+> *nắm cơm nắm*
+> *một nhúm muối vừng.*
+
+Trưa, cả nhà ngồi ăn cơm nắm trên bờ ruộng, lưng tựa vào những bó lúa. Anh mở lọ muối vừng, giờ chỉ còn non nửa, rắc cho mỗi người một nhúm.
+
+Bố chị Mai cầm nắm cơm, nhìn cái lọ rất lâu. "Hồi ấy lên đây," ông nói, "ai cũng có một gói mẹ hoặc vợ rang cho." Rồi ông ngâm khẽ, giọng khàn như gió lùa qua rạ:
+
+*"Tay bưng chén muối đĩa gừng,*
+*Gừng cay muối mặn xin đừng quên nhau."*
+
+Anh nhớ ra một chuyện mẹ kể, hồi nào chẳng nhớ, vừa kể vừa sảy vừng trên cái sàng tre.
+
+Năm tám tư, lần đầu tiên mẹ rang muối vừng, là rang cho bố mang lên Vị Xuyên.
+
+## Hàng bia không tên
+
+> *Gió đầu đông —*
+> *khói hương bay thấp*
+> *qua những hàng bia.*
+
+Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ của ông bò qua những con dốc đá tai mèo, ba tiếng đường núi, xuống tới quốc lộ 2 thì rẽ vào nghĩa trang.
+
+Nghĩa trang Liệt sĩ Vị Xuyên nằm dưới chân những quả đồi xám. Mộ xếp thành hàng, hàng nối hàng, trắng một màu, chạy lên tận lưng đồi. Nhiều tấm bia chỉ khắc mấy chữ: *Liệt sĩ chưa xác định được thông tin.*
+
+Đứng giữa những hàng bia ấy, không biết bắt đầu từ đâu. Bố chỉ nhắc một cái tên, một lần, hồi anh còn bé: chú Tâm. Bố không kể thêm.
+
+Người giữ nghĩa trang là một ông già gầy, đi dép cao su. Nghe hỏi, ông không cần lật sổ. Ông dẫn tới một hàng bia không tên gần chân đồi, dừng ở một ngôi mộ. Trên bệ còn một bó cúc khô và một bao thuốc lá Điện Biên chưa bóc.
+
+"Hồi trước có một ông ở Hà Nội năm nào cũng lên, đứng đúng chỗ này, bảo dưới này là thằng Tâm. Mấy năm nay không thấy ông lên nữa." Ông già cúi nhặt một chiếc lá khô trên bệ. "Tháng Bảy vừa rồi, quanh hôm hai bảy, có một cậu ở Hà Nội đi xe máy lên, hỏi đúng mộ này. Bảo là bố dặn."
+
+Tùng.
+
+Những đêm cuối ở viện, người ngồi cạnh giường bố là Tùng. Anh thì bận: giấy tờ, viện phí, thuốc men, họ hàng, chỗ kê bàn thờ.
+
+Lời dặn cuối của bố là cho đứa em.
+
+·
+
+Tôi là khoảng trời trên những hàng bia không tên. Gió đầu đông đi qua tôi, chậm và lạnh.
+
+Nén hương anh vừa cắm bốc khói. Khói bay thấp, sang bên bệ, quấn một lúc quanh bó cúc khô từ tháng Bảy.
+
+Rồi tan.
+
+·
+
+> *Chiều muộn —*
+> *trên con dốc về*
+> *một vệt đèn vàng.*
+
+Năm giờ. Trời đầu đông tối nhanh. Chiếc Win cũ đổ dốc, máy nổ lụp bụp, bố chị Mai ngồi trước, im lặng suốt.
+
+Anh bật chiếc đèn pin của bố, soi xuống mặt đường trước bánh xe. Một vệt sáng vàng, nhỏ, run run trên dốc đá.
+
+Lúc dừng đổ xăng ở một quán ven đường, có sóng. Ngón tay gõ chậm từng chữ: *"Mẹ ơi, con sắp về rồi mẹ ạ. Mẹ giữ sức khỏe, đợi con về ăn cơm với mẹ nhé."*
 
 ---
 
 *Lời nguyện:*
 
-> Không bỏ qua bậc nào để được lớn nhanh hơn.
+> Một nén hương cho người không tên.
 > Đứng yên, chìa ngón tay ra, và chờ.
 > Không kéo; ngồi xuống ngang tầm mà vỗ tay.
 > Ngã thì tự chống tay đứng dậy.
