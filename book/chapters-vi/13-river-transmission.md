@@ -20,7 +20,7 @@ Làng chài trên đảo Quan Lạn, ngoài vịnh Bái Tử Long. Năm giờ r�
 
 Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng lì tới tận chân trời, nơi mặt trời vừa nhô lên một nửa, đỏ như lòng đỏ trứng. Những chiếc mủng tre, thứ thuyền thúng nhỏ của người vùng này, nằm úp trên cát như những cái bát khổng lồ ai úp sau bữa cơm. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
 
-Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ các tướng nhà Trần, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
+Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ vua Lý Anh Tông cùng các vị có công với làng đảo, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
 
 Theo sông Hồng xuôi về tới đây, anh bạn của tôi ngồi trên một chiếc mủng úp ngược, ba lô dưới chân, chân trần vùi trong cát. Tới đây vì muốn nhìn biển. Ở lại vì cảnh trước mặt.
 
@@ -54,7 +54,7 @@ Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng b�
 
 ## Cả làng
 
-Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện cơn bão năm nào. Ông Phong. Mùa xuân ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển, theo đúng cái hẹn "xuống núi nhớ ghé". Ông không nói chuyện làm ăn. Ông hỏi biển dạo này có yên không. Một ông già rít điếu thuốc lào, nhả khói: "Yên. Cá thì không." Rồi ông Phong hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
+Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện cơn bão năm nào. Ông Phong. Mùa xuân ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển. Ông không nói chuyện làm ăn. Ông hỏi biển dạo này có yên không. Một ông già rít điếu thuốc lào, nhả khói: "Yên. Cá thì không." Rồi ông Phong hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
 
 Một ông già cười khẩy, chỉ ra biển: "Thì quẳng xuống đấy. Uống vài ngụm nước mặn là biết bơi."
 

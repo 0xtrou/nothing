@@ -12,7 +12,7 @@
 
 Yên Tử, once more. Early winter, the first day of the eleventh lunar month. Five-fifteen in the morning.
 
-After Vị Xuyên he stayed in Mai's village more than a month, helping her parents rebuild the kitchen after the harvest, going out with her father in the afternoons to burn the stubble. Then a night coach, the same road as seven months ago.
+After Vị Xuyên he stayed in Mai's village more than a month, going out with her father in the afternoons to burn the stubble. Then a night coach, the same road as seven months ago.
 
 Today is the death anniversary of the Buddha-king. Since midnight people have been pouring in at the foot of the mountain, their torches joining into one stream of light flowing up into the sky, longer than on any other night. On the summit the wind cuts like a razor. Breath comes out white. The stone is so cold that a hand laid on it goes numb to the wrist.
 
@@ -67,8 +67,6 @@ And one more. From his younger brother, three years without a single word betwee
 
 *"Anh, are you free? I want to talk."*
 
-For three years Tùng has looked at every one of his cloud-and-mountain photos, and never pressed a thing.
-
 His finger stops on the screen. He can't press it. Three years. Something said in anger, a door slammed. A bunch of dried chrysanthemums on a grave without a name. So much rises in his throat at once, bitter as strong green tea.
 
 From the bell tower, the old monk has just drawn back the ram.
@@ -87,13 +85,13 @@ The line rings. Once. Twice.
 
 "Anh?"
 
-My friend stands in the middle of the courtyard at chùa Hoa Yên, facing the valley. This time, he doesn't speak first.
+My friend stands in the middle of the courtyard at chùa Hoa Yên, facing the valley.
 
 "You go ahead. I'm listening."
 
-I don't hear what they say. Some things are not for Nothingness to hear. I only see him standing a long time, not interrupting once. Then his shoulders drop. Then he says one thing, short.
+I only see him standing there a long time. When his shoulders drop, he speaks.
 
-"The ground floor. You decide."
+“Downstairs. Talk it over with Mum, will you? As far as I’m concerned, go ahead.”
 
 Then he laughs. Then he lifts a hand to wipe his eyes, and tells the novice sweeping the courtyard that it's the mountain wind, it stings.
 
@@ -133,15 +131,17 @@ Mr. Phong sets his cup down and stops laughing. Quang sits very still too.
 
 Three in the afternoon. A tea stall at the foot of the mountain, right by the Giải Oan stream, charcoal smoke drifting blue.
 
-Out in the car park, the pilgrim group has just come down. Their leader still has the loudspeaker clipped to his belt, still preaching on letting go, while he hurries everyone to squeeze onto the coach on time, his other arm clamped round his bag of offerings.
+Out in the car park, the pilgrim group has just come down. Their leader still has the loudspeaker clipped to his belt, still preaching on letting go. At roll call he tells everyone to take their time, then urges the driver to shut the doors and keep to the timetable. His bag of offerings gets the seat beside him.
 
 The sound of a motorbike turning in from the road, familiar as the bicycle bell of long ago. Tùng props the bike up and takes off his helmet. Hair cut short, oil still in the creases round his nails. He stands looking at his elder brother a while, then sits down on the plastic stool opposite.
 
 "Brothers are like hands and feet," Tùng says, jerking his chin at the topknot. "Only in our family the hands and feet each grew their own way."
 
-The stall owner brings two glasses of green tea. The two brothers sit and drink, talking the way two grown men talk. About a bike Tùng just fixed for a fussy customer. About Tùng's little girl, who has just learned to talk, says "ạ" to everything, and has never met her uncle. About their mother, who keeps forgetting where she put her glasses lately. About Uncle Tâm, very little, a few sentences.
+The stall owner brings two glasses of green tea. They sit and drink. Tùng tells him about a bike he’s just fixed for a fussy customer. About Tùng's little girl, who has just learned to talk, says "ạ" to everything, and has never met her uncle. About their mother, who keeps forgetting where she put her glasses lately. About Uncle Tâm, very little, a few sentences.
 
 When they stand up, Tùng tosses him the second helmet.
+
+Before getting on, he works the key to the ground-floor shutter off its ring and sets it beside Tùng’s glass. Tùng stops halfway through putting on his helmet and looks down. Then he slips the key into his pocket.
 
 He rides behind his younger brother. The first time ever. For a long while his hands don't know where to go, then they settle on his own knees.
 
@@ -175,8 +175,7 @@ One stick of incense on their father's altar.
 
 *Recitation:*
 
-> Hungry, eat; tired, sleep.
-> An empty jar of sesame salt on the kitchen table,
-> a cockle shell in a small hand.
-> Chopsticks set for everyone, none put away.
-> And pressing call.
+> On the stones, hear the bell grow faint.
+> At the mouth of the lane, hear two pairs of sandals.
+> Sit down.
+> Wait for the incense smoke to drift past.

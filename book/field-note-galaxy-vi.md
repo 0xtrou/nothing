@@ -36,11 +36,11 @@ Tôi là Hư Không. Tôi là bóng tối giữa các vì sao, chỗ sông Ngân
 
 Hà hỏi, giọng nhỏ như sợ làm vỡ bầu trời: nhìn lên thế này, có ai ở bên kia nhìn lại không?
 
-Không ai trả lời. Quang lắc đầu, cười hiền: chuyện ấy chưa ai biết. Ai nói đã biết, theo chiều nào cũng vậy, là đang đứng ở một chỗ mà không người nào đứng được. Mình ở trong dải sáng ấy, nên chỉ nhìn thấy một mảnh.
+Quang lắc đầu. "Chuyện ấy chưa ai biết."
 
 Tôi cũng không đáp. Tôi chỉ để câu hỏi ở yên đó, giữa ba người, như để một ngọn đèn ở giữa chiếu.
 
-Anh nghĩ: nếu có ai ở bên kia, hẳn họ cũng đang ngửa mặt, cũng đang hỏi đúng câu ấy. *Mình có thuộc về điều gì không?* Chỉ riêng việc có người hỏi, ở cả hai bờ, đã là một dấu vết rồi. Không phải bằng chứng. Chỉ là dấu vết.
+Anh nghĩ bên kia có thể cũng có người đang ngửa mặt lên trời. *Mình có thuộc về điều gì không?* Chỉ riêng việc có người hỏi, ở cả hai bờ, đã là một dấu vết rồi. Không phải bằng chứng. Chỉ là dấu vết.
 
 Quang vẫn nhìn lên, không nói gì. Một lúc, Quang cởi khăn len, đưa sang cho Hà đang co ro bên cạnh.
 
@@ -56,7 +56,7 @@ Hà đứng dậy, chắp tay về phía đông, không nói gì. Quang vẫn ng
 
 Anh không còn thấy sông Ngân. Nhưng anh biết nó vẫn ở đó, sau ánh sáng ngày.
 
-Anh rút điện thoại ra khỏi đáy ba lô, nhìn màn hình tối, rồi cất xuống lại. Chưa. Nhưng anh đã nghĩ đến chuyện bắc một cây cầu, dù chỉ bắc được một đêm.
+Anh rút điện thoại ra khỏi đáy ba lô, nhìn màn hình tối, rồi cất lại vào ba lô. Chưa gọi.
 
 ---
 

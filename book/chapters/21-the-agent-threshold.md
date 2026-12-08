@@ -10,7 +10,7 @@
 
 ---
 
-Hoàng Su Phì. Five in the afternoon, early October.
+Hoàng Su Phì. Five in the afternoon, mid-October.
 
 The sun has gone down behind the western range. The terraces in the valley have turned gold, the upper tiers more golden than the lower, because rice ripens later higher up. Kitchen smoke rises from the roofs, dead straight, then lies flat when it meets the wind. Cold begins to creep up from the stream and slide in at the collar.
 
@@ -28,7 +28,7 @@ Had no one explained, there would be no knowing what that woven charm was saying
 
 Ten minutes later, someone comes up the slope.
 
-A man of about forty with a Nam Định accent, a heavy bag of tools on his shoulder, hands black with engine oil. His name is Sơn. For three weeks he has been going from village to village, fixing rice threshers before the harvest. Half the machines in this valley have been through his hands. The rice this village will eat all winter will partly pass through those machines.
+A man of about forty with a Nam Định accent, a heavy bag of tools on his shoulder, hands black with engine oil. His name is Sơn. For three weeks he has been going from village to village, fixing rice threshers before the harvest. Half the machines in this valley have been through his hands. The cut rice will go through those machines.
 
 This afternoon his motorbike broke down at the bottom of the slope. Night is coming. He needs somewhere to sleep.
 
@@ -114,8 +114,7 @@ The next morning, before seven, the child from last night drags his father out t
 
 *Recitation:*
 
-> Not tearing down the gate that has kept the village for generations.
-> Not forgetting either the one outside who has worked for it.
-> Custom can stand still, and a bowl of rice can still go out.
-> Sitting down by the fire outside the gate,
-> because at times one is the stranger too.
+> A tool bag set down in wet grass.
+> Carry the rice out while it is hot.
+> A pinch of sesame salt on cold sticky rice.
+> Sit a little longer by the fire.

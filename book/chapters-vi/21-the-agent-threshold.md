@@ -10,7 +10,7 @@
 
 ---
 
-Hoàng Su Phì. Năm giờ chiều, đầu tháng Mười.
+Hoàng Su Phì. Năm giờ chiều, giữa tháng Mười.
 
 Mặt trời đã xuống sau dãy núi phía tây. Ruộng bậc thang dưới thung lũng ngả vàng, bậc trên vàng hơn bậc dưới, vì trên cao lúa chín muộn. Khói bếp bay lên từ những mái nhà, thẳng tắp, rồi nằm ngang khi gặp gió. Hơi lạnh bắt đầu bò lên từ dưới suối, len vào cổ áo.
 
@@ -28,7 +28,7 @@ Nếu không ai giải thích, sẽ chẳng bao giờ biết tấm nan đan ấy
 
 Mười phút sau, có người đi lên dốc.
 
-Một người đàn ông chừng bốn mươi, giọng Nam Định, vai đeo một túi đồ nghề nặng trĩu, hai bàn tay đen dầu máy. Anh tên Sơn. Ba tuần nay anh đi từ bản này sang bản khác, sửa máy tuốt lúa trước mùa gặt. Một nửa số máy trong thung lũng này đã qua tay anh. Gạo mà bản sẽ ăn suốt mùa đông, một phần sẽ đi qua những cái máy ấy.
+Một người đàn ông chừng bốn mươi, giọng Nam Định, vai đeo một túi đồ nghề nặng trĩu, hai bàn tay đen dầu máy. Anh tên Sơn. Ba tuần nay anh đi từ bản này sang bản khác, sửa máy tuốt lúa trước mùa gặt. Một nửa số máy trong thung lũng này đã qua tay anh. Lúa gặt về sẽ qua những cái máy ấy.
 
 Chiều nay xe hỏng ở dưới dốc. Trời sắp tối. Cần một chỗ ngủ.
 
@@ -112,8 +112,7 @@ Sáng hôm sau, chưa tới bảy giờ, đứa bé hôm qua đã kéo bố nó 
 
 *Lời nguyện:*
 
-> Không phá cánh cổng đã giữ bản bao đời.
-> Cũng không quên người đứng ngoài đã làm việc cho bản.
-> Lệ có thể đứng yên, mà bát cơm vẫn đi ra được.
-> Ngồi xuống bên bếp lửa ngoài cổng,
-> vì có lúc chính mình cũng là người lạ.
+> Túi đồ nghề đặt xuống cỏ ướt.
+> Bưng cơm ra khi cơm còn nóng.
+> Rắc một nhúm muối vừng lên nắm xôi nguội.
+> Ngồi thêm một lúc bên lửa.

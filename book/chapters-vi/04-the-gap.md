@@ -48,7 +48,7 @@ Vị sư không trả lời.
 
 Anh đứng không yên. Đổi chân. Kéo lại quai ba lô. Mấy ngón tay vê vê mép khăn đỏ. Ở dưới kia, câu hỏi nào cũng có người đáp liền, đáp sẵn, đáp thừa. Ở đây chẳng có gì. Chỉ có tiếng chổi.
 
-Quang thì đứng rất yên, tay buông xuôi, hơi thở chậm lại như mỗi sáng vẫn ngồi nhìn hơi thở mình. Không sốt ruột. Chỉ chờ.
+Quang đứng yên, tay buông xuôi. Hơi thở chậm dần, như những buổi sáng ngồi thiền. Không sốt ruột. Chỉ chờ.
 
 ·
 

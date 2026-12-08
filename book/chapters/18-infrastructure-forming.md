@@ -36,8 +36,6 @@ Cụ Đoàn says little. When a boy tries to set a stone in a hurry, he says jus
 
 Then he lifts the stone out, turns it half round, and sets it back. Snug. "A stone set in its place, the sea can't slap its way in," he mutters, like a line someone taught him long, long ago.
 
-On a storm night the water comes into the village, or it doesn't. The wall holds, or it doesn't. At the edge of the wall there are only those two words.
-
 ## The Cliff Doesn't Bargain
 
 > *Waves at the cliff's foot —*
@@ -72,7 +70,7 @@ The next afternoon the sky changes colour. Cloud comes in from the open sea in l
 
 Two nights later, the storm arrives.
 
-Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. No one sleeps.
+Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. Many are still awake.
 
 Mr. Phong rings home with the speaker on, his hearing not what it was. For the first time his wife's voice is heard, soft, no sunshine or rain about it: "Have you eaten? If there's a storm, stay indoors, don't go out." He says yes, yes, like a schoolboy. When he hangs up he sits quiet for a while. "When the storm's passed, I'm going home. It's been a long time since I ate at my own table."
 
@@ -106,8 +104,7 @@ Mr. Phong stands watching, both hands bandaged in places. He says nothing about 
 
 *Recitation:*
 
-> Yes is yes, no is no.
-> A wall holds, or it is no wall.
+> Tap the slanted stone with the end of a stick.
 > Building it while the weather is still calm.
 > The path along the top always left open.
 > Between two waves, there is always a beat of stillness.

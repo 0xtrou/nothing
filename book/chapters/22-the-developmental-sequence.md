@@ -76,7 +76,7 @@ Under the child's bare feet is earth. The earth gives no warning that one more p
 > *a rice ball*
 > *a pinch of sesame salt.*
 
-As they carry the sheaves home, Mai gets up to shoulder a load, then stops short, a hand pressed to the small of her back. She turns to him: "Could you carry this one for me? My back's no good today." Then she laughs, as if she has just heard herself say something strange. He shoulders the pole. Heavier than he thought. She walks beside him empty-handed, her hands rising and falling again, not knowing where to go.
+As they carry the sheaves home, Mai gets up to shoulder a load, then stops short, a hand pressed to the small of her back. She turns to him: "Could you carry this one for me? My back hurts today." Then she laughs, as if she has just heard herself say something strange. He shoulders the pole. Heavier than he thought. She walks beside him empty-handed, her hands rising and falling again, not knowing where to go.
 
 At noon the whole family eats rice balls on the paddy bank, backs against the sheaves. My friend opens the jar of sesame salt, under half full now, and sprinkles a pinch for each of them.
 
@@ -95,7 +95,7 @@ In eighty-four, the first time she ever roasted sesame salt, it was for his fath
 > *incense smoke drifts low*
 > *across the rows of headstones.*
 
-When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst, three hours of mountain road, down to Highway 2, then turns in at the cemetery. He props up the bike, tells him to go on, and walks off alone toward a row of graves up the shoulder of the hill, hat in hand.
+When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst. Three hours later they come down to Highway 2 and turn in at the cemetery. He props up the bike, tells him to go on, and walks off alone toward a row of graves up the shoulder of the hill, hat in hand.
 
 Grey karst crags rise among the harvested maize slopes, every point sharp as a hoe blade. Mountain behind mountain, the near ones stone-grey, the far ones blue, the farthest only a faint streak joining the sky. The early-winter wind whistles through the cracks in the rock, cold and dry.
 
@@ -109,9 +109,11 @@ The keeper of the cemetery is a thin old man in rubber sandals. When asked, he d
 
 Tùng.
 
-Those last nights in the hospital, the one sitting by their father's bed was Tùng. He himself was busy: forms, hospital fees, medicines, relatives, where the altar should go.
+One night at the hospital Tùng came all the way down to the cashier’s desk to find him. “Dad’s awake. Go sit with him.”
 
-Their father's last wish was for the younger son.
+He was still in the queue, holding a sheaf of receipts stapled crookedly together. If he left it, he’d have to take time off again in the morning to come down and pay. He told Tùng to go on up. He’d be right there.
+
+By the time he went up, their father was asleep. Tùng sat peeling a mandarin by the bed, picking off each white thread of pith and dropping it on a plastic plate. He pushed half the fruit over. His brother ate it. They talked about what the medicine cost.
 
 ·
 
@@ -120,8 +122,6 @@ I am the stretch of sky above the nameless rows. The early winter wind passes th
 The incense he has just planted smokes. The smoke drifts low, across the plinth, and curls a while around the chrysanthemums dried since July.
 
 Then it is gone.
-
-·
 
 > *Late afternoon —*
 > *on the road down*
@@ -134,6 +134,18 @@ The early-winter wind gets in at his collar. He winds the red scarf round once m
 Below the slope, the Lô valley sinks into darkness. Only a few house lights speckle the riverbank, and against the deep blue sky the black karst ranges stand sharp as a saw's teeth, still as a line of men on watch.
 
 When they stop for petrol at a roadside stall, there is signal. His finger types slowly, word by word: *"Mum, I'll stay up here a while longer to help Mai's family. On the first of the eleventh month I'll go up Yên Tử to light incense, and then I'll come home and eat with you. Please look after yourself and wait for me."*
+
+·
+
+> *An early winter morning —*
+> *one side of an old brick*
+> *still warm.*
+
+A few days later, the two of them take the hearth apart. Damp has got into the foot of the wall. A touch of the trowel brings the mortar down in sheets. Mai’s father squats and knocks the dry mortar off each brick with the back of his trowel. Whole bricks in one pile, broken ones to one side.
+
+My friend carries a stack across the yard. At the door the bottom brick slips out and breaks in two. The old man looks up. “Leave it there. Just right for propping up the trivet.”
+
+At noon Mai’s mother puts the rice pot on the fire out on the veranda. He wedges half the brick under one leg of the trivet. The pot stops rocking. When the rice is cooked, she lifts the pot off. He pulls the brick out. The side that faced the fire is warm. He puts it back for her soup that evening.
 
 ---
 

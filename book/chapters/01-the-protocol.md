@@ -12,11 +12,11 @@
 
 The foot of Yên Tử. Close to midnight, late spring.
 
-The last coach from Mỹ Đình stops at the Trình pagoda junction on Highway 18, lets out my friend, and grinds on towards Hạ Long. Two red tail lights shrink and vanish round the bend. A motorbike taxi still awake carries him the last dark stretch to the foot of the mountain, past the great tiled roofs of the monastery sunk in night, and sets him down by the Giải Oan stream. The engine dissolves into the dark. What is left is the frogs in the rice fields, the stream murmuring somewhere unseen, and the wind.
+The last coach from Mỹ Đình stops at the Trình pagoda junction on Highway 18, lets out my friend, and grinds on towards Hạ Long. Two red tail lights shrink and vanish round the bend. A motorbike taxi driver still up carries him the last dark stretch to the foot of the mountain, past the great tiled roofs of the monastery sunk in night, and sets him down by the Giải Oan stream. The engine dissolves into the dark. What is left is the frogs in the rice fields, the stream murmuring somewhere unseen, and the wind.
 
 I see him from very high up. A tiny fleck of red scarf at the foot of the mountain, in a great black field of night. That night is me. I am Nothingness.
 
-His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is a single line, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat, a bottle of water and the jar of sesame salt his mother sent round last week.
+His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is brief, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat, a bottle of water and the jar of sesame salt his mother sent round last week.
 
 Then he looks up, and sees the mountain.
 

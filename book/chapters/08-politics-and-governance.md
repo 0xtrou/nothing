@@ -14,7 +14,7 @@ Hoàng Liên Sơn. Nearly two thousand metres. Nine in the morning.
 
 The mist has drawn back from the slopes and lies only in the valleys, white and thick as milk in a bowl. It is still cold in the forest. The cold of wet rock, of moss, of tree roots that have never in their lives seen direct sun.
 
-The guide has gone ahead to find the way, Mr. Phong puffing along behind him, agreeing to meet at the stream. My friend sits alone on a root as thick as a calf, beside yesterday's fallen cypress, head tipped back, looking up.
+The guide has gone ahead to find the way, Mr. Phong puffing along behind him, agreeing to meet at the stream. My friend sits alone on a root as thick as a calf, beside the fallen cypress they found yesterday, head tipped back, looking up.
 
 The forest here has storeys, like a house with many roofs. At the top, the cypresses, chestnuts and old oaks, their crowns towering twenty or thirty metres up, moss trailing from their branches. Below them, the middle trees stretching upward. Below those, rhododendron and dwarf bamboo. Then, right at the ground: ferns, moss, a clump of ground orchid no bigger than a hand, a few seedlings only ankle-high.
 
@@ -90,8 +90,7 @@ My friend gets up, brushes off his trousers, and heads toward the sound of water
 
 *Recitation:*
 
-> Not pretending there is no struggle.
-> But not closing off the sky.
-> At whatever height, leaving a gap of light for those below.
-> Easing the burden on others, so roots stay deep and trunks stay firm.
-> The rain chooses no one. Nor does the sun.
+> Look up at the light in the canopy.
+> Bend down. The earth is still cold to the touch.
+> A wet leaf clings to one knee.
+> Get up and carry it a little way.

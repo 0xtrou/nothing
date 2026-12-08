@@ -50,7 +50,7 @@ Cây tùng trước mặt đã đứng đây mấy trăm năm. Vỏ nứt thành
 
 Mỗi mùa, hàng nghìn hạt rời cành. Phần lớn rơi vào chỗ không mọc được: đá trơ, khe tối, bụng chim. Vài hạt sẽ nảy mầm ở một sườn núi mà cây mẹ không bao giờ nhìn thấy.
 
-Một con chim ngậm quả bay sang đồi khác. Một dòng suối cuốn hạt xuống thung. Sợi bông gạo vừa bay qua có khi sẽ thành một cây gạo đứng đầu bờ ruộng cách đây ba quả đồi, mùa sau đỏ rực như ngọn đuốc.
+Một con chim ngậm quả bay sang đồi khác. Một dòng suối cuốn hạt xuống thung. Sợi bông gạo vừa bay qua có khi sẽ thành một cây gạo đứng đầu bờ ruộng cách đây ba quả đồi, nhiều năm sau nở hoa đỏ rực như ngọn đuốc.
 
 ## Thầy Tịnh Minh thổi một hạt
 

@@ -34,7 +34,7 @@ Vài trăm con, có khi cả nghìn, nhỏ như những hạt tiêu ai ném lên
 
 Nhìn mãi, không tìm ra con nào chỉ huy.
 
-Không có con đầu đàn. Không ai ra lệnh rẽ trái, rẽ phải. Mỗi con chỉ để ý tới mấy con bay sát bên mình. Vậy mà cả nghìn con xoay như một, không con nào va vào con nào.
+Không có con đầu đàn. Không ai ra lệnh rẽ trái, rẽ phải. Mỗi con chỉ để ý tới mấy con bay sát bên mình. Vậy mà cả nghìn con xoay như một, hiếm khi cánh nào chạm cánh nào.
 
 Khi một con ở rìa đàn thấy bóng chim ưng, nó nghiêng cánh trước. Mấy con bên cạnh nghiêng theo. Cái nghiêng ấy chạy qua cả đàn nhanh hơn một cái chớp mắt. Một hơi sau, con ở rìa lại chỉ là một con chim giữa đàn, và một con khác, ở một rìa khác, thấy điều gì đó trước.
 
@@ -56,15 +56,21 @@ Dưới bản, nước trên thửa ruộng cao nhất tràn qua một khe nhỏ
 
 Có lúc, một con chim bay chệch. Chậm một nhịp, va cánh vào con bên cạnh, rơi tuột ra khỏi đàn.
 
-Đàn không đuổi nó đi. Cũng không dừng lại chờ. Chỗ ấy chỉ mở ra một chút, rồi khép lại, và con chim lạc đã ở trong đàn từ lúc nào.
+Đàn xòe ra một thoáng. Con chim lách vào giữa hai cánh, chỗ hở khép lại.
 
 Anh nhìn chỗ khép lại ấy rất lâu.
 
 Đứa em trai. Thằng Tùng. Hồi bé, chiều nào hai anh em cũng kéo nhau ra bãi sông Hồng thả diều. Thằng Tùng tin rằng thả đủ cao thì diều chạm được máy bay. Nó chạy, anh cầm cuộn dây. Bao giờ cũng thế: anh cầm dây.
 
-Hè nào cũng thế. Hai que kem mút chung một cái, chia nhau bi ve trong ngõ. Có lần Tùng ngã xe đạp, đầu gối toác máu, anh cõng nó về, cả quãng đường nó khóc ướt cổ áo anh, về tới cổng thì nín, sợ mẹ mắng.
+Hè nào cũng thế. Có một que kem cũng chuyền tay nhau ăn. Bi ve thì chia ra, bắn ngay trong ngõ. Có lần Tùng ngã xe đạp, đầu gối toác máu, anh cõng nó về, cả quãng đường nó khóc ướt cổ áo anh, về tới cổng thì nín, sợ mẹ mắng.
 
-Ba năm trước, sau giỗ đầu bố, cũng vì một cuộn dây như thế. Tùng muốn dọn tầng một căn nhà ống ra mở tiệm sửa xe. Anh không cho. Nhà của bố, mẹ còn ở đấy, bàn thờ ở đấy, việc gì cũng phải tính. Anh tính hết, tính cả phần đứa em. Rồi buột ra một câu:
+Ba năm trước, sau giỗ đầu bố, cũng vì một cuộn dây như thế. Tùng muốn mở tiệm sửa xe ở tầng một nhà mẹ. Tùng lấy tờ lịch cũ, lật mặt sau, vạch chỗ kê bàn nguội sát cửa cuốn. Anh hỏi khách dựng xe ở đâu. Ngõ hẹp, xe rác vào còn phải tránh.
+
+Mẹ ghé nhìn. "Chừa cho mẹ cái lối vào cầu thang. Với đừng nổ máy lúc mẹ ăn cơm."
+
+Anh gập tờ lịch lại. "Mẹ cứ để con tính."
+
+Tùng đưa tay lấy tờ lịch. Anh giữ một góc.
 
 "Mày thì biết gì."
 
@@ -72,7 +78,7 @@ Tùng đứng dậy, nói lại đúng giọng mẹ: "Thế anh đi cho biết �
 
 Một cánh cửa đóng sầm.
 
-Từ đó không ai gọi ai. Không ai đuổi ai. Chỉ là chưa ai chịu nhích ra. Anh vẫn ở căn hộ thuê bên kia thành phố, tối nào rảnh mới về ăn cơm với mẹ. Tùng thuê một cái lều tôn ở đầu ngõ làm tiệm, chật tới mức xe khách phải dựng ra lòng đường.
+Từ hôm ấy, hai anh em không gọi cho nhau nữa. Anh vẫn ở căn hộ thuê bên kia thành phố, tối nào rảnh mới về ăn cơm với mẹ. Tùng thuê một cái lều tôn ở đầu ngõ làm tiệm, chật tới mức xe của khách phải dựng ra lòng đường.
 
 Tết nào Tùng cũng sang thắp hương từ sớm, lúc anh chưa tới, rồi về. Mẹ vẫn bày thêm một đôi đũa, rồi lặng lẽ cất đi.
 
@@ -112,8 +118,7 @@ Bầu trời nơi đàn chim vừa bay giờ trống trơn, sâu thăm thẳm, �
 
 *Lời nguyện:*
 
-> Không cần bay ở đầu.
-> Để ý tới người ở cạnh mình.
-> Thấy rõ thì nghiêng cánh trước; người khác thấy rõ hơn thì nghiêng theo.
-> Ai lạc nhịp, chừa một chỗ cho họ về.
-> Cả đàn bay, và bầu trời đủ rộng cho tất cả.
+> Ruộng nước giữ mấy ngôi sao đầu.
+> Trên trời đã vắng cánh chim.
+> Trong túi áo, chiếc điện thoại vẫn tắt.
+> Cầm cốc cà phê cho ấm tay.

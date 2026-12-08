@@ -60,8 +60,6 @@ Chị tên Mai, người Tày, quê tận Hoàng Su Phì bên kia mấy dãy nú
 
 "Hai nghìn mấy đứa rồi," chị nói, vẩy nước khỏi tay. "Đứa nào cũng như đứa đầu. Đứa này khóc to nhất. Giọng như ông bí thư xã."
 
-Chị không kể những đứa không giữ được. Hai nghìn đứa trẻ thì không thể đứa nào cũng giữ được.
-
 Trong túi áo blouse thò ra một đầu sợi chỉ đỏ. Bà ngoại buộc cho, chị bảo. Bà giữ đền Mẫu Thượng Ngàn ở bản. Chị ngước nhìn cây pơ mu: "Bà em bảo cây già trong rừng là của Mẫu. Không ai được chặt. Kể cả nửa chết."
 
 ## Nắm xôi
@@ -106,8 +104,7 @@ Trên vách đá, cây pơ mu đứng trong nắng, cả hai nửa, một gốc.
 
 *Lời nguyện:*
 
-> Không chặt bỏ phần nào của mình.
-> Gom tất cả về, quanh cùng một gốc.
-> Đói thì nhận một nắm xôi.
-> Gặp người đang nứt vỡ, làm vách đá, không vội sửa.
-> Vết nứt không làm mất gốc.
+> Nước lạnh qua từng kẽ tay.
+> Mở lá chuối, chia nắm xôi.
+> Nắng lên tới nửa thân khô.
+> Ngồi thêm một lúc trên đá.

@@ -12,7 +12,7 @@
 
 Yên Tử. Đỉnh núi, một nghìn không trăm sáu mươi tám mét. Bốn giờ sáng.
 
-Chiếc khăn đỏ lên tới đỉnh trước, gió giật nó lên trước cả người. Rồi tới búi tóc ướt sương, đôi vai còn thở dốc, đôi đầu gối run run sau hơn sáu nghìn bậc đá.
+Chiếc khăn đỏ lên tới đỉnh trước, gió giật nó lên trước cả người. Rồi tới búi tóc ướt sương, vai còn nhấp nhô theo hơi thở, đôi đầu gối run run sau hơn sáu nghìn bậc đá.
 
 Cạnh chùa Đồng, gió từ phía biển thổi lên, lạnh buốt, mang mùi nhựa thông và đá ướt. Trời chưa sáng.
 

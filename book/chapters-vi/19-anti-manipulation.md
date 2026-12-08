@@ -80,12 +80,20 @@ Quang ra bến lúc trời vừa hửng, ba lô trên vai. Cũng chuyến sáu g
 
 Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không dặn dài. Mắt bà nhìn qua vai anh, ra phía cầu tàu, nơi có một cái lưng đang ngồi xổm. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
 
-Chị Duyên ngồi ở bậc miếu, bế bé Sò trong lòng. Con bé chưa tỉnh hẳn, má áp vào vai mẹ. Chị không ra cầu tàu. Chị nhìn ra đấy, khe khẽ hát, giọng hò sáng nào cũng giữ nhịp cho mười hai mái chèo giờ nhỏ như hơi thở:
+Anh Lực xách túi lên tới bậc miếu. Chị Duyên hỏi đã cất tờ giấy vào ngăn trong chưa. Anh sờ túi ngực, lại đặt túi xuống.
+
+"Còn cái máy thuyền, chú Tư hỏi thì em cứ bán," anh nói.
+
+"Em hẹn chú ấy sang xem rồi. Cho mượn tới hết tháng. Chú ấy chịu tiền dầu, còn em lấy cá mang ra chợ. Qua tháng mà vẫn chẳng được mấy thì em bán."
+
+Anh Lực nhìn chị một lúc, kéo khóa túi, cất tờ giấy vào trong. "Ừ. Em tính với chú."
+
+Bé Sò chưa tỉnh hẳn, má áp vào vai mẹ. Khi Lực xuống cầu tàu, chị Duyên xốc con bé lên đùi, khe khẽ hát:
 
 *"Thuyền về có nhớ bến chăng,*
 *Bến thì một dạ khăng khăng đợi thuyền."*
 
-Bé Sò tuột khỏi lòng mẹ, chạy theo, dúi vào tay chiếc khăn đỏ một cái vỏ sò trắng, mỏng như cánh hoa. "Chú đi cùng tàu bố cháu, chú trông bố cháu nhé." Rồi chạy biến về bậc miếu, không nói thêm câu nào.
+Bé Sò tuột khỏi lòng mẹ, chạy theo, dúi vào tay chiếc khăn đỏ một cái vỏ sò trắng, mỏng như cánh hoa. "Chú đi cùng chuyến với bố cháu. Chú trông bố cháu nhé." Rồi chạy biến về bậc miếu, không nói thêm câu nào.
 
 ·
 
@@ -111,8 +119,7 @@ Anh bạn của tôi đứng cạnh anh Lực ở đuôi tàu, không nói gì. 
 
 *Lời nguyện:*
 
-> Thuyền đi đêm, sáng lại về.
 > Một gói cá khô bọc giấy báo, buộc dây chuối.
-> Một cái vỏ sò mỏng như cánh hoa trong túi áo.
+> Một cái vỏ sò mỏng như cánh hoa trong ngăn ba lô.
 > Đứng ở đuôi tàu, không vẫy.
 > Để người trên bậc miếu hát cho trọn câu.

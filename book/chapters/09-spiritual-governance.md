@@ -34,7 +34,7 @@ Mr. Phong laughs. "No idea. Thirty years on coffee farms, and every bird's just 
 
 He watches and watches, and can't find which one is in charge.
 
-There is no leader. No one gives the order to turn left or right. Each bird only watches the few flying closest to it. And yet a thousand of them wheel as one, and not one collides with another.
+There is no leader. No one gives the order to turn left or right. Each bird only watches the few flying closest to it. And yet a thousand of them wheel as one, and one wing rarely brushes another.
 
 When a bird at the edge sees the shadow of a hawk, it tilts first. The ones beside it follow. The tilt runs through the whole flock faster than a blink. A breath later, the bird at the edge is just a bird in the middle again, and another, at another edge, sees something first.
 
@@ -56,15 +56,21 @@ Down in the village, water from the highest paddy spills through a little notch 
 
 Now and then a bird veers. A beat late, it clips the wing of its neighbour and drops clean out of the flock.
 
-The flock doesn't drive it away. Nor does it stop and wait. The space there just opens a little, then closes, and the stray is back inside before anyone could say when.
+The flock opens for a moment. The bird slips between two wings and the gap closes.
 
 My friend watches that closing space for a long time.
 
 His younger brother. Tùng. When they were small, every afternoon the two of them ran down to the Red River flats to fly kites. Tùng believed that if you flew one high enough it would touch an aeroplane. Tùng ran; he held the string. Always the same: he held the string.
 
-Every summer the same. Two ice lollies sucked from one stick, marbles split between them in the lane. Once Tùng came off his bicycle and split his knee open, and he carried him home on his back; the whole way the boy cried into his collar, and at the gate he stopped, afraid their mother would scold.
+Every summer the same. Even a single ice lolly went back and forth between them. They shared out the marbles and played right there in the lane. Once Tùng came off his bicycle and split his knee open, and he carried him home on his back; the whole way the boy cried into his collar, and at the gate he stopped, afraid their mother would scold.
 
-Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to clear the ground floor of the narrow house and open a motorbike repair shop. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out:
+Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to open a motorbike repair shop on the ground floor of their mother’s house. Tùng turned over an old calendar sheet and sketched a workbench by the shutter. His brother asked where customers would leave their bikes. The lane was so narrow even the rubbish cart had to squeeze through.
+
+Their mother bent over the sketch. “Leave me room to get to the stairs. And no starting engines while I eat.”
+
+He folded the sheet. “Leave it with me, Mum.”
+
+Tùng reached for it. His brother held on to one corner.
 
 "What would you know."
 
@@ -72,7 +78,7 @@ Tùng stood up and said it back in their mother's very voice: "And you, all thes
 
 A door slammed.
 
-Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over. He still lives in a rented flat across town and comes home to eat with his mother on the evenings he can. Tùng rents a tin shed at the head of the lane for his shop, so cramped that customers' bikes stand out in the road.
+From that day on, the brothers stopped calling each other. He still lives in a rented flat across town and comes home to eat with his mother on the evenings he can. Tùng rents a tin shed at the head of the lane for his shop, so cramped that customers' bikes stand out in the road.
 
 Every Tết Tùng comes early to light incense, before his brother arrives, then goes. Their mother still sets out an extra pair of chopsticks, then quietly puts it away.
 
@@ -112,8 +118,7 @@ The sky where the flock was flying is empty now, fathomlessly deep, full of star
 
 *Recitation:*
 
-> No need to fly at the front.
-> Watching out for the one alongside.
-> Seeing clearly, tilting first; when another sees more clearly, following.
-> When someone falls out of step, leaving a space for them to return.
-> The whole flock flies, and the sky is wide enough for all.
+> The flooded fields hold the first few stars.
+> The sky is empty of wings.
+> The phone is still off in a coat pocket.
+> Hold the coffee to warm both hands.

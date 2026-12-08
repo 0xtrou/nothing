@@ -19,7 +19,7 @@ This is canon. The book (23 chapters + 2 field notes, VI in `book/chapters-vi/`,
 - **Obstacle:** his own closed hand. The ground floor kept empty for three years, the shutter key always in his pocket (XX).
 - **Climax:** the call in the Hoa Yên courtyard (XXIII). He lets his brother speak first ("Em nói đi. Anh nghe."), then "Tầng một ấy. Em quyết đi."
 - **Plant/payoff:** Mr. Phong on the phone in XX: "Con quyết đi. Bố tin." The book never states the parallel with the father's hand leaving the bicycle seat (XIII); the reader makes it.
-- **Ending:** Tùng picks him up at the foot of the mountain; tea at the stall; for the first time he rides behind his brother, hands not knowing where to go, then on his own knees (answers the father's hand leaving the bicycle seat). Home: the empty jar, the sieve, roasting sesame, two pairs of chopsticks, one stick of incense.
+- **Ending:** Tùng picks him up at the foot of the mountain; tea at the stall, where he leaves the ground-floor shutter key beside Tùng’s glass; for the first time he rides behind his brother, hands not knowing where to go, then on his own knees (answers the father's hand leaving the bicycle seat). Home: the empty jar, the sieve, roasting sesame, two pairs of chopsticks, one stick of incense.
 - **The ink-wash rule applies to the spine:** never explain letting go or unconditional love; the reader must arrive there alone.
 
 ## 2. The family
@@ -58,7 +58,7 @@ Other carried objects: **flashlight** (I up, XXI recognised, XXII lit on the roa
 | 3 Old forest | VII–XII | SP1 night train from Hà Nội station 21:35 → Lào Cai 5:30 → QL4D → Sa Pa → Tả Phìn (Red Dao, ~1,500 m) → Hoàng Liên forest (pơ mu 1,500–2,000 m) → Ô Quy Hồ pass → down a stream to the Red River | June |
 | (transit) | start XIII | Down the Red River: Bạch Hạc confluence → Hà Nội: Long Biên, the sandbank ferry at ngõ 76 An Dương; looks toward Chùa Bộc, does not go home → coach on QL18 to Cái Rồng → boat to the island | early July |
 | 4 River and sea | XIII–XIX | Quan Lạn island (Vân Đồn): beach, rocky point, đền Trần Khánh Dư, a fictional miếu Mẫu Thoải; hội đình Quan Lạn bơi chải on 18/6 lunar ≈ 31/7/2026 (XVII is under two weeks before; the race and the slow August open XVIII). XVI: boat to Cái Rồng, Quảng Yên (guesthouse near chợ Rừng), Yên Giang stake pond, Bạch Đằng mouth at 4 am. XVIII: storm in late August at a cliff village near Cửa Ông (temple of Đức Ông Trần Quốc Tảng). XIX: back to Quan Lạn, early September, last morning | July–early Sep |
-| 5 Back to life | XX–XXIII | Through Hà Nội again: to the head of the lane, sees Tùng's back at the shop, leaves → night coach QL32 → Nghĩa Lộ → Tú Lệ → Khau Phạ → Mù Cang Chải (early Sep) → Hoàng Su Phì (Oct, harvest) → Vị Xuyên cemetery (early winter, Lô river mist) → a month helping Mai's family → Yên Tử on **9/12/2026, 1/11 lunar, the Buddha-king's death anniversary** → home | Sep → 9 Dec |
+| 5 Back to life | XX–XXIII | Through Hà Nội again: to the head of the lane, sees Tùng's back at the shop, leaves → night coach QL32 → Nghĩa Lộ → Tú Lệ → Khau Phạ → Mù Cang Chải (early Sep) → Hoàng Su Phì (Oct, harvest) → Vị Xuyên cemetery (early winter, Lô river mist) → a month helping Mai's family (the hearth repair begins in XXII) → Yên Tử on **9/12/2026, 1/11 lunar, the Buddha-king's death anniversary** → home | Sep → 9 Dec |
 
 ## 6. Cast
 

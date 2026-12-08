@@ -18,7 +18,7 @@ Old Mr. Thành stopped there too, leaning on his stick, breathing out a thread o
 
 He was counting. He had been counting since the foot of the mountain: a hundred, two hundred, three hundred, murmured to the rhythm of his breath like house numbers down a long street. Counting so as not to think. Counting because a number was the one thing he could hold for certain in the dark.
 
-For three years he had been counting like that, counting things no one can count. How much work the house still held. How many meals his mother still ate alone. How many questions Tùng still had, not yet asked. How many more days the ground floor would stand empty.
+For three years he had been counting like that. How many evenings had his mother eaten alone? How many New Years had the brothers come home to light incense at different hours?
 
 ·
 

@@ -36,8 +36,6 @@ Cụ Đoàn ít nói. Lúc một cậu thanh niên định đặt hòn đá cho 
 
 Rồi cụ nhấc hòn đá ra, xoay nửa vòng, đặt lại. Khít. "Đá kê có chỗ, sóng vỗ không vào," cụ lẩm bẩm, như đọc một câu ai dạy từ hồi nảo hồi nào.
 
-Đêm bão, nước vào làng, hoặc không vào. Kè giữ được, hoặc không. Ngay mép kè chỉ có hai chữ ấy.
-
 ## Vách đá không mặc cả
 
 > *Sóng vỗ chân vách —*
@@ -72,7 +70,7 @@ Chiều hôm sau, trời đổi màu. Mây từ ngoài khơi kéo vào thành t�
 
 Hai đêm sau, bão về.
 
-Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Không ai ngủ.
+Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Nhiều nhà còn thức.
 
 Ông Phong gọi về nhà, bật loa ngoài vì tai đã kém. Lần đầu tiên nghe tiếng bà nhà ông, nhỏ nhẹ, chẳng sáng nắng chiều mưa gì: "Ông ăn gì chưa? Bão thì ngồi trong nhà, đừng ra." Ông dạ, dạ, như cậu học trò. Cúp máy, ông ngồi im một lúc. "Bão qua, tôi về. Lâu lắm rồi chưa ăn cơm nhà."
 
@@ -106,8 +104,7 @@ Cụ Đoàn đi dọc kè, cúi xuống xem từng chỗ. Tới đoạn mới, c
 
 *Lời nguyện:*
 
-> Có là có, không là không.
-> Bờ giữ được, hoặc chẳng phải là bờ.
+> Gõ đầu gậy lên hòn đá nghiêng.
 > Đắp kè lúc trời còn yên.
 > Lối đi trên kè luôn để ngỏ.
 > Giữa hai con sóng, bao giờ cũng có một nhịp lặng.

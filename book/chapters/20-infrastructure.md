@@ -22,11 +22,21 @@ From the sea, back through Hà Nội. This time he went as far as the head of th
 
 Tùng's repair shop is right at the head of the lane, a tin shed rented by the month, its sign lettered in red paint, so cramped that the bike under repair stands half out in the lane. Inside, a back bent over a motorbike, vest soaked through, both hands black with oil. A spanner knocking on metal, steady.
 
-He stood at the head of the lane, exactly where his mother always stands.
+His mother came out of the lane with her shopping basket. At the shop she turned sideways to get past a bike across the entrance. Tùng looked up and moved his stool. While she was waiting, she brushed a streak of dust from the back of his shirt.
 
-A while. Then he turned away.
+She only saw his brother when she reached the end of the lane.
 
-The night coach from Mỹ Đình along Highway 32, through Nghĩa Lộ, through Tú Lệ fragrant with new green rice flakes, then up the Khau Phạ pass while cloud still smothered the summit, the wind lashing the windows as if it meant to fling the whole bus into the gorge, brought him here.
+“Are you home for dinner?”
+
+“I’m taking the night coach, Mum.”
+
+She nodded and switched the basket to her other hand. “Next time you’re home, open up downstairs for me. I want your father’s tea table out of the way so there’s room to get to the stairs. I’ve asked Tùng to help me carry it.”
+
+His hand was already on the key ring in his pocket. In the shop the spanner knocked against metal again.
+
+“I’ll open it when I get back, Mum.”
+
+The night coach ran from Mỹ Đình through Nghĩa Lộ and Tú Lệ, where the air smelled of new green rice flakes. Up Khau Phạ the road bent this way and that, a rock wall on one side, a long drop on the other. Wind struck the windows. Past the ridge the coach stopped leaning into every bend.
 
 Down by the paddy nearest the house, Mr. Phong has been sitting since who knows when, thermos beside him, jacket zipped to his chin, wool hat pulled down to his eyebrows exactly as on the summit of Yên Tử. After the storm he went home to Buôn Ma Thuột for ten days or so, then flew north again, this time bringing his wife to see the rice. She got carsick and is lying down at the guesthouse in the town below. He is watching Mr. Giàng A Páo, the Hmong man of the house, walk along the paddy banks with a small hoe, stooping here, patting the earth there.
 
@@ -68,9 +78,7 @@ A tiredness with no name, very old, seeping out little by little, like that line
 
 I am the water in the paddy right below the veranda. I lie still, flat, holding a piece of sky that is starting to brighten.
 
-Exactly the size of the banks. No more. No less.
-
-At the edge of that piece of sky, a red scarf.
+A piece of sky the size of a paddy. At the water’s edge, a fleck of red scarf.
 
 ## When a Bank Breaks
 

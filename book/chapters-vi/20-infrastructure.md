@@ -22,11 +22,21 @@ Từ biển về, lại qua Hà Nội. Lần này vào tới đầu ngõ.
 
 Tiệm sửa xe của Tùng ở ngay đầu ngõ, cái lều tôn thuê theo tháng, biển kẻ sơn đỏ, chật tới mức chiếc xe đang sửa phải dựng ra nửa lòng ngõ. Bên trong, một cái lưng cúi bên chiếc xe máy, áo ba lỗ ướt đẫm, hai bàn tay đen dầu. Tiếng cờ lê gõ vào sắt, đều đều.
 
-Anh đứng ở đầu ngõ, đúng chỗ mẹ vẫn đứng.
+Mẹ từ trong ngõ ra, tay xách cái làn. Tới trước tiệm, bà nghiêng người lách qua chiếc xe dựng ngang cửa. Tùng ngẩng lên, dời cái ghế cho bà qua. Trong lúc đứng chờ, mẹ tranh thủ phủi một vệt bụi trên lưng áo nó.
 
-Một lúc. Rồi quay đi.
+Ra tới đầu ngõ, mẹ mới thấy anh.
 
-Chuyến xe khách đêm từ Mỹ Đình theo quốc lộ 32, qua Nghĩa Lộ, qua Tú Lệ thơm mùi cốm mới, rồi lên đèo Khau Phạ lúc mây còn trùm kín đỉnh, gió quất vào cửa kính như muốn hất cả chiếc xe xuống vực, đưa về đây.
+"Con về ăn cơm à?"
+
+"Con đi chuyến tối, mẹ ạ."
+
+Mẹ gật đầu, đổi cái làn sang tay kia. "Hôm nào về, mở tầng một cho mẹ. Mẹ muốn chuyển cái bàn nước của bố ra chỗ khác cho rộng lối vào cầu thang. Mẹ bảo thằng Tùng khiêng hộ."
+
+Tay anh đã chạm vòng chìa khóa trong túi. Trong tiệm, cái cờ lê lại gõ xuống sắt.
+
+"Lúc về con mở, mẹ ạ."
+
+Chuyến xe khách đêm từ Mỹ Đình theo quốc lộ 32, qua Nghĩa Lộ, qua Tú Lệ thơm mùi cốm mới. Lên Khau Phạ, đường khúc khuỷu, một bên là vách, một bên dốc thăm thẳm. Gió quất vào cửa kính. Qua đèo rồi, xe mới thôi nghiêng người ở mỗi khúc cua.
 
 Dưới bờ ruộng gần nhà, ông Phong đã ngồi đó từ bao giờ, bình giữ nhiệt bên cạnh, áo khoác kéo lên tận cằm, mũ len sụp tới lông mày y như hôm trên đỉnh Yên Tử. Bão qua, ông về Buôn Ma Thuột được mươi hôm, rồi lại bay ra, lần này đưa cả bà nhà đi xem lúa. Bà say xe, đang nằm nghỉ ở nhà trọ dưới thị trấn. Ông đang nhìn ông Giàng A Páo, chủ nhà người Mông, đi dọc bờ ruộng, tay cầm cái cuốc nhỏ, chỗ này cúi xuống, chỗ kia vỗ đất.
 
@@ -68,9 +78,7 @@ Một nỗi mệt không tên, cũ lắm rồi, rỉ ra từng chút, từng ch�
 
 Tôi là mặt nước trong thửa ruộng ngay dưới chân hiên. Tôi đứng yên, phẳng lặng, và giữ lấy một mảnh trời đang hửng.
 
-Vừa vặn bằng bờ ruộng. Không hơn. Không kém.
-
-Mảnh trời ấy có một chiếc khăn đỏ ở mép.
+Mảnh trời vừa bằng một thửa ruộng. Ở mép nước có một chấm khăn đỏ.
 
 ## Khi bờ vỡ
 

@@ -20,7 +20,7 @@ A fishing village on Quan Lạn island, out in Bái Tử Long bay. Half past fiv
 
 The sand is still cool underfoot. The sea is silver-grey, flat all the way to the horizon, where the sun is half risen, red as an egg yolk. Bamboo coracles, *mủng* as people here call them, lie upturned on the sand like giant bowls someone turned over after a meal. The smell of salt, of seaweed, of cooking smoke drifting out of the village.
 
-At the head of the beach stands a little shrine to Mẫu Thoải, the Mother of the Waters, its white flag snapping in the early wind. At the far end of the village is the old communal house of the Trần generals, mossy roof, old banyan tree. Legend has it that the young men of this village followed General Trần Khánh Dư, Đức Thánh Trần's man, to sink the invaders' supply fleet just outside this stretch of sea. The fishermen light incense there before every trip out.
+At the head of the beach stands a little shrine to Mẫu Thoải, the Mother of the Waters, its white flag snapping in the early wind. At the far end of the village is the old communal house dedicated to King Lý Anh Tông and others honoured by the islanders, mossy roof, old banyan tree. Legend has it that the young men of this village followed General Trần Khánh Dư, Đức Thánh Trần's man, to sink the invaders' supply fleet just outside this stretch of sea. The fishermen light incense there before every trip out.
 
 Having followed the Red River down to here, my friend sits on an upturned coracle, backpack at his feet, bare feet buried in the sand. He came because he wanted to see the sea. He stays because of what is in front of him.
 
@@ -54,7 +54,7 @@ Thirty-five years ago, she taught her own son to swim on this very beach. Her hu
 
 ## The Whole Village
 
-At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea, keeping that promise of *come by when you're down the mountain.* He doesn't talk business. He asks whether the sea has been calm lately. One old man draws on his bamboo pipe and lets out the smoke: "Calm. The fish aren't." Then Mr. Phong asks: "Back then, how did you teach your kids to go to sea?"
+At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea. He doesn't talk business. He asks whether the sea has been calm lately. One old man draws on his bamboo pipe and lets out the smoke: "Calm. The fish aren't." Then Mr. Phong asks: "Back then, how did you teach your kids to go to sea?"
 
 One old man snorts and points at the water. "Chucked them in. Swallow a few mouthfuls of salt water and you can swim."
 

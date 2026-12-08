@@ -84,9 +84,7 @@ Còn lúc này, nắng đã chạm tới chiếc khăn đỏ, và nó rực lên
 
 *Lời nguyện:*
 
-> Muốn những gì mình làm ra được sống mãi,
-> mà vẫn biết chiều nay nắng sẽ rút.
-> Mực càng loang rộng, nét càng nhạt.
-> Vươn ra không để chiếm, mà để được thấy.
-> Đứng giữa hai đỉnh núi, căng như một dải mây,
-> để nắng đi qua.
+> Cốc cà phê nguội trong tay.
+> Nắng còn đậu trên đỉnh xa.
+> Dưới thung, một mái nhà vừa có khói.
+> Chiều, nhìn xem nắng rút từ đâu.

@@ -30,7 +30,7 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 ### A3. Bốn cú bẻ lái (đã duyệt), và chỗ Hư Không gỡ căng thẳng
 1. **Con đường của bố.**
    - Cài: ch I (đèn pin), ch VII ("bố chỉ đi trước"), ch XIII (xe đạp), ch XVI (người lính giữ sông).
-   - Lật ở ch XXI–XXII. Bố chị Mai từng đi bộ đội ở mặt trận Hà Giang, nhận ra kiểu đèn pin. Anh rẽ qua Nghĩa trang Liệt sĩ Vị Xuyên (xã Thanh Thủy) tìm mộ chú Tâm, đồng đội bố.
+   - Lật ở ch XXI–XXII. Bố chị Mai từng đi bộ đội ở mặt trận Hà Giang, nhận ra kiểu đèn pin. Anh rẽ qua Nghĩa trang Liệt sĩ Quốc gia Vị Xuyên (Km 18 Quốc lộ 2; điểm cao 468 nằm ở xã Thanh Thủy) tìm mộ chú Tâm, đồng đội bố.
    - Mộ ấy nằm trong hàng mộ chưa xác định danh tính, nên không dùng tên thật của ai.
    - Người giữ nghĩa trang kể: tháng Bảy vừa rồi, quanh ngày 27/7, có "một cậu ở Hà Nội đi xe máy lên, hỏi đúng mộ này, bảo bố dặn". Đó là Tùng.
    - Sự thật khó nuốt: lời dặn cuối của bố là cho đứa em, người thức đêm trong viện với bố, trong khi anh bận lo mọi thứ.

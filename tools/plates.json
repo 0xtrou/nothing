@@ -87,14 +87,14 @@
       "vi": "Triều rút ở cửa sông dưới vầng trăng sắp lặn; những hàng cọc gỗ cũ nhô lên khỏi mặt nước."
     },
     "ch-17": {
-      "prompt": "A northern Vietnamese village boat-race crew practising at sunrise on a calm silver sea off a northern Vietnamese island (Quan Lạn), sand beach and small green islands of Bái Tử Long bay behind: one long, narrow black racing boat, its bow painted with a pair of round eyes, twelve young fishermen in plain short-sleeved shirts sitting in two rows, each rower grips exactly ONE short single-bladed paddle with both hands (one paddle per rower, never two, no extra or floating paddles; number of paddles equals number of rowers; every rower holds a paddle, no empty raised hands; seen from the side so each rower and his paddle are clearly visible), all paddles lifted at the same moment in one rhythm; at the stern a village woman in a simple blouse holds the long steering oar and sings the rowing chant (hò). Ripples spread in identical patterns behind the boat; a sandy island shore with upturned bamboo coracles and casuarina trees in the mist. Ordinary Vietnamese villagers: no Chinese robes, no commander figure, no dragon boat heads.",
-      "en": "At sunrise off Quan Lạn, twelve oars lift as one to a woman's rowing chant.",
-      "vi": "Rạng đông ngoài biển Quan Lạn, mười hai mái chèo cùng nhấc theo câu hò của một người đàn bà."
+      "prompt": "Side view of one narrow black practice boat off Quan Lạn at dawn, with eight rowers in two files and Duyên seated on the stern bench. Place each rower’s paddle on their side, the far blades partly hidden by the hull. Show Duyên’s weight on the bench, bent knees and both hands on one continuous steering oar. Casuarinas and islands across the silver bay, small figures against open water. No dragon head, no text, no seals.",
+      "en": "At dawn off Quan Lạn, Duyên steers the practice boat while the crew rows.",
+      "vi": "Rạng đông ở Quan Lạn, Duyên cầm lái chiếc thuyền tập, các tay chèo cùng xuống mái."
     },
     "ch-19": {
-      "prompt": "A small wooden boat drifting freely away from a simple bamboo pier at dawn, its mooring rope lying loose and untied on the pier, open sea and islands of a misty bay ahead.",
-      "en": "A small boat drifts free from the pier at dawn, its rope lying untied behind it.",
-      "vi": "Con thuyền nhỏ rời bến lúc rạng đông, sợi dây buộc nằm lỏng trên cầu tre."
+      "prompt": "At dawn on Quan Lạn, a woman and her young daughter sit beside a low, weathered northern Vietnamese coastal shrine and its white flag, watching a small covered passenger ferry pull away toward the low islands. Seen from the shore, the two figures sit close together and neither is waving. Casuarinas at the edge, pale water, and a thinning wake.",
+      "en": "At dawn on Quan Lạn, Duyên and Sò sit by the shrine as the passenger ferry pulls away.",
+      "vi": "Rạng đông ở Quan Lạn, Duyên và bé Sò ngồi bên miếu nhìn tàu khách rời đảo."
     },
     "ch-20": {
       "prompt": "Vast rice terraces carved into steep mountainsides in the northern highlands, each terrace full of still water reflecting the sky like mirrors, mist in the valleys, a tiny farmer walking along a terrace edge.",
