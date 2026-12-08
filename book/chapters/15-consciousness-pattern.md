@@ -28,15 +28,7 @@ It begins far out, only a place where the surface swells slightly. Then it rises
 
 Then that wave is gone. Only water, drawing back, becoming sea again.
 
-Something in his chest drops a beat. A moment ago it had a shape, a direction, a crest of white foam unlike any other. Now there's no finding it. For no reason he can say, he thinks of himself: the name, the topknot, the worn-down heels, the habit of doing everything alone. One day that too. Crashing down, drawing back. And then what?
-
-·
-
-I am the still surface of the sea, beneath every wave. I don't answer. I only rise a little with the tide and lick at the lip of rock just below his feet.
-
-Cold. Salty. Still the water of the wave that just broke.
-
-He looks down for a long time.
+A patch of foam catches in a crevice. The retreating water pulls it out in threads. He bends to watch until the last thread slips clear of a barnacle.
 
 ## Waves Within Waves
 

@@ -72,15 +72,7 @@ Who laid those stones? Nobody knows their names. The canvas backpack on his shou
 
 Even the way he carries a flashlight at night, tilting the beam behind him so whoever follows can see the step. Who taught him that? His father. Though his father never taught it. He only walked ahead.
 
-He gets up and bows, very slightly, to the fallen trunk, the way you might greet a crowd without seeing a single face.
-
-·
-
-I let a band of cloud drift through, very slowly, covering the old tree and the saplings and the man standing beside them. For a while there's no telling rotten wood from new leaves from the shoulder of a grey jacket.
-
-Then the cloud moves on. Everything reappears, wetter and brighter.
-
-He bows his head. Without knowing to whom.
+I let a band of cloud drift through. For a while, only the tips of a few saplings show above the white.
 
 ## Fallen Tree, Standing Tree
 
@@ -104,8 +96,7 @@ My friend goes last. Stepping over the fallen tree, he carefully places his foot
 
 *Recitation:*
 
-> Nothing is thrown away. Everything is carried on.
-> Standing on the backs of people never met,
-> walking on stone steps no one can name.
-> Still oneself, and inside, a whole forest.
-> Asking to leave the soil better than it was found.
+> Step over the rotting trunk.
+> Find a place for a foot between two saplings.
+> A drop of rain at the tip of a leaf.
+> It falls after the foot has passed.

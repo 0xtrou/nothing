@@ -24,13 +24,7 @@ Every storey is doing the same thing. Reaching for the light.
 
 A cypress takes two or three hundred years to get its crown up to the top storey. Whichever tree gets there first has the sun. Whichever is slow lives in another's shade, sometimes for its whole life. Seeds fall in the dark, sprout, wait, and quietly wither.
 
-Sitting long enough at the bottom storey, the cold seeps in through the grey jacket. Far above, the high crowns have closed almost completely, deep green, heavy, like a vault with no window. Suddenly he feels as small as the fern at his feet. Who gets to be up high? Who decides where the sun falls? The question has no shape, only a chill at the back of the neck.
-
-·
-
-I am right up there, in a gap of sky thin as a thread between two crowns. Nobody notices me. The wind comes, the two treetops lean a little, and I widen, just slightly.
-
-A spot of sun drops down, the size of a coin, and lands right on the toe of his shoe.
+Sitting long enough at the bottom storey, he feels the cold seep through his grey jacket. A wind comes through and two crowns lean apart. A coin-sized patch of sun falls right on the toe of his shoe.
 
 ## Gaps of Sky
 

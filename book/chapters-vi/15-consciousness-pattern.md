@@ -28,15 +28,7 @@ Nó bắt đầu ở xa, chỉ là một chỗ mặt nước hơi gồ lên. R�
 
 Rồi không còn con sóng ấy nữa. Chỉ còn nước, rút về, lại thành biển.
 
-Trong ngực khẽ hẫng một nhịp. Vừa mới đó thôi, nó có hình, có hướng, có cái ngọn bọt trắng không giống ngọn nào. Giờ tìm mãi không ra. Chẳng hiểu sao lại nghĩ tới mình: cái tên, cái búi tóc, đôi chân mòn gót, cái tật việc gì cũng tự làm lấy. Rồi một ngày nào đó cũng thế. Đổ xuống, rút về. Rồi sao nữa?
-
-·
-
-Tôi là mặt biển lặng, ở bên dưới mọi con sóng. Tôi không trả lời. Tôi chỉ dâng lên một chút, theo con nước, và liếm vào mép đá ngay dưới chân anh.
-
-Lạnh. Mặn. Vẫn là nước của con sóng vừa vỡ.
-
-Anh nhìn xuống, rất lâu.
+Một vạt bọt còn mắc trong khe đá. Sóng rút, kéo nó ra từng sợi. Anh cúi xuống nhìn cho tới khi sợi cuối cùng tuột khỏi vỏ hà.
 
 ## Sóng trong sóng
 

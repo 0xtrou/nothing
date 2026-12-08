@@ -18,6 +18,8 @@ I see him from very high up. A tiny fleck of red scarf at the foot of the mounta
 
 His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is brief, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat, a bottle of water and the jar of sesame salt his mother sent round last week.
 
+At the bottom of the pack, the phone knocks against the key ring. He reaches in and feels the key to his mother's roller shutter, then slips the ring into a zipped pocket.
+
 Then he looks up, and sees the mountain.
 
 At night Yên Tử is not the gentle mountain of pilgrimage photographs. It wears a black cloak, its back rising into the stars, a band of silver cloud thrown across its shoulder like a scarf someone forgot. It sits there, silent and imposing, like an old man who has been meditating for a thousand years and has no intention of getting up for anyone.

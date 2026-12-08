@@ -18,6 +18,8 @@ Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới châ
 
 Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ ngắn, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng, chai nước, và lọ muối vừng mẹ gửi sang từ tuần trước.
 
+Dưới đáy ba lô, điện thoại chạm vào vòng chìa khóa. Anh thò tay xuống, sờ thấy cái chìa cửa cuốn nhà mẹ, rồi nhét cả vòng chìa vào ngăn có khóa kéo.
+
 Rồi anh ngẩng lên, và thấy núi.
 
 Ban đêm, Yên Tử không còn là ngọn núi hiền lành trong những tấm ảnh hành hương. Nó trùm một tấm áo đen, lưng dựng lên tận sao, vai vắt một dải mây bạc như chiếc khăn ai bỏ quên. Nó ngồi đó, im lìm mà oai, như một ông lão đã ngồi thiền nghìn năm và chưa định đứng dậy vì bất cứ ai.

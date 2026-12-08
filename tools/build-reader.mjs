@@ -199,9 +199,10 @@ function loadEdition(lang) {
   const totalWords = front.words + chapters.reduce((s, c) => s + c.words, 0) + appendices.reduce((s, a) => s + a.words, 0);
   let acc = front.words;
   chapters.forEach(c => { c.cum = acc; acc += c.words; });
+  const storyWords = acc;
   appendices.forEach(a => { a.cum = acc; acc += a.words; });
   const totalMin = Math.round(totalWords / WPM);
-  return { front, chapters, appendices, totalWords };
+  return { front, chapters, appendices, totalWords, storyWords };
 }
 
 // Chapter plates: one ink-wash illustration at the head of each section.
@@ -753,6 +754,12 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   function T() { return D.str[state.lang]; }
   function ED() { return D.editions[state.lang]; }
 
+  function adjacentSection(i, dir) {
+    var current = order[i], target = order[i + dir];
+    if (!current || !target) return null;
+    return (current.kind === 'appendix') === (target.kind === 'appendix') ? target : null;
+  }
+
   // ---------- build the active edition ----------
   function buildEdition() {
     var ed = ED(), S = T();
@@ -776,10 +783,10 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
                '<div class="no">' + S.chapter + ' ' + sec.roman + '</div><h1>' + esc2(sec.title) + '</h1></div>';
       }
       var i = order.indexOf(sec);
-      var next = i < order.length - 1 ? order[i + 1] : null;
+      var next = adjacentSection(i, 1);
       var endnav = next
         ? '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#' + next.id + '" data-go="' + next.id + '">' + S.next + ' \u2014 ' + (next.id === 'front' ? S.frontLabel : next.kind === 'appendix' ? S.appendixLabel + ': ' + esc2(next.title) : S.chapter + ' ' + next.roman + ': ' + esc2(next.title)) + '</a></div>'
-        : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#front" data-go="front">' + S.returnFront + '</a></div>';
+        : sec.kind !== 'appendix' ? '' : '<div class="endnav"><div class="orn">\u2726 \u2726 \u2726</div><a href="#front" data-go="front">' + S.returnFront + '</a></div>';
       var pl = D.plates[sec.id];
       var plate = pl
         ? '<figure class="plate"><img src="' + D.plateBase + sec.id + '-800.webp" srcset="' + D.plateBase + sec.id + '-800.webp 800w, ' + D.plateBase + sec.id +
@@ -898,8 +905,8 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
       : sec.kind === 'appendix' ? T().appendixLabel + ' \u00b7 ' + sec.title
       : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title;
     var i = order.indexOf(sec);
-    els.bPrev.disabled = i <= 0;
-    els.bNext.disabled = i >= order.length - 1;
+    els.bPrev.disabled = !adjacentSection(i, -1);
+    els.bNext.disabled = !adjacentSection(i, 1);
     closeDrawer();
     els.q.value = ''; runSearch();
     restoring++;
@@ -1117,14 +1124,14 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     washEl.style.opacity = washLevel(f).toFixed(3);
     els.pbar.style.width = (f * 100).toFixed(1) + '%';
     var leftMin = Math.max(0, Math.round(sec.words * (1 - f) / WPM));
-    var bookPct = Math.round(((sec.cum || 0) + f * sec.words) / ED().totalWords * 100);
+    var bookPct = sec.kind === 'appendix' ? null : Math.round(((sec.cum || 0) + f * sec.words) / ED().storyWords * 100);
     els.midInfo.textContent =
       (cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel : T().chapter + ' ' + sec.roman) +
       ' \u00b7 ' + Math.round(f * 100) + '%' +
       (leftMin > 0 ? ' \u00b7 ' + leftMin + ' ' + T().minLeft : ' \u00b7 ' + T().done);
     els.fLeft.textContent = leftMin > 0 ? leftMin + ' ' + T().minLeft : T().done;
-    els.fPct.textContent = T().book + ' ' + bookPct + '%';
-    lastPct = bookPct;
+    els.fPct.textContent = bookPct == null ? '' : T().book + ' ' + bookPct + '%';
+    if (bookPct != null) lastPct = bookPct;
     lastWhere = cur === 'front' ? T().frontLabel : sec.kind === 'appendix' ? T().appendixLabel + ' \u00b7 ' + sec.title : T().chapter + ' ' + sec.roman + ' \u00b7 ' + sec.title;
   }
   var ticking = false, saveT = null;
@@ -1220,7 +1227,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
   els.bStart.addEventListener('click', function () { open('front', { top: true }); });
   els.bCont.addEventListener('click', function () { open(state.ch || 'front', { anchor: state.anchor, frac: state.frac }); });
   // ---------- turning pages: left/right between sections, like a book ----------
-  // Order: cover, front matter, chapters, appendices. Next arrives from the right, previous from the left.
+  // Chapters and appendices turn independently. Open an appendix from the contents or its deep link.
   var turning = false;
   var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
   function coverShown() { return !els.cover.classList.contains('hide'); }
@@ -1229,7 +1236,7 @@ posthog.register({ site: 'publication.solo.engineer', app: 'nothing' });
     // The cover is opened only by its two buttons (Begin / Continue): swipes, wheel, arrow keys and edge taps do nothing here.
     if (coverShown()) return;
     var i = order.findIndex(function (s) { return s.id === cur; });
-    var t = order[i + dir];
+    var t = adjacentSection(i, dir);
     if (t) turn(t.id, dir);
     else if (dir < 0 && cur === 'front') showCover();
   }
