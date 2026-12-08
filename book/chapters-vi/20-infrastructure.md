@@ -1,4 +1,4 @@
-# Chương XIX: Ruộng bậc thang giữ nước
+# Chương XX: Ruộng bậc thang giữ nước
 
 *Cuộn thứ năm · Về lại đời*
 

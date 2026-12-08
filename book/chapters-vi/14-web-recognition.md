@@ -14,9 +14,9 @@ Vẫn làng chài ấy. Bảy giờ tối, mấy hôm sau buổi sáng đứa tr
 
 Mặt trời đã lặn sau lưng làng. Biển chuyển từ bạc sang chàm, rồi sang mực. Gió từ ngoài khơi thổi vào, mát rượi, mặn mòi, mang theo mùi dầu máy và mùi lưới phơi cả ngày. Chân trời không còn đường ranh. Trời và nước đã liền làm một, đen thẫm, mênh mang.
 
-Ở đầu bãi, bà cụ thắp hương ở miếu Mẫu Thoải. Lá cờ trắng chỉ còn là một vệt mờ trong bóng tối. Bà thắp thêm một ngọn đèn dầu nhỏ, đặt trên bậc miếu, lấy tay che gió cho tới khi lửa đứng yên.
+Ở đầu bãi, bà Hòa thắp hương ở miếu Mẫu Thoải. Lá cờ trắng chỉ còn là một vệt mờ trong bóng tối. Bà thắp thêm một ngọn đèn dầu nhỏ, đặt trên bậc miếu, lấy tay che gió cho tới khi lửa đứng yên.
 
-Dưới bến, người bố hôm trước, con trai bà, đang nổ máy chiếc thuyền gỗ. Đêm nay ra thả lưới, sáng mai mới về. Anh ta vẫy anh bạn của tôi xuống: "Đi cho biết biển đêm. Say sóng thì nôn ra mạn trái, mạn phải là chỗ tôi ngồi."
+Dưới bến, anh Lực, người bố hôm trước, đang nổ máy chiếc thuyền gỗ. Chị Duyên, vợ anh, ném dây neo lên mạn, dặn với theo một câu gì bị tiếng máy nuốt mất. Đêm nay ra thả lưới, sáng mai mới về. Anh ta vẫy anh bạn của tôi xuống: "Đi cho biết biển đêm. Say sóng thì nôn ra mạn trái, mạn phải là chỗ tôi ngồi."
 
 Chị Mai cũng đi. Chị về biển được hai hôm, kỳ nghỉ phép đầu tiên sau ba năm, và nằng nặc đòi theo, bảo chỉ muốn một đêm ngồi yên, không ai gọi. Chị ngồi ở mũi thuyền, khoác áo gió, hét lên rồi cười to khi thuyền chồm qua con sóng đầu tiên. Trong túi áo, sợi chỉ đỏ của bà ngoại, và cái điện thoại chị thề sẽ không mở.
 
@@ -62,15 +62,15 @@ Một giờ sáng. Điện thoại của chị Mai rung.
 
 Chị nhìn màn hình một giây, rồi bắt máy. Ở đầu kia là cô nữ hộ sinh trẻ ở trạm y tế xã, dưới chân con đèo chị vẫn chạy xe lúc nửa đêm. Một ca sinh khó. Đường xuống trung tâm y tế khu vực đang sạt vì mưa.
 
-Sóng chỉ có một vạch. Chị đứng dậy ở mũi thuyền, giơ máy lên cao, nói từng câu ngắn, chậm, rõ. Mất sóng. Gọi lại. Lại mất. Người chủ thuyền choàng dậy, lục trong hộc thuyền ra cái điện thoại cũ của mình, mạng khác, dúi vào tay chị. Không ai bảo.
+Sóng chỉ có một vạch. Chị đứng dậy ở mũi thuyền, giơ máy lên cao, nói từng câu ngắn, chậm, rõ. Mất sóng. Gọi lại. Lại mất. Anh Lực choàng dậy, lục trong hộc thuyền ra cái điện thoại cũ của mình, mạng khác, dúi vào tay chị. Không ai bảo.
 
-Ngồi im, nhìn một ngọn đèn bé xíu trên mũi thuyền nối với một ngọn đèn bé xíu trong một trạm y tế giữa núi, cách mấy trăm cây số đêm tối.
+Ngồi im, nhìn một ngọn đèn bé xíu trên mũi thuyền nối với một ngọn đèn bé xíu trong một trạm y tế giữa núi, cách mấy trăm cây số đường núi và một vịnh biển đêm.
 
 Ba giờ, tin nhắn đến. Một tấm ảnh mờ: đứa bé đỏ hỏn, mắt nhắm nghiền. *"Mẹ tròn con vuông chị ơi."*
 
 Chị Mai ngồi phịch xuống, ôm đầu gối, cười, rồi khóc, rồi lại cười. "Em ấy tự làm được đấy," chị nói. "Chị cứ tưởng mình phải là ngọn đèn duy nhất trên núi."
 
-Người chủ thuyền gãi đầu: "Thế điện thoại tôi có được tính công không chị?"
+Anh Lực gãi đầu: "Thế điện thoại tôi có được tính công không chị?"
 
 ## Bà cụ giữ đèn
 

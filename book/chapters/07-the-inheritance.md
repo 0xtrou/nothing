@@ -82,11 +82,11 @@ Then the cloud moves on. Everything reappears, wetter and brighter.
 
 He bows his head. Without knowing to whom.
 
-## The Mother Loves the Fallen Too
+## Fallen Tree, Standing Tree
 
 The sapling is still itself: its own leaves, its own shape, its own lean toward the light. And it is also the old tree, the rock at the foot of the mountain, the fungus, the moss, last night's rain.
 
-Mẫu Thượng Ngàn does not choose which trees to love. She loves the ones standing, and the ones that have lain down.
+The forest rain falls on the tree still standing, and falls too on the tree that has lain down. Moss covers them both, the same green.
 
 ·
 

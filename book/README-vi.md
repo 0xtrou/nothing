@@ -28,11 +28,11 @@ Vị sư trong sương · Gió mang hạt giống · Tiếng chuông Hoa Yên
 **Cuộn thứ ba · Rừng già** (VII–XII)
 Cây đổ nuôi rừng · Vệt nắng dưới tán rừng · Đàn chim đổi hướng · Thân nứt vẫn xanh · Ba hòn đá bếp · Dòng suối chọn đường
 
-**Cuộn thứ tư · Sông và biển** (XIII–XVIII)
-Con sóng đầu tiên · Đèn thuyền trong đêm · Con sóng nhận ra biển · Cọc gỗ chờ triều · Câu hò giữ nhịp · Con thuyền không buộc dây
+**Cuộn thứ tư · Sông và biển** (XIII–XIX)
+Con sóng đầu tiên · Đèn thuyền trong đêm · Con sóng nhận ra biển · Cọc gỗ chờ triều · Câu hò giữ nhịp · Vách đá trước mùa bão · Con thuyền không buộc dây
 
-**Cuộn thứ năm · Về lại đời** (XIX–XXIII)
-Ruộng bậc thang giữ nước · Vách đá trước mùa bão · Người lạ trước cổng bản · Buông ngón tay mẹ · Xuống núi
+**Cuộn thứ năm · Về lại đời** (XX–XXIII)
+Ruộng bậc thang giữ nước · Người lạ trước cổng bản · Buông ngón tay mẹ · Xuống núi
 
 **Phụ lục** · Ghi chú về những bậc đá · Ghi chú về sông Ngân
 

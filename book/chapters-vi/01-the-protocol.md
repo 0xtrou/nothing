@@ -16,7 +16,7 @@ Chuyến xe khách cuối cùng từ bến Mỹ Đình dừng ở ngã ba chùa 
 
 Tôi thấy anh từ rất cao. Một chấm khăn đỏ nhỏ xíu dưới chân núi, giữa một vùng đêm đen mênh mông. Vùng đêm ấy là tôi. Tôi là Hư Không.
 
-Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
+Chiếc điện thoại sáng lên trong tay anh một lúc. Vài tin nhắn chưa đọc: của công ty, của mẹ. Tin của mẹ chỉ một dòng, như mọi lần con đi: *"Đi cho biết đó biết đây con nhé. Nhớ mặc ấm."* Không tin nào của đứa em. Một ngón tay giữ nút nguồn cho tới khi màn hình tối hẳn, rồi chiếc máy chìm xuống đáy ba lô, dưới chiếc áo mưa mỏng và chai nước.
 
 Rồi anh ngẩng lên, và thấy núi.
 

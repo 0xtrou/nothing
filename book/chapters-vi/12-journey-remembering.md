@@ -90,7 +90,7 @@ Bên bến có một cái miếu nhỏ, mái rêu, cắm một lá cờ trắng.
 
 Túi áo rung lên. Có sóng. Tin của mẹ: *"Con đi tới đâu rồi, nhớ ăn tối."*
 
-Ngón tay chạm vào màn hình, gõ ba chữ: *Con ở sông.* Rồi nhìn con sông chảy về phía đông nam, qua Yên Bái, qua ngã ba Bạch Hạc, qua Hà Nội, về phía những bãi phù sa, và xa hơn nữa, ở chỗ chưa ai nhìn thấy, là biển.
+Ngón tay chạm vào màn hình, gõ chậm từng chữ: *"Con ăn tối rồi mẹ ạ. Con đang theo sông Hồng về xuôi, con khỏe lắm. Mẹ ngủ sớm, đừng thức đợi tin con nhé."* Rồi nhìn con sông chảy về phía đông nam, qua Yên Bái, qua ngã ba Bạch Hạc, qua Hà Nội, về phía những bãi phù sa, và xa hơn nữa, ở chỗ chưa ai nhìn thấy, là biển.
 
 ---
 

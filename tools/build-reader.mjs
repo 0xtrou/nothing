@@ -25,8 +25,8 @@ const ARCS = [
   { from: 1, to: 3 },
   { from: 4, to: 6 },
   { from: 7, to: 12 },
-  { from: 13, to: 18 },
-  { from: 19, to: 23 },
+  { from: 13, to: 19 },
+  { from: 20, to: 23 },
 ];
 const ARC_META = {
   en: [

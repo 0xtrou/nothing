@@ -10,13 +10,13 @@
 
 ---
 
-Mũi đá cuối làng chài. Bốn giờ bốn mươi sáng.
+Mũi đá cuối làng chài Quan Lạn. Bốn giờ bốn mươi sáng.
 
 Trời chưa có màu. Biển là một tờ giấy xám trải tới chân trời, chỉ có những đường viền trắng của sóng chạy vào bờ, đường này nối đường kia, bất tận. Gió từ ngoài khơi thổi vào, mặn và lạnh. Đá dưới tay ướt sương, nhám vỏ hà.
 
 Mấy hôm đã qua từ đêm theo thuyền ra khơi, mà những ngọn đèn hôm ấy vẫn còn sáng trong mắt. Sáng nay, ngoài kia, đèn đã tắt gần hết. Vài chiếc thuyền đang về, máy nổ lạch xạch, kéo theo sau một vệt nước bạc.
 
-Cách vài tảng đá, Quang ngồi xếp bằng, lưng thẳng, hai bàn tay đặt trên gối. Quang về làng từ chiều qua, theo lời rủ của ông Phong, đi một mạch tám tiếng xe khách, vừa xuống xe đã đòi ăn bún sứa. Cuốn kinh Pali bìa sờn nằm cạnh chân, gập lại. Sáng nào cũng ngồi như thế, nhìn hơi thở.
+Cách vài tảng đá, Quang ngồi xếp bằng, lưng thẳng, hai bàn tay đặt trên gối. Quang về làng từ chiều qua, theo lời rủ của ông Phong, đi một mạch gần năm tiếng cả xe lẫn tàu, vừa lên tới bờ đã đòi ăn chả mực. Cuốn kinh Pali bìa sờn nằm cạnh chân, gập lại. Sáng nào cũng ngồi như thế, nhìn hơi thở.
 
 Anh bạn của tôi ngồi xuống, không nói gì. Trước mặt hai người, sóng vẫn vào.
 
@@ -46,7 +46,7 @@ Anh nhìn xuống, rất lâu.
 
 Nhìn kỹ hơn. Trên lưng mỗi con sóng có những gợn nhỏ, gió vừa lướt qua. Mỗi con sóng lại nằm trên một lớp sóng lừng dài hơn, từ ngoài khơi xa dồn vào. Lớp sóng lừng ấy nằm trong con nước đang lên. Con nước ấy đi theo mặt trăng.
 
-Ngoài kia, một chiếc thuyền thúng nhô lên trên lưng sóng, chòng chành, rồi chìm khuất, rồi lại nhô lên, như cái nút chai. Người ngồi trong ấy vẫn đều tay chèo, không ngẩng nhìn sóng lấy một lần.
+Ngoài kia, một chiếc mủng nhô lên trên lưng sóng, chòng chành, rồi chìm khuất, rồi lại nhô lên, như cái nút chai. Người ngồi trong ấy vẫn đều tay chèo, không ngẩng nhìn sóng lấy một lần.
 
 ## Người nhìn sóng
 
@@ -62,7 +62,7 @@ Quang nhặt cuốn kinh lên, phủi cát, nhưng không mở. Rồi bỗng nh�
 > *chở theo một cọng rong*
 > *đặt xuống cát.*
 
-Trên đường về, đi ngang miếu Mẫu Thoải đầu bãi. Bà cụ giữ miếu đã dậy, đang quét lá bàng trên sân, chổi tre xoẹt xoẹt. Lá cờ trắng bay ngang trong gió sớm.
+Trên đường về, đi ngang miếu Mẫu Thoải đầu bãi. Bà Hòa đã dậy, đang quét lá bàng trên sân, chổi tre xoẹt xoẹt. Lá cờ trắng bay ngang trong gió sớm.
 
 Bà ngẩng lên nhìn hai người, rồi nhìn ra biển, nói như nói chuyện thời tiết: "Sóng nào rồi cũng về với Mẹ cả."
 

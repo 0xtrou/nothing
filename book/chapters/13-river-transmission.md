@@ -10,13 +10,17 @@
 
 ---
 
-A fishing village on the northern coast. Half past five in the morning, summer.
+Several days following the Red River, sometimes by ferry, sometimes on a coach running along the dyke. At the Bạch Hạc confluence the Lô and the Đà pour in, and the red water thickens and widens, rolling on like a herd of buffalo wading. The ferryman jerks his chin toward Nghĩa Lĩnh mountain, faint on the far bank, and recites it like a greeting to his passengers: "Wherever you go, upstream or down, remember the Ancestors' day, the tenth of the third month."
 
-The sand is still cool underfoot. The sea is silver-grey, flat all the way to the horizon, where the sun is half risen, red as an egg yolk. Round basket boats lie upturned on the sand like giant bowls someone turned over after a meal. The smell of salt, of seaweed, of cooking smoke drifting out of the village.
+Then Hà Nội. The sandbank ferry docks at Lane 76 An Dương at dusk. Long Biên bridge lies across the sky, rust-red, a train crossing it with a roar like thunder on a tin roof. From the dyke he looks toward Chùa Bộc, a few kilometres of streets away. At this hour, there, a pot of rice has just been switched on. He stands a long time. Then to the bus station, and the coach along Highway 18 to Cái Rồng; the next morning, the boat out to the island.
 
-At the head of the beach stands a little shrine to Mẫu Thoải, the Mother of the Waters, its white flag snapping in the early wind. At the far end of the village is the temple of Đức Thánh Trần, mossy roof, old banyan tree, where the fishermen light incense before every trip out to sea.
+A fishing village on Quan Lạn island, out in Bái Tử Long bay. Half past five in the morning, early July.
 
-Having followed the Red River down to here, my friend sits on an upturned basket boat, backpack at his feet, bare feet buried in the sand. He came because he wanted to see the sea. He stays because of what is in front of him.
+The sand is still cool underfoot. The sea is silver-grey, flat all the way to the horizon, where the sun is half risen, red as an egg yolk. Bamboo coracles, *mủng* as people here call them, lie upturned on the sand like giant bowls someone turned over after a meal. The smell of salt, of seaweed, of cooking smoke drifting out of the village.
+
+At the head of the beach stands a little shrine to Mẫu Thoải, the Mother of the Waters, its white flag snapping in the early wind. At the far end of the village is the temple of Trần Khánh Dư, mossy roof, old banyan tree. He was a general under Đức Thánh Trần, the man who once sank the invaders' supply fleet just outside this stretch of sea. The fishermen light incense there before every trip out.
+
+Having followed the Red River down to here, my friend sits on an upturned coracle, backpack at his feet, bare feet buried in the sand. He came because he wanted to see the sea. He stays because of what is in front of him.
 
 At the water's edge a father stands waist-deep in the waves. In front of him is his six-year-old daughter, both hands clamped round her father's wrists.
 
@@ -36,21 +40,23 @@ The girl doesn't know. The sea is holding her up.
 > *she looks out to sea,*
 > *where her husband went.*
 
-An old woman finishes lighting incense at the Mother's shrine, sits down on its step and squints out toward the father and daughter. Seeing a stranger sitting nearby, she shifts over to make room, asks nothing, as if anyone sitting on this step belonged to the village.
+An old woman finishes lighting incense at the Mother's shrine, sits down on its step and squints out toward the father and daughter. Seeing a stranger sitting nearby, she shifts over to make room, asks nothing, as if anyone sitting on this step belonged to the village. Her name is Hòa; she has kept this shrine for almost thirty years.
 
-Thirty-five years ago, she taught her own son to swim on this very beach. Her husband taught her to read the waves: long waves mean calm weather, short crowding ones mean wind is coming. He went out to sea one day and didn't come back. Now her son is teaching her granddaughter.
+Thirty-five years ago, she taught her own son to swim on this very beach. Her husband taught her to read the waves: long waves mean calm weather, short crowding ones mean wind is coming. He went out to sea one day and didn't come back. Now her son, Lực, is teaching little Sò, her granddaughter.
 
-"This village worships both the Mother and the Father," she says. "The Mother's anniversary in the third month, the Father's in the eighth." The Father here is Đức Thánh Trần, general of the Trần dynasty, who long ago defeated the invaders on the Bạch Đằng river, in the reign of the king who later became a monk on Yên Tử, because he understood the tides: when they come in, when they go out. "Seafarers are the same. You can't beat the sea. You can only understand it."
+"He's teaching her in such a hurry," she says, eyes never leaving the two of them. "Since the start of the month, out here every morning. As if he's afraid the sea will leave."
+
+"This village worships both the Mother and the Father," she says. "The Mother's anniversary in the third month, the Father's in the eighth." The Father here is Đức Thánh Trần, commander of the Trần dynasty's armies, who long ago defeated the invaders on the Bạch Đằng river, in the reign of the king who later became a monk on Yên Tử, because he understood the tides: when they come in, when they go out. "Seafarers are the same. You can't beat the sea. You can only understand it."
 
 She looks out at the father and daughter. "The Father teaches you to stand firm. The Mother teaches you to float. Without either one, you sink."
 
 ## The Whole Village
 
-At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea, keeping that promise of *come by when you're down the mountain.* He doesn't talk business. He only asks: "Back then, how did you teach your kids to go to sea?"
+At the tea stall at the head of the village, a stranger in his fifties sits drinking coffee with a few old fishermen, listening to them tell about the storm of such-and-such a year. Mr. Phong. Spring on Yên Tử, early summer in the north-western forest, and now he has come to the sea, keeping that promise of *come by when you're down the mountain.* He doesn't talk business. He asks whether the sea has been calm lately. One old man draws on his bamboo pipe and lets out the smoke: "Calm. The fish aren't." Then Mr. Phong asks: "Back then, how did you teach your kids to go to sea?"
 
 One old man snorts and points at the water. "Chucked them in. Swallow a few mouthfuls of salt water and you can swim."
 
-A few fishermen just back to shore, hauling in their net; one of them yells: "Well done, kiddo!" The boy from next door is trying to paddle a basket boat and spinning round and round like a top, and the whole beach is in stitches. The six-year-old watches him as if he were a hero.
+A few fishermen just back to shore, hauling in their net; one of them yells: "Well done, kiddo!" The boy from next door is trying to paddle a coracle and spinning round and round like a top, and the whole beach is in stitches. Little Sò watches him as if he were a hero.
 
 ## The Water Between
 
@@ -62,7 +68,7 @@ Watching the father's hands slowly lowering under the water, a centimetre at a t
 
 The dirt road behind the house. His father's old bicycle, the seat higher than his knees. His father's hand holding the back of the seat, running alongside, panting. "I've still got you, just keep pedalling." Pedalling and pedalling, and only at the end of the road looking back. His father standing far behind, hands on his knees, laughing. His father never said where to ride. He only pointed once toward the end of the road, then let go.
 
-His father has been gone a long time now. For years he hasn't thought of that afternoon. Now it comes back whole, with the smell of dry grass, the rattle of the chain, and something caught in his throat he has no name for.
+His father has been dead four years. In all those four years he hasn't thought of that afternoon. Now it comes back whole, with the smell of dry grass, the rattle of the chain, and something caught in his throat he has no name for.
 
 ·
 
@@ -78,8 +84,6 @@ In the distance, a middle-aged man is doing walking meditation along the shore. 
 
 The villagers say he used to be someone important in the city, and three years ago, after a spell in hospital, he came here and rented the little house at the end of the hamlet. Every morning he walks the beach for an hour. Every evening he phones his children.
 
-The man walking the waterline and the child learning to swim are learning the same lesson. One at the beginning of a life, one in the middle.
-
 ·
 
 > *The sun climbing high —*
@@ -92,9 +96,9 @@ The girl has swum a whole stretch before she realises her father is no longer ho
 
 She stands up, water streaming off her, turns and shouts: "Daddy! I swam by myself!"
 
-The father is still standing out there, hands loose under the water, in the middle of a stretch of glittering sea. He says nothing. Only smiles.
+Lực is still standing out there, hands loose under the water, in the middle of a stretch of glittering sea. He says nothing. Only smiles.
 
-On the shrine step, the old woman wipes her eyes with her hand, then says it's the sea wind, it stings.
+On the shrine step, Bà Hòa wipes her eyes with her hand, then says it's the sea wind, it stings.
 
 At the tea stall, Mr. Phong claps, louder than all the fishermen together.
 
@@ -108,4 +112,4 @@ The Mother's white flag keeps flying.
 > Only stand in the water, close enough to hold,
 > far enough for the sea to teach.
 > Keeping the map, while the sea belongs to those who come after.
-> Letting go a centimetre at a time, and trusting the wave.
+> Lowering my hands a centimetre at a time, letting the wave hold.

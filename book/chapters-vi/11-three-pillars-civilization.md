@@ -68,7 +68,7 @@ Rượu ngô cay xé cổ. Ông Phong uống một hơi, nhăn mặt, rồi giơ
 
 Ông không nói thêm. Ông chìa hai tay đỡ bát canh từ tay con dâu, cảm ơn như một đứa trẻ.
 
-Người Kinh dưới xuôi có chuyện ba ông đầu rau: tương truyền hai người đàn ông và một người đàn bà thương nhau quá, hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Bà cụ không biết chuyện ấy. Bà chỉ đẩy thêm một thanh củi vào giữa ba hòn đá.
+Người Kinh dưới xuôi có chuyện ba ông đầu rau: tương truyền hai người đàn ông và một người đàn bà yêu thương nhau quá, hóa thành ba hòn đá kê bếp, cuối năm cưỡi cá chép về trời. Bà cụ không biết chuyện ấy. Bà chỉ đẩy thêm một thanh củi vào giữa ba hòn đá.
 
 ## Bếp nhà
 

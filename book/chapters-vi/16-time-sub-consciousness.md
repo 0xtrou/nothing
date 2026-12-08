@@ -16,9 +16,11 @@ Trăng còn treo thấp phía tây, gần tròn, vàng nhạt như một đồng
 
 Nước đang rút. Bãi bùn lộ ra từng mảng, ướt và bóng loáng dưới trăng. Những con còng chạy ngang, nhỏ và nhanh như những chấm mực biết đi. Xa xa giữa dòng, những hàng cọc tre của người đánh đáy nhô lên khỏi mặt nước, đen và thẳng, căng lưới, chờ con nước.
 
-Người đàn ông hay thiền hành ở làng chài chở anh bạn của tôi tới đây bằng chiếc xe máy cũ từ lúc ba giờ. Ông đi chậm tới mức mấy cái xe đạp chở cá cũng vượt qua. "Xe tôi cũng đang tập thiền hành," ông bảo. Năm nào ông cũng ra đây một lần, vào mùa hè, khi trăng còn sáng. Giờ ông đứng ở mép bờ, hai tay buông, không nói gì.
+Chiều qua, anh bạn của tôi theo chuyến tàu khách từ đảo vào Cái Rồng, rồi đón xe về Quảng Yên. Đi cùng là ông Khải, người đàn ông hay thiền hành dọc bãi ở Quan Lạn. Năm nào ông cũng vào đây một lần, vào mùa hè, khi trăng còn sáng. Đêm ngủ ở một nhà nghỉ nhỏ gần chợ Rừng, quạt trần kêu lạch xạch như cối xay lúa.
 
-Chiều qua, ở bãi cọc Yên Giang bên Quảng Yên, anh đã đứng rất lâu bên một ao nhỏ, nơi người ta để lộ thiên những cây cọc gỗ đào được dưới bùn, cọc của trận Bạch Đằng năm 1288. Gỗ đen lại vì nằm lâu dưới đất. Đầu cọc vẫn còn vạt nhọn.
+Ba giờ sáng, ông Khải mượn chiếc xe máy cũ của chủ nhà nghỉ, chở anh ra cửa sông. Ông đi chậm tới mức mấy cái xe đạp chở cá cũng vượt qua. "Xe tôi cũng đang tập thiền hành," ông bảo. Giờ ông đứng ở mép bờ, hai tay buông, không nói gì.
+
+Chiều qua, ở bãi cọc Yên Giang, trước khi trời tối, anh đã đứng rất lâu bên một ao nhỏ, nơi người ta để lộ thiên những cây cọc gỗ đào được dưới bùn, cọc của trận Bạch Đằng năm 1288. Gỗ đen lại vì nằm lâu dưới đất. Đầu cọc vẫn còn vạt nhọn.
 
 ## Bảy trăm năm trước
 
@@ -32,13 +34,15 @@ Sử chép rằng đoàn thuyền giặc rút qua sông, bị nhử vào khúc c
 
 Không ai biết ông đã nghĩ gì trong những giờ chờ ấy. Sử không ghi. Chỉ biết ông không đánh nhau với nước. Ông hiểu nước: sông này lên lúc nào, rút lúc nào. Rồi để con nước làm phần việc của nó.
 
-Người ven sông, ven biển về sau thờ ông, gọi là Đức Thánh Trần. Ở làng chài, đền ông đứng cùng miếu Mẹ. Ông đọc được nước. Còn bản thân nước là của Mẹ.
+Người ven sông, ven biển về sau thờ ông, gọi là Đức Thánh Trần. Ở Quan Lạn, đền thờ vị tướng của ông đứng cùng miếu Mẹ. Ông đọc được nước. Còn bản thân nước là của Mẹ.
 
 Trận ấy đánh dưới thời vua Trần Nhân Tông. Hơn mười năm sau, nhà vua lên Yên Tử đi tu, lập dòng thiền Trúc Lâm, con đường anh đã leo lúc nửa đêm. Cùng một nhà Trần: một người giữ sông, một người mở đường lên núi.
 
+Bố cũng từng là lính giữ sông. Ba năm ở Vị Xuyên, bên bờ sông Lô, bố ít khi kể, chỉ kể nước sông Lô mùa ấy lạnh buốt tới tận xương.
+
 ## Người đứng ở mép bờ
 
-Người đàn ông vẫn đứng đó. Lúc anh lại gần, ông nói, mắt vẫn nhìn ra sông:
+Ông Khải vẫn đứng đó. Lúc anh lại gần, ông nói, mắt vẫn nhìn ra sông:
 
 "Hồi trước tôi sống như thể phải tự tay kéo nước lên. Cứ sợ chậm, sợ lỡ. Nằm viện một tháng mới biết nước vẫn lên, vẫn xuống, không cần tôi."
 
@@ -76,7 +80,7 @@ Năm giờ mười lăm. Phía đông, mặt trời lên qua rặng sú, một v
 
 Mặt trăng chưa lặn hẳn. Nó còn mờ mờ phía tây, như một nét mực nhạt chưa kịp khô. Một bên mặt trời, một bên mặt trăng, con sông nằm giữa.
 
-Nước bắt đầu quay lại. Rất chậm, từng gợn một, bò lên bãi bùn, liếm vào chân những hàng cọc. Mấy chiếc thuyền nhỏ ra thăm đáy, người đứng lái gọi nhau í ới. Người đàn ông ở làng chài đạp mãi chiếc xe mới chịu nổ máy.
+Nước bắt đầu quay lại. Rất chậm, từng gợn một, bò lên bãi bùn, liếm vào chân những hàng cọc. Mấy chiếc thuyền nhỏ ra thăm đáy, người đứng lái gọi nhau í ới. Ông Khải đạp mãi chiếc xe mới chịu nổ máy.
 
 Nhìn lần cuối những đầu cọc đang chìm dần. Bảy trăm năm trước cũng có những hàng cọc như thế, đứng yên dưới nước, chờ đúng con nước của mình.
 

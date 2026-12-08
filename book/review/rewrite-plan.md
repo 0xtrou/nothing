@@ -7,6 +7,7 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 ## A. Dàn dựng
 
 ### A1. Xương sống
+- **Động cơ gốc (core model):** hai câu: "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn" (lời mẹ, I và V; Tùng ném lại ở IX) và "Đi một ngày đàng học một sàng khôn" (ông lão vá lưới, XIX). Nhân vật nghĩ tới hai câu ấy, rồi mới có câu hỏi "khôn là gì", rồi chuyến đi, rồi bài học. Cái sàng tre mẹ sảy vừng là hình ảnh nối. Kết XXIII: mẹ sảy vừng trên sàng. Không câu nào giải thích sự buông tay hay tình yêu thương vô điều kiện: người đọc tự hiểu.
 - **Muốn:** đi tìm "điều chưa có tên" (ch I).
 - **Thật ra cần:** buông tay. Anh là trưởng nam, ôm cả nhà sau khi bố mất: nhà cửa, mẹ, đám giỗ, cả đời đứa em. Ôm hết nên không giữ được gì.
 - **Vật cản:** chính bàn tay nắm chặt của anh.
@@ -216,6 +217,11 @@ Ký hiệu: **Giữ** = không động. **Sửa nhẹ** = thêm hoặc chỉnh v
 | Ca dao | "Thuyền về có nhớ bến chăng / Bến thì một dạ khăng khăng đợi thuyền" | Chị Duyên hát ở chương con thuyền; đặt đối với lời bà Hòa "Bến không giữ thuyền". |
 | Ca dao | "Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt, đắng cay muôn phần" | Mù Cang Chải hoặc Hoàng Su Phì mùa gặt. |
 | Tục ngữ | "Anh em như thể tay chân" | Tùng nói đùa nửa mỉa, XXIII. |
+| Ca dao | "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn" | Mẹ cười nói khi tiễn con ở đầu ngõ (V, đã viết). Vọng lại ở cảnh căn bếp XXIII. |
+| Tục ngữ | "Đi một ngày đàng học một sàng khôn" | Ông lão vá lưới tiễn anh, chương con thuyền (XIX). |
+
+**Quy tắc lời con với mẹ (toàn bộ sách):** con nói với mẹ câu cú rõ ràng, lễ phép ("mẹ ạ", "con..."), và rất yêu thương mẹ. Không cụt lủn, không nói trống không.
+**Quy tắc từ:** dùng "yêu thương", không dùng "thương" đứng một mình để chỉ tình cảm.
 | Tục ngữ | "Uống nước nhớ nguồn" | Ngầm trong ch XII; chỉ dùng nếu thật tự nhiên. |
 | Thơ Trần Nhân Tông | Hai chỗ đã có | Giữ nguyên. |
 

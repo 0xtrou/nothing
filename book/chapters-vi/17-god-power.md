@@ -10,15 +10,15 @@
 
 ---
 
-Làng chài. Bốn giờ năm mươi sáng.
+Làng chài Quan Lạn. Bốn giờ năm mươi sáng.
 
 Biển lặng, màu chì. Một dải sương mỏng nằm ngang trên mặt nước, như ai kéo một nét bút lông khô qua giấy. Gió còn lạnh. Cát dưới chân ẩm và mịn.
 
-Còn hơn một tháng nữa là hội làng. Đội chèo tập từ lúc trời chưa sáng, để kịp về trước khi nắng lên gắt. Chiếc thuyền đua dài và hẹp, sơn đen, mũi vẽ đôi mắt trợn tròn. Mười hai người ngồi thành hai hàng, mỗi người một mái chèo ngắn. Phần lớn là ngư dân trẻ, vai rộng, da cháy nắng. Có một ông đã ngoài sáu mươi.
+Còn hơn một tháng nữa là hội đình Quan Lạn, ngày cả đảo đổ ra xem bơi chải. Đội chèo tập từ lúc trời chưa sáng, để kịp về trước khi nắng lên gắt. Chiếc thuyền đua dài và hẹp, sơn đen, mũi vẽ đôi mắt trợn tròn. Mười hai người ngồi thành hai hàng, mỗi người một mái chèo ngắn. Phần lớn là ngư dân trẻ, vai rộng, da cháy nắng. Có một ông đã ngoài sáu mươi.
 
-Ở đuôi thuyền, cầm mái chèo lái, là một người phụ nữ ngoài ba mươi: mẹ của con bé tập bơi hôm nọ, con dâu bà cụ giữ miếu Mẫu. Chị không chèo. Chị giữ lái, và chị hò.
+Ở đuôi thuyền, cầm mái chèo lái, là chị Duyên, ngoài ba mươi: mẹ của bé Sò, vợ anh Lực, con dâu bà Hòa. Chị không chèo. Chị giữ lái, và chị hò.
 
-Anh bạn của tôi ngồi trên một chiếc thuyền thúng úp ngược, cạnh Quang. Sáng nay Quang không ngồi thiền. Bảo muốn xem cái này.
+Anh bạn của tôi ngồi trên một chiếc mủng úp ngược, cạnh Quang. Sáng nay Quang không ngồi thiền. Bảo muốn xem cái này.
 
 Thuyền rời bờ. Lúc đầu mỗi người chèo một kiểu. Mái này xuống, mái kia lên. Nước bắn tung tóe, thuyền lắc, mũi chệch sang trái.
 
@@ -82,9 +82,9 @@ Năm giờ bốn mươi. Nắng đã trải trên mặt biển.
 
 Chiếc thuyền đua về sát bờ. Mười hai người nhảy xuống nước, cùng kéo thuyền lên cát, miệng vẫn còn hò nhỏ, tiếng cười lẫn vào sóng. Cậu thanh niên ngồi mũi vỗ vai ông già. Ông già vỗ vai chiếc khăn đỏ, đau điếng.
 
-Chị lội vào sau cùng. Con bé sáu tuổi chạy ra ôm chân mẹ. Chị bế nó lên, vừa đi vừa ư ử một câu gì đó. Nghe không rõ là câu hò hay câu ru. Có lẽ là cả hai.
+Chị lội vào sau cùng. Bé Sò chạy ra ôm chân mẹ. Chị bế nó lên, vừa đi vừa ư ử một câu gì đó. Nghe không rõ là câu hò hay câu ru. Có lẽ là cả hai.
 
-Quang đứng chờ trên cát, cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước."
+Quang đứng chờ trên cát, điện thoại còn giơ lưng chừng: vừa chụp được một tấm, cả đoàn thuyền ngược nắng, mười hai cái lưng cùng nghiêng, và một chấm đỏ lạc nhịp ở hàng thứ ba. Quang cười không ngớt. "Nhịp đầu tiên ấy, tôi tưởng ông định đánh nhau với nước."
 
 Hai bàn tay phồng rộp, rát bỏng. Mà trong ngực thì nhẹ tênh.
 

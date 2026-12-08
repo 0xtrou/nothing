@@ -16,7 +16,7 @@ The last coach from Mỹ Đình stops at the Trình pagoda junction on Highway 1
 
 I see him from very high up. A tiny fleck of red scarf at the foot of the mountain, in a great black field of night. That night is me. I am Nothingness.
 
-His phone lights up in his hand for a while. A few unread messages: work, his mother. Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
+His phone lights up in his hand for a while. A few unread messages: work, his mother. His mother's is a single line, as every time her son goes away: *"Go and see this place and that, son. Remember to keep warm."* Nothing from his brother. A thumb holds the power button until the screen goes fully dark, and the phone sinks to the bottom of the pack, under a thin raincoat and a bottle of water.
 
 Then he looks up, and sees the mountain.
 

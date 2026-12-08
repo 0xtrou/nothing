@@ -14,9 +14,9 @@ The same fishing village. Seven in the evening, a few days after the morning the
 
 The sun has set behind the village. The sea turns from silver to indigo, then to ink. The wind blows in from offshore, cool, salty, carrying the smell of engine oil and nets dried all day. The horizon has no line any more. Sky and water have joined into one, deep black, boundless.
 
-At the head of the beach, the old woman lights incense at the shrine of Mẫu Thoải. The white flag is only a pale smudge in the dark. She lights a small oil lamp as well, sets it on the shrine step and cups her hand around it until the flame stands still.
+At the head of the beach, Bà Hòa lights incense at the shrine of Mẫu Thoải. The white flag is only a pale smudge in the dark. She lights a small oil lamp as well, sets it on the shrine step and cups her hand around it until the flame stands still.
 
-Down at the landing, the father from the other day, her son, is starting the engine of his wooden boat. Tonight he's going out to set nets and won't be back till morning. He waves my friend down: "Come and see the sea at night. If you get seasick, throw up over the left side. The right side is where I sit."
+Down at the landing, Lực, the father from the other day, is starting the engine of his wooden boat. Duyên, his wife, tosses the anchor rope over the gunwale and calls something after him that the engine swallows. Tonight he's going out to set nets and won't be back till morning. He waves my friend down: "Come and see the sea at night. If you get seasick, throw up over the left side. The right side is where I sit."
 
 Mai comes too. She has been at the sea for two days, her first leave in three years, and insisted on coming along, saying all she wants is one night of sitting still with no one calling. She sits in the bow in her windbreaker, shrieking and then laughing out loud as the boat rears over the first wave. In her pocket, her grandmother's red thread, and the phone she has sworn not to look at.
 
@@ -62,15 +62,15 @@ One in the morning. Mai's phone buzzes.
 
 She looks at the screen for a second, then answers. On the other end is the young midwife at the commune health station, at the foot of the pass Mai still rides over in the middle of the night. A difficult birth. The road down to the district clinic has washed out in the rain.
 
-One bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow, clear. Signal lost. Calls back. Lost again. The boatman jolts awake, digs his own old phone out of a locker, a different network, and shoves it into her hand. No one told him to.
+One bar of signal. She stands up in the bow, holds the phone high, speaks in short sentences, slow, clear. Signal lost. Calls back. Lost again. Lực jolts awake, digs his own old phone out of a locker, a different network, and shoves it into her hand. No one told him to.
 
-My friend sits still, watching one tiny light in the bow of a boat connected to one tiny light in a health station in the mountains, hundreds of kilometres of darkness away.
+My friend sits still, watching one tiny light in the bow of a boat connected to one tiny light in a health station in the mountains, hundreds of kilometres of mountain road and one night-dark bay away.
 
 At three a message arrives. A blurry photo: a baby, red and wrinkled, eyes squeezed shut. *"Mother and baby both fine, chị."*
 
 Mai drops down, hugs her knees, laughs, then cries, then laughs again. "She did it herself," she says. "I always thought I had to be the only lamp on that mountain."
 
-The boatman scratches his head. "So does my phone get any credit?"
+Lực scratches his head. "So does my phone get any credit?"
 
 ## The Old Woman Who Keeps the Lamp
 
@@ -92,7 +92,7 @@ As far as the light reaches, the lamps go out. Now the real boats can be seen, w
 
 Mai is asleep in the bow, the phone still in her hand, sleeping for the first time in three years without dreading a call.
 
-On shore, the old woman bends and blows out the lamp on the shrine step. The white flag appears again in the morning wind.
+On shore, Bà Hòa bends and blows out the lamp on the shrine step. The white flag appears again in the morning wind.
 
 ---
 
