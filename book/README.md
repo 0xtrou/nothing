@@ -34,7 +34,7 @@ The First Wave · Boat Lights in the Dark · The Wave That Knew the Sea · Stake
 **Scroll Five · Back to Life** (XIX–XXIII)
 Terraces Holding Water · The Cliff Before the Storms · A Stranger at the Village Gate · Letting Go of a Mother's Finger · Down the Mountain
 
-**Appendix** · Field Note on the Numbers · Field Note on the Galaxy
+**Appendix** · Field Note on the Stone Steps · Field Note on the Silver River
 
 ### Companions
 
