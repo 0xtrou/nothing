@@ -1,6 +1,8 @@
 {
   "name": "doi-chan-tran",
-  "version": "0.1.0",
-  "description": "Giọng văn của cuốn Đôi chân trần / Barefoot: thủy mặc, hùng vĩ, bốn giờ sáng trên đỉnh núi.",
-  "author": { "name": "0xtrou" }
+  "version": "0.2.0",
+  "description": "Everything needed to write, illustrate and publish the book Đôi chân trần / Barefoot: voice (barefoot-voice), story bible (barefoot-story), illustration (barefoot-illustration), web reader (barefoot-reader) and the ship loop (barefoot-publishing).",
+  "author": {
+    "name": "0xtrou"
+  }
 }

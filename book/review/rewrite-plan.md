@@ -1,5 +1,7 @@
 # Kế hoạch viết lại · Đôi chân trần
 
+> **Đã gộp vào skill (12/2026).** Chuẩn hiện hành nằm ở `plugin/doi-chan-tran/skills/`: `barefoot-voice`, `barefoot-story`, `barefoot-illustration`, `barefoot-reader`, `barefoot-publishing`. File này giữ lại làm lịch sử.
+
 Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/research/`. Bản này chỉ gồm **dàn dựng** (nhìn từ biên kịch, kịch bản, đạo diễn) và **kết luận từng chương**. Chưa viết lại câu chữ nào.
 
 ---
@@ -144,7 +146,7 @@ Ký hiệu: **Giữ** = không động. **Sửa nhẹ** = thêm hoặc chỉnh v
 
 ## C. Giọng văn: nền của sách, học thêm vốn từ và cách hành văn
 
-**Nền không đổi** là skill `giong-van`, thước đo là chương II:
+**Nền không đổi** là skill `barefoot-voice`, thước đo là chương II:
 - Hư Không gọi "anh bạn của tôi" / "anh", không bao giờ "bạn"; hiếm khi lên tiếng, gợi chứ không giải thích, dám để ngỏ.
 - 70% thủy mặc hùng vĩ, 30% đời thường ấm. Không kỹ thuật, không kinh dị. Dùng "chỗ nghỉ chân". Lời nguyện bỏ chủ ngữ.
 
