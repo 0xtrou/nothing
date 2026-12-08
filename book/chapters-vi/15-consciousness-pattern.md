@@ -44,15 +44,13 @@ Anh nhìn xuống, rất lâu.
 > *gợn nhỏ trên lưng sóng,*
 > *sóng trên lưng biển.*
 
-Nhìn kỹ hơn. Trên lưng mỗi con sóng có những gợn nhỏ, gió vừa lướt qua. Mỗi con sóng lại nằm trên một lớp sóng lừng dài hơn, từ ngoài khơi xa dồn vào. Lớp sóng lừng ấy nằm trong con nước đang lên. Con nước ấy đi theo mặt trăng.
+Trên lưng con sóng sau có những gợn nhỏ, gió vừa lướt qua. Ngoài khơi, sóng lừng dồn vào từng đợt dài, chậm, như ai thở. Mặt trăng đã lặn sau đảo, mà con nước vẫn theo nó lên, liếm dần từng bậc đá.
 
 Ngoài kia, một chiếc mủng nhô lên trên lưng sóng, chòng chành, rồi chìm khuất, rồi lại nhô lên, như cái nút chai. Người ngồi trong ấy vẫn đều tay chèo, không ngẩng nhìn sóng lấy một lần.
 
 ## Người nhìn sóng
 
-Gần năm giờ, Quang mở mắt. Nhìn biển một lúc lâu rồi mới nói, giọng khàn vì gió:
-
-"Ngồi mấy năm, cứ tưởng mình đang nhìn ý nghĩ. Sáng nay mới thấy ý nghĩ nó lên như sóng. Lên, cao, vỡ, rút." Quang im một lúc. "Đọc thì đọc từ lâu rồi. Hiểu bằng đầu thì dễ. Thấy bằng cả người, mới sáng nay."
+Gần năm giờ, Quang mở mắt. Không nói gì. Nhìn theo một con sóng, môi mấp máy như đếm: "Lên. Cao. Vỡ. Rút." Rồi một con nữa. Rồi một con nữa. Đếm tới con thứ mấy thì thôi, ngồi im, hai bàn tay mở ra trên gối.
 
 Quang nhặt cuốn kinh lên, phủi cát, nhưng không mở. Rồi bỗng nhăn mặt, xoa xoa hai bắp chân. "Mà ngồi trên đá lạnh lâu thế này, thấy được biển thì cũng thấy luôn cái tê chân."
 
@@ -64,7 +62,7 @@ Quang nhặt cuốn kinh lên, phủi cát, nhưng không mở. Rồi bỗng nh�
 
 Trên đường về, đi ngang miếu Mẫu Thoải đầu bãi. Bà Hòa đã dậy, đang quét lá bàng trên sân, chổi tre xoẹt xoẹt. Lá cờ trắng bay ngang trong gió sớm.
 
-Bà ngẩng lên nhìn hai người, rồi nhìn ra biển, nói như nói chuyện thời tiết: "Sóng nào rồi cũng về với Mẹ cả."
+Bà ngẩng lên nhìn hai người, rồi nhìn ra biển, nói như nói chuyện thời tiết: "Sáng nay sóng đẹp. Mai thuyền ra được."
 
 Rồi bà cúi xuống quét tiếp.
 
@@ -78,7 +76,7 @@ Năm giờ mười lăm. Mặt trời nhô khỏi đường chân trời, một 
 
 Ánh sáng chạy trên mặt biển, và bỗng mọi con sóng mang cùng một màu. Không còn chọn ra được con nào để nhìn nữa. Chỉ thấy một mặt nước lớn đang thở, phập phồng, lấp lánh như vảy một con cá khổng lồ.
 
-Trèo xuống mép đá, nhúng tay vào nước. Lạnh. Đây là cùng một biển đã nâng đứa trẻ tập bơi hôm nọ, đã chở những ngọn đèn thuyền đêm nọ, đang vỗ vào chân Quang lúc này.
+Trèo xuống mép đá, nhúng tay vào nước. Lạnh. Xa ngoài kia, chỗ bãi tắm, có hai cái đầu nhỏ đang nhấp nhô: anh Lực và bé Sò, ra biển từ sớm.
 
 Quang đứng dậy, vươn vai, rồi lò cò mấy bước vì chân còn tê, suýt ngã xuống nước. Cười. Lần đầu tiên thấy Quang cười mà không có vẻ gì đang nghĩ.
 
@@ -88,8 +86,8 @@ Một con sóng nữa dựng lên ngoài kia, cao, trắng, kiêu hãnh. Lần n
 
 *Lời nguyện:*
 
-> Không phải những ý nghĩ của mình.
-> Chỉ là chỗ những ý nghĩ hiện lên.
-> Hình dạng này chỉ có một lần, và nó quý.
-> Sống cho trọn, không phải để thắng.
-> Khi con sóng nằm xuống, nước vẫn là nước.
+> Ngồi trên đá lạnh, tới khi tê chân.
+> Một con sóng dựng lên, cao, trắng,
+> rồi nằm xuống.
+> Nhúng tay vào nước:
+> vẫn là nước ấy.

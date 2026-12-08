@@ -44,6 +44,8 @@ The village head shakes his head, not harshly. "Not today."
 > *a bag of tools*
 > *set down on wet grass.*
 
+Mist creeps down from the summit, white and slow, covering the terraces one by one, the high ones first, then the low. The roofs sink into it; only the kitchen smoke pierces up. The forest on the mountain's back darkens into one block of thick ink. A late bird flies home, calls once, and is still.
+
 Sitting on the steps of the stilt house, looking out at the gate. The repairman sets his tool bag down on the grass, sits on a rock and lights a cigarette. The tip glows and fades in the dusk.
 
 Suddenly my friend remembers another back. A back bent over a motorbike at the head of a lane, vest soaked through. Hands black with oil just like these. Someone who once stood before a gate too, and the gatekeeper said:

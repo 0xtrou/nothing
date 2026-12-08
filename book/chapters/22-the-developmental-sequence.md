@@ -76,6 +76,8 @@ Under the child's bare feet is earth. The earth gives no warning that one more p
 > *a rice ball*
 > *a pinch of sesame salt.*
 
+As they carry the sheaves home, Mai gets up to shoulder a load, then stops short, a hand pressed to the small of her back. She turns to him: "Could you carry this one for me? My back's no good today." Then she laughs, as if she has just heard herself say something strange. He shoulders the pole. Heavier than he thought. She walks beside him empty-handed, her hands rising and falling again, not knowing where to go.
+
 At noon the whole family eats rice balls on the paddy bank, backs against the sheaves. My friend opens the jar of sesame salt, under half full now, and sprinkles a pinch for each of them.
 
 Mai's father holds his rice ball and looks at the jar for a long time. "Back then, up here," he says, "everyone had a packet their mother or their wife had roasted." Then he chants softly, his voice hoarse as wind through stubble:
@@ -94,6 +96,8 @@ In eighty-four, the first time she ever roasted sesame salt, it was for his fath
 > *across the rows of headstones.*
 
 When the harvest is in, Mai's father takes him up to Vị Xuyên. His old Honda Win crawls over slopes of jagged karst, three hours of mountain road, down to Highway 2, then turns in at the cemetery. He props up the bike, tells him to go on, and walks off alone toward a row of graves up the shoulder of the hill, hat in hand.
+
+Grey karst crags rise among the harvested maize slopes, every point sharp as a hoe blade. Mountain behind mountain, the near ones stone-grey, the far ones blue, the farthest only a faint streak joining the sky. The early-winter wind whistles through the cracks in the rock, cold and dry.
 
 Vị Xuyên Martyrs' Cemetery lies beneath grey hills. The graves stand in rows, row after row, all one white, climbing to the shoulder of the hill. Many headstones carry only a few words: *Martyr, identity not yet established.* Below the hill the Lô river moves slowly, mist still lying across the water, grey as incense smoke. The river his father said was cold enough to ache in your bones.
 
@@ -126,6 +130,8 @@ Then it is gone.
 Five o'clock. Early winter darkens fast. The old Win coasts downhill, engine puttering, Mai's father in front, silent all the way.
 
 The early-winter wind gets in at his collar. He winds the red scarf round once more, tighter than ever. Then my friend switches on his father's flashlight and points it at the road ahead of the wheel. A streak of yellow light, small, trembling on the stony slope.
+
+Below the slope, the Lô valley sinks into darkness. Only a few house lights speckle the riverbank, and against the deep blue sky the black karst ranges stand sharp as a saw's teeth, still as a line of men on watch.
 
 When they stop for petrol at a roadside stall, there is signal. His finger types slowly, word by word: *"Mum, I'll stay up here a while longer to help Mai's family. On the first of the eleventh month I'll go up Yên Tử to light incense, and then I'll come home and eat with you. Please look after yourself and wait for me."*
 

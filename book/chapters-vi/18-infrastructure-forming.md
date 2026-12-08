@@ -68,6 +68,8 @@ Hơn bảy trăm năm trước, cách đây không xa, Đức Thánh Trần cho 
 > *trăm ngọn đèn*
 > *không ai tắt.*
 
+Chiều hôm sau, trời đổi màu. Mây từ ngoài khơi kéo vào thành từng dải dài, xám chì, thấp tới mức tưởng chạm đỉnh vách. Biển đục lại, màu bùn non. Đàn hải âu bay hết vào đất liền, kêu khàn khàn. Những hòn đảo đá ngoài vịnh, sáng qua còn rõ từng nét, giờ nhòe dần như mực gặp nước.
+
 Hai đêm sau, bão về.
 
 Không lớn lắm, nhưng sóng dâng cao hơn mọi ngày, đập vào vách đá suốt đêm như tiếng trống trận. Gió rít qua khe ngói, hú lên từng hồi. Mưa quất ngang. Thuyền nằm sát nhau trong vịnh, cọ mạn vào nhau kèn kẹt. Nhà nào cũng thắp đèn. Không ai ngủ.

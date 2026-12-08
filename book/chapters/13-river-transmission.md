@@ -14,6 +14,8 @@ Several days following the Red River, sometimes by ferry, sometimes on a coach r
 
 Then Hà Nội. The sandbank ferry docks at Lane 76 An Dương at dusk. Long Biên bridge lies across the sky, rust-red, a train crossing it with a roar like thunder on a tin roof. From the dyke he looks toward Chùa Bộc, a few kilometres of streets away. At this hour, there, a pot of rice has just been switched on. He stands a long time. Then to the bus station, and the coach along Highway 18 to Cái Rồng; the next morning, the boat out to the island.
 
+That night the coach runs along the edge of the bay. Through the misted glass the sea shows in stretches between ridges of rock, pitch dark, still as ink ground and not yet used. Islands rise from the water, one hidden behind the next. Then a long scatter of squid-boat lamps far off, like rice grains thrown across black cloth.
+
 A fishing village on Quan Lạn island, out in Bái Tử Long bay. Half past five in the morning, early July.
 
 The sand is still cool underfoot. The sea is silver-grey, flat all the way to the horizon, where the sun is half risen, red as an egg yolk. Bamboo coracles, *mủng* as people here call them, lie upturned on the sand like giant bowls someone turned over after a meal. The smell of salt, of seaweed, of cooking smoke drifting out of the village.
@@ -33,6 +35,8 @@ The girl kicks. Water flies everywhere. A small wave comes, lifts father and dau
 Then he isn't touching her at all.
 
 The girl doesn't know. The sea is holding her up.
+
+Far out, the stone islands of Bái Tử Long bay rise from the morning mist, one after another, like a herd of stone buffalo wading out to sea. Mist lies low on the water, milky, thick in places, thin in others. A seabird crosses without beating its wings, simply drifting on the wind, and disappears behind a rocky point.
 
 ## The Keeper of the Map
 

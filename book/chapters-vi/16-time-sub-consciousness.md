@@ -28,15 +28,11 @@ Chiều qua, ở bãi cọc Yên Giang, trước khi trời tối, anh đã đ�
 > *cọc gỗ dưới nước*
 > *đợi triều xuống.*
 
-Năm 1288, quân Nguyên Mông sang lần thứ ba. Ở khúc sông gần cửa biển này, Hưng Đạo Vương Trần Quốc Tuấn cho đóng những hàng cọc gỗ vạt nhọn xuống lòng sông. Lúc nước lớn, cọc chìm, mặt sông trông yên ả như không. Rồi người ta chờ.
+Chiều qua, bên ao cọc, ông Khải đứng nhìn rất lâu rồi mới chỉ xuống nước. "Mậu Tý, 1288. Ngài cho đóng cọc lúc nước ròng. Nước lớn thì cọc chìm, mặt sông trông yên như không." Ông ngừng một lúc. "Rồi chờ."
 
-Sử chép rằng đoàn thuyền giặc rút qua sông, bị nhử vào khúc có cọc lúc nước còn lớn. Khi triều xuống, thuyền va cọc, mắc lại, vỡ.
+Ông không kể thêm. Sử chép phần còn lại: đoàn thuyền giặc rút qua sông, bị nhử vào khúc có cọc lúc nước còn lớn. Triều xuống. Thuyền va cọc, mắc lại, vỡ. Người ven sông ven biển về sau thờ ông, gọi là Đức Thánh Trần.
 
-Không ai biết ông đã nghĩ gì trong những giờ chờ ấy. Sử không ghi. Chỉ biết ông không đánh nhau với nước. Ông hiểu nước: sông này lên lúc nào, rút lúc nào. Rồi để con nước làm phần việc của nó.
-
-Người ven sông, ven biển về sau thờ ông, gọi là Đức Thánh Trần. Ở Quan Lạn, đền thờ vị tướng của ông đứng cùng miếu Mẹ. Ông đọc được nước. Còn bản thân nước là của Mẹ.
-
-Trận ấy đánh dưới thời vua Trần Nhân Tông. Hơn mười năm sau, nhà vua lên Yên Tử đi tu, lập dòng thiền Trúc Lâm, con đường anh đã leo lúc nửa đêm. Cùng một nhà Trần: một người giữ sông, một người mở đường lên núi.
+Trận ấy đánh dưới thời vua Trần Nhân Tông. Hơn mười năm sau, nhà vua lên Yên Tử đi tu, theo đúng con đường anh đã leo lúc nửa đêm.
 
 Bố cũng từng là lính giữ sông. Ba năm ở Vị Xuyên, bên bờ sông Lô, bố ít khi kể, chỉ kể nước sông Lô mùa ấy lạnh buốt tới tận xương.
 
@@ -82,7 +78,7 @@ Mặt trăng chưa lặn hẳn. Nó còn mờ mờ phía tây, như một nét m
 
 Nước bắt đầu quay lại. Rất chậm, từng gợn một, bò lên bãi bùn, liếm vào chân những hàng cọc. Mấy chiếc thuyền nhỏ ra thăm đáy, người đứng lái gọi nhau í ới. Ông Khải đạp mãi chiếc xe mới chịu nổ máy.
 
-Nhìn lần cuối những đầu cọc đang chìm dần. Bảy trăm năm trước cũng có những hàng cọc như thế, đứng yên dưới nước, chờ đúng con nước của mình.
+Nhìn lần cuối những đầu cọc đang chìm dần, từng cái một, cái thấp trước, cái cao sau. Rồi chỉ còn mặt sông.
 
 ---
 
@@ -92,4 +88,4 @@ Nhìn lần cuối những đầu cọc đang chìm dần. Bảy trăm năm trư
 > Cắm cọc cho chắc.
 > Nước lên, nước xuống.
 > Nước đã rút sẽ về.
-> Mặt trăng vẫn ở đó, dù không ai nhìn.
+> Một bên trăng, một bên mặt trời.
