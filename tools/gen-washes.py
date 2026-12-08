@@ -9,6 +9,7 @@ edges feathered to white, so the reader can blend it with multiply (light) or in
 
   python3 tools/gen-washes.py                 # only missing washes
   python3 tools/gen-washes.py ch-3 ch-7       # these, regenerate
+  python3 tools/gen-washes.py ch-3 --portrait  # only the portrait wash
   python3 tools/gen-washes.py --reprocess     # rebuild the webp files from the masters, no API calls
 """
 import base64, io, json, os, sys, urllib.request
@@ -26,11 +27,12 @@ STYLE = ("Paint it as a clearly visible watermark for the page of a book: a Viet
          "darker accents (a few deep ink strokes on the main forms, dark pines, rocks, rooflines, figures), so the scene is "
          "immediately recognisable. Still lots of soft mist and untouched paper around the forms, and the ink fades into mist "
          "toward the edges. No hard outlines, no solid black fills, no frame. Calm, vast, atmospheric, like an old scroll seen "
-         "through morning mist. No text, no letters, no calligraphy, no signature, no red seal, no border.")
+         "through morning mist. No text, no letters, no calligraphy, no signature, no red seal, no border."
+         " Cultural accuracy: this is Vietnam. Any architecture is northern Vietnamese (low halls of brick and dark wood, heavy tiled roofs with gently upturned corners); never Chinese hexagonal pavilions, tall multi-tiered pagoda towers or Japanese torii gates. Any Buddhist monk is Vietnamese: shaven head, no beard, plain brown robe; never a Taoist sage or Chinese immortal.")
 LAND = " Wide landscape format. Compose the forms across the lower two thirds and the sides, with a calmer, mistier middle."
 PORT = (" Tall portrait format (2:3), for a phone screen. Compose it vertically: the main forms and ink accents sit at the bottom "
         "of the sheet and at the very top (peaks, branches, sky features), with a calm, open, misty band of paper in the middle "
-        "where text will be laid over it.")
+        "where text will be laid over it. That middle band is pale: white paper and the lightest silver mist, never a dark or black wash.")
 
 def ids():
     return [k for k in json.loads((ROOT / 'tools/plates.json').read_text())['plates'] if k.startswith('ch-')]
@@ -76,7 +78,7 @@ def main():
         for pid in args or ids(): process(pid); process(pid, True); print('processed', pid)
         return
     # (id, portrait) pairs still to do; naming ids regenerates both orientations.
-    todo = [(pid, p) for pid in (args or ids()) for p in (False, True)
+    todo = [(pid, p) for pid in (args or ids()) for p in ((True,) if '--portrait' in sys.argv else (False, True))
             if args or not (OUT / (f'{pid}-p-1080.webp' if p else f'{pid}-1600.webp')).exists()]
     def job(t):
         pid, portrait = t
