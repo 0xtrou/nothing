@@ -91,7 +91,7 @@ My friend stands in the middle of the courtyard at chùa Hoa Yên, facing the va
 
 I only see him standing there a long time. When his shoulders drop, he speaks.
 
-“Downstairs. Talk it over with Mum, will you? As far as I’m concerned, go ahead.”
+“About the shop. See where Mum wants the bench. I’ll come home and help clear the room.”
 
 Then he laughs. Then he lifts a hand to wipe his eyes, and tells the novice sweeping the courtyard that it's the mountain wind, it stings.
 
@@ -131,7 +131,7 @@ Mr. Phong sets his cup down and stops laughing. Quang sits very still too.
 
 Three in the afternoon. A tea stall at the foot of the mountain, right by the Giải Oan stream, charcoal smoke drifting blue.
 
-Out in the car park, the pilgrim group has just come down. Their leader still has the loudspeaker clipped to his belt, still preaching on letting go. At roll call he tells everyone to take their time, then urges the driver to shut the doors and keep to the timetable. His bag of offerings gets the seat beside him.
+Out in the car park, the pilgrim group has just come down. Their leader has a loudspeaker clipped to his belt and is preaching on letting go. At roll call he tells everyone to take their time, then urges the driver to shut the doors and keep to the timetable. His bag of offerings gets the seat beside him.
 
 The sound of a motorbike turning in from the road, familiar as the bicycle bell of long ago. Tùng props the bike up and takes off his helmet. Hair cut short, oil still in the creases round his nails. He stands looking at his elder brother a while, then sits down on the plastic stool opposite.
 

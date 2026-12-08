@@ -10,7 +10,7 @@
 
 ---
 
-Several days following the Red River, sometimes by ferry, sometimes on a coach running along the dyke. At the Bạch Hạc confluence the Lô and the Đà pour in, and the red water thickens and widens, rolling on like a herd of buffalo wading. The ferryman jerks his chin toward Nghĩa Lĩnh mountain, faint in the distance, and recites it like a greeting to his passengers: "Wherever you go, upstream or down, remember the Ancestors' day, the tenth of the third month."
+Several days following the Red River, sometimes by ferry, sometimes on a coach running along the dyke. The Đà joins the Red River at Trung Hà. Down at Bạch Hạc the Lô meets it too. The thick red water rolls slowly past the side of the ferry. The ferryman jerks his chin toward Nghĩa Lĩnh mountain, faint in the distance, and recites it like a greeting to his passengers: "Wherever you go, upstream or down, remember the Ancestors' day, the tenth of the third month."
 
 Then Hà Nội. The sandbank ferry docks at Lane 76 An Dương at dusk. Long Biên bridge lies across the sky, rust-red, a train crossing it with a roar like thunder on a tin roof. From the dyke he looks toward Chùa Bộc, a few kilometres of streets away. At this hour, there, a pot of rice has just been switched on. He stands a long time. Then to the bus station, and the coach along Highway 18 to Cái Rồng; the next morning, the boat out to the island.
 
@@ -46,7 +46,7 @@ Far out, the stone islands of Bái Tử Long bay rise from the morning mist, one
 
 An old woman finishes lighting incense at the Mother's shrine, sits down on its step and squints out toward the father and daughter. Seeing a stranger sitting nearby, she shifts over to make room, asks nothing, as if anyone sitting on this step belonged to the village. Her name is Hòa; she has kept this shrine for almost forty years.
 
-Thirty-five years ago, she taught her own son to swim on this very beach. Her husband taught her to read the waves: long waves mean calm weather, short crowding ones mean wind is coming. He went out to sea one day and didn't come back. Now her son, Lực, is teaching little Sò, her granddaughter.
+When her husband was alive he taught her to read the waves: long ones meant calm weather, short ones crowding in meant wind was coming. A few years after he went to sea and never came back, she brought Lực to this very beach to teach him to swim. Now it’s his turn to teach little Sò, her granddaughter.
 
 "He's teaching her in such a hurry," she says, eyes never leaving the two of them. "Since the start of the month, out here every morning. As if he's afraid the sea will leave."
 

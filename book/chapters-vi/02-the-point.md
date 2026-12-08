@@ -64,7 +64,7 @@ Bảy trăm năm trước, có một ông vua cởi áo bào, khoác áo nâu, l
 
 Một ông cụ tóc bạc, áo lam, vừa lên trước đoàn của mình, chỉ tay về phía vệt bạc xa xa ở phía đông nam, nơi mây bắt đầu mỏng. "Phía ấy là Bạch Đằng. Đức Thánh Trần cắm cọc dưới sông, chờ nước triều rút." Một người lên núi, một người giữ sông. Cùng một thời, cùng một đất.
 
-Cô gái áo lam lúc nãy nhường lối trên dốc cũng đã lên tới, đứng cạnh ông cụ. Cô nói thêm, giọng nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Không hiểu vì sao, anh cũng cúi đầu theo.
+Một cô gái áo lam vừa lên tới, đứng cạnh ông cụ. Nghe thế, cô nói nhỏ: "Còn rừng này là của Mẹ. Bà em ở quê bảo, vào rừng phải xin phép Mẫu Thượng Ngàn." Cô cúi đầu chào khoảng rừng tối dưới chân. Không hiểu vì sao, anh cũng cúi đầu theo.
 
 ## Những người đi chậm
 
@@ -74,7 +74,7 @@ Cô gái áo lam lúc nãy nhường lối trên dốc cũng đã lên tới, đ
 
 Gần năm giờ, cả đoàn thiền hành lên tới đỉnh. Không ai reo lên, không ai giơ điện thoại. Họ trải tấm bạt xuống đá, ngồi xếp bằng, lưng thẳng, mắt khép hờ, quay mặt về phía đông.
 
-Thầy Tịnh Minh dẫn đoàn mới hai mươi sáu tuổi. Cô gái nhường lối tên Hà, làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Ông cụ Thành ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
+Thầy Tịnh Minh dẫn đoàn mới hai mươi sáu tuổi. Cô gái ấy tên Hà, làm kế toán ở Hà Nội, tháng nào cũng xin nghỉ một cuối tuần để lên đây. Ông cụ Thành ngoài bảy mươi, năm nào cũng đi, năm nay chậm hơn năm ngoái một chút.
 
 Quang gập sách, nheo mắt nhìn vị thầy trẻ một lúc lâu, rồi bật cười khẽ. "Ông thầy này hồi đại học ngồi cạnh tôi, ngủ gật suốt giờ triết." Thầy Tịnh Minh vẫn nhắm mắt, nhưng khóe miệng hơi cong lên.
 

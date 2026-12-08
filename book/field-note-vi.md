@@ -1,6 +1,6 @@
 # Ghi chú về những bậc đá
 
-*Ghi chú viết thêm sau hai mươi ba chương, cho người đọc đã hỏi: anh bạn của tôi đếm bậc đá để làm gì, và đếm tới đâu thì thôi?*
+*Ghi chú về một chỗ nghỉ chân trên đường lên Yên Tử.*
 
 ---
 

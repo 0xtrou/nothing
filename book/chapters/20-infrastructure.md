@@ -48,7 +48,7 @@ Water coming down from the forest has no shape. It can go anywhere. Left to itse
 
 But here people have built banks. Each earth bank only a hand's span high, a foot's width across. And yet thanks to it the water stops, settles, and rice grows on the back of a mountain.
 
-Mr. Phong pours coffee and hands over a cup. "When I first started the roastery, I had no banks. Anyone called, I answered; any job, I took; up every night." He takes a sip. "Nearly washed the whole roastery away, and the family with it. My wife had to build the banks for me."
+Mr. Phong pours coffee and hands him a cup. The two stand aside on the bank to let Mr. Páo pass.
 
 ## The Notch
 
@@ -104,7 +104,7 @@ Eight o'clock. The mist has all burned off. The valley is gold and green now, bl
 
 Mr. Phong screws the lid on his thermos and stands. "I ought to go and check my own banks," he says, half joking. Then he takes out his phone and calls someone, his voice suddenly much quieter. A few words carry:
 
-"...I won't be at the meeting this week. You decide. I trust you."
+“…I won’t be back for the meeting this week. You sit down with everyone. Drop me a line when you’re done.”
 
 My friend sits on alone. After a while he rolls up his trousers and wades down to the bank below the veranda, after Mr. Páo. He hands him the hoe and points to a low spot. A scoop of mud, packed on, smoothed flat. Lopsided. The man bursts out laughing and smooths it again for him.
 

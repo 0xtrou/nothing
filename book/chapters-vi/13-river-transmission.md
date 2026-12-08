@@ -10,7 +10,7 @@
 
 ---
 
-Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy dọc đê. Qua ngã ba Bạch Hạc, sông Lô, sông Đà đổ vào, nước đỏ đặc lại, rộng ra, lừ lừ như một đàn trâu đang lội. Ông lái đò hất hàm về phía núi Nghĩa Lĩnh mờ mờ phía xa, đọc như đọc câu chào khách: "Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mùng mười tháng Ba."
+Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy dọc đê. Sông Đà nhập vào sông Hồng ở Trung Hà. Xuống tới Bạch Hạc, lại gặp sông Lô. Nước đỏ quạch, lừ lừ trôi qua mạn đò. Ông lái đò hất hàm về phía núi Nghĩa Lĩnh mờ mờ phía xa, đọc như đọc câu chào khách: "Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mùng mười tháng Ba."
 
 Rồi Hà Nội. Đò bãi giữa cập bến ngõ 76 An Dương lúc chiều tà. Cầu Long Biên nằm vắt ngang trời, gỉ đỏ, một đoàn tàu chạy qua rầm rập như sấm qua mái tôn. Đứng trên đê nhìn về phía Chùa Bộc, cách mấy cây số phố. Giờ này, ở đó, có một nồi cơm vừa cắm. Đứng lâu. Rồi ra bến xe, đón chuyến xe khách theo quốc lộ 18 ra Cái Rồng, sáng hôm sau lên tàu ra đảo.
 
@@ -46,7 +46,7 @@ Ngoài xa, những hòn đảo đá của vịnh Bái Tử Long nhô lên khỏi
 
 Một bà cụ thắp hương ở miếu Mẫu xong, ngồi xuống bậc miếu, nheo mắt nhìn ra chỗ hai bố con. Thấy người lạ ngồi gần, bà nhích sang chừa chỗ, chẳng hỏi han gì, như thể ai ngồi bậc miếu này cũng là người trong làng. Bà tên Hòa, giữ cái miếu này đã ngót bốn mươi năm.
 
-Ba mươi lăm năm trước, chính bà dạy con trai mình bơi ở đúng bãi này. Chồng bà dạy bà đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Ông đi biển một chuyến rồi không về. Giờ con trai bà, anh Lực, dạy cái Sò, cháu bà.
+Hồi chồng còn sống, bà học ông cách đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Mấy năm sau chuyến ông đi biển không về, bà đưa thằng Lực ra đúng bãi này mà dạy bơi. Giờ đến lượt nó dạy cái Sò, cháu bà.
 
 "Nó dạy gấp lắm," bà nói, mắt không rời hai bố con. "Từ đầu tháng, sáng nào cũng ra. Như sợ biển bỏ đi mất."
 

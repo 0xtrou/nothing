@@ -12,7 +12,7 @@
 
 Hoàng Su Phì. Năm giờ chiều, giữa tháng Mười.
 
-Mặt trời đã xuống sau dãy núi phía tây. Ruộng bậc thang dưới thung lũng ngả vàng, bậc trên vàng hơn bậc dưới, vì trên cao lúa chín muộn. Khói bếp bay lên từ những mái nhà, thẳng tắp, rồi nằm ngang khi gặp gió. Hơi lạnh bắt đầu bò lên từ dưới suối, len vào cổ áo.
+Mặt trời đã xuống sau dãy núi phía tây. Dưới thung lũng, những thửa đã gặt lộ gốc rạ. Trên mấy bậc cao, lúa vẫn đứng vàng từng vạt. Khói bếp bay lên từ những mái nhà, thẳng tắp, rồi nằm ngang khi gặp gió. Hơi lạnh bắt đầu bò lên từ dưới suối, len vào cổ áo.
 
 Anh bạn của tôi và Quang đi bộ đoạn cuối, sau khi chiếc xe ôm thả hai người ở chân dốc. Quang lên từ Hà Nội, bảo là để xem lúa chín, chụp nốt mấy tấm cho tập ảnh. Đi được nửa dốc đã thở như kéo bễ, vừa thở vừa chửi cái dốc.
 
