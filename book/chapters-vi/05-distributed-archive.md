@@ -74,7 +74,7 @@ Người đi rừng xưa xin phép Mẹ trước khi vào rừng. Mẫu Thượn
 
 Anh nhớ tới mẹ mình, ở dưới kia, trong một con ngõ nhỏ sau phố Chùa Bộc. Mẹ quê Bắc Ninh, ba mươi năm đứng máy ở nhà máy dệt, về hưu rồi vẫn dậy từ năm giờ. Hồi bé ru hai anh em, mẹ không à ơi, mẹ hát quan họ, khe khẽ, cứ một câu ấy lặp đi lặp lại: *"Người ơi người ở đừng về."*
 
-Mẹ chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Hát "đừng về", mà mẹ chưa bao giờ giữ lại. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
+Mẹ chưa bao giờ hiểu hết đứa con cứ đi đâu biền biệt, mỗi lần về búi tóc lại dài thêm. Hát "đừng về", mà mẹ chưa bao giờ giữ lại. Lần nào cũng chỉ dúi vào ba lô một lọ muối vừng, cười bảo: "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn." Rồi đứng ở đầu ngõ, không vẫy, cho tới khi con khuất hẳn.
 
 ## Đứa bé đuổi bông
 
@@ -104,6 +104,6 @@ Gió lấy nó đi. Đứa bé dưới kia ngẩng lên, chạy theo, không k�
 
 > Không giữ điều quý ở một chỗ.
 > Gửi mình đi, như cây gửi hạt theo gió.
-> Mỗi người thương giữ một mảnh,
+> Mỗi người yêu thương giữ một mảnh,
 > ở những nơi mình không bao giờ thấy.
 > Mở tay, như Mẹ mở tay.

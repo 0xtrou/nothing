@@ -44,7 +44,7 @@ Tôi cũng không đáp. Tôi chỉ để câu hỏi ở yên đó, giữa ba ng
 
 Anh nghĩ: nếu có ai ở bên kia, hẳn họ cũng đang ngửa mặt, cũng đang hỏi đúng câu ấy. *Mình có thuộc về điều gì không?* Chỉ riêng việc có người hỏi, ở cả hai bờ, đã là một dấu vết rồi. Không phải bằng chứng. Chỉ là dấu vết.
 
-Quang nói, vẫn nhìn lên: không bao giờ biết chắc thì cũng chẳng sao. Có mặt, góp vào bài hát chung, thương người bên cạnh. Câu trả lời ấy không đổi dù trời có ai hay không.
+Quang nói, vẫn nhìn lên: không bao giờ biết chắc thì cũng chẳng sao. Có mặt, góp vào bài hát chung, yêu thương người bên cạnh. Câu trả lời ấy không đổi dù trời có ai hay không.
 
 ·
 

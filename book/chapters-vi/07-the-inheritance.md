@@ -82,11 +82,11 @@ Rồi mây đi. Mọi thứ hiện lại, ướt và sáng hơn.
 
 Anh cúi đầu. Không biết là chào ai.
 
-## Mẹ thương cả cây nằm
+## Mẹ yêu thương cả cây nằm
 
 Cây non kia vẫn là chính nó: lá riêng, dáng riêng, nghiêng riêng về phía ánh sáng. Mà nó cũng là cây già, là đá dưới chân núi, là nấm, là rêu, là trận mưa đêm qua.
 
-Mẫu Thượng Ngàn không chọn cây nào để thương. Mẹ thương cây đang đứng, và thương cả cây đã nằm xuống.
+Mẫu Thượng Ngàn không chọn cây nào để yêu thương. Mẹ yêu thương cây đang đứng, và yêu thương cả cây đã nằm xuống.
 
 ·
 

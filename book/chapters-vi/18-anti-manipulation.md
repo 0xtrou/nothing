@@ -1,22 +1,26 @@
-# Chương XVIII: Con thuyền không buộc dây
+# Chương XIX: Con thuyền không buộc dây
 
 *Cuộn thứ tư · Sông và biển*
 
 ---
 
-> *Cuối hè —*
+> *Đầu tháng Chín —*
 > *thuyền rời bến,*
 > *không ai cởi dây.*
 
 ---
 
-Bến làng chài. Bốn giờ rưỡi sáng, buổi sáng cuối cùng ở biển.
+Bến làng chài Quan Lạn. Bốn giờ rưỡi sáng, buổi sáng cuối cùng ở biển.
+
+Bão qua được hai hôm thì có chuyến tàu đầu tiên ra đảo. Anh bạn của tôi trở ra, để chào bà Hòa một lần cho tử tế, rồi mới đi.
 
 Phía đông, trời đã ngả màu tro. Gió mát, còn vương hơi mưa đêm qua. Mặt nước gợn nhẹ, đen như mực mài chưa kỹ, lấm tấm ánh đèn.
 
 Những chiếc thuyền đi đêm đang về. Tiếng máy nổ lụp bụp từ xa, rồi tắt. Người ta lội xuống, đẩy thuyền vào chỗ nước nông, thả neo, khiêng những thúng cá lên bờ, cá bạc lấp lánh như những thỏi bạc ướt. Không ai buộc thuyền vào cọc. Ở đây không có cọc. Chỉ có cát, nước, và những mỏ neo nhỏ cắm xuống bùn.
 
 Tối nay, những chiếc thuyền này sẽ lại ra khơi. Sáng mai, phần lớn sẽ lại về.
+
+Ở cầu tàu, chuyến tàu khách sáu giờ vào Cái Rồng đã nằm chờ, máy chưa nổ.
 
 ## Những chấm đỏ
 
@@ -46,11 +50,19 @@ Trên cát, một ông lão đang vá lưới dưới ngọn đèn bão, con tho
 
 "Vâng. Lên núi, xem ruộng bậc thang mùa lúa."
 
-Ông gật đầu, cúi xuống vá tiếp. "Ừ. Đi được thì cứ đi. Biển nó có chạy đâu."
+Ông gật đầu, cúi xuống vá tiếp. "Ừ. Đi một ngày đàng học một sàng khôn. Biển nó có chạy đâu." Con thoi dừng một nhịp. "Thằng Lực cũng đi chuyến sáu giờ."
+
+## Tờ giấy gập tư
+
+Từ bậc miếu nhìn xuống, hôm nào hai bố con trong sóng sớm cũng đẹp như tranh tết. Tới gần mới thấy, sáng nay, trong túi áo ngực anh Lực có một tờ giấy gập tư, mép đã sờn vì mở ra gập vào nhiều lần. Giấy hẹn ngày vào làm ở một xưởng đóng tàu trong Vũng Tàu.
+
+Anh Lực ngồi xổm trên cầu tàu, cái túi vải dưới chân, rít một hơi thuốc. "Cá ít quá anh ạ. Thuyền ra mười chuyến thì bảy chuyến về không." Anh búng tàn thuốc xuống nước. "Phải dạy con bơi xong đã. Biển này không có bố, thì cũng phải có cái gì đỡ nó."
+
+Bây giờ mới hiểu những buổi sáng dạy gấp, ngày nào cũng ra, từ đầu tháng Bảy. Không phải sợ biển bỏ đi.
 
 ## Cửa không giấu
 
-Quang ra bến lúc trời vừa hửng, ba lô trên vai. Trưa nay về lại thành phố.
+Quang ra bến lúc trời vừa hửng, ba lô trên vai. Cũng chuyến sáu giờ, về lại thành phố.
 
 Đứng cạnh nhau, nhìn những chiếc thuyền không buộc dây. Quang nhặt một vỏ ốc, xoay xoay trong tay.
 
@@ -60,11 +72,18 @@ Quang ra bến lúc trời vừa hửng, ba lô trên vai. Trưa nay về lại 
 
 Đầu bãi, bà cụ giữ miếu Mẫu Thoải đã thắp xong nén hương đầu ngày. Lá cờ trắng bay ngang theo gió biển, như mọi buổi sáng ở đây.
 
-Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không giữ, không dặn dài. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
+Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không giữ, không dặn dài. Mắt bà nhìn qua vai anh, ra phía cầu tàu, nơi có một cái lưng đang ngồi xổm. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
 
 "Bến không giữ thuyền đâu," bà nói. "Thuyền về là vì có người chờ."
 
-Con bé tập bơi hôm nọ chạy theo, dúi vào tay một cái vỏ sò trắng, mỏng như cánh hoa. Rồi chạy biến, không nói câu nào.
+Chị Duyên ngồi ở bậc miếu, bế bé Sò trong lòng. Con bé chưa tỉnh hẳn, má áp vào vai mẹ. Chị không ra cầu tàu. Chị nhìn ra đấy, khe khẽ hát, giọng hò sáng nào cũng giữ nhịp cho mười hai mái chèo giờ nhỏ như hơi thở:
+
+*"Thuyền về có nhớ bến chăng,*
+*Bến thì một dạ khăng khăng đợi thuyền."*
+
+Bà Hòa nói bến không giữ thuyền. Chị Duyên hát bến đợi thuyền. Hai người đàn bà ngồi cạnh nhau trên một bậc miếu, không ai cãi ai.
+
+Bé Sò tuột khỏi lòng mẹ, chạy theo, dúi vào tay chiếc khăn đỏ một cái vỏ sò trắng, mỏng như cánh hoa. "Chú đi cùng tàu bố cháu, chú trông bố cháu nhé." Rồi chạy biến về bậc miếu, không nói thêm câu nào.
 
 ·
 
@@ -76,9 +95,11 @@ Sáu giờ. Mặt trời đã nhô khỏi mặt biển, nắng trải một vệ
 
 Ba lô lên vai. Gói cá khô, cái vỏ sò, và chiếc điện thoại vẫn úp mặt trong ngăn ngoài. Chiều nay, ở một chỗ có bóng cây, sẽ mở lại, trả lời những gì cần trả lời. Phần còn lại cứ để đó.
 
-Trên bến, một chiếc thuyền nhỏ đang nhổ neo. Người lái giật dây máy, tiếng máy nổ giòn tan. Không ai phải cởi sợi dây nào giữ thuyền với bờ. Con thuyền quay mũi, rẽ một đường nước trắng, đi thẳng ra phía biển sáng.
+Tàu nổ máy. Anh Lực đứng ở đuôi tàu, hai tay nắm lan can, không vẫy. Trên bậc miếu, chị Duyên cũng không vẫy. Bé Sò giơ một bàn tay nhỏ lên, rồi lại úp mặt vào vai mẹ.
 
-Anh bạn của tôi quay lưng lại với biển, đi về phía con đường dẫn lên núi.
+Ngoài bến, mấy chiếc thuyền đi đêm vẫn nằm đó, không sợi dây nào buộc vào bờ. Tối nay chúng lại ra khơi. Sáng mai, phần lớn lại về.
+
+Anh bạn của tôi đứng cạnh anh Lực ở đuôi tàu, không nói gì. Đảo lùi dần, lá cờ trắng của Mẫu nhỏ lại thành một chấm. Phía trước là đất liền, và xa hơn nữa, là núi.
 
 ---
 
@@ -86,6 +107,6 @@ Anh bạn của tôi quay lưng lại với biển, đi về phía con đường
 
 > Không sợi dây nào kéo được, nếu không tự buộc vào.
 > Ở lại, với đôi mắt mở.
-> Ra đi, với lòng thương.
+> Ra đi, với lòng yêu thương.
 > Bến không giữ thuyền.
 > Thuyền về, vì có người chờ.

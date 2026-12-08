@@ -216,6 +216,11 @@ Ký hiệu: **Giữ** = không động. **Sửa nhẹ** = thêm hoặc chỉnh v
 | Ca dao | "Thuyền về có nhớ bến chăng / Bến thì một dạ khăng khăng đợi thuyền" | Chị Duyên hát ở chương con thuyền; đặt đối với lời bà Hòa "Bến không giữ thuyền". |
 | Ca dao | "Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt, đắng cay muôn phần" | Mù Cang Chải hoặc Hoàng Su Phì mùa gặt. |
 | Tục ngữ | "Anh em như thể tay chân" | Tùng nói đùa nửa mỉa, XXIII. |
+| Ca dao | "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn" | Mẹ cười nói khi tiễn con ở đầu ngõ (V, đã viết). Vọng lại ở cảnh căn bếp XXIII. |
+| Tục ngữ | "Đi một ngày đàng học một sàng khôn" | Ông lão vá lưới tiễn anh, chương con thuyền (XIX). |
+
+**Quy tắc lời con với mẹ (toàn bộ sách):** con nói với mẹ câu cú rõ ràng, lễ phép ("mẹ ạ", "con..."), và rất yêu thương mẹ. Không cụt lủn, không nói trống không.
+**Quy tắc từ:** dùng "yêu thương", không dùng "thương" đứng một mình để chỉ tình cảm.
 | Tục ngữ | "Uống nước nhớ nguồn" | Ngầm trong ch XII; chỉ dùng nếu thật tự nhiên. |
 | Thơ Trần Nhân Tông | Hai chỗ đã có | Giữ nguyên. |
 
