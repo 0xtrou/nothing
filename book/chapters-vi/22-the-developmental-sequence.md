@@ -76,6 +76,8 @@ Dưới đôi chân trần của con bé là đất. Đất không báo trước
 > *nắm cơm nắm*
 > *một nhúm muối vừng.*
 
+Lúc gánh lúa về, chị Mai đứng dậy định ghé vai vào một gánh, rồi chững lại, tay chống ngang lưng. Chị quay sang anh: "Anh gánh hộ em gánh này với. Lưng em hôm nay không được." Nói xong chị bật cười, như vừa nghe mình nói một câu lạ. Anh ghé vai vào gánh. Nặng hơn tưởng. Chị đi bên cạnh, tay không, hai bàn tay cứ đưa lên rồi lại thả xuống, chẳng biết để đâu.
+
 Trưa, cả nhà ngồi ăn cơm nắm trên bờ ruộng, lưng tựa vào những bó lúa. Anh mở lọ muối vừng, giờ chỉ còn non nửa, rắc cho mỗi người một nhúm.
 
 Bố chị Mai cầm nắm cơm, nhìn cái lọ rất lâu. "Hồi ấy lên đây," ông nói, "ai cũng có một gói mẹ hoặc vợ rang cho." Rồi ông ngâm khẽ, giọng khàn như gió lùa qua rạ:
@@ -94,6 +96,8 @@ Năm tám tư, lần đầu tiên mẹ rang muối vừng, là rang cho bố man
 > *qua những hàng bia.*
 
 Hết vụ gặt, bố chị Mai đưa anh lên Vị Xuyên. Chiếc Win cũ của ông bò qua những con dốc đá tai mèo, ba tiếng đường núi, xuống tới quốc lộ 2 thì rẽ vào nghĩa trang. Ông dựng xe, bảo anh cứ đi, rồi một mình đi về phía một hàng mộ trên lưng đồi, mũ cầm tay.
+
+Núi đá tai mèo xám ngắt mọc lên giữa những nương ngô đã thu, mỏm nào cũng sắc như lưỡi cuốc. Núi chồng lên núi, lớp gần xám đá, lớp xa xanh lam, lớp xa nữa chỉ còn là một vệt mờ nối vào trời. Gió đầu đông rít qua những khe đá, lạnh và khô.
 
 Nghĩa trang Liệt sĩ Vị Xuyên nằm dưới chân những quả đồi xám. Mộ xếp thành hàng, hàng nối hàng, trắng một màu, chạy lên tận lưng đồi. Nhiều tấm bia chỉ khắc mấy chữ: *Liệt sĩ chưa xác định được thông tin.* Dưới chân đồi, sông Lô chảy chậm, sương còn vắt ngang mặt nước, xám như khói hương. Con sông bố bảo nước lạnh buốt tới xương.
 
@@ -126,6 +130,8 @@ Rồi tan.
 Năm giờ. Trời đầu đông tối nhanh. Chiếc Win cũ đổ dốc, máy nổ lụp bụp, bố chị Mai ngồi trước, im lặng suốt.
 
 Gió đầu đông lùa vào cổ áo. Anh quấn chiếc khăn đỏ thêm một vòng, chặt hơn mọi lần. Rồi bật chiếc đèn pin của bố, soi xuống mặt đường trước bánh xe. Một vệt sáng vàng, nhỏ, run run trên dốc đá.
+
+Dưới chân dốc, thung sông Lô chìm vào bóng tối. Chỉ còn mấy đốm đèn nhà ai lấm tấm ven sông, và trên trời, những dãy núi đá đen sẫm in lên nền xanh thẫm, nhọn như răng cưa, lặng như một hàng người đứng gác.
 
 Lúc dừng đổ xăng ở một quán ven đường, có sóng. Ngón tay gõ chậm từng chữ: *"Mẹ ơi, con ở trên này thêm ít lâu, phụ nhà chị Mai mẹ ạ. Mùng một tháng Mười Một con lên Yên Tử thắp hương, xong con về ăn cơm với mẹ. Mẹ giữ sức khỏe, đợi con nhé."*
 

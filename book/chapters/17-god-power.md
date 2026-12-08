@@ -14,6 +14,8 @@ The fishing village on Quan Lạn. Ten to five in the morning.
 
 The sea is calm, the colour of lead. A thin band of mist lies flat across the water, like a dry brush dragged across paper. The wind is still cold. The sand underfoot is damp and fine.
 
+Far out, the stone islands are not yet awake, only strokes of ink a shade darker than the sky. A night boat coming in late, its lamp still lit, drifts like a star that has sunk too low. The casuarinas behind murmur on, steady as the whole island breathing.
+
 The festival at Quan Lạn communal house is less than two weeks away, the day the whole island pours out to watch the boat race. The rowing crew trains before light, so they're back before the sun gets fierce. The race boat is long and narrow, painted black, a pair of staring eyes painted on its bow. Twelve people sit in two rows, each with a short oar. Most are young fishermen, broad-shouldered, sunburnt. One man is past sixty.
 
 At the stern, holding the steering oar, is Duyên, in her thirties: little Sò's mother, Lực's wife, Bà Hòa's daughter-in-law. She doesn't row. She steers, and she chants.
@@ -61,6 +63,8 @@ I am in the silence between two chants, when the whole crew breathes in together
 Breathe in. Not his rhythm. The boat's.
 
 The oar goes in. Right.
+
+The sun clears the casuarinas. The grey bay turns silver, then gold. The far islands are still asleep in mist, no more than a pale stroke of ink. Twelve oars go in together, and the water flies up in a row of sunlit dust.
 
 ## Inside the Boat
 

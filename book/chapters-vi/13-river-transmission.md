@@ -14,6 +14,8 @@ Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy d�
 
 Rồi Hà Nội. Đò bãi giữa cập bến ngõ 76 An Dương lúc chiều tà. Cầu Long Biên nằm vắt ngang trời, gỉ đỏ, một đoàn tàu chạy qua rầm rập như sấm qua mái tôn. Đứng trên đê nhìn về phía Chùa Bộc, cách mấy cây số phố. Giờ này, ở đó, có một nồi cơm vừa cắm. Đứng lâu. Rồi ra bến xe, đón chuyến xe khách theo quốc lộ 18 ra Cái Rồng, sáng hôm sau lên tàu ra đảo.
 
+Đêm ấy xe chạy men bờ vịnh. Qua ô kính mờ hơi nước, biển hiện ra từng quãng giữa những rặng núi đá, đen thẫm, lặng như mực mài chưa dùng. Những hòn đảo mọc lên từ nước, hòn nọ khuất sau hòn kia. Rồi một quãng đèn câu mực xa tít, lấm tấm như ai rắc gạo trên tấm vải đen.
+
 Làng chài trên đảo Quan Lạn, ngoài vịnh Bái Tử Long. Năm giờ rưỡi sáng, đầu tháng Bảy.
 
 Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng lì tới tận chân trời, nơi mặt trời vừa nhô lên một nửa, đỏ như lòng đỏ trứng. Những chiếc mủng tre, thứ thuyền thúng nhỏ của người vùng này, nằm úp trên cát như những cái bát khổng lồ ai úp sau bữa cơm. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
@@ -33,6 +35,8 @@ Con bé đạp. Nước bắn tung tóe. Một con sóng nhỏ tới, nâng cả
 Rồi không chạm nữa.
 
 Con bé không biết. Biển đang đỡ nó.
+
+Ngoài xa, những hòn đảo đá của vịnh Bái Tử Long nhô lên khỏi sương sớm, hòn nọ nối hòn kia, như một đàn trâu đá đang lội ra khơi. Sương bám thấp trên mặt nước, trắng đục, chỗ dày chỗ mỏng. Một cánh chim biển bay ngang, không vỗ cánh, cứ thế trôi theo gió, rồi khuất sau một mỏm đá.
 
 ## Người giữ bản đồ
 

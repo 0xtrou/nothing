@@ -14,6 +14,8 @@ Làng chài Quan Lạn. Bốn giờ năm mươi sáng.
 
 Biển lặng, màu chì. Một dải sương mỏng nằm ngang trên mặt nước, như ai kéo một nét bút lông khô qua giấy. Gió còn lạnh. Cát dưới chân ẩm và mịn.
 
+Ngoài xa, những hòn đảo đá còn chưa thức, chỉ là những vệt mực đậm hơn nền trời một chút. Một con thuyền đánh đêm về muộn, đèn chưa tắt, trôi lững lờ như một ngôi sao lạc xuống thấp. Rặng phi lao sau lưng rì rào, đều như tiếng thở của cả hòn đảo.
+
 Chưa đầy hai tuần nữa là hội đình Quan Lạn, ngày cả đảo đổ ra xem bơi chải. Đội chèo tập từ lúc trời chưa sáng, để kịp về trước khi nắng lên gắt. Chiếc thuyền đua dài và hẹp, sơn đen, mũi vẽ đôi mắt trợn tròn. Mười hai người ngồi thành hai hàng, mỗi người một mái chèo ngắn. Phần lớn là ngư dân trẻ, vai rộng, da cháy nắng. Có một ông đã ngoài sáu mươi.
 
 Ở đuôi thuyền, cầm mái chèo lái, là chị Duyên, ngoài ba mươi: mẹ của bé Sò, vợ anh Lực, con dâu bà Hòa. Chị không chèo. Chị giữ lái, và chị hò.
@@ -61,6 +63,8 @@ Tôi ở trong khoảng lặng giữa hai câu hò, lúc cả đoàn cùng hít 
 Hít vào. Không phải nhịp của mình. Nhịp của cả thuyền.
 
 Mái chèo cắm xuống. Đúng.
+
+Mặt trời lên khỏi rặng phi lao. Mặt vịnh đang xám bỗng bạc ra, rồi vàng. Những hòn đảo xa còn ngủ trong sương, chỉ hiện lên một nét mực nhạt. Mười hai mái chèo cùng lúc cắm xuống, nước tóe lên thành một hàng bụi nắng.
 
 ## Người ở trong thuyền
 

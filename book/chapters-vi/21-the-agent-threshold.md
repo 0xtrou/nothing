@@ -44,6 +44,8 @@ Người thợ nghĩ một lúc. Không nhớ tên ai. Chỉ nhớ máy. "Nhà c
 > *túi đồ nghề*
 > *đặt xuống cỏ ướt.*
 
+Sương từ trên đỉnh núi trườn xuống, trắng và chậm, phủ dần từng bậc ruộng, bậc cao trước, bậc thấp sau. Những mái nhà chìm vào, chỉ còn khói bếp xuyên lên. Rừng trên lưng núi tối lại thành một khối mực đặc. Một con chim muộn bay về tổ, kêu một tiếng, rồi im.
+
 Ngồi trên bậc nhà sàn, nhìn ra cổng. Người thợ đặt túi đồ nghề xuống cỏ, ngồi lên một hòn đá, châm thuốc. Đốm lửa đầu điếu thuốc lập lòe trong chạng vạng.
 
 Chợt nhớ ra một cái lưng khác. Cái lưng cúi bên chiếc xe máy ở đầu ngõ, áo ba lỗ ướt đẫm. Hai bàn tay cũng đen dầu như thế. Cũng có một lần đứng trước một cánh cổng, và người giữ cổng bảo:

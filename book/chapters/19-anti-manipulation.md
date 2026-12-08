@@ -38,6 +38,8 @@ The screen keeps buzzing. The waves keep lapping.
 
 He lies listening to the waves a while. Then turns the phone face down on the pillow, pulls on his jacket, and goes out to the landing.
 
+Out at the landing the sky is only just greying. The sea lies flat as grey silk, with a single white line at the water's edge, fine as thread. The boats back from the night's fishing lie tilted on the sand, bows to the open sea, like buffalo resting with their eyes still on the fields. The wind has turned crisp; it smells of autumn.
+
 ## The Old Man Mending Nets
 
 > *Waning moon —*

@@ -44,15 +44,13 @@ He looks down for a long time.
 > *ripples on the back of a wave,*
 > *a wave on the back of the sea.*
 
-Look closer. On the back of every wave are small ripples the wind has just brushed across. Every wave rides on a longer swell rolling in from far offshore. That swell rides on the rising tide. That tide follows the moon.
+On the back of the next wave are small ripples the wind has just brushed across. Offshore, the swell rolls in long and slow, like someone breathing. The moon has already set behind the island, and still the tide follows it up, licking at the rock one ledge at a time.
 
 Out there a coracle rises on the back of a wave, wobbling, sinks from sight, then bobs up again like a cork. The man in it keeps paddling steadily, not once looking up at the waves.
 
 ## The Man Watching Waves
 
-Close to five, Quang opens his eyes. He looks at the sea for a long while before speaking, his voice hoarse from the wind:
-
-"Years of sitting, and I thought I was watching my thoughts. Only this morning I saw that thoughts rise like waves. Up, high, break, draw back." He is quiet a moment. "I read it long ago. Understanding it with your head is easy. Seeing it with your whole body, that was this morning."
+Close to five, Quang opens his eyes. He says nothing. He follows one wave, lips moving as if counting: "Up. High. Break. Back." Then another. Then another. Somewhere along the count he stops, and just sits, both hands open on his knees.
 
 Quang picks up the book and brushes off the sand, but doesn't open it. Then he suddenly winces and rubs both calves. "Mind you, sit this long on cold rock, and as well as the sea you get to see pins and needles."
 
@@ -64,7 +62,7 @@ Quang picks up the book and brushes off the sand, but doesn't open it. Then he s
 
 On the way back they pass the shrine of Mẫu Thoải at the head of the beach. Bà Hòa is up already, sweeping almond leaves from the yard, the bamboo broom swishing. The white flag streams sideways in the morning wind.
 
-She looks up at the two of them, then out to sea, and says, as if remarking on the weather: "Every wave goes home to the Mother in the end."
+She looks up at the two of them, then out to sea, and says, as if remarking on the weather: "Nice sea this morning. Boats can go out tomorrow."
 
 Then she bends and goes on sweeping.
 
@@ -78,7 +76,7 @@ Five-fifteen. The sun lifts over the horizon, a pink streak, without a sound.
 
 Light runs across the sea, and suddenly every wave is the same colour. There's no picking one out to watch any more. Only one great surface of water, breathing, heaving, glittering like the scales of an enormous fish.
 
-He climbs down to the edge of the rock and dips a hand in. Cold. The same sea that held up the child learning to swim, that carried the boat lamps that night, that is lapping at Quang's feet right now.
+He climbs down to the edge of the rock and dips a hand in. Cold. Far off, by the swimming beach, two small heads bob on the swell: Lực and little Sò, out early.
 
 Quang stands, stretches, then hops a few steps on pins and needles and nearly falls in. Laughs. For the first time, he laughs without looking as if he's thinking about something.
 
@@ -88,8 +86,8 @@ Another wave rears up out there, tall, white, proud. This time my friend watches
 
 *Recitation:*
 
-> Not one's own thoughts.
-> Only the place where thoughts appear.
-> This shape happens only once, and it is precious.
-> Living it fully, not to win.
-> When the wave lies down, the water is still water.
+> Sitting on cold rock till the legs go numb.
+> A wave rears up, tall, white,
+> and lies down.
+> A hand in the water:
+> still that same water.

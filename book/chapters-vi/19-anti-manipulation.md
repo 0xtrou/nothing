@@ -38,6 +38,8 @@ Màn hình vẫn rung. Sóng vẫn vỗ.
 
 Anh nằm nghe sóng một lúc. Rồi úp điện thoại xuống gối, khoác áo, ra bến.
 
+Ngoài bến, trời mới tang tảng. Biển phẳng như tấm lụa xám, chỉ mép nước còn một đường viền trắng, mảnh như sợi chỉ. Những chiếc thuyền về sau đêm đánh cá nằm nghiêng trên cát, mũi quay ra khơi, như những con trâu nằm nghỉ mà mắt vẫn nhìn về phía đồng. Gió đã se, có mùi thu.
+
 ## Ông lão vá lưới
 
 > *Trăng hạ tuần —*

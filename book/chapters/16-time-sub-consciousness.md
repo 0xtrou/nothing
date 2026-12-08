@@ -28,15 +28,11 @@ Yesterday afternoon, at the Yên Giang stake field, before dark, my friend stood
 > *wooden stakes underwater*
 > *waiting for the ebb.*
 
-In 1288, the Mongol-Yuan armies invaded for the third time. On this stretch of river near the sea, Prince Hưng Đạo, Trần Quốc Tuấn, had rows of sharpened wooden stakes driven into the riverbed. At high tide the stakes were hidden, the river looking as calm as anything. Then they waited.
+Yesterday afternoon, by the pond of stakes, Mr. Khải stood looking a long time before he pointed down at the water. "The year Mậu Tý, 1288. Prince Hưng Đạo had the stakes driven in at low tide. At high water they were hidden, the river as calm as anything." He paused. "Then they waited."
 
-The chronicles record that the enemy fleet, withdrawing down the river, was lured into the staked stretch while the tide was still high. When the tide went out, the ships struck the stakes, stuck fast, and broke apart.
+He said no more. The chronicles record the rest: the enemy fleet, withdrawing down the river, was lured into the staked stretch while the tide was still high. The tide went out. The ships struck the stakes, stuck fast, and broke apart. People along the rivers and the coast came to worship the prince, calling him Đức Thánh Trần.
 
-No one knows what he thought during those hours of waiting. The chronicles don't say. Only that he didn't fight the water. He understood it: when this river rises, when it falls. And then he let the tide do its part.
-
-People along the rivers and the coast later came to worship him, calling him Đức Thánh Trần. On Quan Lạn, the temple of his general stands with the Mother's shrine. He could read the water. The water itself belongs to the Mother.
-
-That battle was fought in the reign of King Trần Nhân Tông. A little over ten years later, the king went up Yên Tử as a monk and founded the Trúc Lâm school of Zen, the path my friend climbed at midnight. One house of Trần: one man holding the river, one opening the way up the mountain.
+That battle was fought in the reign of King Trần Nhân Tông. A little over ten years later, the king went up Yên Tử as a monk, along the very path my friend climbed at midnight.
 
 His father was a soldier holding a river too. Three years at Vị Xuyên, on the banks of the Lô. He rarely spoke of it; he only said the Lô that season was cold enough to bite to the bone.
 
@@ -82,7 +78,7 @@ The moon hasn't quite set. It is still faint in the west, like a stroke of pale 
 
 The water starts to come back. Very slowly, ripple by ripple, creeping up the mudflats, licking at the feet of the stakes. A few small boats go out to check the nets, their helmsmen calling to one another. Mr. Khải kicks his motorbike over and over before it finally starts.
 
-One last look at the tips of the stakes slowly going under. Seven hundred years ago there were rows of stakes like these too, standing still under the water, waiting for exactly the right tide.
+One last look at the tips of the stakes going under, one by one, the low ones first, then the tall. Then only the river.
 
 ---
 
@@ -92,4 +88,4 @@ One last look at the tips of the stakes slowly going under. Seven hundred years 
 > Driving the stakes in firmly.
 > The water rising, the water falling.
 > What has ebbed will return.
-> The moon is still there, whether or not anyone looks.
+> The moon on one side, the sun on the other.

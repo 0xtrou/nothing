@@ -68,6 +68,8 @@ More than seven hundred years ago, not far from here, Đức Thánh Trần had w
 > *a hundred lamps,*
 > *no one puts them out.*
 
+The next afternoon the sky changes colour. Cloud comes in from the open sea in long bands, lead-grey, so low it seems to brush the top of the cliff. The sea turns murky, the colour of young mud. The gulls all fly inland, calling hoarsely. The stone islands out in the bay, every line of them clear yesterday morning, blur now like ink meeting water.
+
 Two nights later, the storm arrives.
 
 Not a big one, but the waves rise higher than any other day, pounding the cliff all night like war drums. The wind shrieks through the gaps in the tiles, howling in bursts. Rain lashes sideways. The boats lie packed together in the cove, hulls grinding against each other. Every house keeps its lamp lit. No one sleeps.

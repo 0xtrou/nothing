@@ -44,6 +44,8 @@ Nửa đêm. Người chủ thuyền ngủ gà ngủ gật bên đống lưới.
 
 Thuyền trôi nhè nhẹ. Bốn phía là đen. Đen bên dưới, đen bên trên, đen tới tận chỗ không còn biết đâu là trên, đâu là dưới. Những ngọn đèn kia bỗng xa lắc, nhỏ xíu, mong manh như có thể tắt bất cứ lúc nào. Thấy mình bé như hạt muối rơi giữa biển. Tim đập nhanh, không hẳn sợ. Một thứ gì rộng quá, lớn quá, không ôm nổi.
 
+Rồi mắt quen dần. Trên đầu, sao mọc dày như cát. Dưới thuyền, mỗi lần sóng vỗ mạn, những đốm lân tinh xanh lét bùng lên rồi tắt, như sao rơi xuống biển mà chưa chịu chìm. Trời và nước, hai bầu sao úp vào nhau. Thuyền nằm ở giữa, nhỏ như một hạt thóc.
+
 ·
 
 Tôi trải mình ra giữa những ngọn đèn, đen và êm như một tấm nhung. Trên tấm nhung ấy, đốm sáng nào cũng rõ hơn.

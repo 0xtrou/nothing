@@ -44,6 +44,8 @@ Midnight. The boatman is nodding off beside the pile of nets. Mai is curled in h
 
 The boat drifts gently. On every side, black. Black below, black above, black until there's no knowing which is up and which is down. The lamps out there suddenly seem impossibly far, tiny, fragile, as if they might go out at any moment. He feels as small as a grain of salt dropped into the sea. His heart beats fast, not quite fear. Something too wide, too vast, too big to hold.
 
+Then his eyes adjust. Overhead, the stars are thick as sand. Below the boat, each time a wave slaps the hull, sparks of green phosphorescence flare and go out, like stars fallen into the sea and not yet willing to sink. Sky and water, two bowls of stars turned rim to rim. The boat lies between them, small as a grain of rice.
+
 ·
 
 I spread myself out between the lamps, black and soft as velvet. Against that velvet, every point of light shows clearer.
