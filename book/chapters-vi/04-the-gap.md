@@ -32,7 +32,7 @@ Tiếng chổi tới trước.
 
 Xoẹt. Một nhịp. Xoẹt. Rồi từ trong màn trắng, một vị sư già hiện ra như nét mực vừa thấm qua giấy. Áo nâu bạc màu, lưng hơi còng, đôi dép cao su mòn vẹt tới mỏng tang. Lá trúc ướt dính chặt vào đá, ông quét chậm rãi, từng bậc một, như thể cả buổi sáng, cả một đời, chỉ có mỗi việc ấy.
 
-Quang chắp tay chào. Vị sư gật đầu, tay vẫn không ngừng.
+Quang chắp tay, khẽ: "Bạch thầy Huệ Đăng." Vị sư gật đầu, tay vẫn không ngừng.
 
 Bên vệ đường, một cái ấm nhôm méo đặt trên hòn đá, cạnh hai cái chén sứt miệng. Có lẽ của ông. Có lẽ để cho bất cứ ai đi ngang.
 
@@ -71,6 +71,12 @@ Rồi vị sư dừng chổi. Ông ngẩng lên, nhìn anh, lần đầu tiên. 
 "Câu ấy thầy không biết." Ông cúi xuống, nhặt chiếc lá trúc vừa rơi đúng vào bậc đá đã quét sạch. "Bốn mươi năm ở núi, thầy vẫn chưa biết. Nhưng con hỏi thật, thì thầy nói thật."
 
 Ông thả chiếc lá vào cái sọt tre bên cạnh. Rồi quét tiếp.
+
+Được mấy bậc, ông lại dừng, hỏi một câu chẳng dính gì tới câu vừa rồi: "Đêm qua dưới kia, có gặp một bà cụ chống gậy tre không?"
+
+Anh gật đầu. "Bà lên tới đỉnh rồi ạ."
+
+"Ừ." Ông quét tiếp. Nhịp chổi không đổi, chỉ chậm đi một chút.
 
 Chỉ thế thôi.
 

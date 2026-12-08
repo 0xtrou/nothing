@@ -28,7 +28,7 @@ A few steps away, a man of about fifty in a heavy coat, a wool hat pulled down t
 
 "Coffee from the Central Highlands. Drink up and wake up. Coming all this way just to stay asleep would be a waste."
 
-The coffee is thick and bitter, with a scorched smell like a burning hillside field. Its steam rises in a white wisp and is gone into the wind. His name is Phong. Much later it turns out he built a coffee company everyone has had a cup from at least once. Right now he is just a talkative old man, boasting that this is his eleventh time up here. "The clouds are different every time. Like my wife. Sunshine in the morning, rain by the afternoon." The people nearby burst out laughing, and the laughter blows away too.
+The coffee is thick and bitter, with a scorched smell like a burning hillside field. Its steam rises in a white wisp and is gone into the wind. His name is Phong, from Buôn Ma Thuột, with a roastery and a handful of small cafés. A talkative old man, boasting that this is his eleventh time up here. "The clouds are different every time. Like my wife. Sunshine in the morning, rain by the afternoon." The people nearby burst out laughing, and the laughter blows away too.
 
 On the rock beside him, a younger man is reading by the light of a headlamp. A small book with a worn cover, Pali and Vietnamese running side by side. Quang. He reads slowly, a finger feeling along each line the way a foot feels for each step in the dark. Now and then he looks up at the sea of clouds, then down again, as if comparing the two.
 
