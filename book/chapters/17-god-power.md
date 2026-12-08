@@ -10,15 +10,15 @@
 
 ---
 
-The fishing village. Ten to five in the morning.
+The fishing village on Quan Lạn. Ten to five in the morning.
 
 The sea is calm, the colour of lead. A thin band of mist lies flat across the water, like a dry brush dragged across paper. The wind is still cold. The sand underfoot is damp and fine.
 
-The village festival is a little over a month away. The rowing crew trains before light, so they're back before the sun gets fierce. The race boat is long and narrow, painted black, a pair of staring eyes painted on its bow. Twelve people sit in two rows, each with a short oar. Most are young fishermen, broad-shouldered, sunburnt. One man is past sixty.
+The festival at Quan Lạn communal house is a little over a month away, the day the whole island pours out to watch the boat race. The rowing crew trains before light, so they're back before the sun gets fierce. The race boat is long and narrow, painted black, a pair of staring eyes painted on its bow. Twelve people sit in two rows, each with a short oar. Most are young fishermen, broad-shouldered, sunburnt. One man is past sixty.
 
-At the stern, holding the steering oar, is a woman in her thirties: the mother of the little girl who learned to swim, the daughter-in-law of the old woman who keeps the Mother's shrine. She doesn't row. She steers, and she chants.
+At the stern, holding the steering oar, is Duyên, in her thirties: little Sò's mother, Lực's wife, Bà Hòa's daughter-in-law. She doesn't row. She steers, and she chants.
 
-My friend sits on an upturned basket boat beside Quang. This morning Quang isn't meditating. He says he wants to watch this.
+My friend sits on an upturned coracle beside Quang. This morning Quang isn't meditating. He says he wants to watch this.
 
 The boat pushes off. At first everyone rows their own way. One oar down, another up. Water sprays everywhere, the boat rocks, the bow swings left.
 
@@ -82,9 +82,9 @@ Twenty to six. Sunlight has spread across the sea.
 
 The race boat comes right up to the shore. Twelve people jump into the water and haul it up the sand together, still chanting softly, laughter mixing with the surf. The young man from the bow claps the old man on the shoulder. The old man claps the red scarf on the shoulder, hard enough to hurt.
 
-She wades in last. The six-year-old runs out and hugs her mother's legs. She picks her up and walks on, humming something. Impossible to tell whether it's a rowing chant or a lullaby. Probably both.
+She wades in last. Little Sò runs out and hugs her mother's legs. She picks her up and walks on, humming something. Impossible to tell whether it's a rowing chant or a lullaby. Probably both.
 
-Quang is waiting on the sand, unable to stop laughing. "That first stroke, I thought you were trying to pick a fight with the sea."
+Quang is waiting on the sand, phone still half raised: he has just taken a picture, the whole crew rowing into the sun, twelve backs leaning as one, and a red dot out of time in the third row. Quang can't stop laughing. "That first stroke, I thought you were trying to pick a fight with the sea."
 
 Both palms blistered, burning. And in his chest, nothing but lightness.
 

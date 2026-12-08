@@ -62,7 +62,15 @@ My friend watches that closing space for a long time.
 
 His younger brother. Tùng. When they were small, every afternoon the two of them ran down to the Red River flats to fly kites. Tùng believed that if you flew one high enough it would touch an aeroplane. Tùng ran; he held the string. Always the same: he held the string.
 
-Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to clear the ground floor of the narrow house and open a motorbike repair shop. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out: "What would you know." A door slammed. Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over.
+Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to clear the ground floor of the narrow house and open a motorbike repair shop. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out:
+
+"What would you know."
+
+Tùng stood up and said it back in their mother's very voice: "And you, all these years going to see this place and that, have you grown any wiser?"
+
+A door slammed.
+
+Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over.
 
 Every Tết their mother sets out two pairs of chopsticks, then quietly puts one pair away.
 

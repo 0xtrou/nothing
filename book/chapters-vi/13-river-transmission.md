@@ -84,8 +84,6 @@ Xa xa, một người đàn ông trung niên đang thiền hành dọc bờ bi�
 
 Người làng bảo ông từng làm to ở thành phố, ba năm trước sau một lần nằm viện thì về đây, thuê căn nhà nhỏ cuối xóm. Sáng nào cũng đi dọc bãi một tiếng. Tối nào cũng gọi điện cho các con.
 
-Người đi dọc mép sóng và đứa trẻ tập bơi đang học cùng một bài. Một người ở đầu đời, một người ở giữa đời.
-
 ·
 
 > *Mặt trời lên cao —*
@@ -114,4 +112,4 @@ Lá cờ trắng của Mẫu vẫn bay.
 > Chỉ đứng trong nước, đủ gần để đỡ,
 > đủ xa để biển được dạy.
 > Giữ tấm bản đồ, còn biển là của người đi sau.
-> Buông tay từng phân một, và tin con sóng.
+> Hạ tay xuống từng phân một, để con sóng đỡ.

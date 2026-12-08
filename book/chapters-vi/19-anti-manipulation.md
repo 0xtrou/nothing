@@ -54,25 +54,23 @@ Trên cát, một ông lão đang vá lưới dưới ngọn đèn bão, con tho
 
 ## Tờ giấy gập tư
 
-Từ bậc miếu nhìn xuống, hôm nào hai bố con trong sóng sớm cũng đẹp như tranh tết. Tới gần mới thấy, sáng nay, trong túi áo ngực anh Lực có một tờ giấy gập tư, mép đã sờn vì mở ra gập vào nhiều lần. Giấy hẹn ngày vào làm ở một xưởng đóng tàu trong Vũng Tàu.
+Từ bậc miếu nhìn xuống, hôm nào hai bố con trong sóng sớm cũng đẹp như tranh tết. Tới gần mới thấy, sáng nay, trong túi áo ngực anh Lực có một tờ giấy gập tư, mép đã sờn vì mở ra gập vào nhiều lần.
+
+Giấy hẹn ngày vào làm ở một xưởng đóng tàu trong Vũng Tàu.
 
 Anh Lực ngồi xổm trên cầu tàu, cái túi vải dưới chân, rít một hơi thuốc. "Cá ít quá anh ạ. Thuyền ra mười chuyến thì bảy chuyến về không." Anh búng tàn thuốc xuống nước. "Phải dạy con bơi xong đã. Biển này không có bố, thì cũng phải có cái gì đỡ nó."
 
-Bây giờ mới hiểu những buổi sáng dạy gấp, ngày nào cũng ra, từ đầu tháng Bảy. Không phải sợ biển bỏ đi.
-
-## Cửa không giấu
+## Vỏ ốc
 
 Quang ra bến lúc trời vừa hửng, ba lô trên vai. Cũng chuyến sáu giờ, về lại thành phố.
 
-Đứng cạnh nhau, nhìn những chiếc thuyền không buộc dây. Quang nhặt một vỏ ốc, xoay xoay trong tay.
-
-"Hồi trước, cái gì mình thích, mình cũng muốn giữ chặt," Quang nói. "Bạn bè, công việc, cả cái chỗ ngồi thiền quen thuộc. Mãi rồi mới thấy, cái gì mình giữ chặt nhất thì hay tuột nhất." Quang thả vỏ ốc xuống cát. "Thứ tốt là thứ rời đi được, mà vẫn muốn quay lại."
+Đứng cạnh nhau, nhìn những chiếc thuyền không buộc dây. Quang nhặt một vỏ ốc, xoay xoay trong tay, áp lên tai nghe một lúc. Rồi đặt nó xuống mép nước. Một con sóng tới, lật nó hai vòng, rồi để nó nằm yên ở chỗ khác.
 
 ## Bến không giữ thuyền
 
 Đầu bãi, bà cụ giữ miếu Mẫu Thoải đã thắp xong nén hương đầu ngày. Lá cờ trắng bay ngang theo gió biển, như mọi buổi sáng ở đây.
 
-Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không giữ, không dặn dài. Mắt bà nhìn qua vai anh, ra phía cầu tàu, nơi có một cái lưng đang ngồi xổm. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
+Tới chào bà. Bà hỏi đi đâu. Bảo lên núi. Bà gật đầu, không dặn dài. Mắt bà nhìn qua vai anh, ra phía cầu tàu, nơi có một cái lưng đang ngồi xổm. Chỉ lẳng lặng vào nhà, mang ra một gói cá khô bọc giấy báo, buộc dây chuối. "Cho mẹ. Nướng lên, xé ra, chấm tương ớt."
 
 "Bến không giữ thuyền đâu," bà nói. "Thuyền về là vì có người chờ."
 
@@ -80,8 +78,6 @@ Chị Duyên ngồi ở bậc miếu, bế bé Sò trong lòng. Con bé chưa t�
 
 *"Thuyền về có nhớ bến chăng,*
 *Bến thì một dạ khăng khăng đợi thuyền."*
-
-Bà Hòa nói bến không giữ thuyền. Chị Duyên hát bến đợi thuyền. Hai người đàn bà ngồi cạnh nhau trên một bậc miếu, không ai cãi ai.
 
 Bé Sò tuột khỏi lòng mẹ, chạy theo, dúi vào tay chiếc khăn đỏ một cái vỏ sò trắng, mỏng như cánh hoa. "Chú đi cùng tàu bố cháu, chú trông bố cháu nhé." Rồi chạy biến về bậc miếu, không nói thêm câu nào.
 
@@ -95,7 +91,11 @@ Sáu giờ. Mặt trời đã nhô khỏi mặt biển, nắng trải một vệ
 
 Ba lô lên vai. Gói cá khô, cái vỏ sò, và chiếc điện thoại vẫn úp mặt trong ngăn ngoài. Chiều nay, ở một chỗ có bóng cây, sẽ mở lại, trả lời những gì cần trả lời. Phần còn lại cứ để đó.
 
-Tàu nổ máy. Anh Lực đứng ở đuôi tàu, hai tay nắm lan can, không vẫy. Trên bậc miếu, chị Duyên cũng không vẫy. Bé Sò giơ một bàn tay nhỏ lên, rồi lại úp mặt vào vai mẹ.
+Tàu nổ máy. Anh Lực đứng ở đuôi tàu, hai tay nắm lan can, không vẫy.
+
+Trên bậc miếu, chị Duyên cũng không vẫy.
+
+Bé Sò giơ một bàn tay nhỏ lên, rồi lại úp mặt vào vai mẹ.
 
 Ngoài bến, mấy chiếc thuyền đi đêm vẫn nằm đó, không sợi dây nào buộc vào bờ. Tối nay chúng lại ra khơi. Sáng mai, phần lớn lại về.
 
@@ -105,8 +105,8 @@ Anh bạn của tôi đứng cạnh anh Lực ở đuôi tàu, không nói gì. 
 
 *Lời nguyện:*
 
-> Không sợi dây nào kéo được, nếu không tự buộc vào.
-> Ở lại, với đôi mắt mở.
-> Ra đi, với lòng yêu thương.
-> Bến không giữ thuyền.
-> Thuyền về, vì có người chờ.
+> Thuyền đi đêm, sáng lại về.
+> Một gói cá khô bọc giấy báo, buộc dây chuối.
+> Một cái vỏ sò mỏng như cánh hoa trong túi áo.
+> Đứng ở đuôi tàu, không vẫy.
+> Để người trên bậc miếu hát cho trọn câu.

@@ -7,6 +7,7 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 ## A. Dàn dựng
 
 ### A1. Xương sống
+- **Động cơ gốc (core model):** hai câu: "Đi cho biết đó biết đây, ở nhà với mẹ biết ngày nào khôn" (lời mẹ, I và V; Tùng ném lại ở IX) và "Đi một ngày đàng học một sàng khôn" (ông lão vá lưới, XIX). Nhân vật nghĩ tới hai câu ấy, rồi mới có câu hỏi "khôn là gì", rồi chuyến đi, rồi bài học. Cái sàng tre mẹ sảy vừng là hình ảnh nối. Kết XXIII: mẹ sảy vừng trên sàng. Không câu nào giải thích sự buông tay hay tình yêu thương vô điều kiện: người đọc tự hiểu.
 - **Muốn:** đi tìm "điều chưa có tên" (ch I).
 - **Thật ra cần:** buông tay. Anh là trưởng nam, ôm cả nhà sau khi bố mất: nhà cửa, mẹ, đám giỗ, cả đời đứa em. Ôm hết nên không giữ được gì.
 - **Vật cản:** chính bàn tay nắm chặt của anh.

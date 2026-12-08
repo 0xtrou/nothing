@@ -10,13 +10,13 @@
 
 ---
 
-The rocky point at the end of the fishing village. Four-forty in the morning.
+The rocky point at the end of the fishing village on Quan Lạn. Four-forty in the morning.
 
 The sky has no colour yet. The sea is a sheet of grey paper laid out to the horizon, with only the white borders of waves running in to shore, one line after another, endless. The wind comes in from offshore, salty and cold. The rock under his hands is wet with dew, rough with barnacles.
 
 Several days have passed since the night out on the boat, yet the lamps from that night still burn in his eyes. This morning, out there, they have nearly all gone out. A few boats are coming home, engines puttering, trailing a silver wake.
 
-A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He arrived in the village yesterday afternoon at Mr. Phong's invitation, eight straight hours on a bus, and the moment he got off he demanded jellyfish noodle soup. The worn Pali book lies closed beside his foot. Every morning he sits like this, watching his breath.
+A few rocks away, Quang sits cross-legged, back straight, hands resting on his knees. He arrived in the village yesterday afternoon at Mr. Phong's invitation, nearly five hours by coach and boat in one go, and the moment he set foot ashore he demanded squid cakes. The worn Pali book lies closed beside his foot. Every morning he sits like this, watching his breath.
 
 My friend sits down without a word. In front of them both, the waves keep coming.
 
@@ -46,7 +46,7 @@ He looks down for a long time.
 
 Look closer. On the back of every wave are small ripples the wind has just brushed across. Every wave rides on a longer swell rolling in from far offshore. That swell rides on the rising tide. That tide follows the moon.
 
-Out there a basket boat rises on the back of a wave, wobbling, sinks from sight, then bobs up again like a cork. The man in it keeps paddling steadily, not once looking up at the waves.
+Out there a coracle rises on the back of a wave, wobbling, sinks from sight, then bobs up again like a cork. The man in it keeps paddling steadily, not once looking up at the waves.
 
 ## The Man Watching Waves
 
@@ -62,7 +62,7 @@ Quang picks up the book and brushes off the sand, but doesn't open it. Then he s
 > *carrying a strand of seaweed,*
 > *laying it on the sand.*
 
-On the way back they pass the shrine of Mẫu Thoải at the head of the beach. The old woman who keeps it is up already, sweeping almond leaves from the yard, the bamboo broom swishing. The white flag streams sideways in the morning wind.
+On the way back they pass the shrine of Mẫu Thoải at the head of the beach. Bà Hòa is up already, sweeping almond leaves from the yard, the bamboo broom swishing. The white flag streams sideways in the morning wind.
 
 She looks up at the two of them, then out to sea, and says, as if remarking on the weather: "Every wave goes home to the Mother in the end."
 

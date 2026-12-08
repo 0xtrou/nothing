@@ -62,7 +62,9 @@ Cuốn sách là một hành trình, do Hư Không kể về "anh bạn của t�
 - Lời thường, người thành phố đọc là hiểu; ít Hán Việt nặng.
 - Con nói với mẹ: câu cú rõ ràng, lễ phép ("mẹ ạ", "con..."), rất yêu thương mẹ. Không nói trống không, không cụt lủn.
 - Dùng "yêu thương", không dùng "thương" đứng một mình để chỉ tình cảm.
-- Đoạn hai đến bốn câu, nhiều chỗ thở.
+- Đoạn hai đến bốn câu, nhiều chỗ thở. Khoảnh khắc cao trào (một câu nói vỡ ra, một cánh cửa đóng, một lần lộ ra) đứng thành đoạn riêng, cho người đọc dừng lại mà cảm.
+- Không giải thích sự buông tay hay tình yêu thương vô điều kiện. Chỉ đặt cảnh, cử chỉ, đồ vật; người đọc tự hiểu. Khoảnh khắc cao trào (một câu nói vỡ ra, một cánh cửa đóng, một lần lộ ra) đứng thành đoạn riêng, cho người đọc dừng lại mà cảm.
+- Không giải thích sự buông tay hay tình yêu thương vô điều kiện. Chỉ đặt cảnh, cử chỉ, đồ vật; người đọc tự hiểu.
 - Giác quan trước hết: **lạnh, gió, mùi, tiếng**. Mùi nhựa thông, đá ướt dưới bàn tay, tiếng chuông ngân.
 - Màu thủy mặc: mực đen, xám bạc, trắng sương, xanh rêu. Bình minh chỉ là một vệt.
 - **Ý tưởng đi qua cảnh**: người đọc thấy trước, hiểu sau. Không gạch đầu dòng, không "làm ba việc", không "bài học", không ngụ ngôn kiểu "có thể làm hai điều khác".

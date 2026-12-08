@@ -28,11 +28,11 @@ The Monk in the Fog · The Wind Carries Seeds · The Bell of Hoa Yên
 **Scroll Three · The Old Forest** (VII–XII)
 The Fallen Tree Feeds the Forest · Light Under the Canopy · The Flock Turns · Split Trunk, Still Green · Three Hearth Stones · The Stream Finds Its Way
 
-**Scroll Four · River and Sea** (XIII–XVIII)
-The First Wave · Boat Lights in the Dark · The Wave That Knew the Sea · Stakes Waiting for the Tide · The Rowing Call · The Boat With No Rope
+**Scroll Four · River and Sea** (XIII–XIX)
+The First Wave · Boat Lights in the Dark · The Wave That Knew the Sea · Stakes Waiting for the Tide · The Rowing Call · The Cliff Before the Storms · The Boat With No Rope
 
-**Scroll Five · Back to Life** (XIX–XXIII)
-Terraces Holding Water · The Cliff Before the Storms · A Stranger at the Village Gate · Letting Go of a Mother's Finger · Down the Mountain
+**Scroll Five · Back to Life** (XX–XXIII)
+Terraces Holding Water · A Stranger at the Village Gate · Letting Go of a Mother's Finger · Down the Mountain
 
 **Appendix** · Field Note on the Stone Steps · Field Note on the Silver River
 

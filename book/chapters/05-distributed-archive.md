@@ -62,7 +62,7 @@ Then he pulls a handful of wet fern shoots from the basket and presses them into
 
 He goes on along the path to the stupa garden of Huệ Quang. There, nearly a hundred moss-covered stone stupas stand silent among the pines, tall and short in a jumble, like a crowd of travellers who stopped to rest seven hundred years ago. The stupas keep ashes. The teaching left the mountain with people long ago, in more steps than anyone could count.
 
-## The Mother Opens Her Hands
+## The Old Pine
 
 > *Slanting sun —*
 > *under the old pine*
@@ -70,11 +70,11 @@ He goes on along the path to the stupa garden of Huệ Quang. There, nearly a hu
 
 Under the old pine, the earth is damp and dark. Not one seedling can grow there. The mother's shade is too thick.
 
-Forest people of old asked the Mother's leave before entering the woods. Mẫu Thượng Ngàn, Mother of the mountains and every growing thing. The Mother shelters. But look at that pine: the Mother also opens her hands.
+Forest people of old asked the Mother's leave before entering the woods. Mẫu Thượng Ngàn, Mother of the mountains and every growing thing. Far off, at the cliff's edge, a few young pines stand teetering in the wind, a hundred paces from their mother's roots.
 
 He thinks of his own mother, down there, in a narrow lane behind Chùa Bộc street. She comes from Bắc Ninh; thirty years at a loom in the textile mill, and retired now she still gets up at five. When the two brothers were small she didn't sing them the usual lullabies. She sang quan họ, under her breath, the same line over and over: *"Stay, dear one, don't go."*
 
-She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. She sang "don't go", and never once held him back. Each time she only tucks a jar of sesame salt into his backpack and says, smiling, "Go and see this place and that. Stay home with your mother, and when would you ever grow wise?" Then she stands at the end of the lane, not waving, until he is out of sight.
+She has never quite understood a son who keeps wandering off for months, his topknot a little longer every time he comes home. Each time she only tucks a jar of sesame salt into his backpack, the sesame sifted carefully on the bamboo sieve, roasted golden, and says, smiling, "Go and see this place and that. Stay home with your mother, and when would you ever grow wise?" Then she stands at the end of the lane, not waving, until he is out of sight.
 
 ## The Girl Chasing Kapok
 
@@ -102,8 +102,8 @@ The wind takes it. The girl below looks up and runs after it, too late.
 
 *Recitation:*
 
-> Not keeping what is precious in one place.
+> Wind passing over the old pine's roots.
 > Sending oneself out, as a tree sends seeds on the wind.
 > Each person loved keeps one piece,
 > in places one will never see.
-> Opening the hands, as the Mother opens hers.
+> A jar of sesame salt at the bottom of the pack.
