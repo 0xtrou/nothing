@@ -5,7 +5,7 @@
 ---
 
 > *Chiều đầu hạ —*
-> *khói bếp nhà sàn*
+> *khói bếp nhà gỗ*
 > *lẫn vào mây núi.*
 
 ---
@@ -16,9 +16,9 @@ Mưa vừa tạnh. Mây kéo ngang lưng núi, thấp tới mức tưởng đưa
 
 Anh bạn của tôi đã đi bộ từ sáng, qua rừng già, qua những luống thảo quả dưới tán cây, giày ướt sũng, vai rã rời vì ba lô.
 
-Căn nhà xin ngủ nhờ là một nếp nhà sàn gỗ, mái thâm lại vì khói. Giày cởi ở đầu cầu thang. Bên trong tối và ấm. Mùi khói, mùi gỗ, mùi lá thuốc đang sôi lục bục.
+Căn nhà xin ngủ nhờ là một nếp nhà gỗ của người Dao Đỏ, vách ván, nền đất nện, mái thâm lại vì khói. Giày cởi ở bậc cửa. Bên trong tối và ấm. Mùi khói, mùi gỗ, mùi lá thuốc đang sôi lục bục.
 
-Giữa nhà là bếp lửa. Một khuôn đất nện vuông vức giữa sàn gỗ, trên đó ba hòn đá đứng thành vòng, đỡ một cái nồi to đen bóng. Lửa liếm quanh đáy nồi. Trên gác bếp treo những bắp ngô giống, những dải thịt hun khói đen như gỗ mun.
+Giữa nhà là bếp lửa. Ngay trên nền đất, ba hòn đá đứng thành vòng, đỡ một cái nồi to đen bóng. Lửa liếm quanh đáy nồi. Trên gác bếp treo những bắp ngô giống, những dải thịt hun khói đen như gỗ mun.
 
 Bà cụ ngồi sát bếp nhất, khăn quấn đầu, áo chàm thêu chỉ đỏ ở cổ, tay cời than bằng một que tre. Người con trai ngồi chẻ củi ở góc. Con dâu bày mâm. Hai đứa trẻ ngồi xổm cạnh bà, đứa lớn khâu dở một mảnh vải thêu, đứa bé ôm con mèo vằn ngủ gật.
 
@@ -58,7 +58,9 @@ Cơm chín. Con dâu đặt thêm hai cái bát. Không ai hỏi khách là ai, 
 
 Trước khi ăn, người con trai rót một chén rượu ngô, đặt lên bàn thờ tổ tiên ở góc nhà. Rồi rót cho anh một chén, cho ông Phong một chén. Người đã khuất, người đang sống, người lạ vừa tới: cùng một bữa cơm.
 
-Rượu ngô cay xé cổ. Ông Phong uống một hơi, nhăn mặt, rồi giơ ngón cái lên. Đứa bé ôm mèo phá lên cười, con mèo giật mình nhảy tót xuống gầm sàn.
+Anh lục ba lô, lấy lọ muối vừng của mẹ, xúc ra một đĩa nhỏ đặt giữa mâm. Đứa bé ôm mèo chấm thử một nhúm, rồi một nhúm nữa, rồi một nhúm nữa. Bà cụ nhìn, cười, lần đầu tiên trong tối.
+
+Rượu ngô cay xé cổ. Ông Phong uống một hơi, nhăn mặt, rồi giơ ngón cái lên. Đứa bé ôm mèo phá lên cười, con mèo giật mình nhảy tót ra cửa.
 
 Ông Phong nhìn lửa rất lâu.
 

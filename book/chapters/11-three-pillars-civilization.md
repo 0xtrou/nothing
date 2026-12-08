@@ -5,7 +5,7 @@
 ---
 
 > *Early summer evening —*
-> *smoke from a stilt house*
+> *smoke from a timber house*
 > *mingling with mountain cloud.*
 
 ---
@@ -16,9 +16,9 @@ The rain has just stopped. Cloud hangs across the mountainside so low it seems y
 
 My friend has walked since morning, through old forest, past rows of black cardamom growing under the canopy, shoes soaked, shoulders aching from the backpack.
 
-The house where he asks to sleep is a wooden stilt house, its roof blackened by smoke. Shoes off at the top of the ladder. Inside it is dark and warm. The smell of smoke, of wood, of medicinal leaves bubbling in a pot.
+The house where he asks to sleep is a Red Dao timber house, plank walls, a floor of beaten earth, its roof blackened by smoke. Shoes off at the threshold. Inside it is dark and warm. The smell of smoke, of wood, of medicinal leaves bubbling in a pot.
 
-In the middle of the house is the hearth. A square of packed earth set into the wooden floor, and on it three stones standing in a ring, holding up a big pot, black and glossy. Flames lick around its base. From the rack above hang seed corn and strips of smoked meat dark as ebony.
+In the middle of the house is the hearth. Right on the earth floor, three stones standing in a ring, holding up a big pot, black and glossy. Flames lick around its base. From the rack above hang seed corn and strips of smoked meat dark as ebony.
 
 The old woman sits closest to the fire, a cloth wound round her head, an indigo jacket with red embroidery at the collar, poking the coals with a bamboo stick. Her son sits splitting firewood in a corner. Her daughter-in-law sets out the tray. Two children squat beside the old woman, the elder sewing a half-finished piece of embroidery, the younger hugging a tabby cat that keeps nodding off.
 
@@ -58,7 +58,9 @@ The rice is done. The daughter-in-law sets out two more bowls. No one asks the g
 
 Before eating, the son pours a cup of corn liquor and sets it on the ancestral altar in the corner. Then he pours one for my friend, one for Mr. Phong. The dead, the living, the stranger just arrived: one meal.
 
-The corn liquor burns all the way down. Mr. Phong knocks his back in one go, grimaces, then gives a thumbs up. The little one with the cat bursts out laughing, and the cat leaps in fright and vanishes under the floor.
+He digs in his pack for his mother's jar of sesame salt and spoons some onto a small dish in the middle of the tray. The little one with the cat tries a pinch, then another, then another. The old woman watches and smiles, for the first time that evening.
+
+The corn liquor burns all the way down. Mr. Phong knocks his back in one go, grimaces, then gives a thumbs up. The little one with the cat bursts out laughing, and the cat leaps in fright and shoots out of the door.
 
 Mr. Phong looks at the fire for a long time.
 

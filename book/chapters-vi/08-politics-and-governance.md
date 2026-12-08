@@ -50,7 +50,7 @@ Gần mười giờ, một người phụ nữ Dao đi lên từ phía con suố
 
 Bà không hái trên cao. Bà cúi xuống tầng thấp nhất, nơi những đốm nắng vừa đi qua, ngắt vài cái lá ở cây này, vài cái ở cây kia. Không cây nào bà hái trụi. Không cây nào bà nhổ cả rễ.
 
-Thấy người lạ, bà dừng lại, nhìn cái khăn đỏ, rồi nhìn cái khăn đỏ trên đầu mình, cười khúc khích. "Khăn đỏ giống nhau. Người Dao à?" Anh lắc đầu, cười. Bà chìa nắm lá ra cho ngửi: hăng hắc, thơm mát, như mùi rừng sau mưa. "Lá tắm. Lá thuốc. Cây tốt toàn mọc ở dưới này, chỗ ít nắng thôi."
+Thấy người lạ, bà dừng lại, nhìn cái khăn đỏ, rồi nhìn cái khăn đỏ trên đầu mình, cười khúc khích. "Khăn đỏ giống nhau. Người Dao à?" Anh lắc đầu, cười. Bà nheo mắt nhìn kỹ mép khăn: "Khăn này người ta bán bên chợ Bắc Hà." Anh gật. Mấy ngón tay siết lấy mép khăn. Không nói ai mua cho. Bà chìa nắm lá ra cho ngửi: hăng hắc, thơm mát, như mùi rừng sau mưa. "Lá tắm. Lá thuốc. Cây tốt toàn mọc ở dưới này, chỗ ít nắng thôi."
 
 Rồi bà đi tiếp, lẫn dần vào màu lá.
 

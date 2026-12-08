@@ -60,7 +60,11 @@ The flock doesn't drive it away. Nor does it stop and wait. The space there just
 
 My friend watches that closing space for a long time.
 
-There is a younger brother. Three years now the two of them haven't spoken. Something said in anger, a door slammed, and then just like that. Nobody drove anyone away. It's only that neither has been willing to shift over. Every Tết their mother sets out two pairs of chopsticks, then quietly puts one pair away.
+His younger brother. Tùng. When they were small, every afternoon the two of them ran down to the Red River flats to fly kites. Tùng believed that if you flew one high enough it would touch an aeroplane. Tùng ran; he held the string. Always the same: he held the string.
+
+Three years ago, after the first anniversary of their father's death, it was over a string like that. Tùng wanted to clear the ground floor of the narrow house and open a motorbike repair shop. He said no. Their father's house, their mother still living there, the altar there, everything had to be thought through. He thought it all through, his brother's share included. Then it slipped out: "What would you know." A door slammed. Since then neither has called. Nobody drove anyone away. It's only that neither has been willing to shift over.
+
+Every Tết their mother sets out two pairs of chopsticks, then quietly puts one pair away.
 
 His throat tightens. Not quite anger, not quite regret. Like a bird fallen out of the flock that doesn't know which way to beat its wings.
 

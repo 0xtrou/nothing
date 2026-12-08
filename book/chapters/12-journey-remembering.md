@@ -90,7 +90,7 @@ By the landing is a little shrine, mossy roof, a white flag planted beside it. A
 
 His pocket buzzes. Signal. A message from his mother: *"Where have you got to? Remember to eat dinner."*
 
-His finger touches the screen and types three words: *At the river.* Then he watches the river flowing east, toward the silt flats, and further still, where no one can see yet, the sea.
+His finger touches the screen and types three words: *At the river.* Then he watches the river flowing south-east, past Yên Bái, past the Bạch Hạc confluence, past Hà Nội, toward the silt flats, and further still, where no one can see yet, the sea.
 
 ---
 

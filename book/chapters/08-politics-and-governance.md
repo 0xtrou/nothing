@@ -50,7 +50,7 @@ Toward ten, a Dao woman comes up from the direction of the stream. A red headsca
 
 She doesn't pick from up high. She bends to the lowest storey, where the spots of sun have just passed, and plucks a few leaves from this plant, a few from that. She strips none of them bare. She pulls none of them up by the roots.
 
-Seeing a stranger, she stops, looks at his red scarf, then at the red scarf on her own head, and giggles. "Same red scarf. You Dao?" He shakes his head, laughing. She holds out a handful of leaves for him to smell: sharp, fresh, like the forest after rain. "Bathing leaves. Medicine leaves. The good plants all grow down here, where there's not much sun."
+Seeing a stranger, she stops, looks at his red scarf, then at the red scarf on her own head, and giggles. "Same red scarf. You Dao?" He shakes his head, laughing. She squints at the edge of it: "They sell these over at Bắc Hà market." He nods. His fingers close on the hem of the scarf. He doesn't say who bought it for him. She holds out a handful of leaves for him to smell: sharp, fresh, like the forest after rain. "Bathing leaves. Medicine leaves. The good plants all grow down here, where there's not much sun."
 
 Then she goes on, fading into the colour of the leaves.
 
