@@ -18,8 +18,8 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 | Người | Hồ sơ |
 |---|---|
 | **Anh** | 37 tuổi, trưởng nam. Lớn lên trong một ngõ nhỏ sau phố Chùa Bộc (Đống Đa). Đi làm công ty, hay đi công tác: chỉ một câu, không nói nghề. Không tên. Hư Không gọi "anh bạn của tôi". |
-| **Bố** | Sinh khoảng 1962. Lính mặt trận Vị Xuyên 1984–86, đơn vị để mơ hồ. Về làm thợ điện ở nhà máy, sống lặng, "có gì đâu mà kể". Mất năm 2022 vì bệnh phổi cũ. Đồ để lại: đèn pin nhôm, xe đạp, một cuốn sổ. |
-| **Mẹ** | 63 tuổi, nguyên công nhân dệt, nghỉ hưu. Cắm nồi cơm lúc 5 giờ chiều. Hay gửi muối vừng. Đứng đầu ngõ, không vẫy tay. |
+| **Bố** | Sinh khoảng 1962. Lính mặt trận Vị Xuyên 1984–86, đơn vị để mơ hồ. Về làm thợ điện ở nhà máy, hay nghe ca trù trên cái đài cũ, sống lặng, "có gì đâu mà kể". Mất năm 2022 vì bệnh phổi cũ. Đồ để lại: đèn pin nhôm, xe đạp, một cuốn sổ. |
+| **Mẹ** | 63 tuổi, quê Bắc Ninh (hát quan họ ru con), nguyên công nhân dệt, nghỉ hưu. Cắm nồi cơm lúc 5 giờ chiều. Hay gửi muối vừng. Đứng đầu ngõ, không vẫy tay. |
 | **Em: Tùng** (bố đặt tên theo cây tùng) | 33 tuổi, mở tiệm sửa xe máy ở đầu ngõ, tay đen dầu. Có vợ và con gái hai tuổi, đứa bé chưa gặp bác. Mê đi xe máy lên Hà Giang. |
 | **Mâu thuẫn** | Năm 2023, sau giỗ đầu bố. Tùng muốn dùng tầng một làm tiệm, anh quyết hết mọi việc ("mày thì biết gì"). Cửa đóng sầm, ba năm không nói chuyện. |
 | **Ký ức tuổi thơ** (cách viết Nguyễn Nhật Ánh) | Thả diều ở bãi sông Hồng, kem que, bi ve. Tùng ngã xe đạp, anh cõng về. Đặt rải rác, mỗi lần 2–3 câu. |
@@ -88,7 +88,7 @@ Nền: đã đọc lại 23 chương bản Việt và 5 hồ sơ ở `book/resea
 - **Một vai châm biếm** (ch XXIII, ngày Quốc giỗ): ông trưởng đoàn hành hương đeo loa, giảng về "buông bỏ" suốt sáu nghìn bậc không nghỉ câu nào. Đúng một cảnh.
 
 ### A6. Chất liệu học
-Xem mục C: học kỹ thuật của năm tác phẩm, mỗi kỹ thuật gắn vào chương cụ thể.
+Xem mục C: học vốn từ và cách hành văn của năm tác phẩm và văn học dân gian (không học hình ảnh biểu tượng), gắn vào chương cụ thể.
 
 ---
 
@@ -130,72 +130,102 @@ Ký hiệu: **Giữ** = không động. **Sửa nhẹ** = thêm hoặc chỉnh v
 
 ---
 
-## C. Giọng văn: nền của sách, học thêm từ năm tác phẩm
+## C. Giọng văn: nền của sách, học thêm vốn từ và cách hành văn
 
 **Nền không đổi** là skill `giong-van`, thước đo là chương II:
 - Hư Không gọi "anh bạn của tôi" / "anh", không bao giờ "bạn"; hiếm khi lên tiếng, gợi chứ không giải thích, dám để ngỏ.
 - 70% thủy mặc hùng vĩ, 30% đời thường ấm. Không kỹ thuật, không kinh dị. Dùng "chỗ nghỉ chân". Lời nguyện bỏ chủ ngữ.
 
-Năm tác phẩm **chỉ cho mượn kỹ thuật**, không chép câu, không bắt chước giọng riêng của tác giả nào. Câu ví dụ dưới đây là em viết cho sách này, làm mẫu khi viết lại.
+**Nguyên tắc học** (theo yêu cầu của anh):
+- Từ các tác phẩm và văn học dân gian, **học vốn từ và cách hành văn**: lớp từ, từ láy, động từ, cách gọi tên, nhịp câu, cách nối câu, cách xưng hô, cách đối, cách điệp.
+- **Không học hình ảnh biểu tượng đặc trưng** của tác phẩm nào. Hình ảnh của sách vẫn là của sách: khăn đỏ, đèn pin của bố, bậc đá, biển mây, ba hòn đá bếp, nồi cơm năm giờ chiều.
+- Không chép câu. Câu ví dụ dưới đây là em viết cho sách này.
+- Mỗi mục có một danh sách "không mượn" để tự kiểm.
 
-### C1. Quang Dũng, "Tây Tiến": địa danh thành nhạc, nhịp câu theo dốc
-- **Địa danh làm nhạc.** Đặt tên đất ở đầu hoặc cuối câu cho nó ngân, nhất là tên có thanh lạ.
-  - Ví dụ: *"Nghĩa Lộ. Tú Lệ. Rồi Khau Phạ, cái tên như tiếng gió đập vào cửa kính."*
-- **Nhịp dốc.** Lên dốc thì câu cụt, thanh trắc dồn; xuống dốc, vào sương thì câu dài, thanh bằng.
-  - Ví dụ: *"Dốc. Đá. Thở. Rồi con đường bỗng nằm xuống, mềm như dải lụa vắt qua lưng đồi, và sương ở đâu tràn về lấp hết những bậc vừa đi."*
-- **Dữ rồi dịu.** Một câu dữ dội, ngay sau là một chi tiết rất nhỏ, rất mềm.
-  - Ví dụ: *"Gió đèo quất ngang mặt như roi. Dưới thung, một làn khói bếp vẫn thẳng, thơm mùi cơm mới."*
-- **Nhìn lại từ xa.** Thỉnh thoảng Hư Không nhớ lại một chặng như người quay đầu, cả con đường thu lại thành một nét.
-- Dùng ở: ch I, VII, X, chương Mù Cang Chải (Khau Phạ), XXI.
+### C1. Quang Dũng, "Tây Tiến"
+- **Vốn từ:** từ láy tạo hình dốc và độ cao (khúc khuỷu, thăm thẳm, heo hút, chênh vênh, dữ dội, mịt mù); động từ mạnh, gắt; tên đất miền núi dùng như âm nhạc.
+- **Hành văn:** câu ngắn dồn thanh trắc khi dốc, câu dài thanh bằng khi dịu; vế dữ và vế dịu đặt sát nhau; giọng nhớ lại từ xa.
+- Ví dụ: *"Nghĩa Lộ. Tú Lệ. Rồi Khau Phạ, cái tên như tiếng gió đập vào cửa kính."* · *"Dốc. Đá. Thở. Rồi con đường bỗng nằm xuống, mềm như dải lụa, và sương tràn về lấp hết những bậc vừa đi."*
+- **Không mượn:** đoàn binh, súng, người lính không tóc, hoa về trong đêm hơi, mùa nếp xôi, cơm lên khói, mưa xa khơi.
+- Dùng ở: I, VII, X, chương Mù Cang Chải, XXI.
 
-### C2. Nguyễn Tuân, "Người lái đò sông Đà": thiên nhiên hai mặt, lao động thành nghệ thuật
-- **Nhân hóa hai mặt.** Núi, sông, biển vừa hung bạo vừa hiền.
-  - Ví dụ: *"Biển đêm bão gầm như trâu mộng húc vào chân vách. Sáng ra nó nằm ườn, xanh như men sứ, như chưa từng làm gì."*
-- **Từ nghề đúng chỗ.** Lái, mái chèo, nước đứng, nước ròng, khe bờ, con thoi đan lưới. Mỗi cảnh chỉ một hai từ, đặt đúng, không khoe.
-- **Tả người làm nghề qua từng động tác bình tĩnh.**
-  - Ví dụ: *"Ông lão vá lưới không nhìn tay. Con thoi tre đi qua, về, qua, và mắt lưới tự khép lại sau nó như miệng cá ngậm nước."*
-- **So sánh mượn từ lĩnh vực khác**, nhưng chỉ mượn từ đời thường (bếp, chợ, nhạc cụ dân gian). Không dùng từ kỹ thuật.
-- Dùng ở: XVII (chèo), chương bão (đặt đá kè), chương thuyền (vá lưới), chương Mù Cang Chải (đắp bờ), XII (thác).
+### C2. Nguyễn Tuân, "Người lái đò sông Đà"
+- **Vốn từ:** từ nghề chính xác (lái, mái chèo, nước đứng, nước ròng, khe bờ, con thoi); động từ chuyển động nhanh và cụ thể; tính từ lạ mà đúng; so sánh mượn từ đời thường (bếp, chợ, nhạc cụ dân gian).
+- **Hành văn:** câu dài nhiều vế tả một động tác đến tận cùng, rồi chốt bằng một câu cụt; nhân hóa thiên nhiên có tính nết; tả người lao động qua từng động tác bình tĩnh.
+- Ví dụ: *"Ông lão vá lưới không nhìn tay. Con thoi tre đi qua, về, qua, và mắt lưới tự khép lại sau nó."* · *"Biển đêm bão chồm lên chân vách, cào, giật, gầm. Sáng ra nó nằm im, xanh như men sứ, như chưa làm gì."*
+- **Không mượn:** con sông như mái tóc, đá thành thạch trận, hình người lái đò vượt thác, đàn cá dầm xanh, "cửa sinh cửa tử", các tên thác.
+- Dùng ở: XVII (chèo), chương bão (đá kè), chương thuyền (vá lưới), chương Mù Cang Chải (đắp bờ), XII (thác).
 
-### C3. Nguyễn Minh Châu, "Chiếc thuyền ngoài xa": xa thì đẹp, gần thì thật
-- **Hai khoảng cách.** Tả một cảnh như tranh từ xa, rồi lại gần cho thấy cái khổ. Không phán xét.
-  - Ví dụ: *"Từ mỏm đá, đoàn thuyền đua như một hàng mi đen chớp trên mặt biển. Xuống tới bến mới thấy cái lưng anh Lực, và tờ giấy hẹn ngày đi tàu gập tư trong túi áo."*
-- **Người nhìn tự thay đổi.** Quang giơ máy ảnh lên rồi hạ xuống. Anh nhìn tấm ảnh đẹp và thấy mình không chắc có quyền giữ nó.
-- **Một vật, hai nghĩa.** Đèn thuyền là ánh sao trên nước, cũng là người thức trắng kiếm cơm. Chuỗi đèn pin ở ch I là mẫu sẵn có.
-- **Đối thoại cụt mà nặng.**
-  - Ví dụ: *"— Biển yên chứ chú? — Yên. Cá thì không."*
-- **Kết mở**, không có bài học.
-- Dùng ở: I (giữ nguyên), XIII, XIV, XVII, chương thuyền (cú bẻ lái 3), XXII (nghĩa trang).
+### C3. Nguyễn Minh Châu, "Chiếc thuyền ngoài xa"
+- **Vốn từ:** mộc, ít tính từ, nhiều danh từ cụ thể của đời nghèo; lời nói đời thường, cụt.
+- **Hành văn:**
+  - Cùng một cảnh, kể hai lần ở hai khoảng cách: xa thì đẹp, gần thì thật.
+  - Câu kể bình thản, không phán xét.
+  - Đối thoại cụt mà nặng.
+  - Kết bằng một câu hỏi để mở.
+- Ví dụ: *"Từ bậc miếu nhìn xuống, hai bố con trong sóng sớm đẹp như tranh tết. Tới gần mới thấy tờ giấy hẹn ngày đi làm xa gập tư trong túi áo anh Lực."* · *"— Biển yên chứ chú? — Yên. Cá thì không."*
+- **Không mượn:** con thuyền nhìn từ xa trong sương, người nghệ sĩ nhiếp ảnh và tấm ảnh lịch, cảnh đánh vợ, bãi xe tăng hỏng, người đàn bà hàng chài và tòa án.
+  - Vì vậy tấm ảnh trong cú bẻ lái 2 là ảnh của Quang, chụp chấm khăn đỏ trên đỉnh núi, không phải ảnh thuyền.
+- Dùng ở: XIII, XIV, chương thuyền (cú bẻ lái 3), XXII (nghĩa trang).
 
-### C4. Vũ Trọng Phụng, "Số đỏ": mỉa mai bằng giọng khen, một liều nhỏ
-- **Câu cửa miệng thành tính cách.** "Bà nhà tôi..." của ông Phong; Quang than đầu gối. Mỗi người một câu, nhắc lại đúng lúc thì cười.
-- **Khen to cái rỗng.** Chỉ một cảnh ở ch XXIII:
-  - Ví dụ: *"Ông trưởng đoàn đeo loa giảng về buông bỏ, giảng rất hay, rất to, sáu nghìn bậc không buông cái loa xuống lần nào."*
-- **Đám đông nói chen.** Cảnh đông người nói cùng lúc, nhịp nhanh, để hài hước. Dùng ở bãi biển ch XIII và chợ.
-- **Giới hạn:** châm biếm không quá vài câu mỗi lần, không nhắm vào tín ngưỡng, chỉ nhắm vào cái ồn và cái khoe. Giọng Hư Không vẫn ấm.
+### C4. Vũ Trọng Phụng, "Số đỏ"
+- **Vốn từ:** chữ to, chữ sang đặt vào chỗ tầm thường để mỉa; câu cửa miệng nhắc lại; từ khen dùng ngược.
+- **Hành văn:** nhịp nhanh, nhiều người nói chen nhau; giọng trang trọng kể chuyện vớ vẩn; mỉa bằng giọng khen. Chỉ dùng một liều nhỏ.
+- Ví dụ: *"Ông trưởng đoàn đeo loa giảng về buông bỏ, giảng rất hay, rất to, sáu nghìn bậc không buông cái loa xuống lần nào."*
+- **Không mượn:** kiểu nhân vật lưu manh gặp thời, tiếng Tây bồi, "văn minh", "cải cách", "âu hóa", đám ma vui, các tên nhân vật.
+- **Giới hạn:** không châm biếm tín ngưỡng, chỉ châm biếm cái ồn và cái khoe; vài câu mỗi lần.
+- Dùng ở: câu cửa miệng của ông Phong và Quang; một cảnh ở XXIII; đám đông ở bãi biển ch XIII.
 
-### C5. Nguyễn Nhật Ánh: trong trẻo, trẻ con, tuổi thơ trong ngõ
-- **Câu ngắn, từ thân.** Dùng khi anh nhớ tuổi thơ với Tùng.
-  - Ví dụ: *"Hồi ấy cái bãi sông là cả thế giới. Thằng Tùng tin rằng thả diều đủ cao thì diều chạm được máy bay."*
-- **Logic trẻ con.**
-  - Ví dụ: *"Bé Sò bảo nó nín thở dưới nước được lâu lắm, vì nó đếm nhanh."*
-  - Ví dụ: *"Thằng bé Hoàng Su Phì bảo máy tuốt lúa kêu như con trâu ốm."* (đã có, giữ nguyên)
-- **Đối thoại trả treo nhanh**, giữa hai anh em hồi nhỏ, và giữa chị Mai với Quang.
-- **Nỗi buồn giấu trong cái vui.** Kết một ký ức bằng một câu nhẹ mà đau.
-  - Ví dụ: *"Cái diều ấy mắc lên cột điện đầu ngõ, ba ngày mới rách hết. Năm sau bố đi viện lần đầu."*
-- Dùng ở: IX, XIII, chương thuyền, XXI, XXII, XXIII (cảnh hai anh em).
+### C5. Nguyễn Nhật Ánh
+- **Vốn từ:** từ thân, từ trẻ con, tên trò chơi và quà vặt (bi ve, kem que, diều giấy, kẹo kéo); tiếng gọi nhau trong ngõ.
+- **Hành văn:** câu ngắn, giọng nhớ lại; logic trẻ con kể nghiêm túc; đối thoại trả treo nhanh; kết bằng một câu nhẹ mà đau.
+- Ví dụ: *"Hồi ấy cái bãi sông là cả thế giới. Thằng Tùng tin thả diều đủ cao thì diều chạm được máy bay."* · *"Cái diều mắc trên cột điện đầu ngõ, ba ngày mới rách hết. Năm sau bố đi viện lần đầu."*
+- **Không mượn:** hoa vàng trên cỏ xanh, mắt biếc, cô bé hàng xóm, chuyện tình học trò, làng quê miền Trung của ông, tên truyện và nhân vật.
+- Dùng ở: IX, XIII, chương thuyền, XXI, XXII, XXIII (hai anh em).
 
-### C6. Trộn năm giọng mà vẫn là một cuốn sách
+### C6. Văn học dân gian: quan họ, ca trù, ca dao, tục ngữ
+**Học vốn từ và hành văn:**
+- *Ca dao:* nhịp lục bát (6/8, ngắt 2/2/2 hoặc 3/3, 4/4); lối ví "như"; phép đối; xưng hô "mình – ta", "người ơi"; hư từ cuối câu (ơi, à, nhé, đấy).
+  - Lời nhân vật miền xuôi có thể ngân nhẹ theo nhịp ấy. Lời nguyện cũng nên đọc lên được thành nhịp.
+- *Tục ngữ:* câu ngắn hai vế đối, gọn, có vần lưng.
+  - Ông lão, bà cụ, cụ Đoàn nói kiểu ấy: *"Đá kê có chỗ, sóng vào có lối."* (em viết)
+- *Quan họ:* lời mời, lời giữ rất lễ độ (người ơi, xin, mời, chưa về, nhớ thương); câu dài, nhiều điệp.
+  - Dùng cho lời mẹ: mềm, lễ, nói vòng.
+- *Ca trù / hát nói:* Hán Việt nhẹ, giọng ngất ngưởng, khề khà, câu dài ngắn xen nhau.
+  - Dùng cho trí nhớ về bố: tiếng phách, đàn đáy trên cái đài cũ.
+
+**Trích nguyên văn** (lời dân gian và thơ xưa đã hết bản quyền). Mỗi chương nhiều nhất một hai câu, qua miệng nhân vật:
+| Chất liệu | Câu | Chương, người nói |
+|---|---|---|
+| Quan họ | "Người ơi người ở đừng về" | Lời ru của mẹ (V, XXII, cảnh căn bếp ở XXIII). Lời "giữ" đặt đối với lời "không giữ" của cả cuốn sách. |
+| Ca trù | Một câu hát nói của Nguyễn Công Trứ hoặc Dương Khuê (chọn sau, đối chiếu bản gốc) | Tiếng đài trong ngõ khi anh đi ngang Hà Nội; Tùng kể bố nằm viện vẫn bắt mở. |
+| Ca dao Yên Tử | Câu về chuyện chưa về Yên Tử thì chưa thành đường tu (đối chiếu dị bản) | Bà cụ ở chỗ nghỉ chân, ch I hoặc XXIII. |
+| Ca dao giỗ Tổ | "Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng mười tháng ba" | Khi đi qua Phú Thọ, ngã ba Bạch Hạc (mở đầu XIII). |
+| Câu đối | "Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ" | Bà Hòa, XIII (đã có). |
+| Ca dao | "Thuyền về có nhớ bến chăng / Bến thì một dạ khăng khăng đợi thuyền" | Chị Duyên hát ở chương con thuyền; đặt đối với lời bà Hòa "Bến không giữ thuyền". |
+| Ca dao | "Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt, đắng cay muôn phần" | Mù Cang Chải hoặc Hoàng Su Phì mùa gặt. |
+| Tục ngữ | "Anh em như thể tay chân" | Tùng nói đùa nửa mỉa, XXIII. |
+| Tục ngữ | "Uống nước nhớ nguồn" | Ngầm trong ch XII; chỉ dùng nếu thật tự nhiên. |
+| Thơ Trần Nhân Tông | Hai chỗ đã có | Giữ nguyên. |
+
+**Quy tắc:**
+- Mỗi câu trích đối chiếu với sách sưu tầm (Vũ Ngọc Phan, Nguyễn Văn Ngọc) trước khi in. Dị bản chưa chắc thì để nhân vật nói theo trí nhớ ("bà vẫn hát thế").
+- Không gán nhầm vùng: quan họ là của Kinh Bắc (mẹ quê Bắc Ninh), ca trù của Hà Nội (phố Khâm Thiên gần ngõ Chùa Bộc).
+- Không bịa dân ca của người Dao, người Mông, người Tày.
+- Không trích thơ hiện đại còn bản quyền.
+
+### C7. Trộn năm giọng mà vẫn là một cuốn sách
 - **Theo cuộn:**
-  - Cuộn 1–2 (Yên Tử): nền thủy mặc + C1.
-  - Cuộn 3 (rừng): C1 + C2.
-  - Cuộn 4 (biển): C2 + C3, thêm C5 qua bé Sò.
-  - Cuộn 5 (về lại đời): C3 + C5. C4 chỉ một liều ở ch XXIII.
-- **Mỗi đoạn chỉ một kỹ thuật nổi.** Không chồng hai ba kỹ thuật vào một đoạn.
-- **Kiểm chứng.** Thông tin thật (tên đường, giờ tàu, độ cao) nằm trong một mệnh đề, không thành bản chỉ đường. Điều chưa kiểm chứng thì để không tên hoặc nói "tương truyền".
+  - Cuộn 1–2 (Yên Tử): nền thủy mặc, vốn từ C1, một câu ca dao Yên Tử.
+  - Cuộn 3 (rừng): C1 và C2.
+  - Cuộn 4 (biển): C2 và C3, thêm C5 qua bé Sò, thêm ca dao thuyền bến.
+  - Cuộn 5 (về lại đời): C3, C5, quan họ và ca trù cho mẹ, bố. C4 chỉ một liều ở ch XXIII.
+- Mỗi đoạn chỉ cho nổi một lớp giọng.
+- Thông tin thật nằm trong một mệnh đề, không thành bản chỉ đường. Điều chưa kiểm chứng thì để không tên hoặc nói "tương truyền".
 - **Tự kiểm sau mỗi chương:**
   - Đặt cạnh chương II, có cùng một giọng không?
-  - Có câu nào đọc ra là "giọng Nguyễn Tuân", "giọng Nguyễn Nhật Ánh" quá lộ không? Nếu có, kéo về giọng Hư Không.
+  - Có hình ảnh nào trong danh sách "không mượn" không?
+  - Có câu nào đọc ra là giọng tác giả khác quá lộ không? Nếu có, kéo về giọng Hư Không.
 
 ## D. Thứ tự làm sau khi được duyệt
 
