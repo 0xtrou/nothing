@@ -1,0 +1,13 @@
+{
+  "name": "trou-workflows",
+  "owner": { "name": "0xtrou" },
+  "description": "The owner's working agreements for Claude sessions.",
+  "plugins": [
+    {
+      "name": "conviction-workflow",
+      "source": "./plugins/conviction-workflow",
+      "description": "Three-tier workflow: Opus captures conviction and orchestrates, Sonnet architects and scopes work, Haiku implements one scope at a time.",
+      "version": "0.1.0"
+    }
+  ]
+}

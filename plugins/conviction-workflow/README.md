@@ -26,6 +26,26 @@ sow-01-*.md     # one scope of work per file, each with its acceptance checks
 
 A later session resumes by reading these files.
 
+## Install
+
+In Claude Code (CLI, desktop or web):
+
+```
+/plugin marketplace add 0xtrou/nothing
+/plugin install conviction-workflow@trou-workflows
+```
+
+To turn it on for every session in a repository, cloud sessions included, commit this to the repository's `.claude/settings.json`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "trou-workflows": { "source": { "source": "github", "repo": "0xtrou/nothing" } }
+  },
+  "enabledPlugins": { "conviction-workflow@trou-workflows": true }
+}
+```
+
 ## Use
 
 The workflow starts by itself for any non-trivial task (the hook and the skill's description cover this). You can also start it explicitly with `/conviction-workflow`.
