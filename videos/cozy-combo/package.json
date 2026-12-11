@@ -1,0 +1,28 @@
+{
+  "name": "cozy-combo",
+  "private": true,
+  "type": "module",
+  "description": "Cozy FC: a Remotion video made with @0xtrou/cozy-ui from npm, with music synthesized in code.",
+  "scripts": {
+    "music": "node music/render.mjs",
+    "studio": "remotion studio",
+    "render:wide": "remotion render CozyComboWide out/cozy-combo-16x9.mp4",
+    "render:tall": "remotion render CozyComboTall out/cozy-combo-9x16.mp4"
+  },
+  "dependencies": {
+    "@0xtrou/cozy-ui": "^0.10.0",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/xr": "^6.6.32",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$comment": "One timeline for picture and sound. Seconds. 120 BPM, so one beat is 0.5 s and one bar is 2 s.",
+  "fps": 30,
+  "duration": 10,
+  "bpm": 120,
+  "scenes": {
+    "title": [0, 1.5],
+    "pass": [1.5, 4],
+    "spin": [4, 6],
+    "charge": [6, 7.5],
+    "shot": [7.5, 8.5],
+    "goal": [8.5, 10]
+  },
+  "cues": {
+    "whistle": 1.5,
+    "kick1": 2.0,
+    "comboPass": 2.5,
+    "receive": 3.0,
+    "spin": 4.25,
+    "comboSpin": 4.5,
+    "chargeStart": 6.0,
+    "comboShot": 6.25,
+    "shot": 7.5,
+    "net": 8.25,
+    "goal": 8.5
+  }
+}
