@@ -1,0 +1,7 @@
+{
+  "name": "conviction-workflow",
+  "version": "0.1.0",
+  "description": "Three-tier workflow for every session: Opus captures the owner's conviction and orchestrates, Sonnet plans the architecture and writes scopes of work, Haiku implements one clear scope at a time.",
+  "author": { "name": "0xtrou" },
+  "keywords": ["workflow", "orchestration", "subagents", "planning", "scope-of-work"]
+}
