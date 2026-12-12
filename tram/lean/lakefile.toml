@@ -1,0 +1,9 @@
+name = "tram"
+defaultTargets = ["Tram", "kiemtra"]
+
+[[lean_lib]]
+name = "Tram"
+
+[[lean_exe]]
+name = "kiemtra"
+root = "Main"

@@ -54,7 +54,7 @@ Phần khác Tư Mã Ý: Côn không cướp ngôi. Tham vọng của ông là c
 - **Trần Lư** (?–1527). Hữu thị lang bộ Lễ, chết ở cổng nhà. Chỉ xuất hiện Hồi 1, nhưng ám cả cuốn sách.
 - **Vũ thị** (?–1543). Mẹ Côn. Mất trên cồn cát cửa sông Thái Bình (Hồi 2).
 - **Ông Cả Đặng**. Cha Nghi, người chở đò, thuộc từng cửa sông, là mạng lưới tin tức của Côn qua dân chài.
-- **Quách Tạo** (1507–1592?). Người Cổ Trai, Chỉ huy sứ điện tiền nhà Mạc, kẻ săn đuổi Côn suốt sáu mươi năm. Bắn trượt đứa bé năm 1527 và không biết mình "trượt tay hay trượt lòng". Kẻ thù, và người hiểu Côn nhất.
+- **Quách Tạo** (1507–1593). Người Cổ Trai, Chỉ huy sứ điện tiền nhà Mạc, kẻ săn đuổi Côn suốt sáu mươi năm. Bắn trượt đứa bé năm 1527 và không biết mình "trượt tay hay trượt lòng". Kẻ thù, và người hiểu Côn nhất.
 - **Trần Kình** (con trưởng, s. 1547). Lạnh như sắt, mất một mắt trong trận. Tay phải của cha trong đêm Canh Tý.
 - **Trần Thiện** (con thứ, s. 1550). Hay cười, khéo léo, nhiều tham vọng hơn cả cha.
 - **Trần Quyết** (cháu nội, s. 1578). Theo Nguyễn Hoàng vào Nam năm 1600.
@@ -133,6 +133,10 @@ Phần khác Tư Mã Ý: Côn không cướp ngôi. Tham vọng của ông là c
 - Cây cho trầm là **dó bầu**, không phải "dó" (dó giấy).
 
 ## Câu hỏi cho tác giả
+- **Lean bắt ra, chờ tác giả quyết** (xem `lean/Tram/KiemTra.lean`, `choTacGia`):
+  - Quyết sinh năm 1578 (thời Hồi 15–16) nhưng dàn ý ghi "cháu nội Quyết ra đời" ở Hồi 18 (1586–1591).
+  - Đinh Lừ sinh khoảng 1527, đêm Canh Tý đã 73 tuổi mà vẫn cầm giáo giữ cổng.
+  - Con Mận sinh 1528. Nếu Quyết gặp bà ở Vĩ thanh, thời Lũy Thầy (khoảng 1631), thì bà đã 103 tuổi.
 
 - Tên sách: **Trầm** là tên làm việc (tên người nhà Trần là tên cá, tên sách là gỗ trầm). Có thể thêm phụ đề "Nam Bắc triều diễn nghĩa".
 - Hồi 2 để mờ chuyện con Mận ("Sách này không chép chuyện gì đã xảy ra trên cây cầu ấy"). Giữ mờ đến hết, hay hé ra ở Hồi 17 khi hai vợ chồng cãi nhau?

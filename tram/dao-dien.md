@@ -29,9 +29,9 @@
 | Vật | Ra đời | Đổi tay | Kết |
 |---|---|---|---|
 | Khúc trầm vua Thánh Tông ban | trên bàn thờ nhà Trần Lư | mẹ ôm trên thuyền (1527, 1543) → Côn | Côn đốt năm 1601 |
-| Sách chép tay của Trần Lư, có mấy dòng gia phả ở lề | rương sách | Côn cứu trong mưa (Hồi 1) → Nghi giữ | Côn đưa cháu Quyết mang vào Nam (1600) |
+| Sách chép tay của Trần Lư, có mấy dòng gia phả ở lề | rương sách | Côn cứu trong mưa (Hồi 1) → Nghi giữ → Côn (1586, Nghi mất) | Côn đưa cháu Quyết mang vào Nam (1600) |
 | Mũi tên của Quách Tạo | cắm mạn thuyền sông Tô (1527) / sông Thái Bình (1543) | Côn nhổ, giữ | Côn đặt lên chén rượu trao Quách Tạo (1592) |
-| Thẻ đồng điện tiền của con Mận | Nghi giật được ở bờ ngòi | Nghi giữ | Vĩ thanh: Quyết thấy cái thẻ thứ hai giống hệt trong tay bà già bán trầm |
+| Thẻ đồng điện tiền của con Mận | Nghi giật được ở bờ ngòi | Nghi giữ → Côn (1586, trong rương sách) → Quyết (1600) | Vĩ thanh: Quyết thấy cái thẻ thứ hai giống hệt trong tay bà già bán trầm |
 | Bàn cờ | Bạch Vân am | Côn – Hoàng, nói chuyện bằng quân cờ | Hồi 23 |
 
 ## Đường căng của cả sách

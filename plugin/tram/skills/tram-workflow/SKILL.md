@@ -1,11 +1,17 @@
 ---
 name: tram-workflow
-description: Quy trình viết cuốn tiểu thuyết chương hồi "Trầm" (Trần Côn, 1525–1601, Nam–Bắc triều và Trịnh–Nguyễn). Dùng mỗi khi viết, sửa, lên dàn ý, thêm nhân vật, thêm hồi, hoặc soát văn cho cuốn Trầm (thư mục tram/). Ba bước bắt buộc theo thứ tự: văn phong và vốn từ, rồi cốt truyện (biên kịch và đạo diễn), rồi mới viết hồi.
+description: Quy trình viết cuốn tiểu thuyết chương hồi "Trầm" (Trần Côn, 1525–1601, Nam–Bắc triều và Trịnh–Nguyễn). Dùng mỗi khi viết, sửa, lên dàn ý, thêm nhân vật, thêm hồi, hoặc soát văn cho cuốn Trầm (thư mục tram/). Bắt buộc theo thứ tự: Lean kiểm logic trước (skill tram-lean), rồi văn phong và vốn từ, rồi cốt truyện (biên kịch và đạo diễn), rồi mới viết hồi.
 ---
 
 # Trầm · Quy trình
 
 Tác giả đã chốt quy trình này. Làm đúng thứ tự, không nhảy bước.
+
+## Bước 0 · Lean trước (skill `tram-lean`)
+
+- **Mọi thay đổi về bối cảnh và cốt truyện đi vào mô hình Lean ở `tram/lean/` trước**, rồi mới vào `bien-kich.md`, `dao-dien.md`, `dan-y.md`, rồi mới vào văn. Ví dụ: thêm người, đổi năm sinh, năm mất, thêm cảnh, đổi hồi, trao đồ vật, ai biết bí mật gì.
+- `lake build` phải qua: hai định lý `khongConLoi`, `khongChoCu` được chứng minh. `lake exe kiemtra` phải trả về 0.
+- Lỗi nào là quyết định của tác giả thì không tự sửa văn cho qua. Ghi nó vào `choTacGia` và hỏi tác giả.
 
 ## Bước 1 · Văn phong và vốn từ (trước khi viết bất cứ câu nào)
 
@@ -31,10 +37,11 @@ Tác giả đã chốt quy trình này. Làm đúng thứ tự, không nhảy b�
 - Quy ước chương hồi và mười hai kỹ thuật: tài liệu bước 1.
 - **Chất liệu vào văn theo skill `tram-thuy-mac`**: một nét đậm, còn lại để trắng; không tả lời, không để nhân vật đọc hồ sơ cho nhau nghe.
 - Câu dễ hiểu ngay lần đọc đầu; kết cảnh bằng hình ảnh, không bằng bài học (sở thích chung của tác giả, xem `book/review/wording-review.md`).
-- Viết xong: tự đọc lại cả hồi; soát sai thời; soát mốc sử với `02-the-gioi.md`; cập nhật bảng liên tục trong `bien-kich.md`.
+- Viết xong: chạy `lake exe kiemtra` (soát văn: sai thời, "dó bầu", chất liệu, con số, can chi); tự đọc lại cả hồi; soát mốc sử với `02-the-gioi.md`; cập nhật bảng liên tục trong `bien-kich.md` cho khớp mô hình Lean.
 
 ## Tệp
 
 - `tram/README-vi.md` lời giới thiệu · `tram/dan-y.md` dàn ý 30 hồi
 - `tram/nghien-cuu/` bước 1 và tư liệu thế giới · `tram/bien-kich.md` · `tram/dao-dien.md`
 - `tram/hoi-vi/NN.md` các hồi
+- `tram/lean/` mô hình Lean của toàn bộ bối cảnh và cốt truyện
