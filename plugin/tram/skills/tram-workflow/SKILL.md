@@ -1,6 +1,6 @@
 ---
 name: tram-workflow
-description: Quy trình viết cuốn tiểu thuyết chương hồi "Trầm" (Phạm Trầm, 1527–1601, Nam–Bắc triều và Trịnh–Nguyễn). Dùng mỗi khi viết, sửa, lên dàn ý, thêm nhân vật, thêm hồi, hoặc soát văn cho cuốn Trầm (thư mục tram/). Ba bước bắt buộc theo thứ tự: văn phong và vốn từ, rồi cốt truyện (biên kịch và đạo diễn), rồi mới viết hồi.
+description: Quy trình viết cuốn tiểu thuyết chương hồi "Trầm" (Trần Côn, 1525–1601, Nam–Bắc triều và Trịnh–Nguyễn). Dùng mỗi khi viết, sửa, lên dàn ý, thêm nhân vật, thêm hồi, hoặc soát văn cho cuốn Trầm (thư mục tram/). Ba bước bắt buộc theo thứ tự: văn phong và vốn từ, rồi cốt truyện (biên kịch và đạo diễn), rồi mới viết hồi.
 ---
 
 # Trầm · Quy trình

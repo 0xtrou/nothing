@@ -219,5 +219,5 @@ Mỗi tuyến ghi: **muốn** (điều nhân vật nói ra), **cần** (điều 
 | Hồi | Năm | Tuổi Côn | Ai còn, ai mất | Vật đang ở đâu |
 |---|---|---|---|---|
 | 1 | 1527 / 1543 | 2 / 18 | Trần Lư mất | Khúc trầm: trên bàn thờ nhà Bến Vối. Sách chép tay của Trần Lư (có mấy dòng gia phả ở lề): trong rương |
-| 2 | 1543 | 18 | Vũ thị mất; con Mận "mất tích" | Thẻ đồng điện tiền: Nghi giữ. Mũi tên: Côn nhổ ở mạn thuyền, giữ |
-| 3 | 1543–1545 | 18–20 | Nguyễn Kim mất (20/5 Ất Tỵ, ở doanh Trung Hậu hầu) | Khúc trầm: Côn giữ. Rương sách: Nghi giữ |
+| 2 | 1543 | 18 | Vũ thị mất (cồn cát cửa Thái Bình, gốc bần); con Mận "mất tích" | Thẻ đồng điện tiền và túi tiền Quảng Hòa: Nghi giữ. Mũi tên: Côn nhổ ở mạn thuyền, cất trong rương sách |
+| 3 | 1543–1545 | 18–20 | Nguyễn Kim mất (20/5 Ất Tỵ, ăn dưa ở doanh Trung Hậu hầu, về tới doanh mình thì mất). Côn đã biết mặt, biết tên Đinh Lừ. Côn chưa giết ai. Trịnh Kiểm đã biết chữ 鯤 là cá gì | Khúc trầm: Côn giữ. Rương sách: Nghi giữ |
