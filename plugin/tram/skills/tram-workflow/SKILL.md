@@ -29,6 +29,7 @@ Tác giả đã chốt quy trình này. Làm đúng thứ tự, không nhảy b�
 
 - Mỗi hồi có thẻ cảnh trong `tram/dao-dien.md` trước khi viết: tuyến nào, góc nhìn nào, cảnh hành động nào, đồng hồ nào, vật nào, câu treo cuối.
 - Quy ước chương hồi và mười hai kỹ thuật: tài liệu bước 1.
+- **Chất liệu vào văn theo skill `tram-thuy-mac`**: một nét đậm, còn lại để trắng; không tả lời, không để nhân vật đọc hồ sơ cho nhau nghe.
 - Câu dễ hiểu ngay lần đọc đầu; kết cảnh bằng hình ảnh, không bằng bài học (sở thích chung của tác giả, xem `book/review/wording-review.md`).
 - Viết xong: tự đọc lại cả hồi; soát sai thời; soát mốc sử với `02-the-gioi.md`; cập nhật bảng liên tục trong `bien-kich.md`.
 
