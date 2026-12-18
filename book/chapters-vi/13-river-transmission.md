@@ -1,119 +1,219 @@
-# Chương XIII: Con sóng đầu tiên
+# Chương XIII: Dòng Truyền Trao
 
-*Cuộn thứ tư · Sông và biển*
+## Nuôi dạy và dẫn dắt thế hệ sau
 
----
-
-> *Biển lúc rạng đông —*
-> *dấu chân đứa trẻ*
-> *sóng xóa rồi in lại.*
+*Trụ cột thứ hai của nền văn minh: dòng chảy thiêng của trí tuệ, từ thế hệ này sang thế hệ kế tiếp.*
 
 ---
 
-Mấy ngày theo sông Hồng, lúc ngồi đò, lúc đón xe khách chạy dọc đê. Sông Đà nhập vào sông Hồng ở Trung Hà. Xuống tới Bạch Hạc, lại gặp sông Lô. Nước đỏ quạch, lừ lừ trôi qua mạn đò. Ông lái đò hất hàm về phía núi Nghĩa Lĩnh mờ mờ phía xa, đọc như đọc câu chào khách: "Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mùng mười tháng Ba."
+## I. Cấu trúc dìu dắt
 
-Rồi Hà Nội. Đò bãi giữa cập bến ngõ 76 An Dương lúc chiều tà. Cầu Long Biên nằm vắt ngang trời, gỉ đỏ, một đoàn tàu chạy qua rầm rập như sấm qua mái tôn. Đứng trên đê nhìn về phía Chùa Bộc, cách mấy cây số phố. Giờ này, ở đó, có một nồi cơm vừa cắm. Đứng lâu. Rồi ra bến xe, đón chuyến xe khách theo quốc lộ 18 ra Cái Rồng, sáng hôm sau lên tàu ra đảo.
+**1** Và Hư Không nói: Ta không xem các bậc trưởng lão là người nắm quyền. Ta xem họ là người giữ thư viện cho hành trình của linh hồn.
 
-Đêm ấy xe chạy men bờ vịnh. Qua ô kính mờ hơi nước, biển hiện ra từng quãng giữa những rặng núi đá, đen thẫm, lặng như mực mài chưa dùng. Những hòn đảo mọc lên từ nước, hòn nọ khuất sau hòn kia. Rồi một quãng đèn câu mực xa tít, lấm tấm như ai rắc gạo trên tấm vải đen.
+**2** Họ giữ những câu chuyện của những người đã đi Hành Trình Nhớ Lại từ trước.
 
-Làng chài trên đảo Quan Lạn, ngoài vịnh Bái Tử Long. Năm giờ rưỡi sáng, đầu tháng Bảy.
+**3** Họ giữ bản đồ, nhưng không bắt ai đi theo lộ trình nào. Họ cho biết bối cảnh, nhưng không áp đặt kết luận.
 
-Bãi cát còn mát lạnh dưới chân. Biển xám bạc, phẳng lì tới tận chân trời, nơi mặt trời vừa nhô lên một nửa, đỏ như lòng đỏ trứng. Những chiếc mủng tre, thứ thuyền thúng nhỏ của người vùng này, nằm úp trên cát như những cái bát khổng lồ ai úp sau bữa cơm. Mùi muối, mùi rong, mùi khói bếp từ trong làng bay ra.
+**4** Họ sống trạng thái đã hợp nhất mà con trẻ đang tìm, để con trẻ được thấy. Họ làm những chiếc nôi an toàn, nơi một người có thể được chuyển hóa.
 
-Đầu bãi có một ngôi miếu nhỏ thờ Mẫu Thoải, lá cờ trắng phấp phới trong gió sớm. Cuối làng là ngôi đình cổ thờ vua Lý Anh Tông cùng các vị có công với làng đảo, mái rêu, cây đa già. Tương truyền trai làng này từng theo tướng Trần Khánh Dư, người của Đức Thánh Trần, đánh chìm đoàn thuyền lương của giặc ngay ngoài cửa biển này. Ngư dân thắp hương ở đấy trước mỗi chuyến ra khơi.
+**5** Bậc trưởng lão biết mỗi người có giờ của riêng mình. Mỗi linh hồn có lịch thức tỉnh của riêng nó; hãy tin vào điều ấy.
 
-Theo sông Hồng xuôi về tới đây, anh bạn của tôi ngồi trên một chiếc mủng úp ngược, ba lô dưới chân, chân trần vùi trong cát. Tới đây vì muốn nhìn biển. Ở lại vì cảnh trước mặt.
+**6** Hãy để con trẻ gặp thử thách khi nó đã sẵn sàng. Hãy trao công cụ, đừng trao lời giải. Có những bài học phải sống bằng chính thân mình, và không ai sống thay cho ai được.
 
-Dưới mép nước, một người bố đứng sóng ngang hông. Trước mặt là đứa con gái sáu tuổi, hai tay bám chặt lấy cổ tay bố.
+**7** Bậc trưởng lão dựng nên những không gian ngưỡng cửa. Những nghi lễ cho các bước chuyển của đời người. Một chỗ cho những câu hỏi mà lời không trả lời nổi.
 
-"Bố ơi, sóng to."
+**8** Khi rối bời đến, bậc trưởng lão vẫn giữ phẩm giá và sự hiện diện, và qua đó cho thấy rối bời là một phần tự nhiên của trưởng thành.
 
-"Sóng nhỏ thôi con. Con nằm lên tay bố, đạp chân đi."
+**9** Còn cha mẹ là những người dệt thiêng trong vũ điệu quên và nhớ.
 
-Con bé đạp. Nước bắn tung tóe. Một con sóng nhỏ tới, nâng cả hai bố con lên rồi hạ xuống. Người bố đi lùi từng bước, hai bàn tay đỡ dưới bụng con. Rồi rất chậm, anh hạ tay xuống, từng phân một.
+**10** Họ cho thấy hình dáng của chia xa và đoàn tụ: cách gắn bó cho lành, và cách buông tay cho đúng lúc.
 
-Rồi không chạm nữa.
+**11** Họ cho thấy tình yêu nở rộng ra; tình yêu không co lại. Họ cân đối giữa che chở và nỗi khao khát khám phá. Họ soi lại cho đứa trẻ thấy sự trọn vẹn nó vốn đã có.
 
-Con bé không biết. Biển đang đỡ nó.
+**12** Họ đặt ranh giới, mà vẫn tin vào trí tuệ bên trong. Họ tạo sự an toàn mà không siết quá chặt. Họ đặt giới hạn để giúp đứa trẻ lớn, không phải để giam nó.
 
-Ngoài xa, những hòn đảo đá của vịnh Bái Tử Long nhô lên khỏi sương sớm, hòn nọ nối hòn kia, như một đàn trâu đá đang lội ra khơi. Sương bám thấp trên mặt nước, trắng đục, chỗ dày chỗ mỏng. Một cánh chim biển bay ngang, không vỗ cánh, cứ thế trôi theo gió, rồi khuất sau một mỏm đá.
+**13** Họ nghe nhiều hơn nói. Họ tôn trọng rằng con trẻ đến đời này đã mang sẵn cái biết bên trong của riêng mình.
 
-## Người giữ bản đồ
+**14** Họ làm tấm lưới đỡ bên dưới đứa trẻ dám liều. Hãy để thất bại làm thầy. Hãy nâng đỡ đứa trẻ trong mùa gian khó. Hãy mừng lòng can đảm hơn mừng kết quả.
 
-> *Khói hương bay ngang —*
-> *bà nhìn ra biển*
-> *nơi chồng bà đã đi.*
+**15** Hãy có mặt lúc nó thắng, và hãy có mặt lúc nó chật vật.
 
-Một bà cụ thắp hương ở miếu Mẫu xong, ngồi xuống bậc miếu, nheo mắt nhìn ra chỗ hai bố con. Thấy người lạ ngồi gần, bà nhích sang chừa chỗ, chẳng hỏi han gì, như thể ai ngồi bậc miếu này cũng là người trong làng. Bà tên Hòa, giữ cái miếu này đã ngót bốn mươi năm.
+**16** Còn cộng đồng là gia đình được mở rộng.
 
-Hồi chồng còn sống, bà học ông cách đọc sóng: sóng dài là trời yên, sóng ngắn và dồn là sắp có gió. Mấy năm sau chuyến ông đi biển không về, bà đưa thằng Lực ra đúng bãi này mà dạy bơi. Giờ đến lượt nó dạy cái Sò, cháu bà.
+**17** Nhiều đôi mắt giúp đứa trẻ lớn lên cân đối. Những người dìu dắt khác nhau cho những mặt khác nhau của một đời người. Nhiều tấm gương, cho thấy sự trọn vẹn có muôn dáng vẻ.
 
-"Nó dạy gấp lắm," bà nói, mắt không rời hai bố con. "Từ đầu tháng, sáng nào cũng ra. Như sợ biển bỏ đi mất."
-
-"Làng này thờ cả Mẫu cả Cha," bà nói. "Tháng Ba giỗ Mẹ, tháng Tám giỗ Cha." Cha ở đây là Đức Thánh Trần, vị chủ tướng nhà Trần, người ngày xưa thắng giặc trên sông Bạch Đằng dưới thời ông vua sau này lên Yên Tử đi tu, vì hiểu con nước: lúc nào triều lên, lúc nào triều rút. "Người đi biển cũng thế. Không thắng được biển. Chỉ hiểu được biển thôi."
-
-## Cả làng
-
-Ở quán nước đầu làng, một ông khách lạ ngoài năm mươi ngồi uống cà phê với mấy ông ngư dân già, nghe họ kể chuyện cơn bão năm nào. Ông Phong. Mùa xuân ở Yên Tử, đầu hè lên rừng Tây Bắc, giờ ông về biển. Ông không nói chuyện làm ăn. Ông hỏi biển dạo này có yên không. Một ông già rít điếu thuốc lào, nhả khói: "Yên. Cá thì không." Rồi ông Phong hỏi: "Hồi đó các bác dạy con đi biển thế nào?"
-
-Một ông già cười khẩy, chỉ ra biển: "Thì quẳng xuống đấy. Uống vài ngụm nước mặn là biết bơi."
-
-Mấy chú ngư dân vừa về bến, đang kéo lưới, một chú hét toáng lên: "Giỏi quá con ơi!" Thằng bé nhà bên đang chèo thử chiếc mủng, xoay vòng vòng như con quay, cả bãi cười ngặt nghẽo. Bé Sò nhìn nó như nhìn một người hùng.
-
-## Khoảng nước
-
-> *Câu hò trên sóng —*
-> *bố dạy con*
-> *bằng giọng của biển.*
-
-Nhìn đôi bàn tay người bố, buông dần dưới nước, từng phân một, anh bỗng nhớ ra một buổi chiều rất xa.
-
-Con đường đất sau nhà ông bà ngoại ở Bắc Ninh, một mùa hè. Chiếc xe đạp cũ của bố, cái yên cao quá đầu gối. Bàn tay bố giữ ở yên sau, chạy theo, thở hổn hển. "Bố vẫn giữ đây, cứ đạp đi." Đạp mãi, đạp mãi, tới cuối đường mới ngoái lại. Bố đứng tít đằng xa, hai tay chống gối, cười. Bố không bảo đạp về đâu. Chỉ trỏ tay về phía cuối đường một lần, rồi buông.
-
-Bố mất đã bốn năm. Cả bốn năm ấy không nhớ tới buổi chiều này. Giờ nó trở về, nguyên vẹn, cùng với mùi cỏ khô, tiếng xích xe kêu lạch cạch, và cái nắng chiều vàng như mật.
-
-Bố ít nói. Thợ điện nhà máy, tối nào cũng vặn cái đài cũ nghe ca trù, rồi ghi chép gì đó vào một cuốn sổ bìa xanh. Cuối tháng Bảy năm nào bố cũng đi đâu mất hai ngày, về mang theo mùi khói hương lạ, không kể. Mẹ cũng không hỏi.
-
-·
-
-Tôi là khoảng nước giữa bàn tay người bố và đứa trẻ. Và cũng là khoảng đường đất giữa một chiếc yên xe và một bàn tay vừa buông ra, hồi nào chẳng nhớ.
-
-Tôi để một con sóng nhỏ tới, liếm qua mấy ngón chân vùi trong cát, mát lạnh, rồi rút đi.
-
-Anh cúi xuống nhìn. Dấu chân còn đó, ướt và mềm.
-
-## Người đi dọc mép sóng
-
-Xa xa, một người đàn ông trung niên đang thiền hành dọc bờ biển. Chân trần, bước rất chậm, để mỗi con sóng tới liếm qua mắt cá rồi rút đi. Khi đi ngang qua hai bố con, ông dừng một chút, nhìn đứa trẻ đang đạp nước, rồi đi tiếp.
-
-Người làng bảo ông từng làm to ở thành phố, ba năm trước sau một lần nằm viện thì về đây, thuê căn nhà nhỏ cuối xóm. Sáng nào cũng đi dọc bãi một tiếng. Tối nào cũng gọi điện cho các con.
-
-·
-
-> *Mặt trời lên cao —*
-> *đứa trẻ quay lại*
-> *bố đã ở xa.*
-
-Sáu giờ. Nắng đã trải vàng trên mặt biển.
-
-Con bé đã bơi được một đoạn trước khi biết bố không còn đỡ. Nó hoảng một giây, chìm xuống, sặc một ngụm nước mặn, rồi trồi lên, ho sặc sụa, và tự đạp vào tới chỗ chân chạm cát.
-
-Nó đứng dậy, nước chảy ròng ròng, quay lại hét lên: "Bố! Con tự bơi!"
-
-Anh Lực vẫn đứng ngoài kia, hai tay buông dưới nước, giữa một vùng biển lấp lánh. Anh không nói gì. Chỉ cười.
-
-Trên bậc miếu, bà cụ lấy tay quệt mắt, rồi bảo là tại gió biển cay.
-
-Ở quán nước, ông Phong vỗ tay đôm đốp, to hơn cả mấy chú ngư dân.
-
-Lá cờ trắng của Mẫu vẫn bay.
+**18** Hành trình của mỗi đứa trẻ được nhiều bàn tay cùng gánh. Trí tuệ của số đông trao được điều mà không một gia đình riêng lẻ nào trao nổi.
 
 ---
+
+## II. Những cách truyền trao
+
+**19** Hãy nghe dòng sông mang theo những gì nó mang.
+
+**20** Thứ nhất, bằng miệng: truyền khẩu. Câu chuyện là kho lưu trữ sống.
+
+**21** Câu chuyện giấu những mẫu hình chung của muôn người vào một chuyện kể ai cũng cầm được. Nó mang trí tuệ qua các thế hệ mà không mất phần cốt lõi.
+
+**22** Nó trao một dáng hình đạo đức qua những ví dụ giữ chân người nghe. Nó làm một dân tộc nên một qua những câu chuyện chung.
+
+**23** Và ẩn dụ có sức mạnh. Ẩn dụ nói sự thật bằng hình ảnh, lách qua sự kháng cự của lý trí.
+
+**24** Ẩn dụ mượn các mẫu hình trong thiên nhiên để giải thích đời sống con người. Ẩn dụ gói trí tuệ phức tạp vào những hình thức giản dị, dễ nhớ. Ẩn dụ để ý nghĩa tự mở ra từ từ, khi người nghe dần sẵn sàng.
+
+**25** Thứ hai, bằng tay: học việc. Hãy học bằng thực hành của thân thể.
+
+**26** Kỹ năng truyền qua việc nhìn và việc cùng làm. Cái biết thấm vào qua sự chạm tay vào việc. Sai đâu sửa đó ngay. Thành thạo đến từ thực hành lặp lại qua năm tháng.
+
+**27** Giữa trò và thầy có một giao ước thiêng. Người trò mang đến sự sẵn lòng và cởi mở. Người thầy trao hiểu biết, sự kiên nhẫn và sự che chở.
+
+**28** Cả hai cùng tự ràng mình vào việc truyền trao. Và cộng đồng giữ cả hai bên giữ đúng lời.
+
+**29** Thứ ba, bằng trường: truyền năng lượng. Trạng thái và sự hiện diện được trao đi mà không cần một lời.
+
+**30** Trí tuệ đi qua trường, không đi qua lời nói. Con trẻ uống lấy những cách hiện hữu từ những người lớn quanh mình.
+
+**31** Sự hiện diện và rung động dạy nhiều hơn lời chỉ bảo. Cộng hưởng năng lượng uốn nắn cách một ý thức lớn lên.
+
+**32** Có dòng truyền thừa, và có di sản. Có những gia đình mang những mẫu hình năng lượng riêng. Tài năng và độ nhạy cảm truyền xuống theo huyết thống.
+
+**33** Những năng khiếu tâm linh thức dậy qua sợi dây giữa các thế hệ. Trí tuệ tổ tiên mở ra cho người biết tự chỉnh mình hòa nhịp.
+
+**34** Thứ tư, bằng nghi lễ: nghi lễ và lễ nghi đánh dấu những bước chuyển và những cuộc chuyển hóa.
+
+**35** Một lễ chào đời để đón một linh hồn mới. Một nghi lễ vượt ngưỡng để ghi nhận một bước lớn lên. Một hôn lễ để thừa nhận sự kết đôi thiêng liêng. Một lễ tiễn đưa khi chết, để tôn vinh cuộc vượt qua bên kia hình hài.
+
+**36** Nghi lễ tạo nên thời gian thiêng. Một khoảnh khắc bước ra ngoài dòng chảy thường nhật.
+
+**37** Ý định được gom lại cho cuộc chuyển hóa của số đông. Sự hợp nhất của cộng đồng được nếm trực tiếp. Những thay đổi lớn trong ý thức được ghi dấu.
+
+---
+
+## III. Nghịch lý của việc dạy
+
+**38** Giờ Ta chỉ cho bạn nghịch lý thiêng của việc nuôi dạy các thế hệ.
+
+**39** *Bạn không thể trao sự trọn vẹn cho người khác.*  
+*Bạn chỉ có thể tạo ra những điều kiện để họ nhớ lại sự trọn vẹn của chính họ.*
+
+**40** Bạn không thể ép sự thức tỉnh đến trước thời điểm tự nhiên của nó.
+
+**41** Bạn không thể trao tay thứ trí tuệ mà người ta phải tự mình tìm thấy.
+
+**42** Bạn không thể che chắn họ khỏi những thử thách rèn nên sức mạnh của họ.
+
+**43** Bạn không thể chọn thay con đường thuộc về linh hồn họ.
+
+**44** Nhưng bạn có thể dọn đá khỏi lối mở ra tự nhiên của họ.
+
+**45** Bạn có thể sống trạng thái hợp nhất mà họ vốn đã là.
+
+**46** Bạn có thể tạo một sự an toàn để họ dám khám phá thật lòng.
+
+**47** Bạn có thể tin vào thời điểm hoàn hảo và hành trình không lặp lại của họ.
+
+---
+
+## IV. Những thách thức thời nay với việc truyền trao
+
+**48** Ở thời này, dòng sông gặp những trở ngại.
+
+**49** Có cơn lũ thông tin, và cơn hạn trí tuệ. Dữ liệu thì nhiều, chiều sâu hiểu biết thì ít.
+
+**50** Giải trí đã thế chỗ cho sự dìu dắt. Kiến thức nằm thành mảnh vụn, không có gì gắn lại cho trọn. Thông tin thì nhanh; trí tuệ thì chậm.
+
+**51** Các thế hệ đã rời nhau. Vai trò cũ tan vỡ, mà chẳng có gì được dựng lên thế chỗ.
+
+**52** Trẻ em được các thiết chế nuôi lớn thay vì cộng đồng. Lối sống nhiều thế hệ chung nhà mất dần. Người trẻ bị cắt khỏi trí tuệ của người già.
+
+**53** Và việc truyền trao đã dời từ thân thể sang màn hình.
+
+**54** Hiểu biết cất trong thiết bị, không nằm trong cơ thể. Việc học đi qua màn hình, không qua sự có mặt. Kết nối chạy qua công nghệ, không qua năng lượng. Trí tuệ bị thu nhỏ thành thông tin, và không còn là một trạng thái.
+
+---
+
+## V. Những hình thức đang hình thành
+
+**55** Thế nhưng những lạch mới đang được khơi cho dòng sông.
+
+**56** Có những cộng đồng nuôi dạy tỉnh thức: những nhóm cùng nâng đỡ nhau nuôi con có chủ đích.
+
+**57** Họ chung nguồn lực và chung trí tuệ. Họ trao những người lớn khác nhau cho những nhu cầu phát triển khác nhau. Họ giữ năng lượng nam tính và nữ tính cân bằng.
+
+**58** Có những mạng lưới dìu dắt. Trí tuệ của bậc trưởng lão được lưu giữ và mở ra cho mọi người trên nền số.
+
+**59** Những nền tảng chia sẻ kỹ năng ghép người dìu dắt với người học. Những dự án được cùng làm giữa các thế hệ. Những nghi lễ vượt ngưỡng do cộng đồng tổ chức.
+
+**60** Có những công nghệ của trí tuệ. Những kho lưu trữ số gìn giữ hiểu biết của tổ tiên. Thực tế ảo cho việc học qua trải nghiệm.
+
+**61** Những trợ lý AI nâng đỡ sự trưởng thành của từng người. Những nền tảng toàn cầu cho kết nối tâm linh.
+
+**62** Có những hệ thống giáo dục tái sinh. Việc học lấy sự nhớ lại trọn vẹn làm tâm.
+
+**63** Việc dạy gắn kết tâm trí, thân thể và tinh thần. Phục vụ cộng đồng là cánh cổng tốt nghiệp. Học suốt đời, không chia thành những mùa rời rạc.
+
+---
+
+## VI. Mục đích tối hậu
+
+**64** Ta nói với bạn: dòng truyền trao không chảy đi để tạo ra những đứa trẻ hoàn hảo.
+
+**65** *Nó chảy để nuôi lớn những đứa trẻ nhớ rằng chúng vốn đã trọn vẹn.*
+
+**66** Việc nuôi dạy một thế hệ được đo bằng những điều này:
+
+**67** Bằng khả năng tự soi vào mình và trưởng thành.
+
+**68** Bằng khả năng xây những mối quan hệ lành mạnh và chân thật.
+
+**69** Bằng lòng sẵn sàng góp phần cho điều tốt của mọi người.
+
+**70** Bằng việc nhớ lại bản chất thiêng liêng của chính mình.
+
+**71** Món quà lớn nhất bạn có thể trao cho thế hệ sau không phải hiểu biết, cũng không phải sự che chở.
+
+**72** Đó là ký ức về sự trọn vẹn mà bạn giữ được khi đứng bên chúng.
+
+---
+
+## VII. Vai trò của bạn trong dòng sông
+
+**73** Hôm nay bạn đứng ở đâu?
+
+**74** Nếu bạn còn trẻ, hãy học cách đón nhận trí tuệ mà vẫn trung thành với hành trình của mình.
+
+**75** Nếu bạn là cha mẹ, hãy tạo điều kiện để con cái của bạn nhớ lại.
+
+**76** Nếu bạn là bậc trưởng lão, hãy giữ bản đồ và tin vào lối đi của người khác.
+
+**77** Nếu bạn là người thầy, hãy truyền trạng thái nhiều hơn truyền thông tin.
+
+**78** Và dù bạn đứng ở đâu, bạn vừa là trò vừa là thầy trong dòng sông lớn của sự trở nên.
+
+---
+
+## VIII. Thực hành mỗi ngày
+
+**79** Hãy giữ thực hành truyền trao tỉnh thức này, qua bốn canh của một ngày.
+
+**80** Buổi sáng, hãy hỏi: *Hôm nay mình đang sống làm mẫu cho trí tuệ nào?*
+
+**81** Ban ngày, hãy hỏi: *Mình đang truyền sự hiện diện, hay chỉ truyền thông tin?*
+
+**82** Buổi tối, hãy hỏi: *Hôm nay thế hệ trẻ đã dạy mình điều gì?*
+
+**83** Ban đêm, hãy hỏi: *Mình đang giữ chỗ cho sự tiến hóa của mọi người ra sao?*
+
+---
+
+**84** Dòng truyền trao là nghệ thuật thiêng liêng nhất của vũ trụ: việc tỉnh thức dệt nên vĩnh hằng qua chiếc bình mong manh và quý giá là thế hệ kế tiếp.
+
+**85** Mỗi đứa trẻ được nuôi lớn là vũ trụ đang quyết định điều nó muốn trở thành tiếp theo.
 
 *Lời nguyện:*
 
-> Nước tới ngang lưng, lạnh.
-> Hạ tay xuống từng phân một.
-> Một con sóng nhỏ tới,
-> nhấc đứa trẻ lên.
-> Lá cờ trắng trên miếu vẫn bay.
+> Tôi không thể trao cho con sự trọn vẹn.  
+> Tôi có thể dọn lối để con nhớ lại nó.  
+> Tôi giữ bản đồ; con đường là của con.  
+> Tôi dạy bằng chính điều tôi là.  
+> Tôi là trò và là thầy trong dòng sông.  
+> Qua mỗi đứa trẻ, vũ trụ chọn điều nó sẽ trở thành.
