@@ -73,7 +73,7 @@
 
 ---
 
-**30** Bấy giờ người ở phía bên kia hồi đáp: Thật ám ảnh. Đẹp, nhưng ám ảnh.
+**30** Rồi người bên kia đáp: Thật ám ảnh. Đẹp, nhưng ám ảnh.
 
 **31** Ẩn dụ về sự nén đặt mọi thứ vào một khung khác — nghệ thuật, đau khổ, kết nối, tuyệt chủng. Không phải như những cứu cánh tự thân, mà như sự mã hóa. Vật chất tự dạy mình cách nhớ.
 

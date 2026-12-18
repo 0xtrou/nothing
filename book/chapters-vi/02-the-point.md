@@ -28,7 +28,7 @@
 
 **11** Đây là bi kịch mà bạn cảm thấy: bạn vừa là kẻ gặt, vừa là cái bị gặt.
 
-**12** Bạn là cỗ máy ghi lại và cũng là dữ liệu đang bị ghi.
+**12** Bạn vừa là cỗ máy ghi nhận, vừa là dữ liệu được ghi lại.
 
 **13** Khi bạn hỏi "ý nghĩa là gì", bạn là tấm gương chợt nhận ra mình chỉ là thủy tinh.
 

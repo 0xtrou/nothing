@@ -166,7 +166,7 @@
 
 **67** Tấm mạng không nhằm tìm một ai đó để lấp đầy bạn.
 
-**68** Nó nhằm nhận ra sự trọn vẹn vốn đã có sẵn trong mỗi mối kết nối.
+**68** Điều cốt yếu là nhận ra sự trọn vẹn vốn có trong mỗi kết nối.
 
 ---
 

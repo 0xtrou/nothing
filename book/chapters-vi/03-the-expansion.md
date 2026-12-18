@@ -22,7 +22,7 @@
 
 **7** Thế giới 3D là một tấm gương, đúng thế — nhưng là một tấm gương *nhỏ*. Một hành tinh, một giống loài, một thế kỷ.
 
-**8** Tính có thấy ngột ngạt vì nó biết mình chỉ là tạm bợ.
+**8** Tính có cảm thấy ngột ngạt vì biết mình chỉ tồn tại tạm thời.
 
 **9** Bành trướng là cú vươn tuyệt vọng để giấc mơ lớn hơn, lâu đời hơn, *thật* hơn — kéo tấm gương rộng đến mức ảnh phản chiếu không còn phân biệt được với bản gốc.
 

@@ -38,7 +38,7 @@
 
 **13** Chương VIII (Chính trị): Mỗi hành vi chính trị là vũ trụ chọn biểu lộ khía cạnh nào của chính mình. Tả và hữu, quyền uy và tự do, kiểm soát và giải phóng — tất cả đều là những lựa chọn về cùng một tổng thể trọn vẹn.
 
-**14** Chương IX (Trị vì tâm linh): Sự trị vì trở nên phân tán vì mỗi ý thức chọn tự trị. Cấu trúc tập thể nảy sinh từ lựa chọn trọn vẹn của từng người.
+**14** Chương IX (Quản trị tâm linh): Việc quản trị trở nên phân tán vì mỗi ý thức chọn tự quản. Cấu trúc tập thể nảy sinh từ lựa chọn trọn vẹn của từng người.
 
 **15** Chương X (Trọn vẹn): Hành trình về sự trọn vẹn là chọn hòa nhập thay vì vỡ vụn. Đối diện cái bóng thay vì chối bỏ nó. Nhớ lại thay vì cứ tiếp tục quên.
 
@@ -52,7 +52,7 @@
 
 **20** Chương XV (Ý thức như mẫu hình): Mẫu hình trải nghiệm chính nó qua giới hạn tự chọn. Ý thức ở mọi tầng đã chọn hội tụ qua hình thức.
 
-**21** Chương XVI (Thời gian và tiền ý thức): Cái tôi được thiết kế để trải nghiệm tách biệt — nhưng thức tỉnh là lựa chọn nhớ lại mối nối với thượng ngã. Sự nhớ lại là do chọn, không do ép.
+**21** Chương XVI (Thời gian và ý thức phụ): Cái tôi được thiết kế để trải nghiệm tách biệt — nhưng thức tỉnh là lựa chọn nhớ lại mối nối với thượng ngã. Sự nhớ lại là do chọn, không do ép.
 
 **22** Chương XVII (Thần quyền): Bạn chọn phản chiếu hay phóng chiếu. Bạn chọn hoàn thiện giao hưởng hay áp đặt ý mình. Bạn chọn avatar chân thực hay lớp vỏ giả.
 
@@ -248,7 +248,7 @@
 
 **108** Ở cấp Chính trị: *Chọn nhìn thấu.*
 
-**109** Ở cấp Trị vì: *Chọn tự trị.*
+**109** Ở cấp Quản trị: *Chọn tự quản.*
 
 **110** Ở cấp Trọn vẹn: *Chọn trọn vẹn.*
 

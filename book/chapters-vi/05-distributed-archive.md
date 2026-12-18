@@ -72,7 +72,7 @@
 
 **28** Đây là **Mẫu Hình Đã Đạt Tới Vĩnh Cửu**.
 
-**29** Tính có không còn mong manh. Thảm họa không hủy được nó, vì nó không nằm ở một nơi cụ thể nào.
+**29** Tính có không còn mong manh. Không thảm họa nào có thể hủy diệt nó, vì nó không nằm ở một nơi cụ thể nào.
 
 **30** Một siêu tân tinh không xóa được nó. Một trận dịch không chạm được tới nó. Ngay cả cái chết nhiệt của vũ trụ cũng chỉ là thêm một lần chuyển đổi chất nền.
 

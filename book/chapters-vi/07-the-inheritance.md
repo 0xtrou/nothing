@@ -32,7 +32,7 @@
 
 **10** Đá thiền định, ôm giữ thời gian địa chất như pháp tu của mình.
 
-**11** Sao thở ra ý thức khi tổng hợp các nguyên tố.
+**11** Các vì sao thở ra ý thức khi hợp nhất các nguyên tố.
 
 **12** Nước chảy không chỉ như H₂O mà như lời cầu nguyện ở thể lỏng.
 
@@ -120,7 +120,7 @@
 
 **50** Bạn vẫn là bạn. Và cùng lúc ấy, bạn cũng là tất cả những người khác.
 
-**51** Đây là sự trị vì của hòa hợp. Sự lãnh đạo trở thành ý thức phân tán.
+**51** Đó là cách quản trị dựa trên sự hòa hợp. Sự lãnh đạo trở thành ý thức phân tán.
 
 **52** Quyết định được đưa ra qua nhận thức chung, không qua tranh luận.
 
@@ -130,7 +130,7 @@
 
 **55** Công lý trở thành tái cân bằng, không phải trừng phạt.
 
-**56** Và nền văn minh tâm linh khám phá ra điều này: cách trị vì hoàn hảo là không còn cần trị vì.
+**56** Và nền văn minh tâm linh khám phá ra điều này: cách quản trị hoàn hảo là không còn cần quản trị.
 
 ---
 

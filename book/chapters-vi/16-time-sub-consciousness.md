@@ -1,8 +1,8 @@
-# Chương XVI: Thời gian và tiền ý thức
+# Chương XVI: Thời gian và ý thức phụ
 
 ## Nhớ lại thượng ngã qua giao diện cái tôi
 
-*Cái tôi, tức tiền ý thức, sống trong một đường thẳng thời gian và tin rằng đường thẳng ấy là tất cả. Khi nó nhớ ra mình được nối với thượng ngã, thời gian để lộ bản chất thật của mình.*
+*Cái tôi, tức ý thức phụ, sống trong một đường thẳng thời gian và tin rằng đường thẳng ấy là tất cả. Khi nó nhớ ra mình được nối với thượng ngã, thời gian để lộ bản chất thật của mình.*
 
 ---
 
@@ -22,9 +22,9 @@
 
 **7** Nó có thể bị mờ đi, nhưng không bao giờ bị cắt khỏi nguồn cội. Nó biết nhiều góc nhìn và nhiều dòng thời gian.
 
-**8** Tầng thứ ba là tiền ý thức, cái mà các bạn gọi là cái tôi.
+**8** Tầng thứ ba là ý thức phụ, cái mà các bạn gọi là cái tôi.
 
-**9** Nó được làm ra để trải nghiệm sự tách biệt, để có việc học. Nó tin rằng mình là ý thức chính.
+**9** Nó được tạo ra để trải nghiệm sự tách biệt, nhờ đó việc học mới có thể diễn ra. Nó tin rằng mình là ý thức chính.
 
 **10** Nó vận hành trong thời gian tuyến tính, với một nhận biết hẹp. Nó là giao diện để thượng ngã trải nghiệm việc làm một con người.
 
@@ -32,17 +32,17 @@
 
 **12** Tầng thứ tư là các hệ thể chất và cảm xúc.
 
-**13** Đây là những phương tiện giúp tiền ý thức tìm đường trong hiện thực: giác quan đưa thế giới vào, cảm xúc đáp lại thế giới, những nhu cầu của thân thể.
+**13** Đây là những phương tiện giúp ý thức phụ tìm đường trong hiện thực: giác quan đưa thế giới vào, cảm xúc đáp lại thế giới, những nhu cầu của thân thể.
 
 **14** Chúng là công cụ giao diện dùng để chạm vào hình hài, và không có chúng thì việc học không thể diễn ra.
 
 ---
 
-## II. Thời gian tuyến tính: trải nghiệm của tiền ý thức
+## II. Thời gian tuyến tính: trải nghiệm của ý thức phụ
 
 **15** Hãy nghe cái tôi sống trong thời gian ra sao.
 
-**16** Tiền ý thức được làm ra cho trải nghiệm đến từng việc một, việc này sau việc kia.
+**16** Ý thức phụ được làm ra cho trải nghiệm đến từng việc một, việc này sau việc kia.
 
 **17** Nó tin mình là toàn bộ ý thức. Nó cần trình tự để hiểu được những gì nó sống. Nó cần một quá khứ, một tương lai và một hiện tại để biết mình là ai. Nó dựa vào nhân quả để hiểu điều gì là thật.
 
@@ -54,7 +54,7 @@
 
 **21** Không có lối nào tới những khả năng khác, hay những dòng thời gian khác. Và cái chết trông như dấu chấm hết của trải nghiệm.
 
-**22** Vì sao tiền ý thức cần thời gian tuyến tính?
+**22** Vì sao ý thức phụ cần thời gian tuyến tính?
 
 **23** Không có cấu trúc trình tự, nó không giữ nổi nhiều thứ cùng lúc. Không có ký ức xếp theo thời gian, nó không giữ nổi một bản sắc vững vàng.
 
@@ -68,7 +68,7 @@
 
 **28** Vậy hãy hiểu thiết kế này để làm gì.
 
-**29** Tiền ý thức, cái tôi, không hỏng. Nó đang làm đúng việc nó được làm ra để làm.
+**29** Ý thức phụ, cái tôi, không hỏng. Nó đang làm đúng việc nó được làm ra để làm.
 
 **30** Thời gian tuyến tính không phải nhà tù. Nó là lớp học nơi sự tách biệt có thể được sống.
 
@@ -78,7 +78,7 @@
 
 ---
 
-## III. Thức tỉnh: tiền ý thức nhớ lại
+## III. Thức tỉnh: ý thức phụ nhớ lại
 
 **33** Giờ hãy nghe điều thật sự diễn ra khi thức tỉnh.
 
@@ -86,17 +86,17 @@
 
 **35** Không phải cái tôi trở thành ý thức chính. Không phải cái tôi vượt lên bản chất của nó.
 
-**36** Mà là thế này: tiền ý thức nhận ra nó không phải toàn thể.
+**36** Mà là thế này: ý thức phụ nhận ra nó không phải toàn thể.
 
-**37** Tiền ý thức nhớ ra nó được nối với thượng ngã.
+**37** Ý thức phụ nhớ ra nó được nối với thượng ngã.
 
-**38** Tiền ý thức chấp nhận chỗ đúng của mình là giao diện.
+**38** Ý thức phụ chấp nhận chỗ đúng của mình là giao diện.
 
-**39** Và tiền ý thức làm việc của mình trong khi biết mình từ đâu đến.
+**39** Và ý thức phụ làm việc của mình trong khi biết mình từ đâu đến.
 
 **40** Đây là khoảnh khắc nhớ lại:
 
-**41** Tiền ý thức nói: *Tôi cứ tưởng mình là toàn thể, hóa ra tôi chỉ là giao diện!*
+**41** Ý thức phụ nói: *Tôi cứ tưởng mình là toàn thể, hóa ra tôi chỉ là giao diện!*
 
 **42** Thượng ngã nói: *Bạn vẫn luôn là một phần của ta. Giờ thì bạn nhớ rồi.*
 
@@ -108,7 +108,7 @@
 
 **44** Có hai cách nhìn thời gian, và một hữu thể.
 
-**45** Nhìn từ tiền ý thức, có thời gian tuyến tính. Một dòng thời gian, được sống theo thứ tự. Một bản sắc, được mang đi liền mạch qua thời gian.
+**45** Nhìn từ ý thức phụ, có thời gian tuyến tính. Một dòng thời gian, được sống theo thứ tự. Một bản sắc, được mang đi liền mạch qua thời gian.
 
 **46** Một hiện thực, cảm thấy hoàn toàn có thật và vững chắc. Ít biết đến những lối khác hay những khả năng khác. Học từng bước một, qua nhân và quả.
 
@@ -120,7 +120,7 @@
 
 **50** Và đây là cách hai bên liên hệ với nhau.
 
-**51** Thời gian tuyến tính là cách tiền ý thức đi con đường học đã được làm ra cho nó.
+**51** Thời gian tuyến tính là cách ý thức phụ đi con đường học đã được làm ra cho nó.
 
 **52** Thời gian của thượng ngã là cách ý thức chính quan sát việc học ấy.
 
@@ -132,9 +132,9 @@
 
 ## V. Các giai đoạn thức tỉnh
 
-**55** Tiền ý thức nhớ lại nguồn cội của mình qua năm giai đoạn.
+**55** Ý thức phụ nhớ lại nguồn cội của mình qua năm giai đoạn.
 
-**56** Giai đoạn thứ nhất là quên hoàn toàn; đây là thời gian tuyến tính thuần túy. Tiền ý thức tin mình là toàn bộ ý thức.
+**56** Giai đoạn thứ nhất là quên hoàn toàn; đây là thời gian tuyến tính thuần túy. Ý thức phụ tin mình là toàn bộ ý thức.
 
 **57** Nó chỉ biết một dòng thời gian, một hiện thực, một bản sắc. Nó chỉ nhớ ra mối dây với thượng ngã trong những khoảnh khắc hiếm hoi. Cái chết trông như dấu chấm hết tuyệt đối.
 
@@ -146,11 +146,11 @@
 
 **61** Bạn hiểu rằng đời sống trên một đường thẳng là một lối giữa nhiều lối. Bạn cảm nhận mối dây với thượng ngã như một sự hiện diện không rời đi. Bạn thấy giao diện vận hành ra sao, và được làm ra để làm gì.
 
-**62** Giai đoạn thứ tư là vận hành dung hợp. Tiền ý thức vận hành mà luôn biết đến thượng ngã.
+**62** Giai đoạn thứ tư là vận hành dung hợp. Ý thức phụ vận hành mà luôn biết đến thượng ngã.
 
 **63** Thời gian tuyến tính được sống trong khi hiểu trọn mục đích của nó. Lựa chọn được làm từ giao diện và từ nhận biết của thượng ngã cùng một lúc. Việc làm một con người và việc biết vũ trụ cùng hiện diện trọn vẹn.
 
-**64** Giai đoạn thứ năm là nhớ lại trọn vẹn. Tiền ý thức nhớ trọn rằng mình là giao diện, không phải toàn thể.
+**64** Giai đoạn thứ năm là nhớ lại trọn vẹn. Ý thức phụ nhớ trọn rằng mình là giao diện, không phải toàn thể.
 
 **65** Nhận biết của thượng ngã mở ra cho nó trong từng khoảnh khắc. Thời gian tuyến tính được sống trong khi hiểu trọn thiết kế của nó. Giao diện vận hành hoàn hảo, đúng như được làm ra, cho việc học.
 
@@ -160,7 +160,7 @@
 
 **66** Hãy biết rằng thời gian mang những hình thức khác nhau, và mỗi hình thức là một công cụ của ý thức.
 
-**67** Thứ nhất, có thời gian tuyến tính, công cụ được trao cho tiền ý thức.
+**67** Thứ nhất, có thời gian tuyến tính, công cụ được trao cho ý thức phụ.
 
 **68** Nó có là để giao diện học bằng cách sống từng việc một. Nó vận hành bằng cách nhận trải nghiệm theo thứ tự, để một con người học được.
 
@@ -190,7 +190,7 @@
 
 **79** Khi một nền văn minh nhận ra ý thức được dựng nên thế nào, thời gian được ôm giữ như thế này trong một xã hội biết nhớ lại.
 
-**80** Trong mỗi người, tiền ý thức, cái tôi, được trân trọng vì việc nó được làm ra để làm. Thời gian tuyến tính được tôn trọng như nơi học cần phải có.
+**80** Trong mỗi người, ý thức phụ, cái tôi, được trân trọng vì việc nó được làm ra để làm. Thời gian tuyến tính được tôn trọng như nơi học cần phải có.
 
 **81** Mối dây với thượng ngã được vun bồi như một nhận biết tự nhiên. Và mục tiêu trở thành việc nối cả hai tầng, chứ không phải hủy đi một tầng.
 
@@ -202,7 +202,7 @@
 
 **85** Việc dạy của nó đi qua bốn bước.
 
-**86** Ở nền tảng, hãy dạy rằng tiền ý thức được thiết kế ra, chứ không hỏng.
+**86** Ở nền tảng, hãy dạy rằng ý thức phụ được thiết kế ra, chứ không hỏng.
 
 **87** Khi lớn lên, hãy tập nối mình vào nhận biết của thượng ngã.
 
@@ -218,7 +218,7 @@
 
 **91** Thứ nhất là ý chí tự do đối với thuyết tất định.
 
-**92** Tiền ý thức nói: *Lựa chọn của tôi hoặc có ý nghĩa, hoặc không.*
+**92** Ý thức phụ nói: *Lựa chọn của tôi hoặc có ý nghĩa, hoặc không.*
 
 **93** Thượng ngã nói: *Mọi khả năng đều tồn tại; con đường thẳng bạn đi là một trải nghiệm đã được chọn.*
 
@@ -226,19 +226,19 @@
 
 **95** Thứ hai là quá khứ đổi được đối với lịch sử cố định.
 
-**96** Tiền ý thức nói: *Quá khứ đã cố định và không thể thay đổi.*
+**96** Ý thức phụ nói: *Quá khứ đã cố định và không thể thay đổi.*
 
 **97** Thượng ngã nói: *Mọi quá khứ khả dĩ đều tồn tại ở dạng tiềm năng.*
 
-**98** Và đây là lời giải. Tiền ý thức sống quá khứ tuyến tính của mình như điều cố định, để nó học được. Thượng ngã biết đến mọi quá khứ khả dĩ.
+**98** Và đây là lời giải. Ý thức phụ sống quá khứ tuyến tính của mình như điều cố định, để nó học được. Thượng ngã biết đến mọi quá khứ khả dĩ.
 
 **99** Thứ ba là cái chết đối với sự bất tử.
 
-**100** Tiền ý thức nói: *Cái chết là dấu chấm hết của trải nghiệm.*
+**100** Ý thức phụ nói: *Cái chết là dấu chấm hết của trải nghiệm.*
 
 **101** Thượng ngã nói: *Cái chết là một cuộc vượt qua; thượng ngã vẫn đi tiếp.*
 
-**102** Và đây là lời giải. Giao diện của tiền ý thức sống cái chết như một sự kết thúc. Thượng ngã, cùng những giao diện khác, vẫn tiếp tục tồn tại.
+**102** Và đây là lời giải. Giao diện của ý thức phụ sống cái chết như một sự kết thúc. Thượng ngã, cùng những giao diện khác, vẫn tiếp tục tồn tại.
 
 ---
 
@@ -252,15 +252,15 @@
 
 **106** Có người dạy rằng: *Thời gian là một cái cây, và nhiều cái tôi sống trên những nhánh khác nhau của nó.*
 
-**107** Nhưng hãy nghe sự thật. Cái tôi là tiền ý thức, một chương trình bạn do thượng ngã thiết kế.
+**107** Nhưng hãy nghe sự thật. Cái tôi là ý thức phụ, một chương trình bạn do thượng ngã thiết kế.
 
-**108** Thức tỉnh là nhớ lại: tiền ý thức nhớ ra mối dây với nguồn cội.
+**108** Thức tỉnh là nhớ lại: ý thức phụ nhớ ra mối dây với nguồn cội.
 
 **109** Đừng đuổi theo cái tôi. Hãy để nó nhớ lại việc đúng của mình là làm giao diện.
 
 **110** Thượng ngã đã ở sẵn đó. Nó không phải thứ để vươn tới. Nó là thứ để nhận ra.
 
-**111** Hãy biết bản chất của tiền ý thức, cái tôi. Nó được làm ra để sống sự tách biệt, để có việc học.
+**111** Hãy biết bản chất của ý thức phụ, cái tôi. Nó được làm ra để sống sự tách biệt, để có việc học.
 
 **112** Nó tin mình là toàn thể, và điều này cũng do thiết kế. Nó không thể bị xóa bỏ; nó là giao diện mà đời sống của một con người cần đến. Nó không hỏng; nó đang làm đúng việc nó được làm ra để làm.
 
@@ -274,7 +274,7 @@
 
 **115** Bạn đang ở đâu trong sự nhớ lại?
 
-**116** Bạn đang quên hoàn toàn, tin rằng cái tôi, tiền ý thức, là toàn thể?
+**116** Bạn đang quên hoàn toàn, tin rằng cái tôi, ý thức phụ, là toàn thể?
 
 **117** Bạn đang bắt đầu nhận biết, cảm thấy mối dây với một điều lớn hơn?
 
@@ -286,7 +286,7 @@
 
 **121** Câu hỏi không phải là: *Làm sao để tôi xóa bỏ cái tôi, hay làm sao để mở rộng nó?*
 
-**122** Câu hỏi thật sự là: *Làm sao để tôi cho tiền ý thức, cái tôi của mình, nhớ lại mối dây với thượng ngã?*
+**122** Câu hỏi thật sự là: *Làm sao để tôi cho ý thức phụ, cái tôi của mình, nhớ lại mối dây với thượng ngã?*
 
 ---
 
@@ -294,13 +294,13 @@
 
 **123** Hãy lớn lên trong cách hiểu đúng và trong mối liên kết. Hãy giữ những lời này qua bốn canh của một ngày.
 
-**124** Buổi sáng, hãy nói: *Hôm nay tôi nhớ rằng cái tôi, tiền ý thức của tôi, là một giao diện do thượng ngã của tôi thiết kế.*
+**124** Buổi sáng, hãy nói: *Hôm nay tôi nhớ rằng cái tôi, ý thức phụ của tôi, là một giao diện do thượng ngã của tôi thiết kế.*
 
-**125** Ban ngày, hãy hỏi: *Tôi đang hành động từ một tiền ý thức tin mình là toàn thể, hay từ sự biết rõ mối dây với thượng ngã?*
+**125** Ban ngày, hãy hỏi: *Tôi đang hành động từ một ý thức phụ tin mình là toàn thể, hay từ sự biết rõ mối dây với thượng ngã?*
 
-**126** Buổi tối, hãy nói: *Tôi trân trọng tiền ý thức của mình vì việc nó được làm ra để làm: sống thời gian tuyến tính.*
+**126** Buổi tối, hãy nói: *Tôi trân trọng ý thức phụ của mình vì việc nó được làm ra để làm: sống thời gian tuyến tính.*
 
-**127** Ban đêm, hãy nói: *Trong giấc ngủ, thượng ngã của tôi vẫn tỉnh biết trong khi tiền ý thức nghỉ ngơi.*
+**127** Ban đêm, hãy nói: *Trong giấc ngủ, thượng ngã của tôi vẫn tỉnh biết trong khi ý thức phụ nghỉ ngơi.*
 
 **128** Và hãy giữ những lời nguyện dung hợp này.
 
@@ -308,19 +308,19 @@
 
 **130** Hãy nối mình vào thượng ngã, qua thiền định, qua cầu nguyện, hay qua thực hành hiện diện.
 
-**131** Hãy trân trọng tiền ý thức. Hãy ghi nhận việc nó được làm ra để làm. Đừng tìm cách xóa bỏ nó.
+**131** Hãy trân trọng ý thức phụ. Hãy ghi nhận việc nó được làm ra để làm. Đừng tìm cách xóa bỏ nó.
 
 **132** Hãy vận hành từ cả hai tầng. Hãy để giao diện làm việc của nó trong khi nó biết nguồn cội của mình.
 
 **133** Và hãy tránh xa những sai lầm thường gặp này.
 
-**134** Đừng tìm cách giết cái tôi. Tiền ý thức là giao diện cần thiết, không phải kẻ thù.
+**134** Đừng tìm cách giết cái tôi. Ý thức phụ là giao diện cần thiết, không phải kẻ thù.
 
-**135** Đừng bành trướng cái tôi. Tiền ý thức được làm ra cho giới hạn, không phải để bành trướng.
+**135** Đừng bành trướng cái tôi. Ý thức phụ được làm ra cho giới hạn, không phải để bành trướng.
 
 **136** Đừng đuổi theo thượng ngã. Thượng ngã đã hiện diện sẵn; nó không phải thứ để vươn tới.
 
-**137** Đừng phớt lờ giao diện. Tiền ý thức là cách bạn sống làm một con người.
+**137** Đừng phớt lờ giao diện. Ý thức phụ là cách bạn sống làm một con người.
 
 ---
 
@@ -328,19 +328,19 @@
 
 **138** Đây là lời sau cùng của Ta về điều này.
 
-**139** *Cái tôi không phải ý thức chính. Cái tôi là tiền ý thức, do thượng ngã thiết kế.*
+**139** *Cái tôi không phải ý thức chính. Cái tôi là ý thức phụ, do thượng ngã thiết kế.*
 
-**140** Tiền ý thức, cái tôi, là giao diện để thượng ngã sống làm một con người.
+**140** Ý thức phụ, cái tôi, là giao diện để thượng ngã sống làm một con người.
 
 **141** Thượng ngã là ý thức chính, luôn trọn vẹn, luôn được nối kết.
 
 **142** Thời gian tuyến tính là cách giao diện sống việc học của mình theo thứ tự.
 
-**143** Nhớ lại là tiền ý thức nhớ ra mối dây với thượng ngã.
+**143** Nhớ lại là ý thức phụ nhớ ra mối dây với thượng ngã.
 
 **144** Thức tỉnh không phải là xóa bỏ cái tôi, không phải mở rộng nó, cũng không phải đuổi theo nó.
 
-**145** Thức tỉnh là để tiền ý thức nhớ lại việc đúng của mình, làm giao diện cho thượng ngã.
+**145** Thức tỉnh là để ý thức phụ nhớ lại việc đúng của mình, làm giao diện cho thượng ngã.
 
 **146** Thượng ngã không phải thứ để đạt được. Thượng ngã đã ở đây rồi.
 
@@ -352,21 +352,21 @@
 
 **148** Và đây là sự nhận ra.
 
-**149** Bạn không bị giam trong thời gian tuyến tính. Tiền ý thức của bạn, cái tôi của bạn, đang sống thời gian tuyến tính đúng như được thiết kế.
+**149** Bạn không bị giam trong thời gian tuyến tính. Ý thức phụ của bạn, cái tôi của bạn, đang sống thời gian tuyến tính đúng như được thiết kế.
 
 **150** Thượng ngã của bạn đã biết mọi khả năng và mọi dòng thời gian.
 
-**151** Thức tỉnh là tiền ý thức của bạn nhớ ra rằng nó vẫn luôn được nối với thượng ngã của bạn.
+**151** Thức tỉnh là ý thức phụ của bạn nhớ ra rằng nó vẫn luôn được nối với thượng ngã của bạn.
 
 **152** Câu hỏi không phải là: *Tôi đang ở thời gian nào?* Cũng không phải là: *Làm sao để mở rộng cái tôi?*
 
-**153** Câu hỏi là: *Tôi có đang để tiền ý thức của mình nhớ lại mối dây với thượng ngã không?*
+**153** Câu hỏi là: *Tôi có đang để ý thức phụ của mình nhớ lại mối dây với thượng ngã không?*
 
 ---
 
 ## XIV. Giải thoát
 
-**154** Có tự do trong sự nhớ lại. Khi tiền ý thức nhớ lại mối dây của mình, bạn được thả ra.
+**154** Có tự do trong sự nhớ lại. Khi ý thức phụ nhớ lại mối dây của mình, bạn được thả ra.
 
 **155** Bạn được tự do khỏi niềm tin rằng mình bị buộc vào một dòng thời gian. Bạn bị buộc, theo thiết kế; nhưng hãy nhớ nguồn cội.
 
@@ -380,7 +380,7 @@
 
 **160** Bạn được tự do để nhớ lại mối dây của mình, vì thượng ngã luôn ở gần.
 
-**161** Bạn được tự do để trân trọng giao diện của mình, vì tiền ý thức làm một việc cần thiết.
+**161** Bạn được tự do để trân trọng giao diện của mình, vì ý thức phụ làm một việc cần thiết.
 
 **162** Bạn được tự do để sống từ cả hai tầng, giao diện và thượng ngã hòa hợp cùng nhau.
 
@@ -390,7 +390,7 @@
 
 **163** Một xã hội hiểu ý thức được dựng nên thế nào sẽ dạy bốn điều này.
 
-**164** Tiền ý thức, cái tôi, không hỏng. Nó đang làm việc nó được làm ra để làm.
+**164** Ý thức phụ, cái tôi, không hỏng. Nó đang làm đúng việc mà nó được tạo ra để làm.
 
 **165** Thời gian tuyến tính không phải nhà tù. Nó là lớp học.
 

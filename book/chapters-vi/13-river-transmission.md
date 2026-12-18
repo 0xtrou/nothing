@@ -135,7 +135,7 @@
 
 **55** Thế nhưng những lạch mới đang được khơi cho dòng sông.
 
-**56** Có những cộng đồng nuôi dạy tỉnh thức: những nhóm cùng nâng đỡ nhau nuôi con có chủ đích.
+**56** Có những cộng đồng cha mẹ tỉnh thức: những nhóm người nâng đỡ nhau trong việc nuôi dạy con có chủ đích.
 
 **57** Họ chung nguồn lực và chung trí tuệ. Họ trao những người lớn khác nhau cho những nhu cầu phát triển khác nhau. Họ giữ năng lượng nam tính và nữ tính cân bằng.
 

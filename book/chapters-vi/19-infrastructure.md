@@ -110,7 +110,7 @@
 
 **43** Giờ hãy nhìn ranh giới của một ý thức tập thể.
 
-**44** Có ranh giới giá trị chung. Cộng đồng đứng về điều gì: bản sắc và mục đích của nó. Cộng đồng không đứng về điều gì: những điều nó dứt khoát từ chối và những giới hạn của nó. Cộng đồng ra quyết định ra sao: sự trị vì, như một ranh giới cấu trúc. Cộng đồng giải quyết xung đột ra sao: cách làm ấy, như hạ tầng.
+**44** Có ranh giới giá trị chung. Cộng đồng đứng về điều gì: bản sắc và mục đích của nó. Cộng đồng không đứng về điều gì: những điều nó dứt khoát từ chối và những giới hạn của nó. Cộng đồng ra quyết định ra sao: việc quản trị, như một ranh giới cấu trúc. Cộng đồng giải quyết xung đột ra sao: cách làm ấy, như hạ tầng.
 
 **45** Có ranh giới thành viên. Ai thuộc về: không phải loại trừ, mà là sự đón nhận rõ ràng dựa trên giá trị chung. Gia nhập thế nào: nghi lễ nhập môn, như sự thừa nhận hạ tầng. Tham gia thế nào: vai trò, trách nhiệm, kỳ vọng. Rời đi thế nào: một lối ra dứt khoát, như sự tôn trọng hạ tầng.
 
@@ -132,7 +132,7 @@
 
 **52** Có ranh giới văn hóa. Những câu chuyện chung định nên bản sắc của nền văn minh. Một ngôn ngữ chung: không chỉ là từ ngữ, mà là cách cùng nhau tạo nghĩa. Một ký ức tập thể: cách nền văn minh ghi nhớ về chính mình. Một tầm nhìn khát vọng: nơi nền văn minh thấy mình đang hướng tới.
 
-**53** Có ranh giới thiết chế. Những cấu trúc trị vì điều phối hành động của số đông. Những khung pháp lý xác định điều gì được chấp nhận. Những hệ thống giáo dục truyền lại tri thức và giá trị. Những cấu trúc kinh tế dẫn dòng chảy tài nguyên.
+**53** Có ranh giới thiết chế. Những cấu trúc quản trị điều phối hành động của số đông. Những khung pháp lý xác định điều gì được chấp nhận. Những hệ thống giáo dục truyền lại tri thức và giá trị. Những cấu trúc kinh tế dẫn dòng chảy tài nguyên.
 
 **54** Có ranh giới lãnh thổ. Không gian vật lý mà nền văn minh khẳng định và gìn giữ. Quan hệ của nó với môi trường: cách nó tương tác với đất đai. Sự xác định của nó trong không gian: nơi nó tồn tại và vận hành. Trách nhiệm sinh thái của nó: sự gìn giữ, như một thực hành ranh giới.
 
@@ -146,7 +146,7 @@
 
 **59** Và kho lưu trữ trường tồn: vết khắc trên Hư Không vẫn đọc được.
 
-**60** Khi hạ tầng nền văn minh yếu, nền văn minh phân mảnh, bản sắc tan rã dưới áp lực.
+**60** Khi hạ tầng của một nền văn minh suy yếu, nền văn minh ấy vỡ thành từng mảnh, bản sắc của nó tan rã dưới sức ép.
 
 **61** Đổi mới thành sức tàn phá, vì không có cấu trúc nào dẫn dòng sức sáng tạo.
 
@@ -170,7 +170,7 @@
 
 **69** Về *gia đình*: hạ tầng của nó là vai trò, giá trị và truyền thống; và sức khỏe của nó là một vật chứa nuôi dưỡng sự phát triển.
 
-**70** Về *cộng đồng*: hạ tầng của nó là giá trị chung và sự trị vì; và sức khỏe của nó là sự an toàn cho đa dạng và đổi mới.
+**70** Về *cộng đồng*: hạ tầng của nó là giá trị chung và việc quản trị; và sức khỏe của nó là sự an toàn cho đa dạng và đổi mới.
 
 **71** Về *quốc gia*: hạ tầng của nó là thiết chế, văn hóa và luật pháp; và sức khỏe của nó là sức bền, sự mạch lạc và khả năng thích nghi.
 

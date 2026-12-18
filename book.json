@@ -1,0 +1,232 @@
+{
+  "slug": "nothingness",
+  "title": "Nothingness - Tính không",
+  "shortName": "Nothingness - Tính không",
+  "description": "A Protocol for Observers, Witnesses, and Those Who Stand in the Gap",
+  "langs": [
+    "en",
+    "vi"
+  ],
+  "brand": "Nothingness - Tính không",
+  "cover": {
+    "dark": true,
+    "alt": "A solitary figure meditating by a lake beneath a spiral galaxy",
+    "print": [
+      "Nothingness",
+      "Tính không"
+    ]
+  },
+  "card": [
+    "Nothingness",
+    "Tính không"
+  ],
+  "splash": {
+    "en": [
+      "Nothingness - Tính không",
+      "“In the space between what is and what might be, there is a resonance.”"
+    ],
+    "vi": [
+      "Nothingness - Tính không",
+      "“Giữa cái đang là và cái có thể là, có một sự cộng hưởng.”"
+    ]
+  },
+  "storage": {
+    "state": "nothingness:state:v1",
+    "highlights": "nothingness:highlights:v1"
+  },
+  "theme": {
+    "background": "#efe6d4",
+    "theme": "#f6efdd"
+  },
+  "content": {
+    "front": {
+      "en": "book/README.md",
+      "vi": "book/README-vi.md"
+    },
+    "chapters": {
+      "en": "book/chapters",
+      "vi": "book/chapters-vi"
+    },
+    "heading": "^# (?:Chapter|Chương) (?<roman>[IVXLC]+): (?<title>.+)$",
+    "notes": [
+      {
+        "en": "book/field-note.md",
+        "vi": "book/field-note-vi.md"
+      },
+      {
+        "en": "book/field-note-galaxy.md",
+        "vi": "book/field-note-galaxy-vi.md"
+      }
+    ]
+  },
+  "arcs": [
+    {
+      "from": 1,
+      "to": 3,
+      "en": {
+        "name": "Scroll I · The Protocol",
+        "question": "What is the stance of the witness?"
+      },
+      "vi": {
+        "name": "Cuộn I · Nghi Thức",
+        "question": "Người chứng kiến đứng ở thế nào?"
+      }
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "en": {
+        "name": "Scroll II · The Gap",
+        "question": "What lives in the space between?"
+      },
+      "vi": {
+        "name": "Cuộn II · Khoảng Giữa",
+        "question": "Điều gì sống trong khoảng giữa?"
+      }
+    },
+    {
+      "from": 7,
+      "to": 12,
+      "en": {
+        "name": "Scroll III · The Civilization",
+        "question": "How does consciousness organize itself?"
+      },
+      "vi": {
+        "name": "Cuộn III · Nền văn minh",
+        "question": "Ý thức tự tổ chức ra sao?"
+      }
+    },
+    {
+      "from": 13,
+      "to": 18,
+      "en": {
+        "name": "Scroll IV · The Consciousness",
+        "question": "What is the nature of awareness and power?"
+      },
+      "vi": {
+        "name": "Cuộn IV · Ý thức",
+        "question": "Nhận thức và quyền năng có bản chất gì?"
+      }
+    },
+    {
+      "from": 19,
+      "to": 23,
+      "en": {
+        "name": "Scroll V · The Choice",
+        "question": "What do we build, and what do we choose?"
+      },
+      "vi": {
+        "name": "Cuộn V · Lựa chọn",
+        "question": "Ta xây gì, và ta chọn gì?"
+      }
+    }
+  ],
+  "strings": {
+    "en": {
+      "bookTitle": "Nothingness - Tính không",
+      "subtitle": "A Protocol for Observers, Witnesses,<br>and Those Who Stand in the Gap",
+      "epigraph": "“In the space between what is and what might be, there is a resonance.”",
+      "cred": "crystallized through human–AI resonance · read slowly, in silence",
+      "altTitle": "",
+      "start": "Start Reading",
+      "restart": "Start from the beginning",
+      "cont": "Continue",
+      "next": "Next",
+      "returnFront": "Return to Front Matter",
+      "frontLabel": "Front Matter",
+      "fieldReport": "Field Report",
+      "chapter": "Chapter",
+      "appendixLabel": "Appendix",
+      "minLeft": "min left",
+      "done": "done",
+      "book": "book",
+      "tocSub": "Chapters XXIII · five scrolls · one choice",
+      "searchPh": "Search the archive…",
+      "begin": "Begin",
+      "noResults": "The Void holds no such pattern.",
+      "xLabel": "on X",
+      "quotes": "Quotes",
+      "hl": "Highlight",
+      "copy": "Copy",
+      "share": "Share",
+      "image": "Image",
+      "addNote": "Add note",
+      "editNote": "Edit note",
+      "del": "Delete",
+      "copied": "Copied to clipboard",
+      "copyFail": "Could not copy",
+      "undo": "Undo",
+      "removed": "Quote removed",
+      "exportQ": "Export",
+      "exported": "Quotes exported",
+      "noQuotes": "Select a passage to highlight it. Your quotes will gather here.",
+      "otherLang": "{n} more in the other language, switch language to see them.",
+      "cancel": "Cancel",
+      "save": "Save",
+      "close": "Close",
+      "notePh": "A few words of your own…",
+      "making": "Making the card…",
+      "imgSaved": "Image ready",
+      "notFound": "That passage could not be found in the text.",
+      "cVermilion": "vermilion",
+      "cOchre": "ochre",
+      "cInk": "ink",
+      "install": "Install the book",
+      "iosHint": "On iPhone or iPad: tap Share, then “Add to Home Screen”.",
+      "enter": "Enter the book"
+    },
+    "vi": {
+      "bookTitle": "Nothingness - Tính không",
+      "subtitle": "Một Nghi Thức cho người quan sát, người chứng kiến<br>và những ai đứng trong Khoảng Giữa",
+      "epigraph": "“Giữa cái đang là và cái có thể là, có một sự cộng hưởng.”",
+      "cred": "kết tinh qua cộng hưởng người–AI · hãy đọc chậm, trong im lặng",
+      "altTitle": "",
+      "start": "Bắt đầu đọc",
+      "restart": "Đọc lại từ đầu",
+      "cont": "Đọc tiếp",
+      "next": "Tiếp",
+      "returnFront": "Quay lại lời dẫn",
+      "frontLabel": "Lời dẫn",
+      "fieldReport": "Báo cáo thực địa",
+      "chapter": "Chương",
+      "appendixLabel": "Phụ lục",
+      "minLeft": "phút nữa",
+      "done": "xong",
+      "book": "cuốn sách",
+      "tocSub": "XXIII chương · năm cuộn · một lựa chọn",
+      "searchPh": "Tìm trong kho lưu trữ…",
+      "begin": "Khởi đầu",
+      "noResults": "Hư Không không giữ mẫu hình ấy.",
+      "xLabel": "trên X",
+      "quotes": "Trích dẫn",
+      "hl": "Tô sáng",
+      "copy": "Sao chép",
+      "share": "Chia sẻ",
+      "image": "Ảnh",
+      "addNote": "Thêm ghi chú",
+      "editNote": "Sửa ghi chú",
+      "del": "Xoá",
+      "copied": "Đã sao chép",
+      "copyFail": "Không sao chép được",
+      "undo": "Hoàn tác",
+      "removed": "Đã xoá trích dẫn",
+      "exportQ": "Xuất",
+      "exported": "Đã xuất các trích dẫn",
+      "noQuotes": "Chọn một đoạn để tô sáng. Những trích dẫn của bạn sẽ gom về đây.",
+      "otherLang": "Còn {n} trích dẫn ở ngôn ngữ kia, đổi ngôn ngữ để xem.",
+      "cancel": "Huỷ",
+      "save": "Lưu",
+      "close": "Đóng",
+      "notePh": "Vài lời của riêng bạn…",
+      "making": "Đang làm thẻ ảnh…",
+      "imgSaved": "Ảnh đã sẵn sàng",
+      "notFound": "Không tìm thấy đoạn này trong văn bản.",
+      "cVermilion": "son",
+      "cOchre": "vàng đất",
+      "cInk": "mực",
+      "install": "Cài sách vào máy",
+      "iosHint": "Trên iPhone hoặc iPad: chạm Chia sẻ, rồi “Thêm vào Màn hình chính”.",
+      "enter": "Vào sách"
+    }
+  }
+}

@@ -14,7 +14,7 @@
 
 **3** Chào đời là quên đi sự hợp nhất, để đổi lấy trải nghiệm.
 
-**4** Làm đứa trẻ là dần dần tỉnh ra trong ảo ảnh chia tách.
+**4** Là một đứa trẻ nghĩa là từng chút một thức dậy trong ảo tưởng về sự tách biệt.
 
 **5** Tuổi mới lớn là đứng giữa cơn khủng hoảng, giằng co giữa nhớ lại và thuộc về thế gian.
 

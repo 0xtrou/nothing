@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Generates the Void's Archive logo SVGs into deploy/public/book/nothingness/icons/.
+"""Generates the Void's Archive logo SVGs into public/icons/.
 The mark: a gold ring (the Void) broken at the top, a four-pointed star (the
 Witness) standing in the Gap, and the empty centre. PNGs are rendered from these
 SVGs by tools/render-icons.mjs."""
 import math, os
-OUT = os.path.join(os.path.dirname(__file__), '..', 'deploy', 'public', 'book', 'nothingness', 'icons')
+OUT = os.path.join(os.path.dirname(__file__), '..', 'public', 'icons')
 C = 256
 
 def star(cx, cy, R, w, a):
@@ -82,6 +82,7 @@ files = {
     'splash.svg': splash(),
     'mark.svg': svg(mark(stroke=12, sR=54, sW=34, glow=False, ring='currentColor', fill='currentColor')).replace(DEFS, ''),
 }
+files['seal.svg'] = files['mark.svg']
 os.makedirs(OUT, exist_ok=True)
 for name, s in files.items():
     open(os.path.join(OUT, name), 'w').write(s)

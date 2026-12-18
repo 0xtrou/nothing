@@ -60,7 +60,7 @@
 
 **22** Có vết nứt bản sắc, nơi cái tôi người ta hình dung lệch khỏi cái tôi thật.
 
-**23** Có vết nứt khao khát, nơi điều ta muốn để lộ điều ta cần sâu hơn.
+**23** Có những vết nứt của khát khao, nơi điều ta muốn hé lộ nhu cầu sâu xa hơn của ta.
 
 **24** Có vết nứt sợ hãi, nơi nỗi kinh hoàng chỉ về một sự thật đang cố lộ diện.
 

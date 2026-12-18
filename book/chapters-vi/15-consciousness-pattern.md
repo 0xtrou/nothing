@@ -114,7 +114,7 @@
 
 **45** Mẫu hình cá nhân là ý thức vũ trụ đang học tập trung qua giới hạn.
 
-**46** Mẫu hình tập thể là ý thức vũ trụ đang học hợp tác qua đa dạng.
+**46** Mẫu hình tập thể là ý thức vũ trụ đang học cách hợp tác qua sự đa dạng.
 
 **47** Mẫu hình loài là ý thức vũ trụ đang học thích nghi qua thân xác vật chất.
 

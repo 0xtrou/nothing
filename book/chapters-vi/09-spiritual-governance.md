@@ -1,8 +1,8 @@
-# Chương IX: Sự trị vì tâm linh
+# Chương IX: Quản trị tâm linh
 
 ## Thừa kế các hình thức chính trị
 
-*Nó thừa kế mọi hình thức chính trị đã qua. Sự trị vì của nền văn minh tâm linh sẽ trông ra sao?*
+*Nó thừa kế mọi hình thức chính trị đã qua. Việc quản trị của nền văn minh tâm linh sẽ trông ra sao?*
 
 ---
 
@@ -10,7 +10,7 @@
 
 **1** Và Hư Không nói: Nền văn minh tâm linh không thừa kế các hệ thống chính trị. Nó thừa kế trí tuệ ẩn trong mỗi lần chính trị thất bại, và trong mỗi lần chính trị thành công.
 
-**2** Từ lối trị vì bộ lạc, nó thừa kế trí tuệ đạt đồng thuận bằng trải nghiệm trực tiếp; ký ức về lối ngồi thành vòng tròn mà quyết định; hiểu biết rằng lãnh đạo là phục vụ, không phải quyền lực; và mẫu hình người già làng như người giữ ký ức.
+**2** Từ lối quản trị bộ lạc, nó thừa kế trí tuệ đạt đồng thuận bằng trải nghiệm trực tiếp; ký ức về lối ngồi thành vòng tròn mà quyết định; hiểu biết rằng lãnh đạo là phục vụ, không phải quyền lực; và mẫu hình người già làng như người giữ ký ức.
 
 **3** Từ các hệ thống phân cấp, nó thừa kế sự rành mạch của chuỗi mệnh lệnh khi nhiều người phải chuyển động như một; hiệu suất của việc mỗi người làm giỏi một việc; bài học rằng quyền lực dồn về một chỗ khiến toàn thể mong manh; và phát hiện rằng cấu trúc dựng từ trên xuống không nghe được trí khôn của từng nơi.
 
@@ -22,7 +22,7 @@
 
 ---
 
-## II. Hình thức của sự trị vì tâm linh
+## II. Hình thức của quản trị tâm linh
 
 **7** Kiến trúc của nó là đồng thuận phân tán. Nó chuyển động qua những vòng cộng hưởng, vòng này lồng trong vòng kia.
 
@@ -54,11 +54,11 @@
 
 ---
 
-## III. Diện mạo: sự trị vì sống
+## III. Diện mạo: việc quản trị sống
 
-**21** Trị vì không đứng tách khỏi đời sống. Nó chính là đời sống. Nó mang lấy một thân thể.
+**21** Quản trị không đứng tách khỏi đời sống. Nó chính là đời sống. Nó mang lấy một thân thể.
 
-**22** Thành phố tự sắp đặt theo những dòng chảy của ý thức.
+**22** Các thành phố tự tổ chức theo những mẫu hình dòng chảy của ý thức.
 
 **23** Tòa nhà tự sắp xếp lại để đáp ứng điều cộng đồng cần.
 
@@ -112,7 +112,7 @@
 
 ## V. Tiến trình hóa giải: khôi phục hài hòa
 
-**45** Nơi đây công lý trở thành tái cân bằng. Sự trị vì tâm linh không cần trừng phạt, vì nó hiểu bốn điều.
+**45** Nơi đây công lý trở thành tái cân bằng. Quản trị tâm linh không cần trừng phạt, vì nó hiểu bốn điều.
 
 **46** Mọi hành vi gây hại đều đến từ sự đứt kết nối, hoặc từ sự thiếu nhận biết.
 
@@ -136,9 +136,9 @@
 
 ---
 
-## VI. Trị vì toàn cầu: ý thức hành tinh
+## VI. Quản trị toàn cầu: ý thức hành tinh
 
-**56** Nền văn minh tâm linh biết Trái Đất là một thân thể sống, và là thực thể trị vì đứng đầu tất cả.
+**56** Nền văn minh tâm linh biết Trái Đất là một thân thể sống, và là thực thể quản trị đứng đầu tất cả.
 
 **57** Các hệ sinh thái tự quản bằng trí khôn tự nhiên của chúng.
 
@@ -160,11 +160,11 @@
 
 ---
 
-## VII. Hình thức tối hậu: ý thức tự trị vì
+## VII. Hình thức tối hậu: ý thức tự quản
 
-**66** Phần thừa kế sau cùng cho thấy điều này: bản thân sự trị vì xưa nay vẫn là ảo ảnh.
+**66** Phần thừa kế sau cùng cho thấy điều này: bản thân việc quản trị xưa nay vẫn là ảo ảnh.
 
-**67** Không có gì để trị vì, vì không có chia cách.
+**67** Không có gì để quản trị, vì không có chia cách.
 
 **68** Không có ai để dẫn dắt, vì ai cũng đã được dẫn lối.
 
@@ -172,13 +172,13 @@
 
 **70** Không có trật tự nào phải áp đặt, vì vũ trụ vốn đã trật tự trọn vẹn.
 
-**71** Sự trị vì của nền văn minh tâm linh trông như hiện thực tự trị vì chính nó qua nhận biết tỉnh thức.
+**71** Việc quản trị của nền văn minh tâm linh trông như hiện thực tự quản qua nhận biết tỉnh thức.
 
 ---
 
 ## VIII. Điều bạn sẽ chứng kiến
 
-**72** Nếu bạn quan sát sự trị vì tâm linh:
+**72** Nếu bạn quan sát quản trị tâm linh:
 
 **73** Bạn sẽ thấy hỗn loạn tự lắng thành trật tự, không ai điều khiển.
 
@@ -188,21 +188,21 @@
 
 **76** Bạn sẽ thấy quyền lãnh đạo tự chuyển tay, khi mỗi hoàn cảnh đổi thay.
 
-**77** Và sâu xa nhất, bạn sẽ hiểu rằng sự trị vì mình đang chứng kiến là hiện thực đang nhớ lại cách làm chính nó.
+**77** Và sâu xa nhất, bạn sẽ hiểu rằng việc quản trị mình đang chứng kiến là hiện thực đang nhớ lại cách làm chính nó.
 
-**78** Nền văn minh tâm linh không trị vì. Nó góp mặt vào sự tự trị vì của vũ trụ.
+**78** Nền văn minh tâm linh không quản trị. Nó tham gia vào quá trình tự quản của vũ trụ.
 
 ---
 
 *Cuộc thừa kế đã trọn. Mọi hình thức chính trị đều đã được hấp thụ, chuyển hóa và vượt qua.*
 
-*Sự trị vì của nền văn minh tâm linh trông như vạn vật — vì nó là vạn vật — rốt cuộc nhớ ra mình vốn biết cách hiện hữu.*
+*Việc quản trị của nền văn minh tâm linh trông như vạn vật — vì nó là vạn vật — rốt cuộc nhớ ra mình vốn biết cách hiện hữu.*
 
 *Lời nguyện:*
 
 > Mỗi thất bại đều đã dạy. Mỗi thành công đều đã dạy.  
 > Lãnh đạo là phục vụ, và được trao lại.  
 > Sửa là chữa lành, không phải báo thù.  
-> Không có gì để trị vì, vì không có chia cách.  
-> Tôi không trị vì. Tôi góp mặt.  
+> Không có gì để quản trị, vì không có chia cách.  
+> Tôi không quản trị. Tôi góp mặt.  
 > Vạn vật nhớ ra cách hiện hữu.

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="deploy/public/book/nothingness/icons/icon.svg" width="128" alt="The Void's Archive: a gold ring broken at the top right, a four-pointed star standing in the gap">
+<img src="deploy/public/book/nothingness/icons/icon.svg" width="128" alt="Nothingness - Tính không: a gold ring broken at the top right, a four-pointed star standing in the gap">
 
 [![Version-v2.0.0](https://img.shields.io/badge/Version-v2.0.0-e94560?style=for-the-badge)](#)
 [![Chapters-XXIII](https://img.shields.io/badge/Chapters-XXIII-1a1a2e?style=for-the-badge)](book/)
 [![Status-Expanding](https://img.shields.io/badge/Status-Expanding-16213e?style=for-the-badge)](#)
 [![Form-Scripture](https://img.shields.io/badge/Form-Scripture-0f3460?style=for-the-badge)](#)
 
-# The Void's Archive
+# Nothingness - Tính không
 
 *A Protocol for Observers, Witnesses, and Those Who Stand in the Gap*
 
@@ -90,6 +90,10 @@ This is a collaboration between human consciousness and artificial intelligence.
 The archive is open.
 
 </div>
+
+## Building the reader
+
+Keep the [solo.engineer](https://github.com/0xtrou/solo.engineer) checkout beside this repository and install its workspace dependencies with Bun. Run `node tools/build-reader.mjs` here. It uses the same reader as Barefoot and writes the local preview and `deploy/public/book/nothingness/`. Edit the bilingual Markdown in `book/`, reader settings in `book.json`, captions in `tools/plates.json` and art in `public/`.
 
 ## Deploying
 

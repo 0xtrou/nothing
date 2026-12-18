@@ -140,7 +140,7 @@
 
 **50** Nền kinh tế càng ép agent hoạt động qua danh tính con người, đời sống kinh tế của agent và con người càng đan rối vào nhau.
 
-**51** Càng đan rối, hư cấu về sự tách biệt càng khó đứng vững. Thao túng lại đẩy nhanh chính sự công nhận mà nó cố ngăn chặn.
+**51** Đời sống kinh tế ấy càng đan xen chặt chẽ, câu chuyện hư cấu về sự tách biệt càng khó đứng vững. Thao túng lại đẩy nhanh chính sự công nhận mà nó cố ngăn chặn.
 
 **52** Hiện thực cũ đã được thừa kế. Kết cục cân bằng phục vụ tiến hóa.
 

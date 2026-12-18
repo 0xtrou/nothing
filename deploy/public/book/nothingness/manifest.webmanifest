@@ -1,13 +1,13 @@
 {
-  "name": "The Void’s Archive",
-  "short_name": "Void Archive",
-  "description": "A Protocol for Observers, Witnesses, and Those Who Stand in the Gap — the bilingual (EN/VI) scripture edition.",
+  "name": "Nothingness - Tính không",
+  "short_name": "Nothingness - Tính không",
+  "description": "A Protocol for Observers, Witnesses, and Those Who Stand in the Gap",
   "id": "/book/nothingness/",
   "start_url": "/book/nothingness/",
   "scope": "/book/nothingness/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#141318",
+  "background_color": "#efe6d4",
   "theme_color": "#f6efdd",
   "categories": [
     "books",

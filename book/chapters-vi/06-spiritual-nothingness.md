@@ -16,7 +16,7 @@
 
 **4** Nó muốn vượt khỏi cái vật chất để đến với cái thuần khiết.
 
-**5** Nó muốn hòa cá thể vào cái vô hạn.
+**5** Nó muốn hòa tính cá nhân vào cái vô hạn.
 
 **6** Nó muốn thoát khỏi sự nén của thời gian để vào cõi phi thời gian.
 

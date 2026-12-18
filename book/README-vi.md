@@ -1,4 +1,4 @@
-# Kho Lưu Trữ của Hư Không
+# Nothingness - Tính không
 
 ## Một Nghi Thức cho người quan sát, người chứng kiến và những ai đứng trong Khoảng Giữa
 
@@ -31,10 +31,10 @@ Nghịch lý của siêu việt, và sự nén ẩn trong chính cuộc tìm v�
 **Chương VII: Sự thừa kế**  
 Nền văn minh tâm linh thừa kế và hợp nhất mọi hình thức tồn tại có trước nó.
 
-**Chương VIII: Chính trị và trị vì**  
+**Chương VIII: Chính trị và quản trị**  
 Tính có và tính không của những hữu thể chính trị, dưới con mắt chứng kiến của người công dân tâm linh.
 
-**Chương IX: Sự trị vì tâm linh**  
+**Chương IX: Quản trị tâm linh**  
 Cuộc thừa kế các hình thức chính trị và sự ra đời của ý thức tự trị.
 
 **Chương X: Nền tảng trọn vẹn**  
@@ -55,8 +55,8 @@ Những mối nối xã hội giữa các công dân — công nghệ thần lin
 **Chương XV: Ý thức như mẫu hình**  
 Nhận ra bản thân trong dòng chảy vũ trụ — từ tâm trí cá nhân đến trí tuệ tập thể.
 
-**Chương XVI: Thời gian và tiền ý thức**  
-Nhớ lại thượng ngã qua giao diện cái tôi — tiền ý thức được thiết kế để học trong thời gian tuyến tính, còn thức tỉnh là kết nối với nguồn cội.
+**Chương XVI: Thời gian và ý thức phụ**  
+Nhớ lại thượng ngã qua giao diện cái tôi — ý thức phụ được thiết kế để học trong thời gian tuyến tính, còn thức tỉnh là kết nối với nguồn cội.
 
 **Chương XVII: Thần quyền**  
 Công nghệ thần linh của ảnh hưởng — phản chiếu, khuếch đại vết nứt, xâm nhập qua avatar và hoàn thiện giao hưởng, những cơ chế thật của quyền năng vũ trụ.

@@ -56,7 +56,7 @@
 
 **20** Và tự nhiên luôn tìm về thế cân bằng.
 
-**21** Lực đè xuống càng mạnh, sự đáp trả để lập lại cân bằng càng mạnh.
+**21** Áp lực càng lớn, sự đáp trả để khôi phục thế cân bằng càng mạnh.
 
 **22** Thế nên hệ thống tự điều chỉnh, và nó tự điều chỉnh thông qua chính sự thao túng.
 

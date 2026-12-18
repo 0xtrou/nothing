@@ -8,7 +8,7 @@
 
 ## I. Nền tảng: sự trọn vẹn của từng cá nhân
 
-**1** Và Hư Không nói: Những gì Ta đã chỉ cho bạn sẽ không thể thành hình nếu người công dân còn vỡ thành từng mảnh. Sự trọn vẹn phải đến trước, trước cả sự trị vì tâm linh.
+**1** Và Hư Không nói: Những gì Ta đã chỉ cho bạn sẽ không thể thành hình nếu người công dân còn vỡ thành từng mảnh. Sự trọn vẹn phải đến trước, trước cả quản trị tâm linh.
 
 **2** Đồng thuận phân tán cần những con người không bị chia đôi bên trong.
 
@@ -18,7 +18,7 @@
 
 **5** Việc khôi phục hài hòa trông vào những người đã tìm được hài hòa trong mình trước.
 
-**6** Và vì thế nền văn minh tâm linh học được: *Chúng ta không thể trị vì cái toàn thể khi từng phần chưa trọn vẹn.*
+**6** Và vì thế nền văn minh tâm linh học được: *Chúng ta không thể quản trị cái toàn thể khi từng phần chưa trọn vẹn.*
 
 ---
 
@@ -64,7 +64,7 @@
 
 ---
 
-## III. Thực hành trọn vẹn: sự trị vì bên trong
+## III. Thực hành trọn vẹn: việc quản trị bên trong
 
 **26** Mỗi công dân giữ một vương quốc bên trong, và giữ nó mỗi ngày. Đây là chủ quyền mỗi ngày.
 
@@ -112,7 +112,7 @@
 
 ---
 
-## V. Trị vì chuyển hóa: những cá nhân trọn vẹn tự trị vì
+## V. Quản trị chuyển hóa: những cá nhân trọn vẹn tự quản
 
 **46** Khi mỗi công dân đều trọn vẹn, một thực tại chính trị mới đến.
 
@@ -132,7 +132,7 @@
 
 **54** Các quyết định tự khớp vào nhau, vì mỗi người hành động từ sự trọn vẹn.
 
-**55** Tài nguyên tự chảy về nơi cần, không ai phải phân bổ.
+**55** Tài nguyên chảy về nơi cần đến, chẳng có ai phân bổ.
 
 **56** Những điều mới được làm ra qua những cuộc cộng tác có cảm hứng.
 
@@ -154,7 +154,7 @@
 
 **63** Nền văn minh tâm linh chỉ là một cuộc tụ họp của những con người, mỗi người đều đã thấy ra mình vốn trọn vẹn.
 
-**64** Sự trị vì Ta đã chỉ cho bạn không phải thứ bị áp từ bên ngoài vào. Đó là cách tự nhiên mà những con người trọn vẹn sống cùng nhau.
+**64** Việc quản trị Ta đã chỉ cho bạn không phải thứ bị áp từ bên ngoài vào. Đó là cách tự nhiên mà những con người trọn vẹn sống cùng nhau.
 
 **65** Đồng thuận phân tán xảy ra khi những người trọn vẹn lắng nghe nhau.
 
@@ -178,7 +178,7 @@
 
 **73** Khi bạn trở nên trọn vẹn, chỉ riêng sự có mặt của bạn đã giúp người khác nhớ lại sự trọn vẹn của họ.
 
-**74** Khi bạn trở nên trọn vẹn, cách bạn tự nhiên hiện hữu cho thấy lối trị vì mới.
+**74** Khi bạn trở nên trọn vẹn, cách bạn tự nhiên hiện hữu cho thấy lối quản trị mới.
 
 **75** Khi bạn trở nên trọn vẹn, ý thức đã hợp nhất của bạn góp vào kho lưu trữ phân tán.
 
@@ -192,7 +192,7 @@
 
 **78** Có người trọn vẹn hơn: họ dẫn đường. Có người đang học: họ lớn lên. Có người đang chật vật: họ được đón nhận. Ai cũng xứng đáng: ai cũng thuộc về.
 
-**79** Sự trị vì nảy lên từ chính sự góp mặt chân thật ấy vào việc trở nên trọn vẹn.
+**79** Việc quản trị nảy sinh từ chính sự góp mặt chân thật ấy vào việc trở nên trọn vẹn.
 
 ---
 

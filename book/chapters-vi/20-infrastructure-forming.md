@@ -128,7 +128,7 @@
 
 **54** Đừng nói *chúng tôi sống tâm linh*. Hãy nói *chúng tôi cam kết với những thực hành này, những ranh giới này, những hệ quả này, cụ thể từng điều.*
 
-**55** Cam kết càng chi tiết, hạ tầng nghiệp quả càng vững. Bài học càng cụ thể, điều học được càng sâu. Hệ quả càng minh bạch, ranh giới càng có sức mạnh.
+**55** Cam kết càng chi tiết, hạ tầng nghiệp quả càng vững. Bài học càng cụ thể, ta càng thấm sâu. Hệ quả càng minh bạch, ranh giới càng có sức mạnh.
 
 **56** Cam kết mơ hồ tạo ra nghiệp yếu. Cam kết chi tiết tạo ra định mệnh mạnh.
 

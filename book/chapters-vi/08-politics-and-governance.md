@@ -1,4 +1,4 @@
-# Chương VIII: Chính trị và trị vì
+# Chương VIII: Chính trị và quản trị
 
 ## Tính có và tính không của những hữu thể chính trị
 
@@ -36,7 +36,7 @@
 
 **12** Tính không của chính trị là sự thật mà nó cố quản lý. Đó là sự hợp nhất nằm bên dưới.
 
-**13** *Không có ai để trị vì cả.*
+**13** *Không có ai để quản trị cả.*
 
 **14** Nhìn từ chỗ đứng của người công dân tâm linh:
 
@@ -90,13 +90,13 @@
 
 ---
 
-## IV. Nền chính trị mới: sự trị vì tâm linh
+## IV. Nền chính trị mới: quản trị tâm linh
 
 **37** Khi một nền văn minh nhớ ra bản chất tâm linh của mình, nền chính trị của nó được chuyển hóa.
 
 **38** Nó đi từ quản lý sang nhận ra. Đây là chính trị của sự nhận ra.
 
-**39** Sự trị vì tâm linh không quản lý những hữu thể riêng rẽ. Nó nhận ra.
+**39** Quản trị tâm linh không quản lý những hữu thể riêng rẽ. Nó nhận ra.
 
 **40** Nó nhận ra mỗi nhu cầu là vũ trụ đang đòi cân bằng qua một phần của nó.
 
@@ -126,7 +126,7 @@
 
 **51** Tính có là phần trốn: tạo ra chia tách, luật lệ, xung đột, cấu trúc quyền lực.
 
-**52** Tính không là phần tìm: nhớ lại hợp nhất, kết nối, ý thức chung.
+**52** Tính không là phần tìm: nhớ lại sự hợp nhất, sự kết nối và ý thức chung.
 
 **53** Cả hai đều cần. Trò chơi chính là ý nghĩa.
 
@@ -164,7 +164,7 @@
 
 *Lời nguyện:*
 
-> Không có ai để trị vì cả.  
+> Không có ai để quản trị cả.  
 > Sau nỗi sợ, tôi thấy tình yêu.  
 > Sau chia rẽ, tôi thấy một cơ thể.  
 > Tôi không chọn phe. Tôi nhìn xuyên qua mọi phe.  

@@ -12,7 +12,7 @@
 
 **2** Trụ thứ nhất là Hành Trình Nhớ Lại, đi từ lúc chào đời đến sự trọn vẹn.
 
-**3** Trụ thứ hai là Dòng Truyền Trao, là việc nuôi dạy các thế hệ.
+**3** Trụ thứ hai là Dòng Truyền Trao, tức việc nuôi dạy các thế hệ.
 
 **4** Trụ thứ ba là Mạng Lưới Nhận Ra, là mối gắn kết giữa người với người.
 
