@@ -956,16 +956,16 @@
   main { position:relative; z-index:1; max-width:41rem; margin:0 auto; padding:76px 22px 110px; }
   /* The chapter's wash: fixed behind the text like the grain of rice paper. #wash's opacity follows the
      scroll (in as you enter the scene, out toward the end); its two layers cross-fade between chapters. */
-  #wash { position:fixed; inset:0; z-index:0; pointer-events:none; opacity:0; transition:opacity .4s linear; }
-  #wash i { position:absolute; inset:0; background:no-repeat center 62% / cover; opacity:0; transition:opacity 1.4s ease;
+  .wash { position:fixed; inset:0; z-index:0; pointer-events:none; opacity:0; transition:opacity .4s linear; }
+  .wash i { position:absolute; inset:0; background:no-repeat center 62% / cover; opacity:0; transition:opacity 1.4s ease;
     mix-blend-mode:multiply; }
-  #wash i.on { opacity:var(--wash); }
-  #wash i.p { background-position:center; }
+  .wash i.on { opacity:var(--wash); }
+  .wash i.p { background-position:center; }
   html[data-theme=light] { --wash:.42; }
   html[data-theme=sepia] { --wash:.52; }
   html[data-theme=dark]  { --wash:.48; }
-  html[data-theme=dark] #wash i { filter:invert(1); mix-blend-mode:screen; }
-  @media (prefers-reduced-motion: reduce) { #wash, #wash i { transition:none; } }
+  html[data-theme=dark] .wash i { filter:invert(1); mix-blend-mode:screen; }
+  @media (prefers-reduced-motion: reduce) { .wash, .wash i { transition:none; } }
   article { display:none; }
   article.active, article.pgclone { display:block; }
   .plate { margin:1.2rem 0 0; }
@@ -1049,7 +1049,6 @@
   .pgturn { position:fixed; inset:0; z-index:25; pointer-events:none; overflow:hidden; background:var(--bg); will-change:clip-path; }
   .pgturn.under { z-index:24; }
   .pgturn main { position:absolute; left:0; right:0; margin:0 auto; z-index:1; }
-  .pgturn .wash { position:fixed; inset:0; z-index:0; }
   svg.curl { position:fixed; inset:0; z-index:61; pointer-events:none; overflow:hidden; }
   /* While the cover (one screen, nothing to read) is showing, the page itself must not scroll. Released the moment any other view opens. */
   html.cv-lock, html.cv-lock body { overflow:hidden; overscroll-behavior:none; height:100%; height:100dvh; }
@@ -1369,7 +1368,7 @@ addEventListener("pagehide",flush);
   <button class="gz-button gz-button--ghost gz-button--icon ibtn" id="bTheme" title="Theme">◐</button>
   <button class="gz-button gz-button--ghost gz-button--icon ibtn" id="bHome" title="Cover">⌂</button>
 </header>
-<div id="wash" aria-hidden="true"><i></i><i></i></div>
+<div id="wash" class="wash" aria-hidden="true"><i></i><i></i></div>
 <main id="main"></main>
 <nav class="botbar" id="botbar">
   <button class="gz-button gz-button--ghost navbtn" id="bPrev" title="Previous chapter">←</button>
@@ -1818,19 +1817,19 @@ addEventListener("pagehide",flush);
     if (key === washKey) return;
     washKey = key;
     var prev = washLayers[washTop], next = washLayers[1 - washTop];
-    prev.classList.remove('on');
-    if (!has) return;
+    if (!has) { prev.classList.remove('on'); return; }
     var px = (window.innerWidth || 800) * (window.devicePixelRatio || 1);
     var w = portrait ? (px > 720 ? 1080 : 720) : (px > 1100 ? 1600 : 900);
     var url = D.washBase + id + (portrait ? '-p-' : '-') + w + '.webp';
     var img = new Image();
     img.onload = function () {
       if (washKey !== key) return;
+      prev.classList.remove('on');
+      washTop = 1 - washTop;
       next.classList.toggle('p', portrait);
       next.style.backgroundImage = 'url("' + url + '")'; next.classList.add('on');
     };
     img.src = url;
-    washTop = 1 - washTop;
   }
   // Re-pick the painting when the screen turns (or the window is resized across the portrait/landscape line).
   var washResizeT = null;
@@ -1971,7 +1970,13 @@ addEventListener("pagehide",flush);
   function snapshot(withWash, scrollY, cls) {
     var art = document.querySelector('article.active'), el = document.createElement('div');
     el.className = 'pgturn' + (cls ? ' ' + cls : '');
-    if (withWash) { var w = washEl.cloneNode(true); w.removeAttribute('id'); w.className = 'wash'; el.appendChild(w); }
+    if (withWash) {
+      var w = washEl.cloneNode(true);
+      w.removeAttribute('id');
+      w.style.opacity = getComputedStyle(washEl).opacity;
+      for (var i = 0; i < washLayers.length; i++) w.children[i].style.opacity = getComputedStyle(washLayers[i]).opacity;
+      el.appendChild(w);
+    }
     var m = document.createElement('main');
     m.style.top = (-scrollY) + 'px';
     var a = art.cloneNode(true); a.removeAttribute('id'); a.className = 'pgclone';
@@ -1979,6 +1984,11 @@ addEventListener("pagehide",flush);
     m.appendChild(a); el.appendChild(m);
     document.body.appendChild(el);
     return el;
+  }
+  function placeWash(parent, before) {
+    // Preserve the cross-fade when moving the live background between sheets.
+    if (parent.moveBefore) parent.moveBefore(washEl, before);
+    else parent.insertBefore(washEl, before);
   }
   function turn(id, dir) {
     var m = els.main, reduce = reduceMotion && reduceMotion.matches;
@@ -1998,10 +2008,15 @@ addEventListener("pagehide",flush);
     open(id, { top: true });
     window.scrollTo(0, 0);
     var topEl = oldEl, extra = null;
-    if (dir < 0) { topEl = snapshot(false, 0, ''); extra = oldEl; }
+    if (dir < 0) {
+      topEl = snapshot(false, 0, ''); extra = oldEl;
+      // The incoming sheet needs the live wash while its image loads.
+      placeWash(topEl, topEl.firstChild);
+    }
     var curl = makeCurl(topEl, W, H);
     curl.set(dir < 0 ? curl.sEnd : 0);
     runCurl(curl, dir < 0, 900, function () {
+      if (extra) placeWash(m.parentNode, m);
       curl.destroy(); topEl.remove(); if (extra) extra.remove(); turning = false;
     });
   }
