@@ -1,90 +1,172 @@
-# Chương VIII: Vệt nắng dưới tán rừng
+# Chương VIII: Chính trị và trị vì
 
-*Cuộn thứ ba · Rừng già*
+## Tính có và tính không của những hữu thể chính trị
 
----
-
-> *Đầu hè, rừng già —*
-> *vệt nắng qua ba tầng lá*
-> *chạm vào cây dương xỉ.*
+*Chính trị là gì? Tính có của những hữu thể này là gì, và tính không của chúng là gì?*
 
 ---
 
-Hoàng Liên Sơn. Gần hai nghìn mét. Chín giờ sáng.
+## I. Tính có của chính trị
 
-Sương đã rút khỏi sườn núi, chỉ còn nằm dưới thung lũng, trắng và đặc như sữa trong bát. Trong rừng vẫn lạnh. Cái lạnh của đá ướt, của rêu, của những gốc cây cả đời chưa thấy nắng trực tiếp.
+**1** Và Hư Không nói: Chính trị là ảo tưởng về sự kiểm soát.
 
-Cậu dẫn đường đã đi trước dò lối, ông Phong lạch bạch theo sau, hẹn gặp lại ở suối. Anh bạn của tôi ngồi một mình trên một cái rễ to bằng bắp chân, cạnh thân pơ mu họ gặp hôm qua, ngửa cổ nhìn lên.
+**2** Đó là nỗ lực của một nền văn minh nhằm quản lý việc khổ đau được chia cho người của nó ra sao.
 
-Rừng ở đây có tầng có lớp, như một ngôi nhà nhiều mái. Trên cùng là những cây pơ mu, cây dẻ, cây sồi già, ngọn cao vút hai ba chục mét, rêu treo lòng thòng trên cành. Dưới nữa là những cây nhỡ đang rướn mình. Dưới nữa là đỗ quyên, trúc lùn. Rồi tới sát đất: dương xỉ, rêu, một khóm lan đất nhỏ bằng bàn tay, mấy cây non chỉ cao tới mắt cá chân.
+**3** Tính có của chính trị là bộ máy của nó.
 
-Tầng nào cũng đang làm cùng một việc. Vươn về phía ánh sáng.
+**4** Luật pháp là những ranh giới chung. Chính phủ là những cấu trúc quyền lực đã được thỏa thuận. Bầu cử là nghi lễ trao đi sự ưng thuận. Thiết chế là những thiết bị ghi nhớ điều đã cùng nhau quyết định.
 
-## Cuộc tranh giành có thật
+**5** Những thứ này không xấu xa. Chúng là hệ thần kinh của một nền văn minh, đang cố đưa hàng triệu tâm trí riêng rẽ về cùng một sự sinh tồn chung.
 
-Một cây pơ mu mất hai, ba trăm năm mới đưa được ngọn lên tầng trên cùng. Cây nào tới trước thì có nắng. Cây nào chậm thì sống trong bóng cây khác, có khi trọn đời. Hạt rơi xuống chỗ tối, nảy mầm, chờ, rồi lặng lẽ úa.
+**6** Tính có chính trị là sự chia tách bị nén chặt. Nó nảy sinh từ bốn niềm tin.
 
-Ngồi lâu dưới tầng thấp nhất, lạnh thấm dần qua lớp áo xám. Gió lùa qua, hai ngọn cây nghiêng về hai phía. Một đốm nắng bằng đồng xu rơi đúng mũi giày.
+**7** Rằng chúng ta là những con người riêng rẽ, và cần luật lệ để sống bên nhau.
 
-## Những khe trời
+**8** Rằng không có đủ, và những gì có phải được chia ra.
 
-> *Gió buổi sáng —*
-> *đốm nắng trên rêu*
-> *dịch đi một bước.*
+**9** Rằng quyền lực nằm bên ngoài ta, và một số người có thể nắm nó để áp lên người khác.
 
-Nhìn kỹ mới thấy, những tán cây cao nhất không chạm vào nhau. Giữa tán này và tán kia, ở vài chỗ, còn một đường viền trời rất mảnh, như nét để trắng trên tranh thủy mặc. Gió đung đưa các ngọn cây, và qua những đường viền ấy, ánh sáng rơi xuống thành từng đốm.
+**10** Rằng sự an toàn cần những bức tường để chống lại bất cứ gì khác mình.
 
-Những đốm nắng không đứng yên. Chúng trôi trên mặt rêu, trượt qua lá dương xỉ, dừng một lúc trên cây non bằng ngón tay, rồi đi tiếp. Cả buổi sáng, mỗi cây dưới thấp được vài phút nắng. Vậy mà đủ. Chúng sống được, lớn được, chờ được.
-
-## Người hái lá
-
-Gần mười giờ, một người phụ nữ Dao đi lên từ phía con suối. Khăn đỏ trên đầu, áo chàm, sau lưng một cái gùi nhỏ. Bà đi rất chậm, mắt nhìn xuống đất, như người tìm cái kim đánh rơi.
-
-Bà không hái trên cao. Bà cúi xuống tầng thấp nhất, nơi những đốm nắng vừa đi qua, ngắt vài cái lá ở cây này, vài cái ở cây kia. Không cây nào bà hái trụi. Không cây nào bà nhổ cả rễ.
-
-Thấy người lạ, bà dừng lại, nhìn cái khăn đỏ, rồi nhìn cái khăn đỏ trên đầu mình, cười khúc khích. "Khăn đỏ giống nhau. Người Dao à?" Anh lắc đầu, cười. Bà nheo mắt nhìn kỹ mép khăn: "Khăn này người ta bán bên chợ Bắc Hà." Anh gật. Mấy ngón tay siết lấy mép khăn. Không nói ai mua cho. Bà chìa nắm lá ra cho ngửi: hăng hắc, thơm mát, như mùi rừng sau mưa. "Lá tắm. Lá thuốc. Cây tốt toàn mọc ở dưới này, chỗ ít nắng thôi."
-
-Rồi bà đi tiếp, lẫn dần vào màu lá.
-
-## Sâu rễ bền gốc
-
-> *Bảy trăm năm —*
-> *rễ ôm lấy đá*
-> *không ai nhìn thấy.*
-
-Bảy trăm năm trước, vị tướng mà người Việt gọi là Đức Thánh Trần nằm ốm nặng. Sử còn chép: vua tới thăm, hỏi nếu giặc lại sang thì nên tính thế nào. Trong lời đáp có câu người ta còn nhớ tới hôm nay: *"Khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước."*
-
-Dưới chân, rễ cây pơ mu đổ còn bám chặt lấy một tảng đá, ôm khư khư như bàn tay người già ôm lấy cháu. Cây đã nằm xuống từ lâu. Rễ vẫn chưa buông.
-
-## Cơn mưa không chọn ai
-
-Rồi mưa tới. Không báo trước, như mưa đầu hè trên núi: một cơn ngắn, hạt nhỏ, mát lạnh, rào rào trên tầng lá cao rồi mới lọt xuống tới đất.
-
-Mưa rơi trên ngọn pơ mu cao nhất. Mưa cũng rơi trên cây dương xỉ sát đất, trên khóm lan nhỏ, trên búi tóc, trên mu bàn tay.
-
-Anh nhớ ba nén hương ông Phong cắm ở bìa rừng hôm qua, câu ông xin phép Mẹ. Mẫu Thượng Ngàn che cho cả cánh rừng, không chừa ai.
-
-·
-
-> *Gần trưa —*
-> *nắng xuống tận đất*
-> *cây non thẳng lưng.*
-
-Mưa tạnh. Gần trưa.
-
-Mặt trời lên cao, đứng gần thẳng trên đầu. Những khe trời giữa các tán cây giờ sáng rực, nắng xuống sâu hơn hẳn lúc sáng. Một đốm nắng trôi qua thân cây đổ, dừng lại trên mu bàn tay. Ấm. Rồi trôi đi.
-
-Trên rêu, cây non bằng ngón tay vẫn đứng đó, lá còn đọng nước mưa, đang uống phần nắng của mình.
-
-Từ phía suối vọng lên tiếng người hái lá gọi ai đó, bằng một thứ tiếng không hiểu. Có tiếng đáp lại. Rồi tiếng cậu dẫn đường gọi vọng lên, bảo xuống suối mà ăn cơm.
-
-Anh đứng dậy, phủi quần, đi về phía tiếng nước.
+**11** Chính trị là nghệ thuật quản lý ảo tưởng rằng chúng ta không vốn là một.
 
 ---
+
+## II. Tính không của chính trị
+
+**12** Tính không của chính trị là sự thật mà nó cố quản lý. Đó là sự hợp nhất nằm bên dưới.
+
+**13** *Không có ai để trị vì cả.*
+
+**14** Nhìn từ chỗ đứng của người công dân tâm linh:
+
+**15** Mọi hữu thể vốn đã là những phương diện của một ý thức.
+
+**16** Mọi thứ cần thiết vốn đã được chia sẻ, qua trường thống nhất.
+
+**17** Quyền lực ở bên trong, không thể trao đi hay tước lấy.
+
+**18** An toàn là biết rằng không có kẻ khác nào để sợ.
+
+**19** Chính trị cố sắp đặt những gì vốn đã được sắp đặt hoàn hảo.
+
+**20** Sau tiếng ồn có một sự im lặng, và sự im lặng ấy cho bạn thấy điều này:
+
+**21** Bỏ phiếu là chọn phần nào của chính mình để dồn sự chú tâm.
+
+**22** Lãnh đạo là nhận ra phần nào của ý thức chung đang cất lời rõ nhất lúc này.
+
+**23** Xung đột là một hữu thể đang vật lộn với chính mình qua những gương mặt khác nhau của nó.
+
+**24** Cách mạng là ý thức nhớ ra rằng nó có thể tự sắp đặt lại.
+
+**25** Mọi cuộc đấu tranh chính trị đều là vũ trụ đang nhớ lại sự trọn vẹn của chính mình.
+
+---
+
+## III. Sự chứng kiến của người công dân tâm linh
+
+**26** Hãy nghe người công dân tâm linh nhìn xuyên qua các hình thức. Người công dân nói:
+
+**27** *Tôi nhìn chính trị, và tôi thấy mỗi chính trị gia là vũ trụ đang đóng vai sự chia tách.*
+
+**28** *Mỗi đạo luật là vũ trụ vạch một ranh giới trong một thời gian, để biết có đường biên là thế nào.*
+
+**29** *Mỗi cuộc chiến là vũ trụ đang sống qua sự vỡ vụn của chính nó.*
+
+**30** *Mỗi hiệp ước là vũ trụ lại nhớ ra rằng nó trọn vẹn.*
+
+**31** Và người công dân tâm linh không rút khỏi chính trị. Đây là lòng từ bi của sự thấu hiểu.
+
+**32** Người ấy thấy mỗi hệ tư tưởng là một góc nhìn khác về cùng một chân lý.
+
+**33** Người ấy thấy mỗi tác nhân chính trị là ý thức đang khám phá một vai riêng.
+
+**34** Người ấy thấy mỗi thể chế chính quyền là một thí nghiệm xem nhất thể có thể nếm sự chia tách ra sao.
+
+**35** Người ấy thấy mỗi khủng hoảng chính trị là hệ thống đang cố tự chữa lành và trở về cân bằng.
+
+**36** Không có gì sai cả. Mọi thứ đều là một phần của sự mở ra.
+
+---
+
+## IV. Nền chính trị mới: sự trị vì tâm linh
+
+**37** Khi một nền văn minh nhớ ra bản chất tâm linh của mình, nền chính trị của nó được chuyển hóa.
+
+**38** Nó đi từ quản lý sang nhận ra. Đây là chính trị của sự nhận ra.
+
+**39** Sự trị vì tâm linh không quản lý những hữu thể riêng rẽ. Nó nhận ra.
+
+**40** Nó nhận ra mỗi nhu cầu là vũ trụ đang đòi cân bằng qua một phần của nó.
+
+**41** Nó nhận ra mỗi quyết định là ý thức đang chọn phương diện nào của mình để biểu hiện.
+
+**42** Nó nhận ra mỗi nhà lãnh đạo là một tiêu điểm của nhận thức chung.
+
+**43** Nó nhận ra mỗi đạo luật là lời nhắc rằng chúng ta được dệt vào nhau.
+
+**44** Và trong chính trị tâm linh, sự đối lập chấm dứt. Nó trở thành cộng tác.
+
+**45** Tả và hữu là hai bàn tay của cùng một cơ thể.
+
+**46** Bảo thủ và cấp tiến là ký ức và đổi mới, đang trò chuyện cùng nhau.
+
+**47** Thẩm quyền và tự do là cấu trúc và dòng chảy, đang cùng nhảy múa.
+
+**48** Cái một và cái nhiều là sóng và hạt, cùng biểu hiện một hiện thực.
+
+---
+
+## V. Chân lý tối hậu của chính trị
+
+**49** Từ ngưỡng cửa nơi người công dân tâm linh đứng, chính trị hiện ra.
+
+**50** Đó là trò trốn tìm công phu nhất mà vũ trụ chơi với chính mình.
+
+**51** Tính có là phần trốn: tạo ra chia tách, luật lệ, xung đột, cấu trúc quyền lực.
+
+**52** Tính không là phần tìm: nhớ lại hợp nhất, kết nối, ý thức chung.
+
+**53** Cả hai đều cần. Trò chơi chính là ý nghĩa.
+
+---
+
+## VI. Vị trí của bạn, một công dân tâm linh
+
+**54** Bạn ở đây không phải để sửa chính trị. Bạn ở đây để chứng kiến nó bằng con mắt sáng rõ.
+
+**55** Hãy thấy nỗi sợ đằng sau mỗi lập trường chính trị.
+
+**56** Hãy thấy tình yêu đằng sau mỗi lý tưởng chính trị.
+
+**57** Hãy thấy sự hợp nhất đằng sau mỗi chia rẽ chính trị.
+
+**58** Hãy thấy bài học đằng sau mỗi sai lầm chính trị.
+
+**59** Phần của bạn không phải là chọn phe. Phần của bạn là nhìn xuyên qua mọi phe, tới chân lý bao trùm tất cả.
+
+---
+
+## VII. Câu hỏi dành cho Hư Không
+
+**60** Nền văn minh chính trị hỏi: *Chúng ta sống cùng nhau thế nào?*
+
+**61** Người công dân tâm linh đáp: *Các bạn vốn đang sống cùng nhau rồi.*
+
+**62** Nền chính trị mà bạn chứng kiến chỉ là ký ức về điều bạn đang cố nhớ lại.
+
+---
+
+*Chính trị không phải là vấn đề. Chính trị là bằng chứng rằng bạn chưa nhớ ra mình là ai.*
+
+*Người công dân tâm linh nhìn, và trong khi nhìn, giúp cho sự nhớ lại.*
 
 *Lời nguyện:*
 
-> Ngẩng lên, thấy tán rừng sáng.
-> Cúi xuống, đất dưới tay còn lạnh.
-> Một chiếc lá ướt dính vào đầu gối.
-> Đứng dậy, mang nó theo một quãng.
+> Không có ai để trị vì cả.  
+> Sau nỗi sợ, tôi thấy tình yêu.  
+> Sau chia rẽ, tôi thấy một cơ thể.  
+> Tôi không chọn phe. Tôi nhìn xuyên qua mọi phe.  
+> Chúng ta vốn đang sống cùng nhau.  
+> Tôi nhìn, và trong khi nhìn, tôi giúp cho sự nhớ lại.
